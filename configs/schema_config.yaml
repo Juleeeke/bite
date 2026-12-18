@@ -1,0 +1,104 @@
+# Controlled vocabularies, canonical units, and validation thresholds
+# for P-type Bi_xSb_{2-x}Te_3 thermoelectric database
+
+canonical_units:
+  temperature_k: "K"
+  seebeck_uV_per_K: "uV/K"
+  electrical_conductivity_S_per_cm: "S/cm"
+  electrical_resistivity_uOhm_m: "uOhm*m"
+  power_factor_uW_per_cm_K2: "uW/(cm*K^2)"
+  thermal_conductivity_total_W_per_mK: "W/(m*K)"
+  thermal_conductivity_elec_W_per_mK: "W/(m*K)"
+  thermal_conductivity_lattice_W_per_mK: "W/(m*K)"
+  thermal_conductivity_bipolar_W_per_mK: "W/(m*K)"
+  carrier_concentration_cm_minus3: "cm^-3"
+  carrier_mobility_cm2_per_Vs: "cm^2/(V*s)"
+  effective_mass_m0: "m_0"
+  weighted_mobility_cm2_per_Vs: "cm^2/(V*s)"
+  lorenz_number_1e8_W_Ohm_K2: "1e-8 W*Ohm/K^2"
+  vickers_hardness_hv: "HV"
+  vickers_hardness_gpa: "GPa"
+  compressive_strength_mpa: "MPa"
+  flexural_strength_mpa: "MPa"
+  fracture_toughness_mpa_m05: "MPa*m^0.5"
+  youngs_modulus_gpa: "GPa"
+
+controlled_vocabularies:
+  # Strict separation of material forms: bulk, thin_film, composite MUST NOT be mixed directly
+  material_form:
+    - bulk
+    - thin_film
+    - composite
+
+  # Strict separation of crystallographic / pressing measurement directions
+  test_direction:
+    - in_plane
+    - out_of_plane
+    - parallel_to_press
+    - perpendicular_to_press
+    - parallel_to_growth
+    - perpendicular_to_growth
+    - isotropic_or_unspecified
+
+  measurement_type:
+    - thermoelectric_transport
+    - hall_transport
+    - mechanical
+    - thermal_stability
+
+  extraction_method:
+    - table_direct
+    - text_direct
+    - digitized_plot
+    - calculated_from_raw
+
+  verification_status:
+    - unverified
+    - in_review
+    - verified
+    - rejected
+
+  physics_check_status:
+    - not_checked
+    - pass
+    - warning
+    - fail
+
+  era_category:
+    - recent_2021_2026
+    - foundational_classic
+    - historical_other
+
+  paper_material_form:
+    - bulk
+    - thin_film
+    - composite
+    - device_or_flexible
+    - review
+    - unclassified
+
+physics_tolerances:
+  # Relative tolerances for numerical self-consistency checks
+  sigma_rho_rel_tol: 0.05          # 5% tolerance between sigma and 1/rho
+  pf_rel_tol: 0.05                 # 5% tolerance between PF_reported and S^2 * sigma
+  zt_rel_tol: 0.06                 # 6% tolerance between ZT_reported and PF * T / kappa_total
+  kappa_sum_rel_tol: 0.08          # 8% tolerance between kappa_total and kappa_e + kappa_L (+ kappa_b)
+  wiedemann_franz_rel_tol: 0.15    # 15% tolerance if L, sigma, T, kappa_e are all provided
+  hv_gpa_rel_tol: 0.05             # 1 HV ~= 0.00980665 GPa
+
+physical_bounds:
+  temperature_k: [10.0, 800.0]
+  temperature_warning_high_k: 650.0 # Above ~650 K approaching Bi_xSb_{2-x}Te_3 solidus / sublimation risk
+  seebeck_p_type_min_uV_per_K: 0.0  # P-type BST must have positive Seebeck coefficient
+  seebeck_warning_max_uV_per_K: 500.0
+  sigma_min_S_per_cm: 1.0
+  sigma_max_S_per_cm: 10000.0
+  kappa_total_min_W_per_mK: 0.15
+  kappa_total_max_W_per_mK: 10.0
+  kappa_lattice_min_W_per_mK: 0.05
+  zt_min: 0.0
+  zt_warning_high: 2.2              # Flag unusually high ZT (>2.2) in BST for strict manual verification
+  lorenz_min_1e8: 1.45              # Non-degenerate SPB acoustic limit ~1.49e-8 W*Ohm/K^2
+  lorenz_max_1e8: 2.50              # Degenerate Sommerfeld limit ~2.44e-8 W*Ohm/K^2
+  bi_x_range: [0.0, 2.0]
+  relative_density_pct: [50.0, 101.0]

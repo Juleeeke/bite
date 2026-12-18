@@ -1,0 +1,23 @@
+{
+  "retrieved_at": "2026-12-18T09:09:23Z",
+  "raw_records_count": 840,
+  "dedup_all_count": 677,
+  "curated_relevant_with_doi_count": 297,
+  "recent_2021_2026_count": 171,
+  "foundational_classic_count": 32,
+  "historical_other_count": 94,
+  "material_form_counts": {
+    "bulk": 130,
+    "thin_film": 77,
+    "composite": 70,
+    "device_or_flexible": 8,
+    "review": 7,
+    "unclassified": 5
+  },
+  "api_errors": [],
+  "outputs": {
+    "raw_csv": "/Users/juleyau/code/综述/data/interim/retrieved_papers_raw.csv",
+    "dedup_all_csv": "/Users/juleyau/code/综述/data/interim/retrieved_papers_dedup_all.csv",
+    "curated_csv": "/Users/juleyau/code/综述/data/interim/retrieved_papers_dedup.csv"
+  }
+}

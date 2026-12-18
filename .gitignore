@@ -1,0 +1,26 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Copyrighted PDF full texts (keep directory tracked via README/.gitkeep)
+data/raw/pdfs/*.pdf
+data/raw/pdfs/*.PDF
+
+# Large temporary extraction caches (keep templates & curated CSVs tracked)
+data/interim/pdf_extraction/*.tmp
+*.log

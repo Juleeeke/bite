@@ -1,0 +1,12 @@
+{
+  "summary": {
+    "total_measurements": 0,
+    "pass": 0,
+    "warning": 0,
+    "fail": 0,
+    "cross_direction_risks": 0,
+    "unverified_count": 0
+  },
+  "cross_direction_anisotropy_risks": [],
+  "row_results": []
+}

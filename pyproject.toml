@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bst-thermoelectric-review"
+version = "0.1.0"
+description = "Reproducible literature retrieval, provenance-tracked relational database, physics consistency validation, and quantitative analysis infrastructure for P-type Bi_xSb_{2-x}Te_3 thermoelectric materials."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32.0",
+    "pyyaml>=6.0.2",
+    "pandas>=2.2.0",
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.2",
+    "openpyxl>=3.1.5",
+    "pymupdf>=1.24.0",
+    "pdfplumber>=0.11.4",
+    "jupyter>=1.1.0",
+    "nbconvert>=7.16.0",
+    "ipykernel>=6.29.0",
+    "pytest>=8.3.0",
+    "tqdm>=4.66.0",
+]
+
+[project.scripts]
+bst-retrieve = "bst_review.literature.retrieve:main"
+bst-validate = "bst_review.validation.physics_check:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
