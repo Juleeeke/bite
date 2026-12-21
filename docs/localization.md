@@ -17,6 +17,24 @@
 
 ## 导入范围和版本
 
+### 推荐方式：Zotero RDF 分级导入包（保留多级子分类、标签、本地 PDF 与阅读笔记）
+
+执行下列命令，可在 `data/localization/zotero_export/` 生成标准 Zotero RDF 导入包（[01E-P型碲化铋综述.rdf](../data/localization/zotero_export/01E-P型碲化铋综述.rdf) 及相对路径 PDF 符号链接目录 `files/`）：
+
+```bash
+.venv/bin/python scripts/export_zotero_rdf.py
+```
+
+脚本仅以只读临时副本比对本机 `~/Zotero/zotero.sqlite`，自动跳过库中已存在的 DOI，绝不直接写入 Zotero 数据库，完全兼容 Zotero Cloud Sync。
+
+在 Zotero 桌面端导入步骤：
+1. 点击 **文件 -> 导入... -> 一个文件（BibTeX、RIS、Zotero RDF 等）**，选择 `data/localization/zotero_export/01E-P型碲化铋综述.rdf`。
+2. 保持勾选 **将导入的分类和条目放入新分类**（将自动创建名为 `01E-P型碲化铋综述` 的总分类，并挂载 11 个有序子分类）。
+3. 附件方式按需选择：**将文件复制到 Zotero 存储文件夹**（独立且可云同步，36 篇 PDF 约 162 MB）或 **链接到原始位置**（不占云空间，导入后请保留 `data/localization/zotero_export/files/` 与 `data/raw/pdfs/`）。
+4. 导入完成后，将 `01E-P型碲化铋综述` 拖拽到已有文献的 `01-热电材料` 分类下，并可按需执行 `.venv/bin/python scripts/localize_papers.py --zotero && .venv/bin/python scripts/library_index.py` 回写 Zotero item key 到本机索引。
+
+### 轻量备选：本机 RIS
+
 [本机 RIS](../data/localization/BST_Zotero.ris)只含上次比对未命中的重点题录和已取得全文的文献。L1 字段指向本机 PDF 绝对路径，移动项目后应重新生成。建议在个人库“01-热电材料”下使用独立分类“01E-P型碲化铋综述”。导入属于单独的写操作，导入后需要重新比对，检查附件是否确实复制成功。重复导入相同 RIS 可能产生重复条目。
 
 原始文件都在 `data/raw/pdfs/`。含“作者稿”“机构存档稿”“扫描版”的文件按题名、作者及来源核对，校验记录见本机 `data/localization/version_checks.json`，引用页码须按实际版本复核。其余文件按 PDF 前两页或期刊文章末页 DOI 匹配。全文可读与实验数据已核实分开记录。项目不自动更改科研数据库中的复核状态。
