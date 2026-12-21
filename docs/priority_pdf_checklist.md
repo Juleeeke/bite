@@ -1,13 +1,13 @@
 # 高价值订阅文献待下载清单（Top 35）
 
-> 说明：当前本地已自动获取并校验 **65 篇** 全文 PDF（涵盖全部可直接获取的公开 OA / PMC / arXiv / OSTI / HAL 文献）。以下 35 篇为尚未获取全文、但对综述定量分析（ZT–T、Pisarenko、各向异性、力学 Pareto）和奠基脉络最关键的订阅期刊论文，建议在校园网 / 学校 VPN / 北航图书馆 CARSI 认证后，在 Zotero 中分批「查找可用 PDF」或点击下方 DOI 直链下载。
+> 说明：当前本地已自动获取并校验 **67 篇** 全文 PDF（涵盖全部可直接获取的公开 OA / PMC / arXiv / OSTI / HAL 文献）。以下 35 篇为尚未获取全文、但对综述定量分析（ZT–T、Pisarenko、各向异性、力学 Pareto）和奠基脉络最关键的订阅期刊论文，建议在校园网 / 学校 VPN / 北航图书馆 CARSI 认证后，在 Zotero 中分批「查找可用 PDF」或点击下方 DOI 直链下载。
 
 ## 一、奠基与经典基准文献（Top 15，按被引排序）
 
 | 勾选 | ID | 年份 | 被引 | 形态 | 出版商 | 期刊 | 标题与 DOI 直链 |
 | :---: | ---: | ---: | ---: | :--- | :--- | :--- | :--- |
-| [ ] | `24` | 2008 | 6131 | `composite` | AAAS (Science) | Science | [High-Thermoelectric Performance of Nanostructured Bismuth Antimony Telluride Bulk Alloys](https://doi.org/10.1126/science.1156446) |
-| [ ] | `14` | 2015 | 2234 | `composite` | AAAS (Science) | Science | [Dense dislocation arrays embedded in grain boundaries for high-performance bulk thermoelectrics](https://doi.org/10.1126/science.aaa4166) |
+| [x] | `24` | 2008 | 6131 | `composite` | AAAS (Science) | Science | [High-Thermoelectric Performance of Nanostructured Bismuth Antimony Telluride Bulk Alloys](https://doi.org/10.1126/science.1156446) |
+| [x] | `14` | 2015 | 2234 | `composite` | AAAS (Science) | Science | [Dense dislocation arrays embedded in grain boundaries for high-performance bulk thermoelectrics](https://doi.org/10.1126/science.aaa4166) |
 | [ ] | `25` | 2008 | 636 | `bulk` | ACS | Nano Letters | [Enhanced Thermoelectric Figure-of-Merit in p-Type Nanostructured Bismuth Antimony Tellurium Alloys Made from Elemental Chunks](https://doi.org/10.1021/nl8009928) |
 | [ ] | `21` | 2009 | 604 | `bulk` | AIP | Applied Physics Letters | [Unique nanostructures and enhanced thermoelectric performance of melt-spun BiSbTe alloys](https://doi.org/10.1063/1.3097026) |
 | [ ] | `18` | 2013 | 515 | `composite` | Wiley | Advanced Functional Materials | [BiSbTe‐Based Nanocomposites with High ZT: The Effect of SiC Nanodispersion on Thermoelectric Properties](https://doi.org/10.1002/adfm.201300146) |
