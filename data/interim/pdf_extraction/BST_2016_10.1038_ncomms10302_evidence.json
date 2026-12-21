@@ -1,0 +1,249 @@
+{
+  "pdf_filename": "BST_2016_10.1038_ncomms10302.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2016_10.1038_ncomms10302.pdf",
+  "doi": "10.1038/ncomms10302",
+  "num_pages": 7,
+  "figures": [
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 2",
+      "caption": "Figure 1a,b show the"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 2",
+      "caption": "Figure 1 | Cross-sectional views of a Bi2Te3-based thin-ﬁlm"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "caption": "Fig. 1b, the basic completed module structure has a"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "caption": "Fig. 2,"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "caption": "Figure 2 | Example of circular TLM patterns used for contact resistivity"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "caption": "Figure 3 | Thin-ﬁlm thermoelectric module structure. The red and blue"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 4",
+      "caption": "Fig. 3). In the DTmax"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 4",
+      "caption": "Fig. 4 shows DT versus I data for the"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 4",
+      "caption": "Figure 4b shows the voltage versus current data for the same"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 4",
+      "caption": "Fig. 4b. Details of"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 4",
+      "caption": "Figure 4 | Analysis of experimental data. (a) Experimental DT versus I"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 5",
+      "caption": "Fig. 5."
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 5",
+      "caption": "Figure 6 shows the"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 5",
+      "caption": "Fig. 6 are consistently"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 5",
+      "caption": "Fig. 3. However, when heat is being pumped by the module"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 5",
+      "caption": "Figure 5 | Load lines for each of the four measured modules of this work."
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 5",
+      "caption": "Figure 6 | Qmax versus total contact area data for the four thin-ﬁlm"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 5",
+      "caption": "Figure 7 | Experimental arrangements for the measurement of heat pumped by the thermoelectric module. (a) Schematic of a thermoelectric module"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 6",
+      "caption": "Fig. 7), a metal post of known dimensions and thermal"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 6",
+      "caption": "Figure 7c shows a schematic of the apparatus used for"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 2",
+      "caption": "Table 1. These values"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 2",
+      "caption": "Table 1 | ZT data from representative p- and n-type"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "caption": "Table 2. The Rs, LT and rc"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "caption": "Table 2 are an average of the 6–8 experimental"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "caption": "Table 2 | Speciﬁc electric contact resistivity, as measured by transmission line model (TLM) technique, for superlattice"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 4",
+      "caption": "Table 3 | Performance of thin-ﬁlm thermoelectric modules of varying contact diameter (that is, packing fraction)."
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 5",
+      "caption": "Table 3. The table shows the measured"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 2",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "Table 1| ZTdatafrom representativep-and n-type\nthermoelectric materials."
+        ],
+        [
+          "Electrical Seebeck Thermal ZT\nresistivity coefficient conductivity\n(Xm) (lVK(cid:2)1) (Wm(cid:2)1K(cid:2)1)"
+        ],
+        [
+          "p-typeBi Te /Sb Te 1.02e-5 238 1.2 1.4\n2 3 2 3\nn-typed-doped 1.37e-5 (cid:2)276 1.1 1.5\nBi Te Se\n2 3(cid:2)x x"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "",
+          "",
+          "p",
+          ""
+        ],
+        [
+          "",
+          "R\nth",
+          "",
+          "R\nth"
+        ],
+        [
+          "Q\nsink",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 3",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "Table2| Specific electriccontact resistivity,asmeasuredby transmissionline model(TLM) technique,forsuperlattice\nthermoelectric elementswith differentstructuresandmetallization."
+        ],
+        [
+          "Sample Growthinformation Contactmetal Contactresistivity\nType Targetstructure R (Xpersq) L (lm) q (Xcm2) q (s.d.)\ns T C C"
+        ],
+        [
+          "A n d-dopedntype PlatedAu 1.57 4.20 2.68e-7 6.88e-8\nB p Bi Te /Sb Te PlatedAu 0.93 12.26 1.36e-6 4.08e-7\n2 3 2 3\nC n d-dopedntype EvapCr/Ni/Au 1.94 7.81 1.16e-6 1.73e-7\nD p Bi Te /Sb Te EvapCr/Ni/Au 1.15 11.74 1.42e-6 7.95e-7\n2 3 2 3"
+        ],
+        [
+          "Evap,evaporated."
+        ]
+      ]
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 4",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Table3| Performance of thin-film thermoelectric modulesof varyingcontact diameter (thatis,packingfraction)."
+        ],
+        [
+          "Diameter(lm) DT (K) I (A) Q /A(Wcm(cid:2)2) Coefficientofperformance\nmax max max\nPredicted Measured %Difference"
+        ],
+        [
+          "130 45.58 9.91 183.3 158.3 (cid:2)13.6 0.86\n180 40.49 11.99 213.9 184.1 (cid:2)13.9 0.40\n200 36.06 14.32 247.2 213.7 (cid:2)13.6 0.72\n230 43.54 14.78 294.4 257.6 (cid:2)12.5 0.51"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "ZT42",
+      "context_snippet": "t methods. One is the direct measurement of ZT by Harman method, which reported ZT42 in ref. 18. The second method is the determination of individual thermoelectric properties, such as",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical",
+      "context_snippet": "been added in Table 1. These values were determined through measurement of the in-plane electrical resistivity and Seebeck coefﬁcient of representative material along with an estimation of thermal c",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/ncomms10302",
+      "source_page": "p. 7",
+      "property_category": "zt",
+      "matched_text": "ZT\n4",
+      "context_snippet": "4. Wu, H. J. et al. Broad temperature plateau for thermoelectric ﬁgure of merit ZT 4 2 in phase-separated PbTe0.7S0.3. Nat. Commun. 5, 4515 (2014). 25. Shakouri, A. Nanoscale thermal t",
+      "verification_status": "unverified"
+    }
+  ]
+}

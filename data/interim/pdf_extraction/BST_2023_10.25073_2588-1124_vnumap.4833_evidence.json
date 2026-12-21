@@ -1,0 +1,146 @@
+{
+  "pdf_filename": "BST_2023_10.25073_2588-1124_vnumap.4833.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2023_10.25073_2588-1124_vnumap.4833.pdf",
+  "doi": "10.25073/2588-1124/vnumap.4833",
+  "num_pages": 7,
+  "figures": [
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Temperature dependence of electrical resistivity for p-type Bi1.8Sb0.2Te3.0 along"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 3",
+      "caption": "Fig. 1. The resistivity decreases with increase of"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 3",
+      "caption": "Fig. 2). A peak appears in the ρ(T) curves at around 210 K and 185 K along the a-"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 3",
+      "caption": "Figure 2. Temperature dependence of electrical resistivity for n-type Bi1.8Sb0.2Te3.0 along"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 3",
+      "caption": "Figure 3. Electrical resistivity of p-type Bi1.8Sb0.2Te3.0 along the a-axis and c-axis as"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 3",
+      "caption": "Fig. 3, respectively as a function"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 4",
+      "caption": "Fig. 4). The resistivity value"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 4",
+      "caption": "Figure 4. Electrical resistivity of n-type Bi1.8Sb0.2Te3.0 along a-axis and c-axis as"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 5",
+      "caption": "Fig. 5a shows the pressure dependence of the thermopower for p-type Bi1.8Sb0.2Te3.0 along"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 5",
+      "caption": "Fig. 5). Thus, one can conclude that the pressure dependence of the"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 5",
+      "caption": "Fig. 5b shows the pressure dependence of the thermopower for n-type Bi1.8Sb0.2Te3.0 along a and"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 5",
+      "caption": "Figure 5. Dependence of thermopower on pressure for p- and n-type Bi1.8Sb0.2Te3.0"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 3",
+      "caption": "Table 1. The magnitude of the resistivity along the c-axis is larger by a factor"
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 4",
+      "caption": "Table 1. The thermoelectric parameters of the Bi1.8Sb0.2Te3.0 alloys at room temperature"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 1",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "* Corresponding author."
+        ],
+        [
+          "E-mail address: kimanh72@gmail.com"
+        ],
+        [
+          "https//doi.org/10.25073/2588-1124/vnumap.4833"
+        ]
+      ]
+    },
+    {
+      "doi": "10.25073/2588-1124/vnumap.4833",
+      "source_page": "p. 4",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Bi Sb Te alloys\n1.8 0.2 3.0",
+          "",
+          "ρ (mΩcm)",
+          "",
+          "S (µV/K)",
+          "",
+          "P.F.(µWcm−1 K−2 )",
+          ""
+        ],
+        [
+          "",
+          "",
+          "P = 0",
+          "P =1 GPa",
+          "P = 0",
+          "P = 1 GPa",
+          "P = 0",
+          "P = 1 GPa"
+        ],
+        [
+          "p-type",
+          "a-axis\nc-axis",
+          "1.64\n4.11",
+          "1.21\n2.92",
+          "216\n130",
+          "240.5\n130.4",
+          "28.09\n3.85",
+          "42.93\n5.36"
+        ],
+        [
+          "n-type",
+          "a-axis\nc-axis",
+          "2.72\n6.13",
+          "1.77\n3.93",
+          "−89.2\n−61.4",
+          "−74.0\n−39.1",
+          "2.97\n0.62",
+          "2.99\n0.38"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": []
+}

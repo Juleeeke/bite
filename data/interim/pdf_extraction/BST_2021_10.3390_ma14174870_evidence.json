@@ -1,0 +1,308 @@
+{
+  "pdf_filename": "BST_2021_10.3390_ma14174870.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.3390_ma14174870.pdf",
+  "doi": "10.3390/ma14174870",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 3",
+      "caption": "Figure 1 depicts the typical SEM morphology of the water atomized p-type Cu0.07Bi0.5"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 3",
+      "caption": "Figure 1e–h shows the cross-sectional microstructures of the (e) 32–75 µm, (f) 75–125 µm,"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 4",
+      "caption": "Figure 1. SEM powder morphology of (a) 32–75 µm, (b) 75–125 µm, (c) 125–200 µm, and (d) <200 µm"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 4",
+      "caption": "Figure 2a shows the particle size analysis (PSA) of different size ranges of p-type"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 5",
+      "caption": "Figure 1. The oxygen contamination of the water"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 5",
+      "caption": "Figure 2b. It was observed that the oxygen content increased"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 5",
+      "caption": "Figure 2."
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 5",
+      "caption": "Figure 3 shows SEM fracture surface micrographs of the p-type Cu0.07Bi0.5Sb1.5Te3"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 6",
+      "caption": "Figure 1e–g. Nevertheless, the bulk samples showed grain sizes slightly higher"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 6",
+      "caption": "Figure 3d shows the mixed grain structure due to selecting all powder sizes under"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 6",
+      "caption": "Figure 3. SEM bulk fracture surface analysis of different powder ranges of p-type Cu0.07Bi0.5Sb1.5Te3 bulk specimens"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 6",
+      "caption": "Figure 4 presents the XRD analysis of the (a) water atomized powders, and (b) their"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 6",
+      "caption": "Figure 4c shows the relative density and Figure 4d"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 7",
+      "caption": "Figure 4. XRD analysis of different sized (a) powders and (b) bulk specimens of p-type Cu0.07Bi0.5Sb1.5Te3 alloys. (c) relative"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 7",
+      "caption": "Figure 5a shows the electrical conductivity of the p-type Cu0.07Bi0.5Sb1.5Te3 alloys as a"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "caption": "Figure 5a that the"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "caption": "Figure 5b shows the Seebeck coefﬁcient (α) of the p-type Cu0.07Bi0.5Sb1.5Te3 alloys as"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "caption": "Figure 5b,"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "caption": "Figure 5c shows the higher values of 4.20, 4.22 × 10−3 W/mK2 for the larger"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "caption": "Figure 6a shows the total thermal conductivity of the p-type Cu0.07Bi0.5Sb1.5Te3 alloys"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "caption": "Figure 6b. It is evident that the total thermal conductivity"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "caption": "Figure 6b) increased with increasing particle size, due to the increase in"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 9",
+      "caption": "Figure 5. Temperature dependence of (a) electrical conductivity, (b) Seebeck coefﬁcient, and (c)"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 10",
+      "caption": "Figure 6. Temperature dependence of (a) total thermal conductivity, (b) electronic thermal conductiv-"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 10",
+      "caption": "Figure 6c. The 75–125 µm samples exhibited a relatively high ZT of 1.257, and the"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 7",
+      "caption": "Table 1. Carrier mobilities of 2.72 × 102, 3.1 × 102, and"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 10",
+      "caption": "Table 1. Room temperature carrier mobility, and concentration of p-type Cu0.07Bi0.5Sb1.5Te3 bulk"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.257",
+      "context_snippet": "5 µm powder specimen exhibited a relatively high thermoelectric ﬁgure of merit, ZT of 1.257 due to this higher electric conductivity. Keywords: water atomization; BiSbTe alloys; microstructur",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.4",
+      "context_snippet": ". reported p-type Bi-Sb-Te based nano-crystalline (NC) specimens with a maximum ZT of 1.4 at 100 ◦C by ball milling and hot pressing [14]. They reported that nanostructured grains were form",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.8",
+      "context_snippet": "arrays in p-type Bi0.5Sb1.5Te3+x alloys at the grain boundaries, and achieved a ZT of 1.8 at 320 K [15]. They argued that substantial low and high frequency phonon scattering occurred at th",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.13",
+      "context_snippet": "ntly, Back et al. argued that 0.03 wt% Ga excess BiSbTe alloys exhibited a high ZT of 1.13 due to a signiﬁcant decrease in lattice thermal conductivity owing to phonon scattering [16] at the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "ZT\nof 1.3",
+      "context_snippet": "onduction was dramatically reduced at high temperatures, and achieved a maximum ZT of 1.3 at 380 K [17]. Cao et al. also studied the suppression of intrinsic conduction in Ag doped BiSbTe a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.07",
+      "context_snippet": "ppression of intrinsic conduction in Ag doped BiSbTe alloys and achieved a high ZT of 1.07 in a 0.03 wt% Ag specimen due to high electrical conductivity, thanks to their high carrier concent",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.2",
+      "context_snippet": "was increased, due to increasing carrier mobility values. We obtained a maximum ZT of 1.2 with a 32–75 µm specimen due to the high power factor and reasonable thermal conductivity [20]. How",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing",
+      "context_snippet": "Cp × d). All thermoelectric transport properties were measured in the direction perpendicular to the pressing. 3. Results and Discussion Figure 1 depicts the typical SEM morphology of the water atomized p-type",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular\nto the c-axis that were about 5 times greater than parallel to the c-axis [24]",
+      "context_snippet": "by pulsed electrodeposition, and achieved high electronic transport properties perpendicular to the c-axis that were about 5 times greater than parallel to the c-axis [24]. This occurs as",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the c-axis",
+      "context_snippet": "(high mobility) along the speciﬁc directions of grains, which in this case were perpendicular to the c-axis. Thus, single grains or coarse grains can promote carrier transport, by reducing the scattering of",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction",
+      "context_snippet": "g of carriers at grain boundaries. Note that all of our specimens were prepared perpendicular to the pressing direction. Meanwhile, the 32–75 µm specimen exhibited the lowest carrier mobility, as ﬁne grain boundaries se",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 10",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.257",
+      "context_snippet": "s are presented in Figure 6c. The 75–125 µm samples exhibited a relatively high ZT of 1.257, and the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 11",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.24",
+      "context_snippet": "Materials 2021, 14, 4870 11 of 12 125–200 µm showed a ZT of 1.24 at 400 K, respectively. Note that the ZT values of the 75–125 µm samples prepared by water atomizat",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 11",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.1",
+      "context_snippet": "an the samples prepared using gas atomization with grain sizes between 5–30 µm (ZT = 1.1) [26], a single grown crystal using the Bridgman technique (ZT = 1.0) [27], and our previous report",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 11",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.0",
+      "context_snippet": "n 5–30 µm (ZT = 1.1) [26], a single grown crystal using the Bridgman technique (ZT = 1.0) [27], and our previous reports using gas atomization followed by spark plasma sintering (ZT = 1.12",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 11",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.12",
+      "context_snippet": "our previous reports using gas atomization followed by spark plasma sintering (ZT = 1.12) [19]. The addition of 0.07 wt% Cu content to the Bi0.5Sb1.5Te3 matrix is credited for the higher v",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 11",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.257",
+      "context_snippet": "tivity, compared to pure BiSbTe from the gas atomization process [20]. The high ZT of 1.257 was achieved using water atomization, a large-scale powder fabrication technique which is lower cos",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 11",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.257",
+      "context_snippet": "mobility) and phonons at the ﬁne grain boundaries. The maximum ﬁgure of merit, ZT of 1.257 was exhibited by the 75–125 µm powder specimen, due to the high electrical conductivity values. Aut",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 11",
+      "property_category": "thermal_conductivity",
+      "matched_text": "thermal conductivity of\n1.17 W/m",
+      "context_snippet": "se grain size. The peak Seebeck coefﬁcient of 208.52 µV/K as well as the lowest thermal conductivity of 1.17 W/m-K were exhibited by the 32–75 µm specimen, due to the severe scattering of carriers (low carrier mo",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/ma14174870",
+      "source_page": "p. 11",
+      "property_category": "mechanical",
+      "matched_text": "Vickers hardness of 53.92 Hv",
+      "context_snippet": "es of the thermoelectric materials. The 32–75 µm specimen displayed the highest Vickers hardness of 53.92 Hv compared to other specimens, due to its ﬁne grain structure. A noticeable increase in carrier mobil",
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -40,8 +40,17 @@ PROPERTY_PATTERNS: dict[str, re.Pattern[str]] = {
 }
 
 
-def detect_doi_from_pdf(doc: pymupdf.Document, fallback_doi: str | None = None) -> str | None:
-    """Detect normalized DOI from PDF metadata or first two pages."""
+def detect_doi_from_filename(pdf_path: Path) -> str | None:
+    """Detect DOI encoded in filename such as BST_2025_10.1038_s41467-025-62611-2.pdf."""
+    m = re.search(r"(10\.\d{4,9})_(.+?)(?:_扫描版|_机构存档稿|_作者稿)?\.pdf$", pdf_path.name, flags=re.IGNORECASE)
+    if not m:
+        return None
+    prefix, suffix = m.group(1), m.group(2)
+    return normalize_doi(f"{prefix}/{suffix}")
+
+
+def detect_doi_from_pdf(doc: pymupdf.Document, fallback_doi: str | None = None, pdf_path: Path | None = None) -> str | None:
+    """Detect normalized DOI from PDF metadata, first three pages, or filename."""
     meta = doc.metadata or {}
     for val in meta.values():
         if isinstance(val, str):
@@ -51,13 +60,18 @@ def detect_doi_from_pdf(doc: pymupdf.Document, fallback_doi: str | None = None) 
                 if norm:
                     return norm
 
-    for page_idx in range(min(2, len(doc))):
+    for page_idx in range(min(3, len(doc))):
         text = doc[page_idx].get_text("text") or ""
         m = DOI_INLINE_RE.search(text)
         if m:
             norm = normalize_doi(m.group(1))
             if norm:
                 return norm
+
+    if pdf_path is not None:
+        fn_doi = detect_doi_from_filename(pdf_path)
+        if fn_doi:
+            return fn_doi
 
     return normalize_doi(fallback_doi)
 
@@ -69,7 +83,7 @@ def extract_pdf_evidence(pdf_path: Path, fallback_doi: str | None = None) -> dic
         raise FileNotFoundError(f"PDF file not found: {pdf_path}")
 
     doc = pymupdf.open(pdf_path)
-    doi = detect_doi_from_pdf(doc, fallback_doi=fallback_doi)
+    doi = detect_doi_from_pdf(doc, fallback_doi=fallback_doi, pdf_path=pdf_path)
     num_pages = len(doc)
 
     figures: list[dict[str, Any]] = []

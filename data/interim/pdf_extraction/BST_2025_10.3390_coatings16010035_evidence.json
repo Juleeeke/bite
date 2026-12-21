@@ -1,0 +1,393 @@
+{
+  "pdf_filename": "BST_2025_10.3390_coatings16010035.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.3390_coatings16010035.pdf",
+  "doi": "10.3390/coatings16010035",
+  "num_pages": 15,
+  "figures": [
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 2",
+      "caption": "Figure 1 depicts a schematic of the"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 3",
+      "caption": "Figure 1. Schematic diagram of PGS equipment [45]."
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 4",
+      "caption": "Figure S1) [46]."
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 4",
+      "caption": "Figure S2) [49]. The"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 5",
+      "caption": "Figure 2 shows the surface morphologies of the bismuth–telluride-based alloy thin"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 5",
+      "caption": "Figure 2a, the SEM image of the Bi0.5Sb1.5Te3 thin film shows steps"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 5",
+      "caption": "Figure 2b. Barely"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 5",
+      "caption": "Figure 2c; however, the surface roughness of the Bi2Te3 thin film differs from that"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 5",
+      "caption": "Figure 2d. Numerous small voids were scattered"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 5",
+      "caption": "Figure S3)."
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 6",
+      "caption": "Figure 2. (a) Surface morphology and (b) roughness of Bi0.5Sb1.5Te3 thin film analyzed via FE-SEM and"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 6",
+      "caption": "Figure 3a. The XRD peaks of Al2O3 originate from the substrate. Meanwhile, the XRD"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 6",
+      "caption": "Figure 3b,c, respectively. The average crystallite size was calculated using the Scherrer"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 7",
+      "caption": "Figure 3. (a) XRD patterns of bismuth–telluride-based alloy thin films. (b) Average crystallite size"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 7",
+      "caption": "Figure 4 shows the elastic properties of the bismuth–telluride-based alloy thin films."
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 7",
+      "caption": "Figure S4). As shown in Figure 4a, the"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 8",
+      "caption": "Figure 4. (a) Elastic moduli and (b) sound velocity of bismuth–telluride-based alloy thin films."
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 8",
+      "caption": "Figure 5 shows the thermoelectric properties of the bismuth–telluride-based alloy"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 8",
+      "caption": "Figure 5a. Specifically, the Seebeck coefficients in the in-plane direction are"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 8",
+      "caption": "Figure 5b. The electrical"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 9",
+      "caption": "Figure 5. Thermoelectric properties of bismuth–telluride-based alloy thin films measured at ap-"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 9",
+      "caption": "Figure 5c. The Seebeck coefficient"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 9",
+      "caption": "Figure 5d. In contrast to"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "caption": "Figure 5e. The"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "caption": "Figure 6. The average κlat values of the thin films are shown in Figure 6a. The"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "caption": "Figure 6b. The phonon MFP (Λ) was calculated using the average"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 11",
+      "caption": "Figure 6. Phonon-transport properties of bismuth–telluride-based alloy thin films: (a) lattice thermal"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 11",
+      "caption": "Figure 3b, indicating that phonon transport in"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 12",
+      "caption": "Figure S1: Principle diagram of nanoindentation method,"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 12",
+      "caption": "Figure S2: Principle diagram of 3ω"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 12",
+      "caption": "Figure S3: Thickness profile"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 12",
+      "caption": "Figure S4: Load–displacement curves of (a) Bi0.5Sb1.5Te3"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 5",
+      "caption": "Table 1 lists the physical properties of the bismuth–telluride-based alloy thin films."
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 5",
+      "caption": "Table 1. Physical properties of bismuth–telluride-based alloy thin films."
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "caption": "Table 2 [64–68]."
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "caption": "Table 2. Comparison of ZT of bismuth–telluride-based alloys fabricated by different methods."
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane dimensionless",
+      "context_snippet": "thin films exhibit a high Seebeck coefficient and low thermal conductivity, the in-plane dimensionless figure of merit is 0.98, which is one of the highest values reported for thermoelectric materials m",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane) and 0",
+      "context_snippet": ")Te3 thin films exhibit a nanocrystalline structure and high ZT values of 0.98 (in-plane) and 0.69 (cross-plane), which are among the highest reported for thin-film thermoelectric materials near",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to each other",
+      "context_snippet": "functions as the cathode; both are mounted on permanent magnets and positioned parallel to each other. The defining characteristic of the PGS equipment is the localized introduction of argon gas near t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction,",
+      "context_snippet": ", electrical conductivity and the Seebeck coefficient were determined along the in-plane direction, while thermal conductivity was assessed in the cross-plane orientation. Another direction of the th",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane",
+      "context_snippet": "f bismuth–telluride-based alloys, as described in our previous report [48]. The in-plane Seebeck coefficient was measured using a home-built setup. A heat sink was attached to one end of t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical conductivity was determined based on the",
+      "context_snippet": "easured using a four-point probe method (RT-70V, Napson, Tokyo, Japan), and the in-plane electrical conductivity was determined based on the measured film thickness and electrical resistance. The electrical conductivity of each sample was m",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor,",
+      "context_snippet": "m contained approximately 30% fewer nanocrystals than the Bi2Te3 thin film. The Lotgering factor, calculated via Equation (1) [52], was employed to analyze the crystal orientation. F = P −P0 1 −P0",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction are",
+      "context_snippet": "films are presented in Figure 5a. Specifically, the Seebeck coefficients in the in-plane direction are measured values, whereas those in the cross-plane direction are calculated based on the assumption",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane and cross-plane directions, respectively",
+      "context_snippet": "e = (2Sin + Scross)/3, where Sin and Scross are the Seebeck coefficients in the in-plane and cross-plane directions, respectively. The Seebeck coefficients of both thin films were almost independent of the orientation. The averag",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction are measured values, whereas those in the cross-",
+      "context_snippet": "the thin films are presented in Figure 5b. The electrical conductivities in the in-plane direction are measured values, whereas those in the cross- plane direction are calculated using the same assumptions as for the Seebeck coefficient [48]. Addi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical conductivity was",
+      "context_snippet": "n that in the cross- plane direction. Conversely, for the Bi2Te3 thin film, the in-plane electrical conductivity was 254 S/cm, which was 2.7 times higher than that in the cross-plane direction. This increase occurred",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction, whereas the power",
+      "context_snippet": "re 5c. The Seebeck coefficient and electrical conductivity were measured in the in-plane direction, whereas the power factor in the in-plane direction was regarded as the measured value. The power factors of the Bi0.5",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction was regarded as the measured value",
+      "context_snippet": "tivity were measured in the in-plane direction, whereas the power factor in the in-plane direction was regarded as the measured value. The power factors of the Bi0.5Sb1.5Te3 thin film increased significantly in all directions owing t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane power factor of",
+      "context_snippet": "to its high Seebeck coefficient and electrical conductivity. In particular, the in-plane power factor of the Bi0.5Sb1.5Te3 thin film reached 16.6 µW/(cm·K2), which was 7.2 times higher than that of the Bi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity",
+      "context_snippet": "nductivity in the cross- plane direction was the measured value. Estimating the in-plane thermal conductivity is more complicated than estimating the Seebeck coefficient and electrical conductivity because the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane κtot, the in-plane κele was calculated",
+      "context_snippet": "nt in degenerate and near-degenerate semiconductors. Therefore, to estimate the in-plane κtot, the in-plane κele was calculated using the measured electrical conductivity in the in-plane direction and the Wiedemann– Franz law.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction and the Wiedemann–",
+      "context_snippet": "in-plane κele was calculated using the measured electrical conductivity in the in-plane direction and the Wiedemann– Franz law. The in-plane κlat was calculated based on the assumption that the magnitude of κlat depe",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane κlat was calculated based on the assumption that the magnitude",
+      "context_snippet": "trical conductivity in the in-plane direction and the Wiedemann– Franz law. The in-plane κlat was calculated based on the assumption that the magnitude of κlat depends on the crystal orientation (F-value), as per our previous study [48]. Conse- quentl",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane ktot was determined by adding the in-plane kele and klat",
+      "context_snippet": "stal orientation (F-value), as per our previous study [48]. Conse- quently, the in-plane ktot was determined by adding the in-plane kele and klat. The measured cross-plane ktot of the Bi0.5Sb1.5Te3 thin film was 0.36 W/(m·K), which was higher th",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane κtot of the",
+      "context_snippet": "igher than that of the Bi2Te3 thin film (0.31 W/(m·K)). However, the calculated in-plane κtot of the Bi0.5Sb1.5Te3 thin film was 0.51 W/(m·K), which was lower than that of the Bi2Te3 thin film (0.66 W",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane ZT of the Bi0",
+      "context_snippet": "owing to its high power factor and low thermal conductivity. In particular, the in-plane ZT of the Bi0.5Sb1.5Te3 thin film reached 0.98, which was 7.5 times higher than that of the Bi2Te3 thin film in t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane and cross-plane κlat values were calculated by subtracting the corresponding κele",
+      "context_snippet": "Figure 6. The average κlat values of the thin films are shown in Figure 6a. The in-plane and cross-plane κlat values were calculated by subtracting the corresponding κele values from κtot. The average κlat was estimated using the in-plane and cross-plane κlat by employi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane and cross-plane κlat by",
+      "context_snippet": "e corresponding κele values from κtot. The average κlat was estimated using the in-plane and cross-plane κlat by employing the same method used for determining the Seebeck coefficient and electrical conductivity",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane κtot of the Bi0",
+      "context_snippet": "thin film was higher than that of the Bi2Te3 thin film, whereas the calculated in-plane κtot of the Bi0.5Sb1.5Te3 thin film was lower than that of the Bi2Te3 thin film. The Bi0.5Sb1.5Te3 thin film exhibi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/coatings16010035",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane ZT value of",
+      "context_snippet": "wer than that of the Bi2Te3 thin film. The Bi0.5Sb1.5Te3 thin film exhibited an in-plane ZT value of 0.98, which was 7.5 times higher than that of the Bi2Te3 thin film in the same direction. Notably,",
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "pdf_filename": "BST_2025_10.7498_aps.74.20250150.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.7498_aps.74.20250150.pdf",
+  "doi": "10.7498/aps.74.20250150",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.7498/aps.74.20250150",
+      "source_page": "p. 3",
+      "caption": "Fig. 1. (a) Powder X-ray diffraction patterns of the prepared BixSb2–xTe3 samples; (b) powder X-ray diffraction patterns of the pre-"
+    },
+    {
+      "doi": "10.7498/aps.74.20250150",
+      "source_page": "p. 4",
+      "caption": "Fig. 2. Temperature-dependent electronic transport properties for BixSb2–xTe3 samples: (a) Electrical conductivity; (b) Seebeck coef-"
+    },
+    {
+      "doi": "10.7498/aps.74.20250150",
+      "source_page": "p. 6",
+      "caption": "Fig. 3. Temperature-dependent  electronic  transport  properties  for  Bi0.4Sb1.6Te3–ySey  samples:  (a)  Electrical  conductivity;  (b)  See-"
+    },
+    {
+      "doi": "10.7498/aps.74.20250150",
+      "source_page": "p. 7",
+      "caption": "Fig. 4. (a), (b) Hall carrier mobility and concentration change with respect to the Bi, Se content; (c) Seebeck coefficients as a func-"
+    },
+    {
+      "doi": "10.7498/aps.74.20250150",
+      "source_page": "p. 9",
+      "caption": "Fig. 5. Theoretically calculated formation energies of different point defects in different solid solution: (a) BixSb2–xTe3; (b) Bi0.4Sb1.6"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": []
+}

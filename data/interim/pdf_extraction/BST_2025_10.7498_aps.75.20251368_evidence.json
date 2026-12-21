@@ -1,0 +1,150 @@
+{
+  "pdf_filename": "BST_2025_10.7498_aps.75.20251368.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.7498_aps.75.20251368.pdf",
+  "doi": "10.7498/aps.75.20251368",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 2",
+      "caption": "Fig. 1. Schematic illustration of the preparation process."
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 4",
+      "caption": "Fig. 2. (a)  XRD  patterns  and  orientation  factors  of  the  bulk  samples;  (b)  comparison  of  the  orientation  factors  with  the  data"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 4",
+      "caption": "Fig. 3. FESEM images for various samples: (a), (b) Zone-melted sample, showing surfaces parallel (//) and perpendicular (⊥) to"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 5",
+      "caption": "Fig. 4. Backscattered electron (BSE) image and correspond-"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 6",
+      "caption": "Fig. 5. Electron backscatter diffraction (EBSD) microstructure characterization of the SPS-743 and BM samples perpendicular to"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 7",
+      "caption": "Fig. 6. Electrical transport properties of the samples: (a) Electrical conductivity; (b) Seebeck coefficient; (c) carrier mobility as a"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 8",
+      "caption": "Fig. 7. Temperature dependence of the thermal transport properties and figure of merit (ZT) for the samples: (a) Total thermal con-"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 6",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "001\n-\n0110\n0-1 - 0 Z0"
+        ],
+        [
+          "20}"
+        ]
+      ]
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 6",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "Grain boundaries"
+        ],
+        [
+          "2O—5O 7.87%\n5O—10O 0.97%\n> 10O 91.2%"
+        ]
+      ]
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 6",
+      "table_index_on_page": 3,
+      "rows": [
+        [
+          "Grain boundaries"
+        ],
+        [
+          "2O—5O 4.14%\n5O—10O 0.96%\n> 10O 94.9%"
+        ]
+      ]
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 8",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "300 K\nSPS+SM\nMCHC\nSHS\nEH",
+          ""
+        ],
+        [
+          "",
+          "SHS"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to",
+      "context_snippet": "iffraction (EBSD) microstructure characterization of the SPS-743 and BM samples perpendicular to the pressing direction: (a), (b) Inverse pole figure (IPF) maps for the SPS-743 and BM samples, res",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction: (a), (b) Inverse pole figure (IPF) maps for the SPS-743 and BM samples, respectively, wi",
+      "context_snippet": "rostructure characterization of the SPS-743 and BM samples perpendicular to the pressing direction: (a), (b) Inverse pole figure (IPF) maps for the SPS-743 and BM samples, respectively, with their correspond- ing pole figures as insets; (c), (d) corresponding grain boundary maps for",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 11",
+      "property_category": "power_factor",
+      "matched_text": "power  factor  of  3.79  mW",
+      "context_snippet": "rt properties along the direction parallel to the pressing direction. A high power factor of 3.79 mW·m–1·K–2 is achieved at room temperature. Furthermore, grain refinement leads to a significan",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 11",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction, which is",
+      "context_snippet": "s their intrinsic preferred orientation. This results in a strong (110) texture perpendicular to the pressing direction, which is different from those obtained via the traditional ball-milling and SPS routes. The samp",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 11",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing",
+      "context_snippet": "he sample exhibits superior electrical transport properties along the direction parallel to the pressing direction. A high power factor of 3.79 mW·m–1·K–2 is achieved at room temperature. Fur",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.7498/aps.75.20251368",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane heat dissipation",
+      "context_snippet": "formance evaluation of graphene/Bi0.5Sb1.5Te3 flexible thermoelectric films and in-plane heat dissipation devices 物理学报. 2022, 71(15): 157301 https://doi.org/10.7498/aps.71.20220358 p型Bi2Te3基材料的垂直转角挤压制备与热电性",
+      "verification_status": "unverified"
+    }
+  ]
+}

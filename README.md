@@ -4,6 +4,10 @@
 
 ---
 
+**接手入口（2026-12-18）**　先看[项目状态与已有综述对照表](docs/handoff.md)，再看[首篇原始论文的对照组与图表定位](notes/Bhatt_2025_Te.md)。首轮 297 条为候选元数据，样品与测量尚待复核。
+
+[全文本地化和 Zotero 使用说明](docs/localization.md) · [本机阅读索引](data/localization/index.html)
+
 ## 核心科研规范（第一阶段基线）
 
 1. **零虚构红线**：严禁虚构论文、DOI 与实验数据；所有入库文献元数据均实时检索自 OpenAlex 与 Crossref 开放学术接口。

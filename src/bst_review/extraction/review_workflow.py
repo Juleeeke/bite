@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 from typing import Any
 
@@ -10,6 +11,19 @@ import pandas as pd
 from bst_review.config import DEFAULT_DB_PATH, INTERIM_DATA_DIR, PROCESSED_DATA_DIR, load_schema_config
 from bst_review.database.manager import MEASUREMENT_COLUMNS, SAMPLE_COLUMNS, DatabaseManager
 from bst_review.extraction.pdf_parser import extract_pdf_evidence, save_evidence_json
+
+from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
+
+
+def _sanitize_df_for_excel(df: pd.DataFrame) -> pd.DataFrame:
+    """Strip XML control characters disallowed in openpyxl worksheets."""
+    out = df.copy()
+    for col in out.columns:
+        if pd.api.types.is_string_dtype(out[col]) or out[col].dtype == object:
+            out[col] = out[col].map(
+                lambda x: ILLEGAL_CHARACTERS_RE.sub(" ", x) if isinstance(x, str) else x
+            )
+    return out
 
 
 INSTRUCTIONS_ROWS = [
@@ -56,11 +70,11 @@ def build_review_workbook_from_pdf(
     measurements_df = pd.DataFrame(columns=MEASUREMENT_COLUMNS)
 
     with pd.ExcelWriter(workbook_path, engine="openpyxl") as writer:
-        instructions_df.to_excel(writer, sheet_name="Instructions", index=False)
-        captions_df.to_excel(writer, sheet_name="Figure_Table_Index", index=False)
-        snippets_df.to_excel(writer, sheet_name="Extracted_Evidence", index=False)
-        samples_df.to_excel(writer, sheet_name="Samples_Review", index=False)
-        measurements_df.to_excel(writer, sheet_name="Measurements_Review", index=False)
+        _sanitize_df_for_excel(instructions_df).to_excel(writer, sheet_name="Instructions", index=False)
+        _sanitize_df_for_excel(captions_df).to_excel(writer, sheet_name="Figure_Table_Index", index=False)
+        _sanitize_df_for_excel(snippets_df).to_excel(writer, sheet_name="Extracted_Evidence", index=False)
+        _sanitize_df_for_excel(samples_df).to_excel(writer, sheet_name="Samples_Review", index=False)
+        _sanitize_df_for_excel(measurements_df).to_excel(writer, sheet_name="Measurements_Review", index=False)
 
     return {
         "pdf": str(pdf_path),

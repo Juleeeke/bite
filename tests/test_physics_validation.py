@@ -121,3 +121,25 @@ def test_cross_direction_anisotropy_risk_detection():
     risks = detect_cross_direction_anisotropy_risks(df)
     assert len(risks) == 1
     assert risks[0]["issue_type"] == "CROSS_DIRECTION_PF_KAPPA_SPLIT"
+
+
+def test_wf_kappa_e_exceeds_total_warning():
+    row = {
+        "measurement_id": "M-WF-WARN",
+        "sample_id": "S1",
+        "doi": "10.9999/test",
+        "material_form": "bulk",
+        "measurement_type": "thermoelectric_transport",
+        "temperature_k": 303.0,
+        "test_direction": "perpendicular_to_press",
+        "electrical_resistivity_uOhm_m": 6.0,
+        "lorenz_number_1e8_W_Ohm_K2": 1.723,
+        "thermal_conductivity_total_W_per_mK": 0.80,
+        "source_page": "p. 9",
+        "source_figure_or_table": "Table 1",
+        "verification_status": "verified",
+    }
+    res = validate_measurement_row(row)
+    assert res["physics_check_status"] == "warning"
+    assert any("WF_KAPPA_E_EXCEEDS_TOTAL" in w for w in res["warnings"])
+

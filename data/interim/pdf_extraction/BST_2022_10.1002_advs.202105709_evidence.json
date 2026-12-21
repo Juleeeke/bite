@@ -1,0 +1,191 @@
+{
+  "pdf_filename": "BST_2022_10.1002_advs.202105709.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2022_10.1002_advs.202105709.pdf",
+  "doi": "10.1002/advs.202105709",
+  "num_pages": 8,
+  "figures": [
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Temperature-dependent a) electrical conductivity (𝜎), b) Seebeck coeﬃcient S, c) thermal conductivity 𝜅, d) PF (red, left panel) and zT value"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "caption": "Figure 1a. The positive S indicates that the studied material is a"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "caption": "Figure 1b). Additionally, the decrease in"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "caption": "Figure 1c shows the temperature-dependent 𝜅. The 𝜅increases"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "caption": "Figure 1d)."
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "caption": "Figure S3, Supporting Information) and the Rietveld"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "caption": "Figure 3a). However, the C2/m phase is metallic and sup-"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 2. High-pressure structural properties of Bi0.5Sb1.5Te3 at room temperature. a) X-ray diﬀraction patterns at various pressures up to 10.3 GPa."
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 2b– e. The lattice parameters along the a and c axes grad-"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 2e)."
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 2e. This abnormal behavior was also reported in"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 3b– d show the vibra-"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 3e,f show respectively the frequency (left panel) and full"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 4 shows the pressure-dependent electrical properties of"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 4a, the room-temperature elec-"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 2a), the abnormal trend ≈1.8 GPa"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 3",
+      "caption": "Figure 4b."
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 4",
+      "caption": "Figure 3. High-pressure vibrational properties of Bi0.5Sb1.5Te3 at room temperature. a) Raman scattering spectra at various pressure up to 11.0 GPa."
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 4",
+      "caption": "Figure 4c presents the pressure-dependent S"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 4",
+      "caption": "Figure 4d. The m∗"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 4",
+      "caption": "Figure 4b). The"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 4",
+      "caption": "Figure 4e). Figure 4f shows the"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 4",
+      "caption": "Figure\n5"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 4",
+      "caption": "Figure S4, Supporting Information)."
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 5",
+      "caption": "Figure 4. Pressure-dependent a) electrical resistivity (𝜌), b) Hall carrier concentration (nH), c) Seebeck coeﬃcient (S), d) density of states eﬀective mass"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 5",
+      "caption": "Figure 5. High-pressure thermal conductivity of Bi0.5Sb1.5Te3 at room"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 5",
+      "caption": "Figure 6a. Beneﬁting from the enhanced"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 6",
+      "caption": "Figure 6. a) Pressure-dependent zT of Bi0.5Sb1.5Te3 at 300 K. The red dot represents the calculated value using the data measured by CTA and LFA at"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 6",
+      "caption": "Figure 6b.[8,20,22,25–27,54–56]"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 6",
+      "caption": "Figure S1,"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 6",
+      "caption": "Figure S2, Supporting Infor-"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "property_category": "power_factor",
+      "matched_text": "power factor of\n4.8 mW",
+      "context_snippet": "view of the existence of the pressure-induced ETT in this alloy.[36,37] A high power factor of 4.8 mW m−1 K−2 with a low 𝜅of 0.89 Wm−1 K−1 at 1.8 GPa is achieved at room temperature. As a result, zT is",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 2",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 3.1 mW",
+      "context_snippet": "ted to the intrinsic excitations at high temperatures. As a re- sult, a maximum power factor of 3.1 mW m−1 K−2 and a zT value of ≈1.0 were obtained at 300 K for Bi0.5Sb1.5Te3 (Figure 1d). Since the crys",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1002/advs.202105709",
+      "source_page": "p. 6",
+      "property_category": "zt",
+      "matched_text": "zT of 1.6",
+      "context_snippet": "tuning the ex- ternal pressure, we have obtained a room-temperature record high zT of 1.6 at the pressure of 1.8 GPa. The pressure-driven electronic topological transition is proposed to ac",
+      "verification_status": "unverified"
+    }
+  ]
+}

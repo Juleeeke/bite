@@ -1,0 +1,217 @@
+{
+  "pdf_filename": "BST_2021_10.24425_amm.2021.136384.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.24425_amm.2021.136384.pdf",
+  "doi": "10.24425/amm.2021.136384",
+  "num_pages": 6,
+  "figures": [
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 2",
+      "caption": "Fig. 1 displays the SEM morphology images, XRD and"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 2",
+      "caption": "Fig. 1(a,b), the BST"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 2",
+      "caption": "Fig. 1. The scanning electron microscope (SEM) images, (a) water atomized BST powder under 200 µm, (b) elongated carbon nanofiber as a dis-"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Fig. 1(c) confirms"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Fig. 1(d)."
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Fig. 2 represents the SEM images of fracture surface of"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Fig. 3 shows the temperature variation of electrical con-"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Fig. 3(a), electric conductivity (σ) monotonically decreases"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Fig. 3(b). As depicted,"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Fig. 2. SEM micrographs of BST/CNF bulk composite fracture surfaces consolidated by spark plasma sintering with varying CNF wt.% in the"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 4",
+      "caption": "Fig. 2. As"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 4",
+      "caption": "Fig. 3(c). All values were in posi-"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 4",
+      "caption": "Fig. 3(c). The unchanged"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 4",
+      "caption": "Fig. 3(d). The"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 4",
+      "caption": "Fig. 4 shows the thermal conductivity (κ) and its lattice (κL)"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 4",
+      "caption": "Fig. 4(a),"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 4",
+      "caption": "Fig. 4(b). As predicted with σ value, lowest κe"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 4",
+      "caption": "Fig. 3. The temperature dependent (300-500 K) thermoelectric properties, (a) electrical conductivity (Ω–1cm–1), (b) room temperature carrier"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 5",
+      "caption": "Fig. 4(c). As observed in κ, lattice thermal con-"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 5",
+      "caption": "Fig. 4(d) displays the temperature dependence (300-500 K)"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 5",
+      "caption": "Fig. 4(d). The grain boundary modifica-"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 5",
+      "caption": "Fig. 4. Thermal transport properties as a function of temperature (a) total thermal conductivity (κ), (b) electrical thermal conductivity (κe), (c)"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 5",
+      "caption": "Fig. 4(a,b,d) shows the value differences among the samples)"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Table 1). The grains were randomly dispersed with grain size in"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "caption": "Table 1"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 5",
+      "caption": "Table 1) from 80.12 to 101.8 Hv about 27% enhancement"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 3",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "",
+          "cnf-0",
+          "cnf-0.05",
+          "cnf-0.1",
+          "cnf-0.2"
+        ],
+        [
+          "relative density",
+          "99.7",
+          "99.59",
+          "99.24",
+          "99.13"
+        ],
+        [
+          "Lorentz number",
+          "1.667",
+          "1.669",
+          "1.673",
+          "1.673"
+        ],
+        [
+          "effective mass",
+          "0.897",
+          "0.905",
+          "0.919",
+          "0.924"
+        ],
+        [
+          "reduced fermi",
+          "–0.509",
+          "–0.525",
+          "–0.556",
+          "–0.562"
+        ],
+        [
+          "vickers hardness (hv)",
+          "80.12",
+          "86.74",
+          "94.88",
+          "101.8"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 0.95",
+      "context_snippet": "es of secondary phases as well as highly dense fine grain boundaries. The peak ZT of 0.95 achieved for 0.1 wt.% dispersed BST/CNF composites. The Vickers hardness value of 101.8 Hv was obt",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT\n1",
+      "context_snippet": "ywords: Bismuth telluride, Carbon nano fiber, Grain size, Thermal conductivity, ZT 1. Introduction Recent decades witnessing an increasing energy demand and expected from 2006-2030, i",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.24425/amm.2021.136384",
+      "source_page": "p. 5",
+      "property_category": "zt",
+      "matched_text": "ZT of 0.95",
+      "context_snippet": "f merit (ZT). The enhancement of ZT value with CNF was clear, obtained highest ZT of 0.95 seen in CNF-0.1 sample. Identification of ZT variation could be found in the inset picture of Fig",
+      "verification_status": "unverified"
+    }
+  ]
+}

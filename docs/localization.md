@@ -1,0 +1,24 @@
+# 文献本地化与 Zotero
+
+在本机打开[全文索引](../data/localization/index.html)，筛选“重点文献”或“已有全文”。题名跳转到 DOI，本地 PDF 链接直接打开附件。[逐篇清单](../data/localization/inventory.csv)保留来源、页数、SHA-256 和已匹配的 Zotero key。索引汇合原 297 条候选与 7 条补充题录，同行评审材料和勘误单列。不能用记录总数代表正式纳入量。
+
+## 取得全文
+
+1. 公开获取的论文优先使用出版商开放链接、[PMC 开放数据](https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/)及机构仓储。自动下载只读取公开链接，不使用浏览器 Cookie。访问受限、返回网页或未识别出文章 DOI 都不算下载成功。
+2. 学校订阅资源从[北航图书馆数据库导航](https://lib.buaa.edu.cn/db/)进入。校外按站点提示选择 CARSI、Shibboleth 或学校 VPN。在浏览器确认具体论文可以打开全文后，用 [Zotero Connector](https://www.zotero.org/download/) 从出版商文章页保存并检查附件。仅在 WoS 找到记录不能证明出版商提供了本文。浏览器登录不一定延续到桌面版的查找全文功能，见 [Zotero 访问说明](https://forums.zotero.org/discussion/103321/how-does-find-available-pdf-works)。
+3. 已有题录时，将 PDF 附到对应条目，避免重复创建。保持 Zotero 桌面端运行，在项目目录执行下列命令，将个人库中 DOI 匹配的本地 PDF 复制到项目并刷新索引。此步骤按需执行，不在后台监控。
+
+```bash
+.venv/bin/python scripts/localize_papers.py --zotero
+.venv/bin/python scripts/library_index.py
+```
+
+两个脚本均不写入 Zotero。首次运行会从 Crossref 获取尚未缓存的重点题录。要下载指定论文的开放链接，可以给第一个命令追加 `--oa` 和空格分隔的数字 paper_id。此参数只取原候选表内标为 OA 且有 HTTPS 来源的链接。没有直链的记录仍需查找开放存档或通过学校访问。
+
+## 导入范围和版本
+
+[本机 RIS](../data/localization/BST_Zotero.ris)只含上次比对未命中的重点题录和已取得全文的文献。L1 字段指向本机 PDF 绝对路径，移动项目后应重新生成。建议在个人库“01-热电材料”下使用独立分类“01E-P型碲化铋综述”。导入属于单独的写操作，导入后需要重新比对，检查附件是否确实复制成功。重复导入相同 RIS 可能产生重复条目。
+
+原始文件都在 `data/raw/pdfs/`。含“作者稿”“机构存档稿”“扫描版”的文件按题名、作者及来源核对，校验记录见本机 `data/localization/version_checks.json`，引用页码须按实际版本复核。其余文件按 PDF 前两页或期刊文章末页 DOI 匹配。全文可读与实验数据已核实分开记录。项目不自动更改科研数据库中的复核状态。
+
+PDF、下载日志、个人库映射和生成的本地索引不提交 Git。

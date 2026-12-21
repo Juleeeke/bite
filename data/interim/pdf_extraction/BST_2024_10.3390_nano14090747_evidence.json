@@ -1,0 +1,316 @@
+{
+  "pdf_filename": "BST_2024_10.3390_nano14090747.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2024_10.3390_nano14090747.pdf",
+  "doi": "10.3390/nano14090747",
+  "num_pages": 14,
+  "figures": [
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 3",
+      "caption": "Figure 1a illustrates the XRD patterns of the postannealed deposited films. All the"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 4",
+      "caption": "Figure 1. Film structure characterizations (a) Comparison of XRD patterns. (b) Top view of 1 µm"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 4",
+      "caption": "Figure 1b–e shows the SEM images of BST films with different thicknesses, including"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 4",
+      "caption": "Figure 1d illustrates that the 0 1 5 and 1 0"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 5",
+      "caption": "Figure 2a concisely illustrates this process. To visualize the distribution of crystallite"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 5",
+      "caption": "Figure 2b). In contrast, the thicker film of 1 µm displays"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 5",
+      "caption": "figure 28 degrees, demonstrating a"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 5",
+      "caption": "Figure 2c). In the crystal structure of Bi0.5Sb1.5Te3, the tilt angles"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 5",
+      "caption": "Figure 2. Magnetron sputtering-processed fabrication of highly textured Bi0.5Sb1.5Te3 thin films."
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 6",
+      "caption": "Figure 3a presents the measured conductivity values (σ) of both BST thin films and"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 6",
+      "caption": "Figure 3b. BST is a semiconductor with"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 6",
+      "caption": "Figure 3c. Equation (1) establishes that the Hall carrier density, denoted by nH,"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 7",
+      "caption": "Figure 3. Thermoelectric transport properties of Bi0.5Sb1.5Te3. (a) Electrical conductivity. (b) Seebeck"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 7",
+      "caption": "Figure 3d illustrates the PF variation with temperature. Due to the significant enhance-"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 7",
+      "caption": "Figure 4. Initially,"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 8",
+      "caption": "Figure 4. Sample preparation process for in-plane thermal conductivity measurements of films."
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 8",
+      "caption": "Figure 5a illustrates the actual suspended configuration of the"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 8",
+      "caption": "Figure 5b and the mathematical formula. During measurement, the AC"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 9",
+      "caption": "Figure 5c"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 9",
+      "caption": "Figure 5. Thermal conductivity measurements. (a) The SEM image shows the sample suspended on"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 9",
+      "caption": "Figure 5d. The relationship tanϕ ~ ω, where 0 < 2ωγ < 4, indicates the applicable frequency"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 9",
+      "caption": "Figure 5a depicts the measured"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 9",
+      "caption": "Figure 5a, with an uncertainty of <5% [14,24]. It is crucial"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 9",
+      "caption": "Figure 5e to cut the bulk material into thin specimens"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 9",
+      "caption": "Figure 5e,"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 10",
+      "caption": "Figure 6. HRTEM analysis images reveal that the notable decrease in thermal conductivity"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 10",
+      "caption": "Figure 7a depicts the estimated ZT values for 0.5 µm and 1 µm thin film samples and"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 10",
+      "caption": "Figure 6, the low thermal conductivity of these thin films is also attributed to their textured"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 10",
+      "caption": "Figure 7b, one can further understand the possible scattering scenarios of phonons"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 11",
+      "caption": "Figure 6. HRTEM analysis of the Bi0.5Sb1.5Te3 film, with a thickness of 0.25 µm. (a) Nano-moiré"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 11",
+      "caption": "Figure 7. (a) ZT as a function of temperature. (b) Possible scattering scenarios of phonon propagation"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 12",
+      "caption": "Figure 7c illustrates the comprehensive ZT values achieved by the BST bulk [28],"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.86",
+      "context_snippet": "n the in-plane thermal conductivity as low as 0.3 Wm−1K−1, leading to a maximum ZT of 1.86, nearing room temperature. Our results provide significant insights into advanced thin-film thermoe",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 1",
+      "property_category": "power_factor",
+      "matched_text": "power\nfactor of 18.1 µW",
+      "context_snippet": "lectric performance. Consequently, the 0.5 µm thin films achieve an exceptional power factor of 18.1 µWcm−1K−2 at 400 K. Furthermore, we utilize a novel method that involves exfoliating a nanosized film",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity",
+      "context_snippet": "oliating a nanosized film and cutting with a focused ion beam, enabling precise in-plane thermal conductivity measurements through the 3ω method. We obtain the in-plane thermal conductivity as low as 0.3 Wm−1K",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity as low as",
+      "context_snippet": "in-plane thermal conductivity measurements through the 3ω method. We obtain the in-plane thermal conductivity as low as 0.3 Wm−1K−1, leading to a maximum ZT of 1.86, nearing room temperature. Our results provide signifi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction",
+      "context_snippet": "lectric performance and material properties of these thin-film materials in the in-plane direction. This study systematically investigates the structural evolution of BST thin films during the sputt",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity of these films using a 3ω measurement",
+      "context_snippet": "8.1 µWcm−1K−2. Moreover, we introduce an innovative technique for measuring the in-plane thermal conductivity of these films using a 3ω measurement technique. This approach enables precise characterization of the exact thermoelectric performance a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "growth direction is observed near",
+      "context_snippet": "ectional morphology of the 1 µm-thick film, a stacking layer without a distinct growth direction is observed near the substrate. Subsequently, the grains predominantly grow along their preferred growth direction,",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "growth\ndirection, forming characteristic tilt-platelet-shaped crystallite structures",
+      "context_snippet": "he substrate. Subsequently, the grains predominantly grow along their preferred growth direction, forming characteristic tilt-platelet-shaped crystallite structures. These images support the proposed Stranski−Krastanov-like growth model [16] for film growth, align",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction, consequently reducing carrier mobility",
+      "context_snippet": "hift implies that carriers encounter van der Waals gaps when propagating in the in-plane direction, consequently reducing carrier mobility. From the Seebeck coefficient measurements, it is evident that all thin film samples exhibit p-type",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity measurements of films",
+      "context_snippet": "3ω thermal conductivity measurements. Figure 4. Sample preparation process for in-plane thermal conductivity measurements of films. (a) The thin film is grown on the substrate. (b) Peeling off the thin film. (c) Using a probe to t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity measurements could",
+      "context_snippet": "ore, despite the significantly enhanced PF observed in the 0.25 µm film sample, in-plane thermal conductivity measurements could not be successfully conducted. Furthermore, whether it is a 0.5 µm or 1 µm film, the thermal conduc",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity is highly",
+      "context_snippet": "being associated with well-known defect structures, the phenomenon of ultralow in-plane thermal conductivity is highly correlated with the layered structure of the thin film and its preferred 0 1 5 orientation. Phonon",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 12",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.86",
+      "context_snippet": "vealing an ultralow thermal conductivity of 0.3 Wm−1K−1 and achieving a maximum ZT of 1.86 near room temperature. These findings underscore the profound impact of thickness and lattice orien",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 12",
+      "property_category": "power_factor",
+      "matched_text": "PF of 18.1 µW",
+      "context_snippet": "rium annealing led to an exceptional enhancement of the PF by 450%, achieving a PF of 18.1 µWcm−1K−2 at 400 K for the 0.5 µm film. Moreover, the study introduces a precise methodology for in-pl",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 12",
+      "property_category": "thermal_conductivity",
+      "matched_text": "thermal conductivity of 0.3 Wm",
+      "context_snippet": "ane thermal conductivity measurement using the 3ω method, revealing an ultralow thermal conductivity of 0.3 Wm−1K−1 and achieving a maximum ZT of 1.86 near room temperature. These findings underscore the profou",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity measurement",
+      "context_snippet": "K for the 0.5 µm film. Moreover, the study introduces a precise methodology for in-plane thermal conductivity measurement using the 3ω method, revealing an ultralow thermal conductivity of 0.3 Wm−1K−1 and achieving a maxi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.44",
+      "context_snippet": "S.; Yoon, Y.G.; Lee, S.K. Achieving out-of-plane thermoelectric figure of merit ZT = 1.44 in a p-Type Bi2Te3/Bi0.5Sb1.5Te3 Superlattice Film with Low Interfacial Resistance. ACS Appl. Mater",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano14090747",
+      "source_page": "p. 14",
+      "property_category": "anisotropy_direction",
+      "matched_text": "out-of-plane thermoelectric figure of merit ZT = 1",
+      "context_snippet": ". Park, N.W.; Lee, W.Y.; Yoon, Y.S.; Kim, G.S.; Yoon, Y.G.; Lee, S.K. Achieving out-of-plane thermoelectric figure of merit ZT = 1.44 in a p-Type Bi2Te3/Bi0.5Sb1.5Te3 Superlattice Film with Low Interfacial Resistance. ACS Appl. Ma",
+      "verification_status": "unverified"
+    }
+  ]
+}

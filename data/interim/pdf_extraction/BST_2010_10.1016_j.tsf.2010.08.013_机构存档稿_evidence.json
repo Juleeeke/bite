@@ -1,0 +1,489 @@
+{
+  "pdf_filename": "BST_2010_10.1016_j.tsf.2010.08.013_机构存档稿.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2010_10.1016_j.tsf.2010.08.013_机构存档稿.pdf",
+  "doi": "10.1016/j.tsf.2010.08.013",
+  "num_pages": 24,
+  "figures": [
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 7",
+      "caption": "figure 1). The SEM micrographs indicated that voids or holes were not presented in"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 7",
+      "caption": "figure 2). The XRD intensity of the thin films was enhanced as the annealing"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 8",
+      "caption": "Figure 3 shows the annealing time dependence of the structural properties of the p-type"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 8",
+      "caption": "figure 3(a). The average"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 8",
+      "caption": "figure 3(b). The ratio of the as-deposited thin film was 0.96, which indicates the thin film already"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 8",
+      "caption": "figure 3(c). The ratio of the atomic composition of the starting powders was Bi : Sb : Te = 8 : 30 :"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 9",
+      "caption": "figure 4. The in-plane electrical conductivity was enhanced with increasing"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 9",
+      "caption": "figure 4(a)). The electrical conductivity of the thin film annealed for 60 min is 6.4 ×"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 9",
+      "caption": "figure 4(b)). The Seebeck coefficient of the annealed thin films for 30 and"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 10",
+      "caption": "figure 4(c))."
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 10",
+      "caption": "Figure 5 shows experimentally measured"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 11",
+      "caption": "figure 5 shows the sample configuration for the thermal"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 19",
+      "caption": "Figure 1. Surface structure of the bismuth antimony telluride thin films obtained using SEM, annealed"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 19",
+      "caption": "Figure 2. XRD patterns of the bismuth antimony telluride thin films annealed for 0 min (as-deposited)"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 19",
+      "caption": "Figure 3. Annealing time dependence of structural properties of the bismuth antimony telluride thin"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 19",
+      "caption": "figure 3(c) is the atomic composition of the starting powders."
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 19",
+      "caption": "Figure 4. Annealing time dependence of the in-plane thermoelectric properties of the bismuth antimony"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 19",
+      "caption": "Figure 5. The temperature amplitudes by 20 μm wide heaters deposited onto the reference and the"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 20",
+      "caption": "Figure 1"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 21",
+      "caption": "Figure 2"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 22",
+      "caption": "Figure 3"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 22",
+      "caption": "Fig.3 (c) is the atomic composition of the starting powders."
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 23",
+      "caption": "Figure 4"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 24",
+      "caption": "Figure 5"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 12",
+      "caption": "table 1."
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 13",
+      "caption": "table 2 [8,10,25]. The in-plane power factor of"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 17",
+      "caption": "Table 1. The total, electronic and lattice thermal conductivities of the highly-oriented nanocrystalline"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 18",
+      "caption": "Table 2. In-plane thermoelectric properties of the highly-oriented nanocrystalline bismuth antimony"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical conductivity and Seebeck",
+      "context_snippet": "nd are composed of nano-sized grains with an average grain size of 150 nm. The in-plane electrical conductivity and Seebeck",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity was evaluated by using an",
+      "context_snippet": "ne thermal conductivity of the thin films was measured by a 3ω method, and the in-plane thermal conductivity was evaluated by using an anisotropic factor of thermal conductivity based on a single crystal bulk alloy with almost the sam",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity is evaluated to be 1",
+      "context_snippet": "ration. The measured cross-plane thermal conductivity is 0.56 W/(m K), and the in-plane thermal conductivity is evaluated to be 1.04 W/(m K). Finally, the in-plane power factor and figure-of-merit, ZT, of the thin films are 35.6",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane power",
+      "context_snippet": "the in-plane thermal conductivity is evaluated to be 1.04 W/(m K). Finally, the in-plane power factor and figure-of-merit, ZT, of the thin films are 35.6 μW/(cm K2) and 1.03 at 300 K, respective",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction [11-13]",
+      "context_snippet": ". In addition, carrier flow in most thin film thermoelectric devices is in the in-plane direction [11-13]. If the nanocrystals have a basal plane parallel to the in-plane direction, they are expected to a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the in-plane direction, they are expected to achieve higher",
+      "context_snippet": "s is in the in-plane direction [11-13]. If the nanocrystals have a basal plane parallel to the in-plane direction, they are expected to achieve higher thermoelectric performance in this direction. In our previous study, we fabricated p-type nanocrys",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane",
+      "context_snippet": "we did not report the thermoelectric performance of the thin films because the in-plane electrical properties were not measured, and the in-plane thermal conductivity was still not calcul",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity was still not calculated",
+      "context_snippet": "in films because the in-plane electrical properties were not measured, and the in-plane thermal conductivity was still not calculated. In this work, we report improved performance of p-type highly-oriented nanocrystalline bismuth a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical conductivity and",
+      "context_snippet": "l orientation, grain size and atomic composition, were investigated. Then, the in-plane electrical conductivity and",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivity was evaluated by using an anisotropic",
+      "context_snippet": "ure. The cross-plane thermal conductivity was measured by a 3ω method, and the in-plane thermal conductivity was evaluated by using an anisotropic factor of thermal conductivity based on a single crystal bulk alloy with mostly the same compositio",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction",
+      "context_snippet": "on. Finally, we estimated the power factor and the figure-of-merit, ZT, in the in-plane direction. 2. Experimental P-type bismuth antimony telluride thin films were fabricated on glass substrat",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical conductivity of the thin films was measured at room temperature by a",
+      "context_snippet": "composition was estimated by energy dispersive x-ray spectroscopy (EDX). The in-plane electrical conductivity of the thin films was measured at room temperature by a 4-point probe method with an accuracy of ±3%. The in-plane Seebeck coefficient was also measured a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coefficient was also measured",
+      "context_snippet": "red at room temperature by a 4-point probe method with an accuracy of ±3%. The in-plane Seebeck coefficient was also measured at room temperature with an accuracy of ±5%. For this, one end of the thin film was connected to a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane and cross-plane directions are identical with the a-b-axis",
+      "context_snippet": "e thin films are highly oriented along the c-axis. Therefore, we note that the in-plane and cross-plane directions are identical with the a-b-axis (basal plane) and c-axis, respectively. Detailed analysis of the crystal orientation of the thin fi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-plane electrical properties of bismuth antimony telluride thin films",
+      "context_snippet": "ders, indicating that all the thin films are essentially stoichiometric. 3.2 In-plane electrical properties of bismuth antimony telluride thin films The annealing time dependence of the in-plane electrical properties of p-type bismuth antimony t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical properties of p-type bismuth",
+      "context_snippet": "f bismuth antimony telluride thin films The annealing time dependence of the in-plane electrical properties of p-type bismuth antimony telluride thin films, in terms of the electrical conductivity, Seebeck coefficient, and th",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical conductivity was enhanced with increasing",
+      "context_snippet": "ctivity, Seebeck coefficient, and the power factor, are shown in figure 4. The in-plane electrical conductivity was enhanced with increasing annealing time (figure 4(a)). The electrical conductivity of the thin film annealed for 60 min is 6",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coefficient of the as-deposited thin film is 191 μV/K, and is enhanced",
+      "context_snippet": "h is approximately 4 times larger than that of the as-deposited thin film. The in-plane Seebeck coefficient of the as-deposited thin film is 191 μV/K, and is enhanced by the annealing treatment (figure 4(b)). The Seebeck coefficient of the annealed thin films for 30",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane power factor is significantly improved by the annealing treatment (figure 4(c))",
+      "context_snippet": "eatment, and only grain growth occurs due to the extended annealing time. The in-plane power factor is significantly improved by the annealing treatment (figure 4(c)). The power factor of the as-deposited thin film is 5.4 μW/(cm･K2), and it increased to 34.9 μW/(cm",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 11",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the thin film",
+      "context_snippet": "and the SiO2 film, so that the direction of heat flow can be considered to be perpendicular to the thin film. Therefore, the measured thermal conductivity corresponds to the cross-plane direction. The therma",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 11",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermoelectric properties of the p-type bismuth antimony telluride thin",
+      "context_snippet": "to the bismuth antimony telluride thin films. 4. Discussion We present the in-plane thermoelectric properties of the p-type bismuth antimony telluride thin",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction were measured, and",
+      "context_snippet": "ces. In this study, the electrical conductivity and Seebeck coefficient in the in-plane direction were measured, and the thermal conductivity was measured in the cross-plane direction. In order to evaluate the in-pl",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane figure-of-merit of the thin film, we first estimated the in-plane",
+      "context_snippet": "nductivity was measured in the cross-plane direction. In order to evaluate the in-plane figure-of-merit of the thin film, we first estimated the in-plane thermal conductivity from the measured cross-plane thermal conductivity, the calculated in-plane e",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane",
+      "context_snippet": "conductivity from the measured cross-plane thermal conductivity, the calculated in-plane electronic thermal conductivity and the anisotropic factor of thermal conductivity based on the sin",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electronic thermal conductivity was calculated to be 0",
+      "context_snippet": "e thermal conductivity was determined to be 0.56 W/(m K) by the 3ω method. The in-plane electronic thermal conductivity was calculated to be 0.47 W/(m K) using the Wiedemann-Franz law. We assume that the electronic anisotropic factor of the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane lattice thermal conductivity with more",
+      "context_snippet": "c thermal conductivity from the total thermal conductivity. For estimating the in-plane lattice thermal conductivity with more accuracy, we need to use the model of phonon scattering on the grain boundaries. However, for a pr",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane lattice thermal conductivity by",
+      "context_snippet": "ndaries. However, for a preliminary estimation in this study, we evaluated the in-plane lattice thermal conductivity by assuming that the lattice anisotropic factor of the single crystal bulk alloy is the same as its h",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane lattice thermal conductivity was",
+      "context_snippet": "is the same as its highly-oriented nanocrystalline thin film. As a result, the in-plane lattice thermal conductivity was",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 13",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane total thermal conductivity was determined to be 1",
+      "context_snippet": "- 13 - evaluated to be 0.57 W/(m K). The in-plane total thermal conductivity was determined to be 1.04 W/(m K) by adding the in-plane electronic thermal conductivity and the lattice thermal conducti",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 13",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electronic thermal conductivity and the lattice thermal conductivity",
+      "context_snippet": "ane total thermal conductivity was determined to be 1.04 W/(m K) by adding the in-plane electronic thermal conductivity and the lattice thermal conductivity. The in-plane thermoelectric properties of the highly-oriented nanocrystalline bismuth antimony t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 13",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermoelectric properties of the highly-oriented nanocrystalline bismuth antimony",
+      "context_snippet": "lane electronic thermal conductivity and the lattice thermal conductivity. The in-plane thermoelectric properties of the highly-oriented nanocrystalline bismuth antimony telluride thin film and related materials are shown in table 2 [8,10,25]. The in-plane power factor",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 13",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane power factor of",
+      "context_snippet": "telluride thin film and related materials are shown in table 2 [8,10,25]. The in-plane power factor of the highly-oriented nanocrystalline thin film is comparable to that of the well-established thin fi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 13",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane figure-of-merit, ZT, of the highly-oriented nanocrystalline thin film possibly",
+      "context_snippet": ", and approximately 10% lower than that of the single crystal bulk alloy. The in-plane figure-of-merit, ZT, of the highly-oriented nanocrystalline thin film possibly reaches 1.03, which is approximately 20% higher than that of the single crystal bulk alloy. We con",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 14",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical properties were also enhanced by the",
+      "context_snippet": "n. The atomic composition of the thin film was essentially stoichiometric. The in-plane electrical properties were also enhanced by the annealing treatment. The in-plane power factor of the thin film annealed for 60 min reached 35.6 μ",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 14",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane power factor of the thin film annealed for 60 min reached 35",
+      "context_snippet": "plane electrical properties were also enhanced by the annealing treatment. The in-plane power factor of the thin film annealed for 60 min reached 35.6 μW/(cm K2), comparable to that of well-established thin films fabricated using well-known method",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 14",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction since this direction is the most important for",
+      "context_snippet": "structure. Finally, we evaluated the dimensionless figure-of-merit, ZT, in the in-plane direction since this direction is the most important for thermoelectric thin film devices, and determined ZT to be 1.03 at 300 K. Therefore, though our est",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 17",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane)",
+      "context_snippet": "ted from the Weidemann-Franz law and the anisotropic factor. κtotal κe κL κe (in-plane) κL (in-plane) κe (cross-plane) κL (cross-plane) In-plane (a-b axis) 1.04 b+c 0.47 b 0.57 c Cross-pl",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 17",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane)",
+      "context_snippet": "eidemann-Franz law and the anisotropic factor. κtotal κe κL κe (in-plane) κL (in-plane) κe (cross-plane) κL (cross-plane) In-plane (a-b axis) 1.04 b+c 0.47 b 0.57 c Cross-plane (c-axis) 0",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 17",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-plane",
+      "context_snippet": "or. κtotal κe κL κe (in-plane) κL (in-plane) κe (cross-plane) κL (cross-plane) In-plane (a-b axis) 1.04 b+c 0.47 b 0.57 c Cross-plane (c-axis) 0.56 a 0.15 c 0.41 a-c a-b axis 1.36 0.57 0.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 18",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-plane thermoelectric properties of the highly-oriented nanocrystalline bismuth antimony",
+      "context_snippet": "- 18 - Table 2. In-plane thermoelectric properties of the highly-oriented nanocrystalline bismuth antimony telluride thin film and related materials. The superscript * indicates the values estimated by usin",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 19",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermoelectric properties of the bismuth antimony",
+      "context_snippet": "position of the starting powders. Figure 4. Annealing time dependence of the in-plane thermoelectric properties of the bismuth antimony telluride thin films. Electrical conductivity is shown in (a), the Seebeck coefficient in (b), and",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.08.013",
+      "source_page": "p. 23",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermoelectric properties of the bismuth",
+      "context_snippet": "0.0 Electrical conductivity (104 S/m) Figure 4 Annealing time dependence of the in-plane thermoelectric properties of the bismuth antimony telluride thin films. Electrical conductivity is shown in (a), Seebeck coefficient in (b)",
+      "verification_status": "unverified"
+    }
+  ]
+}

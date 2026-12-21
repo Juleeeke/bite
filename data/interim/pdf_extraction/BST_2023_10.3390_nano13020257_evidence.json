@@ -1,0 +1,194 @@
+{
+  "pdf_filename": "BST_2023_10.3390_nano13020257.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2023_10.3390_nano13020257.pdf",
+  "doi": "10.3390/nano13020257",
+  "num_pages": 9,
+  "figures": [
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 3",
+      "caption": "Figure 1a shows the XRD patterns of Si(100)_S, Si(110)_S, and Si(111)_S thin ﬁlm,"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 3",
+      "caption": "Figure 1b,c. For the"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 3",
+      "caption": "Figure 1. (a) XRD patterns of Bi-Sb-Te ﬁlms deposited on Si substrates with different initial orienta-"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "caption": "Figure 2"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "caption": "Figure 2, the XRD patterns"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 2b,c). Hence, the preferred orientations of Bi-Sb-Te ﬁlms are"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 2. (a) XRD patterns of Bi-Sb-Te ﬁlms deposited on Si(100), Si(110) and Si(111) substrates."
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 3 shows the FESEM images of surface and cross-section microstructures for"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 2a). Obeying this morphologically rule, the growth of gains of"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 3b,d,f. The grains are closely stacked with variable arrangement, further"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 4, we compare the thermoelectric performance as well as the orientation"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 4a, Si(100) ﬁlm with a dominant (015)-"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 4b), which consists of"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "caption": "Figure 4c. Furthermore, density functional"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 6",
+      "caption": "Figure 4e. The calculated detail can be found"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 6",
+      "caption": "Figure 4d,f."
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 6",
+      "caption": "Figure 4a. Furthermore,"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 6",
+      "caption": "Figure 4b. The result is also consistent with the experimental S in Figure 4a."
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 6",
+      "caption": "Figure 3. FESEM images of the surface and cross-section microstructures of (a,b) Si(100), (c,d) Si(110)"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 7",
+      "caption": "Figure 4. (a) Seebeck coefﬁcient S, electrical conductivity, σ and power factor PF; (b) Carrier concen-"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "caption": "Table 1. For example, the computation of the F(00l) orientation factor can be estimated"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "caption": "Table 1. Room temperature thermoelectric properties and orientation factors of Si(100)_S, Si(110)_S,"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "caption": "Table 1. Due to the different preferred"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "caption": "Table 1, Si(100)_S ﬁlms with high (015) orientation"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "caption": "Table 1. Although the Si(100)_S"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 0.42",
+      "context_snippet": "pe Cu2Se thin TE ﬁlm with a high (0l0) preferred orientation achieved a maximum ZT of 0.42 at 275 ◦C by the co-sputtering method [8]. However, conventional Sb2Te3-based materials are still w",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 1",
+      "property_category": "power_factor",
+      "matched_text": "power factor\n~9.9 µW",
+      "context_snippet": "t al. reported an n- type Ag2Se ﬁlm on ﬂexible nylon membrane with an ultrahigh power factor ~9.9 µWm−1 K−2 at 300 K with excellent ﬂexibility [11]. The ﬂexible p-type Cu2Se thin TE ﬁlm with a high (0",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "property_category": "power_factor",
+      "matched_text": "PF ~1.62 µw",
+      "context_snippet": "erge as the major factor that contributes to higher power factors. However, the PF ~1.62 µwcm−1 K−2 achieved by Si(110)_S ﬁlm is relatively low in comparison with other reported Bi-Sb-Te ﬁlms",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor",
+      "context_snippet": "257 4 of 9 To determine the preferential orientations of as-deposited ﬁlms, the Lotgering factor (F), also known as the orientation factor, of (00l) and (015) planes is calculated and displayed in",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the substrate for Si(110)",
+      "context_snippet": "tacked in an irregular way, while most of the grains become organized and tiled parallel to the substrate for Si(110) ﬁlm. These are consistent with our previous results that the morphology of randomly arranged grains",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the substrate normally represents an increase in the F(00l) as described",
+      "context_snippet": "is often indicative of (015) growth orientation [35] and the booming of grains parallel to the substrate normally represents an increase in the F(00l) as described in XRD patterns (Figure 2a). Obeying this morphologically rule, the growth of gains of Si(111) pres",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/nano13020257",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the substate agreeing with lower (00l) preferred",
+      "context_snippet": "this morphologically rule, the growth of gains of Si(111) presents fewer grains parallel to the substate agreeing with lower (00l) preferred orientation. The cross-section images for three ﬁlms with similar thickness ~630 nm are shown in Fi",
+      "verification_status": "unverified"
+    }
+  ]
+}

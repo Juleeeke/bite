@@ -312,6 +312,11 @@ def validate_measurement_row(row: dict[str, Any], schema_cfg: dict[str, Any] | N
                 warnings.append(
                     f"WF_MISMATCH: kappa_e_reported={k_e:.3f} vs L*sigma*T={k_e_wf:.3f} W/(m*K) (rel_diff={rd:.1%})."
                 )
+        if k_tot is not None and k_e_wf > k_tot * (1.0 + tol["kappa_sum_rel_tol"]):
+            warnings.append(
+                f"WF_KAPPA_E_EXCEEDS_TOTAL: L*sigma*T={k_e_wf:.3f} W/(m*K) > kappa_total={k_tot:.3f} W/(m*K) "
+                "(implies negative kappa_L under given L; check anisotropy direction mismatch or inelastic Lorenz deviation)."
+            )
 
     # 8. ZT consistency: ZT = PF * T / kappa_total (strictly same row -> same T and same test_direction!)
     if pf_eff is not None and T is not None and k_tot is not None and k_tot > 0:

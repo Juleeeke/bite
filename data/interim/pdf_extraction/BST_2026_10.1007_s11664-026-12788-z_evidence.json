@@ -1,0 +1,154 @@
+{
+  "pdf_filename": "BST_2026_10.1007_s11664-026-12788-z.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2026_10.1007_s11664-026-12788-z.pdf",
+  "doi": "10.1007/s11664-026-12788-z",
+  "num_pages": 11,
+  "figures": [
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 3",
+      "caption": "Fig. 1)."
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 3",
+      "caption": "Fig. 2. Similar to n-type compounds,"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 3",
+      "caption": "Fig. 2, no discernible peak"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 3",
+      "caption": "Fig. 2 at almost"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 3",
+      "caption": "Fig. 3, the SEM"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 3",
+      "caption": "Fig. 1   Powder x-ray diffraction (PXRD) patterns of B-, Ba-, and Yb-"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 3",
+      "caption": "Fig. 2   PXRD"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 4",
+      "caption": "Fig. 3   Scanning electron microscope (SEM) images of boron-doped n- and p-type BiSbTe compounds"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 5",
+      "caption": "Fig. 4   Temperature dependence of the transport properties of B-doped ­Bi2−xTe3"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 6",
+      "caption": "Fig. 5   Temperature dependence of the transport data of Ba-doped ­Bi2−xTe3"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 7",
+      "caption": "Fig. 6   Temperature dependence of the transport data of Yb-doped ­Bi2−xTe3"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 8",
+      "caption": "Fig. 7   Temperature-dependent transport properties of B-doped ­Sb1.5Bi0.5−xTe3"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 9",
+      "caption": "Fig. 8   Temperature-dependent transport properties of Ba-doped ­Sb1.5Bi0.5−xTe3"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 10",
+      "caption": "Fig. 9   Temperature-dependent transport data of Yb-doped ­Sb1.5Bi0.5−xTe3"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the c-axis",
+      "context_snippet": "e boundaries of these units, which accounts for the ease of cleavage in planes perpendicular to the c-axis. P-type ­Sb2Te3 has a similar crystallographic structure to ­Bi2Te3 (tetradymite structure with s",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-plane and out-of-",
+      "context_snippet": "microscope (SEM) images of boron-doped n- and p-type BiSbTe compounds Table I In-plane and out-of- plane lattice parameters and the unit cell volumes of the samples. Chemical formula In-plane latt",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-plane lattice parameter",
+      "context_snippet": "lattice parameters and the unit cell volumes of the samples. Chemical formula In-plane lattice parameter a (Å) Out-of-plane lattice param- eter c (Å) Cell volume Å 3 Bi2Te3 4.3263 30.5157 494.647 Bi1.7Ba0",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Out-of-plane lattice param-",
+      "context_snippet": "ell volumes of the samples. Chemical formula In-plane lattice parameter a (Å) Out-of-plane lattice param- eter c (Å) Cell volume Å 3 Bi2Te3 4.3263 30.5157 494.647 Bi1.7Ba0.3Te3 4.3997 30.4247 510.040 Bi1.7",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 6",
+      "property_category": "power_factor",
+      "matched_text": "power factor reaches 24 µW",
+      "context_snippet": "compound changes when the B, Ba, and Yb content reaches x = 0.5. The maximum power factor reaches 24 µW/(cm· ­K2) at 300 K for ­Sb1.5Bi0.4B0.1Te3, and this value can be attributed to its relatively hig",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 7",
+      "property_category": "zt",
+      "matched_text": "ZT of 0.56",
+      "context_snippet": "4094 C. Boyraz et al. thermoelectric performance with a ZT of 0.56 at 300 K, whereas Sb-doped (Bi, Sb)2Te3 achieves a higher ZT of 1.04 at 350 K. In comparison, the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 7",
+      "property_category": "zt",
+      "matched_text": "ZT of \n1.04",
+      "context_snippet": "ce with a ZT of 0.56 at 300 K, whereas Sb-doped (Bi, Sb)2Te3 achieves a higher ZT of 1.04 at 350 K. In comparison, the present work demon- strates an enhanced ZT value of 1.1 at an elevated",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 7",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.04",
+      "context_snippet": "Seebeck coefficient of −100 µV ­K−1, while Na-doped ­Bi2Te3 achieves a higher ZT of 1.04 over the tem- perature range of 350–398 K, accompanied by a relatively large negative Seebeck coef",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s11664-026-12788-z",
+      "source_page": "p. 7",
+      "property_category": "seebeck",
+      "matched_text": "Seebeck coefficient \nof 220 µV",
+      "context_snippet": "ed ZT value of 1.1 at an elevated tempera- ture of 373 K, accompanied by a high Seebeck coefficient of 220 µV ­K−1. The simultaneous improvement in Seebeck coefficient and ZT at higher operating temperatures",
+      "verification_status": "unverified"
+    }
+  ]
+}

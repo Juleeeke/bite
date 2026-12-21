@@ -1,0 +1,201 @@
+{
+  "pdf_filename": "BST_2024_10.3390_ma17235751.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2024_10.3390_ma17235751.pdf",
+  "doi": "10.3390/ma17235751",
+  "num_pages": 11,
+  "figures": [
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 3",
+      "caption": "Figure 1a, the major"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 3",
+      "caption": "Figure 1b). Obviously, the diffraction peaks near 51◦and 58◦move to"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 3",
+      "caption": "Figure 1c). With an increase in Bi replacing Sb content, the"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 3",
+      "caption": "Figure 1. (a) XRD patterns of sintered BixSb2−xTe3 materials. (b) The expanded view of XRD in the"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 3",
+      "caption": "Figure 2a, the backscattered electron image of the Bi0.4Sb1.6Te3 material"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 4",
+      "caption": "Figure 2b–d). By comparing the distribution of the three elements,"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 4",
+      "caption": "Figure 2. (a) Backscattered electron image of Bi0.4Sb1.6Te3. (b–d) WDS elemental mapping of Bi, Sb,"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 4",
+      "caption": "Figure 3a–e), respectively. There are two main causes for forming microp-"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 4",
+      "caption": "Figure 3f shows the density and relative density of all the sintered BixSb2−xTe3. The density"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 5",
+      "caption": "Figure 3. (a–e) Backscattered electron images of BixSb2−xTe3 materials. (f) Density of BixSb2−xTe3"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 5",
+      "caption": "Figure 4. As shown in Figure 4a, the"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 5",
+      "caption": "Figure 4b). In fact, the antisite defects (Sb′"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 5",
+      "caption": "Figure 4. Temperature dependencies of (a) electrical conductivity, (b) carrier concentration, (c) Hall"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 6",
+      "caption": "Figure 4b, the variation trend of nH over the entire temperature range is"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 6",
+      "caption": "Figure 4d). For the Bi0.6Sb1.4Te3 sample, αmax is"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 6",
+      "caption": "Figure 4c). However, µH changes significantly with im-"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 6",
+      "caption": "Figure 4c, the trend of µH versus temperature exhibits a nearly"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 6",
+      "caption": "Figure 4d), which is consistent with the Hall coefficient (Figure 4e). At room tempera-"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 7",
+      "caption": "Figure 4f). For the Bi0.3Sb1.7Te3 sample,"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 7",
+      "caption": "Figure 5. The thermal"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 7",
+      "caption": "Figure 5a). The Bi0.5Sb1.5Te3 sample has the lowest κ and is about 0.85 W·m−1·K−1 at 300 K,"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 7",
+      "caption": "Figure 5b. It can be"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 7",
+      "caption": "Figure 5c). There are three aspects affecting the room temperature"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 7",
+      "caption": "Figure 5d. The ZT value initially increases and then decreases"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 8",
+      "caption": "Figure 5. Temperature dependence of (a) thermal conductivity, (b) carrier thermal conductivity,"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 6",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 6",
+      "caption": "Table 1. Hall mobility, carrier concentration, Seebeck coefficient, carrier effective mass, band gap, and"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 7",
+      "caption": "Table 1) [38]. According to the Mott equation, α is proportional to m* and"
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 7",
+      "caption": "Table 1) [39], and the obtained κE is shown in Figure 5b. It can be"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 3",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "",
+          "𝜇w\nH"
+        ],
+        [
+          "Germany). Thesamp\n1/(eR ) and 𝜇 = σ/(en ), respectively.\nH H H",
+          ""
+        ]
+      ]
+    },
+    {
+      "doi": "10.3390/ma17235751",
+      "source_page": "p. 8",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "aBpi 0.p3 Slbic1.7aTtei3omna tteermialpisetrhaetmuorsetsef fsehctoivueladllo byeo vseerltheecteendtir efrteommpe r",
+          "",
+          "",
+          "BatiuSrebrangTee. T\nx 2−x 3",
+          "hmisaterials with a Bi content"
+        ],
+        [
+          "of less than 0.3.",
+          "Refrigeration",
+          "technologies with lower application temperatures should",
+          "",
+          ""
+        ],
+        [
+          "be selected with Bi contents greater than 0.3.",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "property_snippets": []
+}

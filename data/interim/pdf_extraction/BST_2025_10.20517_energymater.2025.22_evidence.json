@@ -1,0 +1,282 @@
+{
+  "pdf_filename": "BST_2025_10.20517_energymater.2025.22.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.20517_energymater.2025.22.pdf",
+  "doi": "10.20517/energymater.2025.22",
+  "num_pages": 17,
+  "figures": [
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 4",
+      "caption": "Figure 1 shows the XRD patterns of the hot-pressedBST+HEAx (x = 0, 0.1, 0.5, and 1.0 vol%) samples for the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 4",
+      "caption": "Figure 2A and B shows the HR-TEM image of the HEA nanoparticles and the BST matrix in the x ="
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 4",
+      "caption": "Figure 2A. The lattice spacing (~0.33 nm) of Figure 2B corresponds to the (009) plane of the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 4",
+      "caption": "Figure 2C and Supplementary Figure 1"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 4",
+      "caption": "Figure 3A presents the temperature-dependent electrical conductivities [σ(T)] of the hot-pressed"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 5",
+      "caption": "Figure 1. XRD patterns of the BST+HEAx (x = 0, 0.1, 0.5, and 1.0 vol%) for the Pa- and Pe-directions, the ball-milled TaNb2HfZrTi high"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 5",
+      "caption": "Figure 3B. The S(T) values show"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 5",
+      "caption": "Figure 3C. The S2σ(T) values of the Pe-direction are higher than those of the Pa-direction"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 6",
+      "caption": "Figure 2. (A) High-resolution transmission electron microscopy (HR-TEM) image of the HEA nanoparticles and BST matrix in the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 6",
+      "caption": "Figure 3D. The S of the BST+HEAx samples do not show significant changes (within a 5% error)"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 6",
+      "caption": "Figure 2. The comparable σ(T), S(T) and S2σ(T) of the Pa-1 and Pa-2 of the BST+HEAx"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 7",
+      "caption": "Figure 3. (A) Temperature-dependent electrical conductivities σ(T); (B) Seebeck coefficients S(T); (C) temperature-dependent power"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 7",
+      "caption": "Figure 4A shows that the nH of the hot-pressed BST+HEAx (x = 0, 0.1, 0.5, and 1.0 vol%) samples are slightly"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 7",
+      "caption": "Figure 4B. The less susceptible"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 7",
+      "caption": "Figure 4C shows that"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 7",
+      "caption": "Figure 4D."
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 8",
+      "caption": "Figure 4. (A) Room-temperature Hall carrier concentrations nH as a function of the HEA concentrations; (B) carrier concentrations nH"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 8",
+      "caption": "Figure 5A presents the effective masses of carrier m* of the hot-pressed BST+HEAx samples, obtained by the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 8",
+      "caption": "Figure 5B]"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 9",
+      "caption": "Figure 5. (A) Seebeck coefficients as a function of nH with the Pisarenko plots of the hot-pressed BST+HEAx (x = 0, 0.1, 0.5, and 1.0"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 9",
+      "caption": "Figure 3A and B. However, the Δρ does not provide a clear"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 10",
+      "caption": "Figure 5C. The trends in the S2σ align well with the Gconn. as a function of the HEA"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 10",
+      "caption": "Figure 5D. The Pa-direction Gconn. is enhanced by"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 10",
+      "caption": "Figure 6A. The thermal conductivity of the sintered HEA"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 10",
+      "caption": "Figure 6B presents the calculated"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 11",
+      "caption": "Figure 6. (A) Temperature-dependent total thermal conductivities κtotal(T); (B) temperature-dependent Lorenz numbers L(T); (C)"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 12",
+      "caption": "Figure 6C. The κL+κb(T) shows the conventional 1/T behavior near room temperature and the bipolar"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 12",
+      "caption": "Figure 6D shows the lattice thermal conductivities κL of the BST+HEAx samples for the Pa- and"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 12",
+      "caption": "Figure 4A and B for"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 12",
+      "caption": "Figure 4C and D. The obtained parameters are listed in Supplementary Table 1."
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 13",
+      "caption": "Figure 6D. The λPh values decreased for x = 0.1 and monotonically increased with"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 13",
+      "caption": "Figure 7A. The ZT values are increased with increasing"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 13",
+      "caption": "Figure 7B clearly shows that the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 13",
+      "caption": "Figure 7C and D shows the average ZT (ZTavg.), which can be obtained by[3]"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 14",
+      "caption": "Figure 7. (A) Temperature-dependent figure of merit ZT of the hot-pressed BST+HEAx (x = 0, 0.1, 0.5, and 1.0 vol%) samples for the"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 9",
+      "caption": "Table 1. In contrast to"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 10",
+      "caption": "Table 1. Mean free paths of the carrier λ e, Fermi energies EF, the phonon mean free path λ Ph, and average phonon scattering time τph of"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 12",
+      "caption": "Table 1)"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 12",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 13",
+      "caption": "Table 1. The λPh follows the behavior of κL with HEA concentrations as"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 13",
+      "caption": "Table 1 and Figure 6D. The λPh values decreased for x = 0.1 and monotonically increased with"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.41",
+      "context_snippet": "as the hot-deformed Bi0.3Sb1.7Te3 (1.3 at 380 K)[8], Te-excess Bi0.4Sb1.6Te3.4 (ZT = 1.41 at 417 K)[9], liquid phase sintered AgxBi0.5Sb1.5Te3 (1.36 at 400 K)[10], melt-spun Bi0.5Sb1.5Te3 (",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 3",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.8",
+      "context_snippet": "he n-type PbSe-based high-entropy material (Pb0.89Sb0.012Sn0.1Se0.5Te0.25S0.25, ZT = 1.8 at 900 K)[21], p-type PbSe-based high-entropy material (Pb0.935Na0.025Cd0.04Se0.5S0.25Te0.25, ZT =",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 3",
+      "property_category": "zt",
+      "matched_text": "ZT = 2.0",
+      "context_snippet": "p-type PbSe-based high-entropy material (Pb0.935Na0.025Cd0.04Se0.5S0.25Te0.25, ZT = 2.0 at 900 K)[22], and p-type GeTe based high-entropy material (Ge0.61Ag0.11Sb0.13Pb0.12Bi0.01Te, ZT =",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 3",
+      "property_category": "zt",
+      "matched_text": "ZT = 2.7",
+      "context_snippet": "and p-type GeTe based high-entropy material (Ge0.61Ag0.11Sb0.13Pb0.12Bi0.01Te, ZT = 2.7 at 750 K)[23] On the other hand, the HEA concept has not yet been successful in improving the TE pe",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "out-of-plane direction of the BST",
+      "context_snippet": "allic HEA nanoparticles effectively increase the electrical conductivity in the out-of-plane direction of the BST. The different parts of the BST+HEAx (x = 0.1 vol%) were measured for the Pa-direction as shown in",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 10",
+      "property_category": "thermal_conductivity",
+      "matched_text": "κ = 10.25 W m",
+      "context_snippet": "Figure 6A. The thermal conductivity of the sintered HEA (TaNb2HfZrTi) sample is κ = 10.25 W m-1K-1 at 300 K. The κtotal(T) of the BST+HEAx samples decreases with increasing temperature near roo",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 13",
+      "property_category": "zt",
+      "matched_text": "ZT = 0.0012",
+      "context_snippet": "ticles below 0.5 vol%. The ZT value of the sintered HEA (TaNb2HfZrTi) sample is ZT = 0.0012 at 300 K. Figure 7B clearly shows that the HEA additions in the BST matrix improve the TE performan",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.22",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.33",
+      "context_snippet": "l conductivity and reduced κL with the HEA nanoparticle distribution, a maximum ZT = 1.33 at 350 K and high ZTavg. = 1.26 (Thot = 425K and Tcold = 300 K) were obtained in the 0.1 vol% samp",
+      "verification_status": "unverified"
+    }
+  ]
+}

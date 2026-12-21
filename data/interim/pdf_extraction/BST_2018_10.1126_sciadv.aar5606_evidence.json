@@ -1,0 +1,521 @@
+{
+  "pdf_filename": "BST_2018_10.1126_sciadv.aar5606.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2018_10.1126_sciadv.aar5606.pdf",
+  "doi": "10.1126/sciadv.aar5606",
+  "num_pages": 8,
+  "figures": [
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "caption": "fig. S1A. The expanded view of XRD in the range of"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "caption": "fig. S1B shows that the main Bragg peak of elemental"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "caption": "fig. S2A. The cross section of a ribbon with the thickness"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "caption": "fig. S2B. The grain size increases gradually from"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "caption": "fig. S2 (C and D, respectively). In both cases, the grains are"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "caption": "Fig. 1 (A to D, respectively). The free sur-"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "caption": "fig. S3. Here, spots 1 and 2 repre-"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "caption": "Fig. 1. Phases composition before and after SPS sintering. (A to D) FESEM images"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 1E."
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 1F. Before"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 1 (G to I). The amount"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 2A. The intensity of"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 2B. Excess Te in the structure seems to"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 2 (C and D). Figure 2 (E and F) shows similar images for a sample"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 2"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 2E, has a distinctly layered structure with"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 2F. Thus, on the basis of the different microstructures that"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 3A. Numerous pleated structures (overlaps of two"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 3B reveal that the"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Figure 3C shows a Moiré"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 3D. Rearrangement of grains that takes place during the application"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "caption": "Fig. 2. The orientation of the sintered bulks. (A) XRD patterns of planes perpen-"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "caption": "Figure 4 (A and B) presents the temperature dependence of the total"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "caption": "Fig. 4B, is greatly reduced as the"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "caption": "Figure 4D gives a relationship between"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "caption": "Fig. 4C. The inset shows data"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "caption": "Figure 5 depicts the temperature-dependent electrical conductivity,"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "caption": "Figure 5A shows clearly that the perpendicular electrical"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "caption": "Fig. 3. Microstructure of sintered bulks. (A) TEM image of a sample sintered"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "caption": "Fig. 4. Thermal properties of sintered bulks. Total thermal conductivity"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "caption": "fig. S5, the mobility increases"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "caption": "Fig. 5D. Fabricating Bi0.5Sb1.5Te3"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "caption": "Fig. 5D."
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "caption": "Fig. 5. Electrical properties of sintered bulks. (A) Electrical conductivity, (B) See-"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 6",
+      "caption": "fig. S4 (A to C). All samples were homoge-"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 6",
+      "caption": "Figure S4D shows a back-scattered electron image of the ejected"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 7",
+      "caption": "fig. S1. Powder XRD patterns of melt-spun ribbons."
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 7",
+      "caption": "fig. S2. FESEM images of two surfaces of ribbons."
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 7",
+      "caption": "fig. S3. EDS of the free surface of ribbon containing 25 wt % extra Te."
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 7",
+      "caption": "fig. S4. BSE images of SPS samples and ejected material."
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 7",
+      "caption": "fig. S5. Carrier concentration and mobility of samples."
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "caption": "Table S1 presents room temperature values of the hole concentra-"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 6",
+      "caption": "table S1 and demonstrate that the ejection of"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 7",
+      "caption": "table S1. Room-temperature physical parameters of samples."
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ~ 1.85",
+      "context_snippet": "). This is why it was remarkable when Kim et al. (16) recently claimed a record ZT ~ 1.85 at 320 K, which has the potential to revo- lutionize the thermoelectric industry. The report descri",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ~ 1.85",
+      "context_snippet": "arginal impact on the electrical conductivity. Despite the record-high value of ZT ~ 1.85 reported for the (Bi1−xSbx)2Te3-based structure, the result has so far not been reproduced or confi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction of anisotropy while charge",
+      "context_snippet": "mpractical and incorrect combination of thermal conductivity measured along the pressing direction of anisotropy while charge transport measured in the direction perpendicular to the anisotropic direction. We believe that our",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the anisotropic direction",
+      "context_snippet": "essing direction of anisotropy while charge transport measured in the direction perpendicular to the anisotropic direction. We believe that our work under- scores the need for consistency in charge and thermal transport me",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressure direction was still around 0",
+      "context_snippet": "de- spite the arrays of dislocations observed, the lattice thermal conductivity perpendicular to the pressure direction was still around 0.50 Wm−1 K−1 at room temperature even when the Lorenz number was used as 2.0 × 10−8 V2/K2, which is",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressure direction (18)",
+      "context_snippet": "t of grains to improve the orientation factor F and the electrical conductivity perpendicular to the pressure direction (18). The obtained samples have a dense array of dislocations in the grain boundaries, as described by K",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the",
+      "context_snippet": "n in the Supple- mentary Materials. XRD patterns collected on planes of samples perpendicular to the pressing direction during SPS are presented in Fig. 2A. The intensity of peaks corresponding to pla",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction during SPS are presented in Fig",
+      "context_snippet": "ary Materials. XRD patterns collected on planes of samples perpendicular to the pressing direction during SPS are presented in Fig. 2A. The intensity of peaks corresponding to planes of (006), (009), and (0015) increases with the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction during SPS is shown in the upper right",
+      "context_snippet": "ing 25 wt % excess of Te. The orientation of the surfaces with re- spect to the pressing direction during SPS is shown in the upper right corners of the above figures. Lamellar structures with a typical size of about 10 to 50 mm are appa",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressure is shown",
+      "context_snippet": "applied during SPS. The microstructure of this sample observed in the direction parallel to the pressure is shown in Fig. 2F. Thus, on the basis of the different microstructures that develop in the perpendicular a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direction",
+      "context_snippet": "pping and recrystallization, making a-b planes extend perpendicularly and stack parallel to the pressing direction. The resulting much enhanced orien- tation is quantified by an increase in the orientation factor F",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction of SPS",
+      "context_snippet": "of excess Te. (C) FESEM images: Surface of a sample with no Te excess observed perpendicular to the pressing direction of SPS. (D) Surface of the same sample as in (C) but observed parallel to the pressing direction. (E) Surf",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direction",
+      "context_snippet": "ressing direction of SPS. (D) Surface of the same sample as in (C) but observed parallel to the pressing direction. (E) Surface of a sample containing 25 wt % excess of Te observed perpendicular to the pressing dir",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction",
+      "context_snippet": "ing direction. (E) Surface of a sample containing 25 wt % excess of Te observed perpendicular to the pressing direction. (F) Surface of the same sample as in (E) but observed parallel to the pressing direc- tion. The up",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direc-",
+      "context_snippet": "o the pressing direction. (F) Surface of the same sample as in (E) but observed parallel to the pressing direc- tion. The upper right corners show the relative directions marked in red. S C I E N C E A D V A N C",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction for samples sintered from melt-spun ribbons",
+      "context_snippet": "otal thermal conductivity measured perpendicular (k⊥) and parallel (k||) to the pressing direction for samples sintered from melt-spun ribbons with various excess content of Te. The perpendicular thermal conduc- tivity k⊥increases slightly wi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction of SPS",
+      "context_snippet": "ported by Kim et al. (16), where the sample was measured perpen- dicular to the pressing direction of SPS. As the temperature increases, the thermal conductivity of all samples, and for both perpendicular",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to (designated with “⊥”) and parallel",
+      "context_snippet": "oefficient, and power factor of all samples with different ex- cess Te measured perpendicular to (designated with “⊥”) and parallel to (designated with “//”) the pressing direction to document the effect of texturing. Figure 5A sho",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction to document the effect",
+      "context_snippet": "rpendicular to (designated with “⊥”) and parallel to (designated with “//”) the pressing direction to document the effect of texturing. Figure 5A shows clearly that the perpendicular electrical Fig. 3. Microstructure of s",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to and (B) parallel to the pressing direction for",
+      "context_snippet": ". Thermal properties of sintered bulks. Total thermal conductivity measured (A) perpendicular to and (B) parallel to the pressing direction for samples sintered from melt-spun ribbons of composition Bi0.5Sb1.5Te3+x wt % excess of Te (x = 0, 5,",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction, respectively",
+      "context_snippet": "d 25). k|| and k⊥represent the total thermal conductivity measured parallel and perpendicular to the pressing direction, respectively. The red dashed line without symbol in (A) and (B) is the data of Kim et al. (16) for comparison. (",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular\nto the pressing direction",
+      "context_snippet": "comparison. (C) Lattice thermal conductivity for the identical samples measured perpendicular to the pressing direction. The inset is the data of Kim et al. (16). (D) A relationship between the ratio of k||/k⊥and the or",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.86",
+      "context_snippet": "ame route but with no excess of Te. Nevertheless, this value falls far short of ZT = 1.86 reported in the literature (16). However, if one would naively assume that, fol- lowing the SPS pro",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressure is",
+      "context_snippet": "conductivity for a sample with 25 wt % ex- cess of Te measured in the direction perpendicular to the pressure is 857 S/cm, some 30% enhancement over the sample with no extra Te. The electrical conductivity of all",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction for a sample",
+      "context_snippet": "wer. For example, the carrier mobility at 300 K measured perpendicularly to the pressing direction for a sample containing 25 wt % excess of Te was 230 cm2 V−1 s−1, whereas the carrier mobility of pure Bi0.5Sb1.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction",
+      "context_snippet": "s of Te was 1.6 times smaller than the electrical conductivity in the direction perpendicular to the pressing direction. The magnitude of the Seebeck coefficient initially increases with the temperature, approaches its",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressure direction",
+      "context_snippet": ", electrical conductivity, Seebeck coefficient, and the effective mass measured perpendicular to the pressure direction. Because of the enhanced electrical conductivity and the only mildly decreased Seebeck coefficient,",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing",
+      "context_snippet": "samples are isotropic structures and combine thermal conductivity measurements parallel to the pressing direction with electrical conductivity and the Seebeck coefficient mea- surements obtained perpendi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction, then ZT",
+      "context_snippet": "ith electrical conductivity and the Seebeck coefficient mea- surements obtained perpendicular to the pressing direction, then ZT values of 1.7 at 350 K with our samples can be obtained, as shown by open triangles and open hexago",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to (solid lines with solid symbols, marked by “⊥”)",
+      "context_snippet": "sition Bi0.5Sb1.5Te3+x wt % excessof Te (x = 0, 5, 10, 15, 20, and 25) measured perpendicular to (solid lines with solid symbols, marked by “⊥”) and parallel to (dashed lines with open symbols, marked by “//”) the pressing direction. The suffix",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to (dashed lines with open symbols, marked by “//”) the pressing direction",
+      "context_snippet": ") measured perpendicular to (solid lines with solid symbols, marked by “⊥”) and parallel to (dashed lines with open symbols, marked by “//”) the pressing direction. The suffix F means that the ZT is calculated using measurements of the electronic transport proper",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to and the thermal conductivity k parallel to the",
+      "context_snippet": "the ZT is calculated using measurements of the electronic transport properties perpendicular to and the thermal conductivity k parallel to the pressing direction, as done for samples with x = 20 and x = 25 designated by open triangles and ope",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction, as done for samples with x = 20 and x = 25 designated by open",
+      "context_snippet": "port properties perpendicular to and the thermal conductivity k parallel to the pressing direction, as done for samples with x = 20 and x = 25 designated by open triangles and open hexagons connected by solid curves. The red dashed line without symbol in (A) an",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction for our samples that",
+      "context_snippet": "- tion applied during the SPS process. Power factors obtained for the direction perpendicular to the pressing direction for our samples that contained some excess of Te are very high and comparable to the power factor reported by Kim et al.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction",
+      "context_snippet": "Property Measurement System (PPMS, Quantum Design). All tests were per- formed perpendicular to the pressing direction. The orientation factor F was calculated according to the following equations (18, 28) F ¼ ðP \u0002 P0Þ",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1126/sciadv.aar5606",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direc-",
+      "context_snippet": "cess. Lattice thermal conductivity calculation The lattice thermal conductivity perpendicular to the pressing direc- tion was calculated by the Wiedemann-Franz formula kL = kt −LsT, where s is the electrical conducti",
+      "verification_status": "unverified"
+    }
+  ]
+}

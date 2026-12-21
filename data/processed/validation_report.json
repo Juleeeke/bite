@@ -1,12 +1,1668 @@
 {
   "summary": {
-    "total_measurements": 0,
-    "pass": 0,
-    "warning": 0,
-    "fail": 0,
+    "total_measurements": 81,
+    "pass": 66,
+    "warning": 13,
+    "fail": 2,
     "cross_direction_risks": 0,
-    "unverified_count": 0
+    "unverified_count": 81
   },
   "cross_direction_anisotropy_risks": [],
-  "row_results": []
+  "row_results": [
+    {
+      "measurement_id": "BST-2018-DengSciAdv-S01-M01",
+      "sample_id": "BST-2018-DengSciAdv-S01",
+      "doi": "10.1126/sciadv.aar5606",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengSciAdv-S01-M02",
+      "sample_id": "BST-2018-DengSciAdv-S01",
+      "doi": "10.1126/sciadv.aar5606",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "parallel_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengSciAdv-S01-M03",
+      "sample_id": "BST-2018-DengSciAdv-S01",
+      "doi": "10.1126/sciadv.aar5606",
+      "material_form": "bulk",
+      "temperature_k": 350.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengSciAdv-S02-M01",
+      "sample_id": "BST-2018-DengSciAdv-S02",
+      "doi": "10.1126/sciadv.aar5606",
+      "material_form": "bulk",
+      "temperature_k": 350.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengSciAdv-S03-M01",
+      "sample_id": "BST-2018-DengSciAdv-S03",
+      "doi": "10.1126/sciadv.aar5606",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 857.0,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengSciAdv-S03-M02",
+      "sample_id": "BST-2018-DengSciAdv-S03",
+      "doi": "10.1126/sciadv.aar5606",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "parallel_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 535.6,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengSciAdv-S03-M03",
+      "sample_id": "BST-2018-DengSciAdv-S03",
+      "doi": "10.1126/sciadv.aar5606",
+      "material_form": "bulk",
+      "temperature_k": 350.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengSciAdv-S03-M04",
+      "sample_id": "BST-2018-DengSciAdv-S03",
+      "doi": "10.1126/sciadv.aar5606",
+      "material_form": "bulk",
+      "temperature_k": 350.0,
+      "test_direction": "parallel_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S01-M01",
+      "sample_id": "BST-2022-QinAdvSci-S01",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 303.15,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1375.0,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S01-M02",
+      "sample_id": "BST-2022-QinAdvSci-S01",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S02-M01",
+      "sample_id": "BST-2022-QinAdvSci-S02",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 303.15,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S02-M02",
+      "sample_id": "BST-2022-QinAdvSci-S02",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S03-M01",
+      "sample_id": "BST-2022-QinAdvSci-S03",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S04-M01",
+      "sample_id": "BST-2022-QinAdvSci-S04",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 303.15,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 547.0,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S04-M02",
+      "sample_id": "BST-2022-QinAdvSci-S04",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S05-M01",
+      "sample_id": "BST-2022-QinAdvSci-S05",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S05-M02",
+      "sample_id": "BST-2022-QinAdvSci-S05",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S06-M01",
+      "sample_id": "BST-2022-QinAdvSci-S06",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-QinAdvSci-S07-M01",
+      "sample_id": "BST-2022-QinAdvSci-S07",
+      "doi": "10.1002/advs.202200432",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-ZhouNatComm-S01-M01",
+      "sample_id": "BST-2025-ZhouNatComm-S01",
+      "doi": "10.1038/s41467-025-62611-2",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "parallel_to_growth",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 854.7008547008547,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-ZhouNatComm-S02-M01",
+      "sample_id": "BST-2025-ZhouNatComm-S02",
+      "doi": "10.1038/s41467-025-62611-2",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "parallel_to_growth",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 970.8737864077669,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-ZhouNatComm-S03-M01",
+      "sample_id": "BST-2025-ZhouNatComm-S03",
+      "doi": "10.1038/s41467-025-62611-2",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "parallel_to_growth",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1388.888888888889,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-ZhouNatComm-S04-M01",
+      "sample_id": "BST-2025-ZhouNatComm-S04",
+      "doi": "10.1038/s41467-025-62611-2",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "parallel_to_growth",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1351.3513513513512,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-ZhouNatComm-S03-M02",
+      "sample_id": "BST-2025-ZhouNatComm-S03",
+      "doi": "10.1038/s41467-025-62611-2",
+      "material_form": "bulk",
+      "temperature_k": 375.0,
+      "test_direction": "parallel_to_growth",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-CandolfiNatComm-S01-M01",
+      "sample_id": "BST-2025-CandolfiNatComm-S01",
+      "doi": "10.1038/s41467-025-66578-y",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "LORENZ_RANGE_WARNING: L=1.25e-8 W*Ohm/K^2 outside [1.45, 2.5]."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-CandolfiNatComm-S02-M01",
+      "sample_id": "BST-2025-CandolfiNatComm-S02",
+      "doi": "10.1038/s41467-025-66578-y",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "LORENZ_RANGE_WARNING: L=1.25e-8 W*Ohm/K^2 outside [1.45, 2.5]."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S01-M01",
+      "sample_id": "BST-2021-MadavaliMat-S01",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S01-M02",
+      "sample_id": "BST-2021-MadavaliMat-S01",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S02-M01",
+      "sample_id": "BST-2021-MadavaliMat-S02",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S02-M03",
+      "sample_id": "BST-2021-MadavaliMat-S02",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 400.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S02-M04",
+      "sample_id": "BST-2021-MadavaliMat-S02",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S03-M01",
+      "sample_id": "BST-2021-MadavaliMat-S03",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S03-M03",
+      "sample_id": "BST-2021-MadavaliMat-S03",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 400.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S03-M04",
+      "sample_id": "BST-2021-MadavaliMat-S03",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1457.33,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S04-M01",
+      "sample_id": "BST-2021-MadavaliMat-S04",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-MadavaliMat-S01-M03",
+      "sample_id": "BST-2021-MadavaliMat-S01",
+      "doi": "10.3390/ma14174870",
+      "material_form": "bulk",
+      "temperature_k": 425.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-BaiAdvSci-S01-M01",
+      "sample_id": "BST-2022-BaiAdvSci-S01",
+      "doi": "10.1002/advs.202105709",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": 588.2352941176471,
+        "pf_calc_uW_per_cm_K2": 32.07191176470588,
+        "pf_rel_diff": 0.03342213499993118,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2022-BaiAdvSci-S01-M02",
+      "sample_id": "BST-2022-BaiAdvSci-S01",
+      "doi": "10.1002/advs.202105709",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": 1.6179775280898878,
+        "zt_rel_diff": 0.011111111111111165,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-BhattMRSE-S01-M01",
+      "sample_id": "BST-2025-BhattMRSE-S01",
+      "doi": "10.1007/s40243-024-00293-4",
+      "material_form": "bulk",
+      "temperature_k": 303.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "fail",
+      "fails": [
+        "ZT_MISMATCH: ZT_reported=0.500 vs PF*T/kappa=0.359 (rel_diff=28.2%; check anisotropy direction mismatch between PF and kappa, or unit error)."
+      ],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": 454.54545454545456,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": 0.359055,
+        "zt_rel_diff": 0.28189,
+        "kappa_e_wf_W_per_mK": 0.21788454545454547
+      }
+    },
+    {
+      "measurement_id": "BST-2025-BhattMRSE-S02-M01",
+      "sample_id": "BST-2025-BhattMRSE-S02",
+      "doi": "10.1007/s40243-024-00293-4",
+      "material_form": "bulk",
+      "temperature_k": 303.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "fail",
+      "fails": [
+        "ZT_MISMATCH: ZT_reported=1.500 vs PF*T/kappa=1.363 (rel_diff=9.1%; check anisotropy direction mismatch between PF and kappa, or unit error)."
+      ],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data.",
+        "WF_KAPPA_E_EXCEEDS_TOTAL: L*sigma*T=0.870 W/(m*K) > kappa_total=0.800 W/(m*K) (implies negative kappa_L under given L; check anisotropy direction mismatch or inelastic Lorenz deviation)."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": 1666.6666666666667,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": 1.3635,
+        "zt_rel_diff": 0.09100000000000004,
+        "kappa_e_wf_W_per_mK": 0.8701150000000001
+      }
+    },
+    {
+      "measurement_id": "BST-2025-BhattMRSE-S03-M01",
+      "sample_id": "BST-2025-BhattMRSE-S03",
+      "doi": "10.1007/s40243-024-00293-4",
+      "material_form": "composite",
+      "temperature_k": 303.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": 1250.0,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": 0.646905
+      }
+    },
+    {
+      "measurement_id": "BST-2025-BhattMRSE-S04-M01",
+      "sample_id": "BST-2025-BhattMRSE-S04",
+      "doi": "10.1007/s40243-024-00293-4",
+      "material_form": "composite",
+      "temperature_k": 303.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": 1666.6666666666667,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": 2.2725,
+        "zt_rel_diff": 0.03190319031903181,
+        "kappa_e_wf_W_per_mK": 0.82517
+      }
+    },
+    {
+      "measurement_id": "BST-2025-BhattMRSE-S05-M01",
+      "sample_id": "BST-2025-BhattMRSE-S05",
+      "doi": "10.1007/s40243-024-00293-4",
+      "material_form": "composite",
+      "temperature_k": 303.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S01-M01",
+      "sample_id": "BST-2018-DengEES-S01",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 980.0,
+        "pf_calc_uW_per_cm_K2": 43.217999999999996,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S02-M01",
+      "sample_id": "BST-2018-DengEES-S02",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1220.0,
+        "pf_calc_uW_per_cm_K2": 41.7545,
+        "pf_rel_diff": 0.028965116279069763,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S02-M02",
+      "sample_id": "BST-2018-DengEES-S02",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "composite",
+      "temperature_k": 373.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S03-M01",
+      "sample_id": "BST-2018-DengEES-S03",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1560.0,
+        "pf_calc_uW_per_cm_K2": 36.99696,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S04-M01",
+      "sample_id": "BST-2018-DengEES-S04",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 2220.0,
+        "pf_calc_uW_per_cm_K2": 31.43742,
+        "pf_rel_diff": null,
+        "zt_calc": 0.5389272,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S05-M01",
+      "sample_id": "BST-2018-DengEES-S05",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 870.0,
+        "pf_calc_uW_per_cm_K2": 42.87708,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S06-M01",
+      "sample_id": "BST-2018-DengEES-S06",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 960.0,
+        "pf_calc_uW_per_cm_K2": 44.78976,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S07-M01",
+      "sample_id": "BST-2018-DengEES-S07",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1070.0,
+        "pf_calc_uW_per_cm_K2": 46.73867,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S08-M01",
+      "sample_id": "BST-2018-DengEES-S08",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1280.0,
+        "pf_calc_uW_per_cm_K2": 50.68928,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S08-M02",
+      "sample_id": "BST-2018-DengEES-S08",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "composite",
+      "temperature_k": 373.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S09-M01",
+      "sample_id": "BST-2018-DengEES-S09",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 1420.0,
+        "pf_calc_uW_per_cm_K2": 43.98592,
+        "pf_rel_diff": null,
+        "zt_calc": 0.8797184000000001,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2018-DengEES-S04-M02",
+      "sample_id": "BST-2018-DengEES-S04",
+      "doi": "10.1039/c8ee00290h",
+      "material_form": "composite",
+      "temperature_k": 400.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-ShariefAMM-S01-M01",
+      "sample_id": "BST-2021-ShariefAMM-S01",
+      "doi": "10.24425/amm.2021.136384",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-ShariefAMM-S01-M02",
+      "sample_id": "BST-2021-ShariefAMM-S01",
+      "doi": "10.24425/amm.2021.136384",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-ShariefAMM-S02-M01",
+      "sample_id": "BST-2021-ShariefAMM-S02",
+      "doi": "10.24425/amm.2021.136384",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-ShariefAMM-S02-M02",
+      "sample_id": "BST-2021-ShariefAMM-S02",
+      "doi": "10.24425/amm.2021.136384",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-ShariefAMM-S03-M01",
+      "sample_id": "BST-2021-ShariefAMM-S03",
+      "doi": "10.24425/amm.2021.136384",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-ShariefAMM-S03-M02",
+      "sample_id": "BST-2021-ShariefAMM-S03",
+      "doi": "10.24425/amm.2021.136384",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2021-ShariefAMM-S04-M01",
+      "sample_id": "BST-2021-ShariefAMM-S04",
+      "doi": "10.24425/amm.2021.136384",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": 485.6,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": 0.24372264
+      }
+    },
+    {
+      "measurement_id": "BST-2021-ShariefAMM-S04-M02",
+      "sample_id": "BST-2021-ShariefAMM-S04",
+      "doi": "10.24425/amm.2021.136384",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-TanAdvSci-S01-M01",
+      "sample_id": "BST-2024-TanAdvSci-S01",
+      "doi": "10.1002/advs.202400870",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": 1.0427184466019415,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-TanAdvSci-S01-M02",
+      "sample_id": "BST-2024-TanAdvSci-S01",
+      "doi": "10.1002/advs.202400870",
+      "material_form": "bulk",
+      "temperature_k": 373.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-TanAdvSci-S02-M01",
+      "sample_id": "BST-2024-TanAdvSci-S02",
+      "doi": "10.1002/advs.202400870",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-TanAdvSci-S02-M02",
+      "sample_id": "BST-2024-TanAdvSci-S02",
+      "doi": "10.1002/advs.202400870",
+      "material_form": "composite",
+      "temperature_k": 373.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-TanAdvSci-S03-M01",
+      "sample_id": "BST-2024-TanAdvSci-S03",
+      "doi": "10.1002/advs.202400870",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-TanAdvSci-S03-M02",
+      "sample_id": "BST-2024-TanAdvSci-S03",
+      "doi": "10.1002/advs.202400870",
+      "material_form": "composite",
+      "temperature_k": 373.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-TanAdvSci-S04-M01",
+      "sample_id": "BST-2024-TanAdvSci-S04",
+      "doi": "10.1002/advs.202400870",
+      "material_form": "composite",
+      "temperature_k": 300.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-TanAdvSci-S04-M02",
+      "sample_id": "BST-2024-TanAdvSci-S04",
+      "doi": "10.1002/advs.202400870",
+      "material_form": "composite",
+      "temperature_k": 373.0,
+      "test_direction": "perpendicular_to_press",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2026-MaNanoRes-S01-M01",
+      "sample_id": "BST-2026-MaNanoRes-S01",
+      "doi": "10.26599/nr.2026.94909109",
+      "material_form": "bulk",
+      "temperature_k": 300.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2026-MaNanoRes-S02-M01",
+      "sample_id": "BST-2026-MaNanoRes-S02",
+      "doi": "10.26599/nr.2026.94909109",
+      "material_form": "composite",
+      "temperature_k": 350.0,
+      "test_direction": "isotropic_or_unspecified",
+      "verification_status": "in_review",
+      "physics_check_status": "warning",
+      "fails": [],
+      "warnings": [
+        "ANISOTROPY_UNSPECIFIED: test_direction is 'isotropic_or_unspecified'; do not mix with oriented (parallel/perpendicular/in_plane/out_of_plane) data."
+      ],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-ChengSciAdv-S01-M01",
+      "sample_id": "BST-2024-ChengSciAdv-S01",
+      "doi": "10.1126/sciadv.adn9959",
+      "material_form": "thin_film",
+      "temperature_k": 300.0,
+      "test_direction": "in_plane",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-ChengSciAdv-S02-M01",
+      "sample_id": "BST-2024-ChengSciAdv-S02",
+      "doi": "10.1126/sciadv.adn9959",
+      "material_form": "thin_film",
+      "temperature_k": 300.0,
+      "test_direction": "in_plane",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-ChengSciAdv-S02-M02",
+      "sample_id": "BST-2024-ChengSciAdv-S02",
+      "doi": "10.1126/sciadv.adn9959",
+      "material_form": "thin_film",
+      "temperature_k": 323.0,
+      "test_direction": "in_plane",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2024-ChengSciAdv-S03-M01",
+      "sample_id": "BST-2024-ChengSciAdv-S03",
+      "doi": "10.1126/sciadv.adn9959",
+      "material_form": "thin_film",
+      "temperature_k": 300.0,
+      "test_direction": "in_plane",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-TaoNatComm-S01-M01",
+      "sample_id": "BST-2025-TaoNatComm-S01",
+      "doi": "10.1038/s41467-024-55279-7",
+      "material_form": "thin_film",
+      "temperature_k": 300.0,
+      "test_direction": "in_plane",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-TakizawaCoat-S01-M01",
+      "sample_id": "BST-2025-TakizawaCoat-S01",
+      "doi": "10.3390/coatings16010035",
+      "material_form": "thin_film",
+      "temperature_k": 300.0,
+      "test_direction": "in_plane",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": 361.0,
+        "pf_calc_uW_per_cm_K2": 16.378209,
+        "pf_rel_diff": 0.013360903614458021,
+        "zt_calc": 0.9764705882352942,
+        "zt_rel_diff": 0.003601440576230389,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-TakizawaCoat-S01-M02",
+      "sample_id": "BST-2025-TakizawaCoat-S01",
+      "doi": "10.3390/coatings16010035",
+      "material_form": "thin_film",
+      "temperature_k": 300.0,
+      "test_direction": "out_of_plane",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    },
+    {
+      "measurement_id": "BST-2025-TakizawaCoat-S01-M03",
+      "sample_id": "BST-2025-TakizawaCoat-S01",
+      "doi": "10.3390/coatings16010035",
+      "material_form": "thin_film",
+      "temperature_k": 300.0,
+      "test_direction": "out_of_plane",
+      "verification_status": "in_review",
+      "physics_check_status": "pass",
+      "fails": [],
+      "warnings": [],
+      "derived": {
+        "sigma_eff_S_per_cm": null,
+        "pf_calc_uW_per_cm_K2": null,
+        "pf_rel_diff": null,
+        "zt_calc": null,
+        "zt_rel_diff": null,
+        "kappa_e_wf_W_per_mK": null
+      }
+    }
+  ]
 }

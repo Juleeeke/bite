@@ -1,0 +1,1058 @@
+{
+  "pdf_filename": "BST_2025_10.1080_27660400.2025.2586299.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.1080_27660400.2025.2586299.pdf",
+  "doi": "10.1080/27660400.2025.2586299",
+  "num_pages": 49,
+  "figures": [
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 9",
+      "caption": "Figure 1(a). In addition to Sb, other elements such as"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 9",
+      "caption": "Figure 1(b) shows the KDE density map representing the frequency of reported compositions"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 10",
+      "caption": "Figure 2(a) shows the HF for the 721 material compositions of the p-type BiTe system."
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 10",
+      "caption": "Figure 2(b), in which y varies between 0 and 2, indicating that the most"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 11",
+      "caption": "Figure 3(a). The element Se has the highest frequency of"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 11",
+      "caption": "Figure 3(b). The width of the violin plot"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 11",
+      "caption": "Figure 3(a). Other frequently occurring"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 12",
+      "caption": "Figure 4(a). The element Se exhibits the highest number of"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 12",
+      "caption": "Figure 4(b) to obtain an accurate reference"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 13",
+      "caption": "Figure 5(a). The plot indicates that the host fraction varies between"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 13",
+      "caption": "Figure 5(b). The number of"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 13",
+      "caption": "Figure 6(a), the frequency of each dopant is shown. A total of 29 different"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 13",
+      "caption": "Figure \n6(b) displays the corresponding dopant fraction (in atomic molar percent) of each element using a"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 14",
+      "caption": "Figure 7. After obtaining the reference composition"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 15",
+      "caption": "Figure 7."
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 16",
+      "caption": "Figure 7(d). After slicing, we obtained two rectangular"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 16",
+      "caption": "Figure 7(b)) are used to measure the TE properties parallel to the pressing direction. The C-axis"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 16",
+      "caption": "Figure 7(d)), is used for measuring the TE"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 19",
+      "caption": "Figure 9 (a-f), and the TE properties data are given in"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 19",
+      "caption": "Figure 9(a). At RT, the HP A-Axis sample"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 19",
+      "caption": "Figure 9(b), confirm the n-type"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 20",
+      "caption": "Figure 9(c). This κ behavior is analogous"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 20",
+      "caption": "Figure 9(d), is higher for SPS samples compared to HP"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 20",
+      "caption": "Figure 9(e). The κPh values for the A-axis and C-"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 20",
+      "caption": "Figure 9(f), is influenced by the combined effects of"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 22",
+      "caption": "Figure 12(a) shows"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 22",
+      "caption": "Figure 12(b) shows the 2D uni-couple TGM model. A closed serial electrical circuit can be"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 24",
+      "caption": "Figure 13 shows the current (I) dependent predicted performance of the 200-pair TGM under"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 24",
+      "caption": "Figure 14 shows the predicted TGM performance characteristics under various Δ𝑇= 1 −"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 36",
+      "caption": "Figure 1: (a) Occurrence frequency of the third element in the p-type BiTe system, (b) KDE"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 37",
+      "caption": "Figure 2: (a) Host fraction of p-type BiSbTe system with the respective maximum hot side"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 38",
+      "caption": "Figure 3: (a) Occurrence of frequency of dopant in p-type BiSbTe (b) Dopant fraction in p-type"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 39",
+      "caption": "Figure 4: (a) Occurrence frequency of the third elements in n-type BiTe system, (b) KDE elemental"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 40",
+      "caption": "Figure 5: (a) Host fraction of BiTeSe system with the respective maximum hot side temperature"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 41",
+      "caption": "Figure 6: (a) Occurrence frequency of dopants in n-type BiTeSe, (b) Dopant fraction in n-type"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 42",
+      "caption": "Figure 7: Material synthesis, powder processing, sintering, and sample preparation steps."
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 43",
+      "caption": "Figure 8: Temperature-dependent directional TE properties of p-type TE material Bi0.46Sb1.54Te3,"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 44",
+      "caption": "Figure 9: Temperature-dependent directional TE properties of n-type TE material Bi2Te2.7Se0.3,"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 45",
+      "caption": "Figure 10: (a–d) The KDE plots of thermoelectric properties, electrical conductivity (in the log form"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 46",
+      "caption": "Figure 11 (a–d) The KDE plots of thermoelectric properties, electrical conductivity(in the log form σ"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 47",
+      "caption": "Figure 12: (a) Conventional 200-pair TGM model (40 mm × 40 mm × 4.096 mm). (b) 2D uni-"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 48",
+      "caption": "Figure 13: Predicted current-dependent module performance characteristics of the 200-pair TGM"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 49",
+      "caption": "Figure 14: Predicted Δ𝑇-dependent module performance characteristics of the 200-pair TGM (40"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 14",
+      "caption": "Table 1 and Figure 7. After obtaining the reference composition"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 17",
+      "caption": "Table 2."
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 19",
+      "caption": "Table 3. The electrical conductivity decreases with increasing temperature, consistent with the"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 22",
+      "caption": "Table2 and 3). The temperature-"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 31",
+      "caption": "Table 1: Summary of reference compositions along with process and sampling methods."
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 32",
+      "caption": "Table 1: Thermoelectric properties data of p-type reference composition Bi0.46Sb1.54Te3"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 33",
+      "caption": "Table 2: Thermoelectric properties data of n-type reference composition Bi2Te2.7Se0.3"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 34",
+      "caption": "Table 4: Predicted thermoelectric performance of 200-pair TGM (40 mm × 40 mm) made of"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 31",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Nominal\nReference\nComposition",
+          "Material Synthesis\nDetails",
+          "Sintering\nTechnique",
+          "Sintering\nParameters",
+          "Sampling for\nTE Properties\nmeasurement"
+        ],
+        [
+          "p-type\nBi Sb Te\n0.46 1.54 3",
+          "Melting: 800°C, 8\nhrs., followed by\nwater quenching and\nBall Milling",
+          "HP and SPS",
+          "SPS: 420°C, 50\nMPa, 5 minutes.\nHP: 420°C, 200\nMPa, 30 minutes",
+          "∥ (C-axis) and\n⊥ (A-axis) to\nthe pressing\ndirection of HP\nand SPS"
+        ],
+        [
+          "n-type\nBi Te Se\n2 2.7 0.3",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 32",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "p-type, Reference composition Bi Sb Te\n0.46 1.54 3\nHP A-axis",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Temp. (°C)",
+          "σ (S/cm)",
+          "S (μV/K)",
+          "κ\n(W/m/K)",
+          "κ\nPh\n(W/m/K)",
+          "S2σ\n(mW/m/K2)",
+          "zT"
+        ],
+        [
+          "25",
+          "541.35",
+          "257.80",
+          "0.9458",
+          "0.6951",
+          "3.5980",
+          "1.1342"
+        ],
+        [
+          "50",
+          "493.07",
+          "263.43",
+          "0.9307",
+          "0.6839",
+          "3.4217",
+          "1.1881"
+        ],
+        [
+          "100",
+          "400.63",
+          "261.62",
+          "0.9307",
+          "0.6989",
+          "2.7421",
+          "1.0994"
+        ],
+        [
+          "150",
+          "346.47",
+          "242.19",
+          "0.9623",
+          "0.7325",
+          "2.0323",
+          "0.8937"
+        ],
+        [
+          "200",
+          "329.87",
+          "202.76",
+          "1.0822",
+          "0.8301",
+          "1.3562",
+          "0.5929"
+        ],
+        [
+          "250",
+          "335.29",
+          "162.41",
+          "1.2552",
+          "0.9583",
+          "0.8844",
+          "0.3686"
+        ],
+        [
+          "300",
+          "351.00",
+          "126.11",
+          "1.4446",
+          "1.0822",
+          "0.5582",
+          "0.2215"
+        ],
+        [
+          "p-type, Reference composition Bi Sb Te\n0.46 1.54 3\nHP C-axis",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "25",
+          "485.85",
+          "258.90",
+          "0.8814",
+          "0.6566",
+          "3.2567",
+          "1.1016"
+        ],
+        [
+          "50",
+          "442.69",
+          "263.46",
+          "0.8675",
+          "0.6459",
+          "3.0727",
+          "1.1445"
+        ],
+        [
+          "100",
+          "359.76",
+          "263.93",
+          "0.8574",
+          "0.6495",
+          "2.5061",
+          "1.0906"
+        ],
+        [
+          "150",
+          "310.73",
+          "247.25",
+          "0.8991",
+          "0.6937",
+          "1.8995",
+          "0.8940"
+        ],
+        [
+          "200",
+          "293.50",
+          "213.75",
+          "0.9799",
+          "0.7578",
+          "1.3410",
+          "0.6475"
+        ],
+        [
+          "250",
+          "296.67",
+          "175.93",
+          "1.1113",
+          "0.8532",
+          "0.9182",
+          "0.4323"
+        ],
+        [
+          "300",
+          "311.55",
+          "138.68",
+          "1.2868",
+          "0.9727",
+          "0.5992",
+          "0.2669"
+        ],
+        [
+          "p-type, Reference composition Bi Sb Te\n0.46 1.54 3\nSPS A-axis",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Temp. (°C)",
+          "σ (S/cm)",
+          "S (μV/K)",
+          "κ\n(W/m/K)",
+          "κ\nPh\n(W/m/K)",
+          "S2σ\n(mW/m/K2)",
+          "zT"
+        ],
+        [
+          "25",
+          "590.86",
+          "244.78",
+          "0.9637",
+          "0.6881",
+          "3.5402",
+          "1.0953"
+        ],
+        [
+          "50",
+          "540.68",
+          "250.52",
+          "0.9450",
+          "0.6725",
+          "3.3934",
+          "1.1604"
+        ],
+        [
+          "100",
+          "439.92",
+          "255.86",
+          "0.9238",
+          "0.6685",
+          "2.8799",
+          "1.1633"
+        ],
+        [
+          "150",
+          "374.62",
+          "240.09",
+          "0.9587",
+          "0.7100",
+          "2.1595",
+          "0.9532"
+        ],
+        [
+          "200",
+          "345.19",
+          "212.36",
+          "1.0411",
+          "0.7795",
+          "1.5567",
+          "0.7075"
+        ],
+        [
+          "250",
+          "340.14",
+          "175.72",
+          "1.1921",
+          "0.8962",
+          "1.0503",
+          "0.4609"
+        ],
+        [
+          "300",
+          "347.67",
+          "137.19",
+          "1.3669",
+          "1.0155",
+          "0.6544",
+          "0.2744"
+        ],
+        [
+          "p-type, Reference composition Bi Sb Te\n0.46 1.54 3\nSPS C-axis",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "25",
+          "534.91",
+          "243.21",
+          "0.9949",
+          "0.7452",
+          "3.1640",
+          "0.9482"
+        ],
+        [
+          "50",
+          "488.25",
+          "248.38",
+          "0.9787",
+          "0.7323",
+          "3.0120",
+          "0.9945"
+        ],
+        [
+          "100",
+          "394.35",
+          "252.41",
+          "0.9462",
+          "0.7170",
+          "2.5125",
+          "0.9908"
+        ],
+        [
+          "150",
+          "335.16",
+          "243.38",
+          "0.9575",
+          "0.7354",
+          "1.9852",
+          "0.8774"
+        ],
+        [
+          "200",
+          "306.15",
+          "217.40",
+          "1.0398",
+          "0.8088",
+          "1.4469",
+          "0.6584"
+        ],
+        [
+          "250",
+          "298.79",
+          "185.19",
+          "1.1547",
+          "0.8976",
+          "1.0247",
+          "0.4643"
+        ],
+        [
+          "300",
+          "297.27",
+          "148.71",
+          "1.3107",
+          "1.0162",
+          "0.6574",
+          "0.2875"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 33",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "n-type, Reference composition Bi Te Se\n2 2.7 0.3\nHP A-axis",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Temp.\n(°C)",
+          "σ (S/cm)",
+          "S (μV/K)",
+          "κ\n(W/m/K)",
+          "κ\nPh\n(W/m/K)",
+          "S2σ\n(mW/m/K2)",
+          "zT"
+        ],
+        [
+          "25",
+          "1089.46",
+          "-146.34",
+          "1.2782",
+          "0.7146",
+          "2.3330",
+          "0.5442"
+        ],
+        [
+          "50",
+          "1040.50",
+          "-150.32",
+          "1.2429",
+          "0.6632",
+          "2.3513",
+          "0.6113"
+        ],
+        [
+          "100",
+          "914.60",
+          "-159.34",
+          "1.2015",
+          "0.6212",
+          "2.3222",
+          "0.7212"
+        ],
+        [
+          "150",
+          "808.81",
+          "-164.62",
+          "1.1686",
+          "0.5911",
+          "2.1919",
+          "0.7937"
+        ],
+        [
+          "200",
+          "728.24",
+          "-164.15",
+          "1.1723",
+          "0.5904",
+          "1.9622",
+          "0.7920"
+        ],
+        [
+          "250",
+          "672.85",
+          "-157.80",
+          "1.2112",
+          "0.6113",
+          "1.6755",
+          "0.7237"
+        ],
+        [
+          "300",
+          "636.23",
+          "-146.57",
+          "1.2965",
+          "0.6638",
+          "1.3668",
+          "0.6042"
+        ],
+        [
+          "n-type, Reference composition Bi Te Se\n2 2.7 0.3\nHP C-axis",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "25",
+          "958.85",
+          "-147.82",
+          "1.2563",
+          "0.7614",
+          "2.0951",
+          "0.4972"
+        ],
+        [
+          "50",
+          "903.77",
+          "-153.11",
+          "1.2259",
+          "0.7246",
+          "2.1187",
+          "0.5585"
+        ],
+        [
+          "100",
+          "793.77",
+          "-161.37",
+          "1.1881",
+          "0.6860",
+          "2.0671",
+          "0.6492"
+        ],
+        [
+          "150",
+          "701.73",
+          "-166.61",
+          "1.1553",
+          "0.6555",
+          "1.9480",
+          "0.7135"
+        ],
+        [
+          "200",
+          "633.88",
+          "-164.64",
+          "1.1516",
+          "0.6454",
+          "1.7183",
+          "0.7060"
+        ],
+        [
+          "250",
+          "589.46",
+          "-158.94",
+          "1.1979",
+          "0.6731",
+          "1.4890",
+          "0.6503"
+        ],
+        [
+          "300",
+          "568.91",
+          "-145.26",
+          "1.2612",
+          "0.6942",
+          "1.2004",
+          "0.5455"
+        ],
+        [
+          "n-type, Reference composition Bi Te Se\n2 2.7 0.3\nSPS A-axis",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Temp.\n(°C)",
+          "σ (S/cm)",
+          "S (μV/K)",
+          "κ\n(W/m/K)",
+          "κ\nPh\n(W/m/K)",
+          "S2σ\n(mW/m/K2)",
+          "zT"
+        ],
+        [
+          "25",
+          "947.42",
+          "-165.03",
+          "1.1715",
+          "0.6952",
+          "2.5803",
+          "0.6567"
+        ],
+        [
+          "50",
+          "903.67",
+          "-169.81",
+          "1.1388",
+          "0.6495",
+          "2.6057",
+          "0.7394"
+        ],
+        [
+          "100",
+          "799.21",
+          "-177.17",
+          "1.1037",
+          "0.6086",
+          "2.5086",
+          "0.8481"
+        ],
+        [
+          "150",
+          "711.26",
+          "-180.40",
+          "1.0819",
+          "0.5842",
+          "2.3147",
+          "0.9053"
+        ],
+        [
+          "200",
+          "647.43",
+          "-176.55",
+          "1.1073",
+          "0.5984",
+          "2.0180",
+          "0.8623"
+        ],
+        [
+          "250",
+          "606.72",
+          "-164.98",
+          "1.1727",
+          "0.6373",
+          "1.6513",
+          "0.7366"
+        ],
+        [
+          "300",
+          "585.61",
+          "-146.83",
+          "1.2818",
+          "0.6997",
+          "1.2625",
+          "0.5645"
+        ],
+        [
+          "n-type, Reference composition Bi Te Se\n2 2.7 0.3\nSPS C-axis",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "25",
+          "802.99",
+          "-165.93",
+          "1.1631",
+          "0.7598",
+          "2.2109",
+          "0.5668"
+        ],
+        [
+          "50",
+          "766.84",
+          "-170.52",
+          "1.1473",
+          "0.7325",
+          "2.2298",
+          "0.6281"
+        ],
+        [
+          "100",
+          "679.13",
+          "-176.57",
+          "1.1073",
+          "0.6863",
+          "2.1174",
+          "0.7135"
+        ],
+        [
+          "150",
+          "604.48",
+          "-178.96",
+          "1.0855",
+          "0.6618",
+          "1.9359",
+          "0.7546"
+        ],
+        [
+          "200",
+          "552.47",
+          "-174.95",
+          "1.1049",
+          "0.6697",
+          "1.6910",
+          "0.7241"
+        ],
+        [
+          "250",
+          "519.58",
+          "-162.35",
+          "1.1667",
+          "0.7065",
+          "1.3695",
+          "0.6141"
+        ],
+        [
+          "300",
+          "504.83",
+          "-144.86",
+          "1.2842",
+          "0.7808",
+          "1.0593",
+          "0.4728"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 34",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "𝚫𝑻",
+          "Model",
+          "𝑽 (V)\n𝟎",
+          "𝑸 (W)\n𝟎",
+          "𝑷 (W)\n𝐦𝐚𝐱",
+          "𝜼\n𝐨𝐩𝐭"
+        ],
+        [
+          "120 K",
+          "Model A",
+          "9.95",
+          "67.45",
+          "4.66",
+          "4.87%"
+        ],
+        [
+          "",
+          "Model F",
+          "8.15",
+          "54.58",
+          "2.51",
+          "3.58%"
+        ],
+        [
+          "240 K",
+          "Model A",
+          "18.50",
+          "140.12",
+          "14.20",
+          "7.40%"
+        ],
+        [
+          "",
+          "Model F",
+          "15.20",
+          "111.70",
+          "7.87",
+          "5.58%"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 15",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the sample's pressing direction",
+      "context_snippet": "ies. Studies on the directional TE properties were conducted both parallel and perpendicular to the sample's pressing direction. HP and SPS samples were used for this study. To perform the direction-based evaluation of the TE",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 16",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction, it is necessary to cut or slice the",
+      "context_snippet": "PS samples in both parallel (∥) and perpendicular (⊥) directions to the sample pressing direction, it is necessary to cut or slice the consolidated pellet. The samples required for measuring directional TE properties are obtained from",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 16",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direction",
+      "context_snippet": "and the disk-shaped pellet (Figure 7(b)) are used to measure the TE properties parallel to the pressing direction. The C-axis measurement indicates the measurement parallel to the pressing direction. The turquois",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 16",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direction",
+      "context_snippet": "el to the pressing direction. The C-axis measurement indicates the measurement parallel to the pressing direction. The turquoise-colored shape, consisting of a rectangular bar and a slab (Figure 7(d)), is used fo",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 16",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction",
+      "context_snippet": "tangular bar and a slab (Figure 7(d)), is used for measuring the TE properties perpendicular to the pressing direction. The A-axis measurement indicates the measurement perpendicular to the pressing direction. 2.2.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 16",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction",
+      "context_snippet": "ar to the pressing direction. The A-axis measurement indicates the measurement perpendicular to the pressing direction. 2.2.3. TE property measurements Temperature-dependent TE properties, including the Seebeck coe",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 31",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing \ndirection of HP",
+      "context_snippet": "5 minutes. HP: 420°C, 200 MPa, 30 minutes ∥ (C-axis) and ⊥ (A-axis) to the pressing direction of HP and SPS n-type Bi2Te2.7Se0.3",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 32",
+      "property_category": "zt",
+      "matched_text": "zT \n25",
+      "context_snippet": "axis Temp. (°C) σ (S/cm) S (μV/K) κ (W/m/K) κPh (W/m/K) S2σ (mW/m/K2) zT 25 541.35 257.80 0.9458 0.6951 3.5980 1.1342 50 493.07 263.43 0.9307 0.6839 3.4217 1.1881",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 32",
+      "property_category": "zt",
+      "matched_text": "zT \n25",
+      "context_snippet": "axis Temp. (°C) σ (S/cm) S (μV/K) κ (W/m/K) κPh (W/m/K) S2σ (mW/m/K2) zT 25 590.86 244.78 0.9637 0.6881 3.5402 1.0953 50 540.68 250.52 0.9450 0.6725 3.3934 1.1604",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 33",
+      "property_category": "zt",
+      "matched_text": "zT \n25",
+      "context_snippet": "xis Temp. (°C) σ (S/cm) S (μV/K) κ (W/m/K) κPh (W/m/K) S2σ (mW/m/K2) zT 25 1089.46 -146.34 1.2782 0.7146 2.3330 0.5442 50 1040.50 -150.32 1.2429 0.6632 2.3513 0.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1080/27660400.2025.2586299",
+      "source_page": "p. 33",
+      "property_category": "zt",
+      "matched_text": "zT \n25",
+      "context_snippet": "xis Temp. (°C) σ (S/cm) S (μV/K) κ (W/m/K) κPh (W/m/K) S2σ (mW/m/K2) zT 25 947.42 -165.03 1.1715 0.6952 2.5803 0.6567 50 903.67 -169.81 1.1388 0.6495 2.6057 0.73",
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "pdf_filename": "BST_2026_10.26565_2312-4334-2026-1-35.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2026_10.26565_2312-4334-2026-1-35.pdf",
+  "doi": "10.26565/2312-4334-2026-1-35",
+  "num_pages": 6,
+  "figures": [
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Schematic diagram of the main model of the UVN 71 P2"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 2",
+      "caption": "Figure 2. Internal technological configuration of the"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 3",
+      "caption": "Figure 3)."
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 3",
+      "caption": "Figure 3. 3D topographic image of a Bi2Te3–Sb2Te3-based thin film obtained over a 5.00 × 5.00 μm scan area"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 3",
+      "caption": "Figure 4. Longitudinal profile of the surface relief of the synthesized film obtained using Atomic Force Microscopy (AFM)"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 3",
+      "caption": "Figure 4, a sharp height variation was observed in the range of 60–70 μm."
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 4",
+      "caption": "Figure 5. Longitudinal surface profile of the synthesized film obtained using AFM in the range of 0–99.8 µm"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 4",
+      "caption": "Figure 5 demonstrates a gradual variation in surface topography over the range of"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 4",
+      "caption": "Figure 6. SEM image of the surface of synthesized Bi2Te3–Sb2Te3 thin films (magnification ×12,000)"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 5",
+      "caption": "Figure 6 (magnification ×12,000, scale bar 1 μm), a clearly defined granular surface"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 5",
+      "caption": "Figure 7. SEM image of the surface morphology of the synthesized Bi2Te3–Sb2Te3 thin films (magnification ×8,000)"
+    },
+    {
+      "doi": "10.26565/2312-4334-2026-1-35",
+      "source_page": "p. 5",
+      "caption": "Figure 7. The SEM image (magnification ×8,000, scale bar 2 μm) shows the formation of pores on the surface of"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": []
+}

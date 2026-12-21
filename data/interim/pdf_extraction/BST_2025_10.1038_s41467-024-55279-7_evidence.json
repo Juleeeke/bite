@@ -1,0 +1,528 @@
+{
+  "pdf_filename": "BST_2025_10.1038_s41467-024-55279-7.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.1038_s41467-024-55279-7.pdf",
+  "doi": "10.1038/s41467-024-55279-7",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Fig. 1) was operated in a mode to mimic a continuous"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Fig. 1 and Supplementary Movie 1."
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Fig. 2a) and scanning electron"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Figure S1a, Supplementary Informa-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Fig. 2a, b), resulting in fewer grain boundaries and, consequently, a"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Figure S1b, Supplementary"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Fig. 1). The substrate, mounted on a rotating coating"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Figure S1d, e, Supplemen-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Figure S1f, Supplementary Information). In the form of the sub-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Figure S1a,"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Figure S2, Supplementary Information). The"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Fig. 2c. The metal fraction increased"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Figure S1c, Supplementary Infor-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 2",
+      "caption": "Fig. 3a, where a positive value indicated p-type and a"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 3",
+      "caption": "Fig. 1 | Lithography-like R2R processing for high-throughput manufacturing of"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 4",
+      "caption": "Fig. 2d. If substitu-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 4",
+      "caption": "Fig. 2e."
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 5",
+      "caption": "Figure 3a shows the distinctive n-type to p-type transition. The"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 5",
+      "caption": "Fig. 2c), but the Te fraction drops sharply, resulting in a"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 5",
+      "caption": "Fig. 2 | Ag- or Cu-containing Bi-Sb-Te ﬁlms: surface morphology, elemental"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 5",
+      "caption": "Fig. 3 | Thermoelectric characterization of Ag- or Cu-Containing Bi-Sb-Te Films."
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 3a,"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 2e), thus increasing n"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 3d). Given the inverse relationship between carrier concentration"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 2e. It can be assumed that at low dopant concentrations, dopant"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 2c also affect the doping"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 2e). These"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 3b, d)."
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 3c)."
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 2e). However, the"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Figure S1a, Supplementary Information), however, identiﬁcation of"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Figure S2, Supplementary"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 3d, the change in n aligns with the regimes described above."
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 3 (g). As expected, μ keeps increasing with"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Fig. 3e). μ also inﬂuences S, where S is propor-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Fig. 3h). This correlation could be attributed to the growth of grain"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Fig. 2. ρ can be interpreted in"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Fig. 3i. Similarly, ρ"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Fig. 3c. However, the precise"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Figure S3a, Supplementary"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Figure 3f compares Cu- or Ag-containing"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Fig. 3f),"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Fig. 4a). To conﬁrm the"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Figure S4c, d, Supplementary Information). Restricted oil spreading"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Fig. 4a)."
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Fig. 4c)."
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Figure S3 b, Supplementary Information). The e-beam-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Fig. 4c. The extended 1-h e-beam"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Figure S5 & S6 for details, Supplementary Informa-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Fig. 5a, the in-plane TEGs were wrapped into a"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Figure S7,"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Fig. 5b, the thermoelectric strip size was optimized"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Figure S8, Supplementary Infor-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Fig. 5c). It should be noted that this voltage supply is generated by"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Figure S6e in the Supplementary Information shows the"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Fig. 4 | Performance of SMT-Fabricated Thin-Film Thermoelectrics. a Optical"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 9",
+      "caption": "Figure S5, Supplementary Information). The frame is"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 9",
+      "caption": "Figure S5, Supplementary Information),"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 9",
+      "caption": "Figure S5 (Supplementary Information), the fabri-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 9",
+      "caption": "Fig. 5 | Wearable Thermoelectric Wristband: Design, Optimization, and Per-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 10",
+      "caption": "Figure S5 step 6 (Supplementary Information). Following the connection"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 10",
+      "caption": "Figure S7 (Supple-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 10",
+      "caption": "Figure S9 (Supplementary Information), the material exhibited"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 5",
+      "caption": "Table 1, noting that all the"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 5",
+      "caption": "Table S3, Supplementary Information). g Seebeck coefﬁcient vs"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "caption": "Table 1 | Analysis of n-type-to-p-type transition (Se values are negative, and Sp values are positive. ‘↑’ indicates an increasing"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Table 1. At a low con-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Table S1 (Supplementary Information) summarizes sputtered"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Table S2, Sup-"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "caption": "Table 2) were"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "caption": "Table 2 | Fabrication details of TEGs (Sp. denotes sputtering and Evap. denotes evaporation)"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 6",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Sbehavior Majoritycarrier Dominantphenomena",
+          "",
+          "",
+          "",
+          "Results"
+        ],
+        [
+          "n-type",
+          "|S|↑",
+          "Electron",
+          "ThedecreaseinTecontent; Electronconcentration↓ NegativeS.\nTheheterostructureinterface |S |↑so|S|↑\ne",
+          ""
+        ],
+        [
+          "",
+          "|S|↓",
+          "",
+          "Theinterstitialdoping Electronconcentration↑ NegativeS.\n|S |↓so|S|↓\ne",
+          ""
+        ],
+        [
+          "p-type",
+          "Transitionappears",
+          "Hole Thesubstitutionaldoping;\nFormationofotherphases",
+          "",
+          "Holeconcentrationdominates PositiveS.\n|S |>|S |\np e"
+        ],
+        [
+          "",
+          "|S|↓",
+          "",
+          "",
+          "Holeconcentration↑ PositiveS.\n|S |↓so|S|↓\np"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Device Thermoelectricpatterns Metalcontact",
+          "R (kΩ)",
+          "R2Rcompatible?"
+        ],
+        [
+          "",
+          "TEG",
+          ""
+        ],
+        [
+          "TEG1 ShadowMaskSp.ofBi-Sb-Te+Evap.ofCu ShadowMaskEvap.ofCu",
+          "4(±0.1)",
+          ""
+        ],
+        [
+          "TEG2 SMTSp.ofBi-Sb-Te+Evap.ofCu,then1he-beamcleaning(insitu) ShadowMaskEvap.ofCu",
+          "691(±1)",
+          ""
+        ],
+        [
+          "TEG3 SametoTEG2(1he-beam) Agprinting",
+          "2193(±22)",
+          ""
+        ],
+        [
+          "TEG4 SMTSp.ofBi-Sb-Te+Evap.ofCu,thenafewsecondsofplasma(exsitu) Agprinting",
+          "1846(±3)",
+          ""
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermoelectric device",
+      "context_snippet": "-Bi-Sb-Te alloy will be utilized for the subsequent SMT study. 2.3 SMT-produced in-plane thermoelectric device The oil used in SMT contains ﬂuorine (F) and is generally highly reac- tive with deposited material",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TEGs were wrapped into a",
+      "context_snippet": "& S6 for details, Supplementary Informa- tion). As illustrated in Fig. 5a, the in-plane TEGs were wrapped into a coil and then inserted into a 3D-printed wristband. PDMS molding was used to enhance the wristband’",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TEG, a cell TEG (25 pairs of in-plane TEGs), and a",
+      "context_snippet": "analysis). The fabricated TEGs were characterized, including an SMT- fabricated in-plane TEG, a cell TEG (25 pairs of in-plane TEGs), and a wearable wristband with 9 cells (see Figure S8, Supplementary Infor- mation). The TEG cell showed a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TEG due to poor contact with the hot side",
+      "context_snippet": "y Infor- mation). The TEG cell showed a much lower power output than the 3-pair in-plane TEG due to poor contact with the hot side. By adding PDMS to the 3D-printed frame, the thermoelectric performance was signiﬁcantly improved.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the",
+      "context_snippet": "ite involving oven processing. It should be noted that the rolling direction is perpendicular to the direction of the thermoelectric strip, which may slightly reduce the Table 2 | Fabrication details",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermoelectric",
+      "context_snippet": "erials fabricated and/or post-annealed under hot conditions. The SMT-fabricated in-plane thermoelectric device exhibits excellent thermoelectric performance and was designed into a coiled-up wristband fo",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TEGs",
+      "context_snippet": "ted as nCu or nAg where n is the rate of the wire feed for evaporation. SMT for in-plane TEGs SMT was conducted in an R2R web coater (Aerre Machines) using a 0.8 meter wide polymer web at an in",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TEGs",
+      "context_snippet": "S layer on (2) Coiled TEG cell (4) Wearable TEGs (a) (b) (c) (1) SMT-fabricated in-plane TEGs (3) Integrating TEG cells in a wristband COMSOL Fig. 5 | Wearable Thermoelectric Wristband: Design,",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TEG to TEG cell, and",
+      "context_snippet": "esign, Optimization, and Per- formance. a Schematic of device fabrication, from in-plane TEG to TEG cell, and ﬁnally to TEG wrist strap. b COMSOL simulation for optimizing thermoelectric strip size. c Thermoel",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41467-024-55279-7",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane geometry into a roll",
+      "context_snippet": "imed to enhance the device’s ﬂexibility69 while facilitating the winding of the in-plane geometry into a roll. The rolls, representing the TEG cell, were injected into a 3D printed wristband (machine: Mark- fo",
+      "verification_status": "unverified"
+    }
+  ]
+}

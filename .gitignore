@@ -23,4 +23,8 @@ data/raw/pdfs/*.PDF
 
 # Large temporary extraction caches (keep templates & curated CSVs tracked)
 data/interim/pdf_extraction/*.tmp
+data/interim/pdf_extraction/text_dumps/
 *.log
+
+# Local Zotero file mapping, download logs and local-only exports
+data/localization/

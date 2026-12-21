@@ -1,0 +1,271 @@
+{
+  "pdf_filename": "Bhatt_2025_Te.pdf",
+  "pdf_path": "data/raw/pdfs/Bhatt_2025_Te.pdf",
+  "doi": "10.1007/s40243-024-00293-4",
+  "num_pages": 14,
+  "figures": [
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 3",
+      "caption": "Fig. S1."
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 3",
+      "caption": "Figure 1 illustrates the Rietveld-refined XRD patterns for"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 3",
+      "caption": "Fig. 1  Rietveld refined XRD pattern of of Bi0.5Sb1.5Te3 +xTe (x = 0%,"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Figure 4 (a-c) illustrates the temperature-dependent κ for the"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Figure 4"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Figure 4(c) shows the variation in κph with tem­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Figure 2(a-f) shows the HRTEM images of the samples"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Fig. S2. Figure 3 (a-e) shows the elemental map­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Fig. S3. The elemental com­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Fig. 3(f). The BST-MG sample shows devia­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Fig. S4. The analysis reveals that both Bi and Sb"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 5",
+      "caption": "Fig. 2  HRTEM images of (a-c) BST-MG, and (d-f) BST-MG-5Te. Figure (b) and (e) shows the Inverse Fourier transform images of the sample,"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 6",
+      "caption": "Fig. 3  (a-d) Shows backscattered electron (BSE) images and energy dispersive X-ray spectroscopy (EDS) elemental mapping for all the samples,"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 7",
+      "caption": "Fig. 5(a) shows the positive"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 7",
+      "caption": "Fig. 4 (d), rises with temperature indicating bipolar con­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 7",
+      "caption": "Fig. 4d),"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 7",
+      "caption": "Figure 5 (a-d) shows the thermal transport data for all"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 7",
+      "caption": "Fig. 5(a). However, with increase in Te"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 7",
+      "caption": "Fig. 4  Temperature dependent (a) κt, (b) κe, (c) κph, and (d) κph as a function of inverse of temperature"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 8",
+      "caption": "Fig. 5(b), exhibits a typical characteristic of highly degener­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 8",
+      "caption": "Fig. 5c) and is in agreement with the measured Hall-"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 8",
+      "caption": "Fig. S5. Sample BST-BM"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 8",
+      "caption": "Fig. 5  Thermoelectric properties of Bi0.5Sb1.5Te3 + xTe samples; (a) n (Δ) and µ (●) with increasing Te content, (b) electrical resistivity, (c) See­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 8",
+      "caption": "Fig. 4 (a) shows RH value with increasing Te content in the sample"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 9",
+      "caption": "Fig. 6(a). BST-BM shows a (α2σ)max value of ~ 2.37 mW/K"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 9",
+      "caption": "Fig. 6(b). Sample BST-MG exhib­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 9",
+      "caption": "Fig. 6(c). Achieved zTmax is at par with the best-reported"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 9",
+      "caption": "Fig. 6(d) [13,"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 9",
+      "caption": "Fig. 5 (d). The calculated m*"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 10",
+      "caption": "Figure S8 shows the flowchart of the"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 10",
+      "caption": "Fig. \nS6 (a). Notably, no significant change in the cp values is"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 10",
+      "caption": "Fig. S7 (a-c). The conspicuous"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 10",
+      "caption": "Fig. 6  Shows temperature dependent (a) power factor, (b) zT, (c) measured zTmax, calculated zTavg and calculated conversion efficiency (η) at ΔT"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 11",
+      "caption": "Fig. 7(d). The maximum η of ~ 15% (Hin=2.4 W) can be"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 11",
+      "caption": "Figure 7(a) shows the representative tem­"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 11",
+      "caption": "Fig. 7(a). The thermoelement geometry was fixed to a"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 11",
+      "caption": "Figure 7(b) shows the open circuit voltage (Voc) simulated"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 11",
+      "caption": "Fig. 7  Shows (a) Temperature distribution along single leg TEG and boundary condition, (b) simulated Voc for different ∆T, (c) and (d) shows"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Table S1. A noteworthy peak at 2θ ~ 27.9°,"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 4",
+      "caption": "Table S1). The oxidation"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 9",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 9",
+      "caption": "Table 1  Room temperature electrical transport parameters calculated using the SPB model"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 1",
+      "property_category": "thermal_conductivity",
+      "matched_text": "κ ~ 0.8  W/m",
+      "context_snippet": "scattering. The cumulative effect of drastically reduced thermal conductivity (κ ~ 0.8 W/m-K at 300 K), and enhanced power factor resulted in a record zT value ~ 2.2 at 300 K in Bi0.5Sb1.5",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "zT~ 1",
+      "context_snippet": "Bi2Te3 and its derivatives (n-type Bi2Te2.7Se3 and p-type Bi0.5Sb1.5Te3) with zT~ 1, have been widely used for designing thermo­ electric devices. Moreover, other factors such as devi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "zT ~ 1.1",
+      "context_snippet": "the most promising p-type composition identified as Bi0.5Sb1.5Te3, exhibiting zT ~ 1.1 near 300 K [15–17]. Various strategies have been explored to further improve the zT of this compo",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "zT of 1.22",
+      "context_snippet": "sma-activated sintering yields a mechanically robust BiSbTe alloy with a peak zT of 1.22 at 340 K [24]. The thermomechanical stabil­ ity of the Telluride-based devices crucially depends on",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "growth direction of the",
+      "context_snippet": "e majority of melt-growth (MG) cases, non-uni­ formity in composition along the growth direction of the chunk is reported which leads to variations in the transport properties along the growth axis. Dif",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s40243-024-00293-4",
+      "source_page": "p. 9",
+      "property_category": "zt",
+      "matched_text": "zTmax~0.5",
+      "context_snippet": "G exhib­ its a zTmax of ~ 1.5 at 300 K, which is ~ 73% higher than the BST-BM (zTmax~0.5) sample, highlighting the importance of the microstructure on the thermal transport properties of",
+      "verification_status": "unverified"
+    }
+  ]
+}

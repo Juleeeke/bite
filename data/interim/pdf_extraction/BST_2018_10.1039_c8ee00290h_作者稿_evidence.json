@@ -1,0 +1,728 @@
+{
+  "pdf_filename": "BST_2018_10.1039_c8ee00290h_作者稿.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2018_10.1039_c8ee00290h_作者稿.pdf",
+  "doi": "10.1039/c8ee00290h",
+  "num_pages": 48,
+  "figures": [
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 7",
+      "caption": "Figure 1(b)), and the intensity of this peak increases"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 8",
+      "caption": "Figure 2(b). When the nominal ZnTe content x is ~0.06, a tiny amount of"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 8",
+      "caption": "Figure 2(g). The EPMA"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 8",
+      "caption": "Figure 2(d). Corresponding BSE"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 8",
+      "caption": "Figure 2(h). It should be pointed out"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 8",
+      "caption": "Figure 2(h)."
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 8",
+      "caption": "Figure 3 and"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 8",
+      "caption": "Figure S1. For samples with the ZnTe content below 0.06, the grains with a typical"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 8",
+      "caption": "Figure 3), as marked by red-dashed circles. Energy dispersive"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 9",
+      "caption": "Figure 4. These results indicate that Zn defects energetically prefer to form neutral"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 9",
+      "caption": "Figure 5(a), and is based on the general knowledge of binary phase"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 10",
+      "caption": "Figure 5(a) indicates the stoichiometric of Znx(Bi0.46Sb1.54)1-x/2Te3 which is drawn to"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 10",
+      "caption": "Figure 5(b). Here, six samples designated by solid symbols are chosen for"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 10",
+      "caption": "Figure 6(a). When the"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 10",
+      "caption": "Figure 6(b). When Zn atoms enter into the crystal lattice, dual"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 11",
+      "caption": "Figure 6(b)."
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 11",
+      "caption": "Figure 6(b)."
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 11",
+      "caption": "Figure 7. 35. The positron lifetime τ1 mostly fluctuates between 200 and"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 11",
+      "caption": "Figure 7(a). It shows a monotonously increasing trend from 312 ps for pure"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 11",
+      "caption": "Figure 8 depicts the temperature dependent electrical conductivity, Seebeck"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 12",
+      "caption": "Figure 8(c), the electrical conductivity rises with the increasing nominal ZnTe"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 13",
+      "caption": "Figure 9(b). The room"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 13",
+      "caption": "Figure 9(c)."
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 14",
+      "caption": "Figure 9(c) can be"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 17",
+      "caption": "Figure 10. For x < 0.20, the diffraction peaks are consistent with the standard pattern"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 17",
+      "caption": "Figure 10(b). This value of 0.20 is much larger than"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 18",
+      "caption": "Figure 12(a). Moreover, the size of ZnTe"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 18",
+      "caption": "figure 12(b). Figure 12(c-f) gives the BSE images for samples prepared by different"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 18",
+      "caption": "Figure 13(a). Figures 13(c) - 13(e) present HRTEM images"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 18",
+      "caption": "Figure 13(b). In this expanded magnification, one can clearly"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 18",
+      "caption": "Figure 13(f), of the secondary phase (marked by a red"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 18",
+      "caption": "Figure 13(d) reveals that the secondary phase is ZnTe. Most"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 19",
+      "caption": "Figure 13(i) depicts grain boundaries between three adjacent grains. The"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 19",
+      "caption": "Figure 13(j) is another typical example of"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 19",
+      "caption": "Figure \n13(j) gives yet another example of a low-angle grain boundary with the phase"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 20",
+      "caption": "Figure 15(a)."
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 20",
+      "caption": "Figure 15(b)."
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 20",
+      "caption": "Figure 15(c) presents the theoretical"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 21",
+      "caption": "Figure 15(d) shows the temperature dependent power factor for"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 21",
+      "caption": "Figure 16(c). For instance, κb"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 22",
+      "caption": "Figure 16(d) shows the temperature"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 22",
+      "caption": "Figure 16(d) also show a"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 22",
+      "caption": "Figure 17(a), the average ZT value of the pure zone-melted"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 23",
+      "caption": "Figure S4, including the performance following the 10th cycle and after annealing at"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 23",
+      "caption": "Figure \n18(a)-(b). The fabrication details are presented in Experiment sections. The"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 23",
+      "caption": "Figure S5 and the performance of MS module and commercial"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 23",
+      "caption": "Figure S6 and Table S2. The power output and"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 23",
+      "caption": "Figure 18(c)-(d). With the increasing temperature"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 27",
+      "caption": "Fig. S2 and S3. The measured heat capacity Cp"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 32",
+      "caption": "Figure 1: (a) X-ray diffraction (XRD) patterns of powdered Znx(Bi0.46Sb1.54)1-x/2Te3"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 33",
+      "caption": "Figure 2: Back scattered electron images of polished surfaces of ZnxBi0.46Sb1.54Te3+x"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 34",
+      "caption": "Figure 3: Field emission scanning electron microscope images of fracture surfaces of"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 35",
+      "caption": "Figure 4: The most favorable structures of (a) Sb16Bi6Te35Zn2 corresponding"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 36",
+      "caption": "Figure 5: Proposed phase diagram for Zn-containing (Bi/Sb)2Te3 at 673 K. (a) Full"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 37",
+      "caption": "Figure 6: (a) Lattice parameters and (b) room temperature carrier concentration nH"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 37",
+      "caption": "Figure 7: (a) and (b) Variation of positron lifetime τ1 and intensity I1 for"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 38",
+      "caption": "Figure 8: Temperature dependence of (a) the electrical conductivity, (c) the Seebeck"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 39",
+      "caption": "Figure 9: Temperature dependence of (a) the total thermal conductivity, (b) κ-κe, and"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 40",
+      "caption": "Figure 10: (a) Powder XRD patterns of melt-spun ribbons of ZnxBi0.46Sb1.54Te3+x. (b)"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 41",
+      "caption": "Figure 11: FESEM images of (a-d) the contact surface (CS) and (e-h) free surface (FS)"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 41",
+      "caption": "Figure 12: (a) and (b) FESEM images of fracture surfaces of sintered bulk sample of"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 42",
+      "caption": "Figure 13: (a-b) TEM images and (c-e) HRTEM images of the melt-spun"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 42",
+      "caption": "Figure 12(d)). (g-h)"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 43",
+      "caption": "Figure 14: Temperature dependence (10 K-300 K) of (a) the carrier concentration and"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 43",
+      "caption": "Figure 15: Temperature dependence of (a) the electrical conductivity, (b) the Seebeck"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 44",
+      "caption": "Figure 16: (a) Temperature dependence of the total thermal conductivity, κt. (b)"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 45",
+      "caption": "Figure 17: (a) Comparison of ZTmax and ZTave values for different samples. (b)"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 45",
+      "caption": "Figure 18: (a) and (b) Images of fabricated thermoelectric modules. (c) Output power"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 9",
+      "caption": "Table 1 and"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 14",
+      "caption": "Table 2."
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 20",
+      "caption": "Table 3. Figure 15(c) presents the theoretical"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 23",
+      "caption": "Table S2. The power output and"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 27",
+      "caption": "Table S1. Uncertainties"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 35",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 46",
+      "caption": "Table 1: Formation energy of different complex configurations. The configurations"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 47",
+      "caption": "Table 2: Disorder scattering parameters ΓM, ΓS, Γ, strain field-related adjustable"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 48",
+      "caption": "Table 3: Room temperature physical parameters of samples with different content of"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 1",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "",
+          "Journal:",
+          "",
+          "",
+          "Energy & Environmental Science"
+        ],
+        [
+          "",
+          "Manuscript ID",
+          "",
+          "",
+          "EE-ART-01-2018-000290.R1"
+        ],
+        [
+          "",
+          "Article Type:",
+          "",
+          "",
+          "Paper"
+        ],
+        [
+          "",
+          "Date Submitted by the Author:",
+          "",
+          "",
+          "19-Mar-2018"
+        ],
+        [
+          "Complete List of Authors:",
+          "",
+          "",
+          "",
+          "Deng, Rigui; Wuhan University of Technology, State Key Laboratory of"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Advanced, Wuhan University of Technology"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Su, Xianli; Wuhan University of Technology, State Key Laboratory of"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Advanced Technology for Materials Synthesis and Processing;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Hao, Shiqiang; Northwestern University, Materials Science"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Zheng, Zheng; Wuhan University of Technology, State Key Laboratory of"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Advanced, Wuhan University of Technology"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Zhang, Min; Wuhan University of Technology, State Key Laboratory of"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Advanced, Wuhan University of Technology"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Xie, Hongyao; Wuhan University of Technology, State Key Laboratory of"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Advanced Technology for Materials Synthesis and Processing"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Liu, Wei; Wuhan University of Technology, State Key Laboratory of"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Advanced Technology for Materials Synthesis and Processing"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Yan, Yonggao; Wuhan University of Technology, State Key Laboratory of"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Advanced Technologyfor Materials Synthesis and Processing"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Wolverton, Chris; Northwestern University, Department of Materials"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Science and Engineering"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Uher, Ctirad; University of Michigan, Department of Physics"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Kanatzidis, Mercouri; Northwestern University, Department of Chemistry"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Tang, Xinfeng; Wuhan University of Technology, State Key Laboratory of"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Advanced, Wuhan University of Technology"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 46",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Sb Bi Te Zn\n16 6 35 2\n(2Zn +V )\nSb Te",
+          "Sb Bi Te Zn\n16 6 35 2\n(2Zn +V )\nSb Te",
+          "Sb Bi Te Zn\n16 6 35 2\n(2Zn +V )\nSb Te"
+        ],
+        [
+          "-0.05\n(0.69)",
+          "-0.28\n(0.47)",
+          "-0.36\n(0.29)"
+        ],
+        [
+          "Sb Bi Te Zn\n17 5 35 2\n(Zn +Zn +V )\nSb Bi Te",
+          "Sb Bi Te Zn\n17 5 35 2\n(Zn +Zn +V )\nSb Bi Te",
+          "Sb Bi Te Zn\n18 4 35 2\n(2Zn +V )\nBi Te"
+        ],
+        [
+          "-0.28\n(0.55)",
+          "-0.32\n(0.51)",
+          "-0.19\n(0.73)"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 3",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.4",
+      "context_snippet": "re challenging. In this study, we demonstrate a thermoelectric figure of merit ZT of 1.4 at 400 K, realized in Zn-containing BiSbTe alloys (specifically Bi0.46Sb1.54Te3) by integrating de",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 4",
+      "property_category": "zt",
+      "matched_text": "ZT~1",
+      "context_snippet": "rials, currently dominating industrial applications because it has the highest ZT~1 near room temperature10, 11. In the past decade, numerous investigations were carried out to furth",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 6",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 4.5 mW",
+      "context_snippet": "solved in the Bi0.46Sb1.54Te3 matrix using the conventional method, yet a high power factor of 4.5 mWm-1K-2 is preserved. As a result, the maximum ZT value reaches 1.20 at 373 K, presenting an enhanc",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 6",
+      "property_category": "thermal_conductivity",
+      "matched_text": "thermal conductivity of 0.35 Wm",
+      "context_snippet": "anoprecipitates. Such highly refined grain structure resulted in a low lattice thermal conductivity of 0.35 Wm-1K-1, close to the theoretical amorphous limit (κmin = 0.31 Wm-1K-1 calculated by the Cahill’s mod",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 11",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the SPS pressing direction",
+      "context_snippet": "coefficient, and power factor of samples with different ZnTe content measured perpendicular to the SPS pressing direction. The electrical conductivity of all samples decreases monotonously with the increasing temperature",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the SPS",
+      "context_snippet": "f the total thermal conductivity and the lattice thermal conductivity measured perpendicular to the SPS pressing direction for samples with different ZnTe contents. As the temperature increases, the tot",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction for samples with different ZnTe contents",
+      "context_snippet": "ctivity and the lattice thermal conductivity measured perpendicular to the SPS pressing direction for samples with different ZnTe contents. As the temperature increases, the total thermal conductivity of all samples initially decreases o",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 16",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.20",
+      "context_snippet": "n and the lattice thermal conductivity. As a result, we noted that the maximum ZT = 1.20 was achieved at 373 K for a sample with the nominal ZnTe content x = 0.06. However, the lattice th",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 22",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.40",
+      "context_snippet": "ermal conductivity, the melt-spun samples show enhanced ZT values. The highest ZT = 1.40 is achieved at 373 K for a melt-spun sample with the ZnTe content x = 0.015. The data in Figure 16",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 22",
+      "property_category": "zt",
+      "matched_text": "ZTAvg = 1.20",
+      "context_snippet": "traditional melting/quenching/annealing synthesis is 1.10. The highest average ZTAvg = 1.20 is achieved in melt-spun Bi0.46Sb1.54Te3 with the ZnTe content x = 0.015. The latter two samples r",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 24",
+      "property_category": "zt",
+      "matched_text": "ZT = 1.4",
+      "context_snippet": "legs. 4. Conclusions We have realized a very high thermoelectric performance (ZT = 1.4 at 373 K) and high average ZT (ZTAvg=1.20) in Zn doped and ZnTe-nanostructured BiSbTe via complex",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 24",
+      "property_category": "zt",
+      "matched_text": "ZTAvg=1.20",
+      "context_snippet": "very high thermoelectric performance (ZT = 1.4 at 373 K) and high average ZT (ZTAvg=1.20) in Zn doped and ZnTe-nanostructured BiSbTe via complex defects and microstructure modulation. Zn",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 24",
+      "property_category": "power_factor",
+      "matched_text": "PF = 45 µW",
+      "context_snippet": "scattering and reduce the lattice thermal conductivity. With the power factor PF = 45 µWcm-1K-2 and the low lattice thermal conductivity κl = 0.62 Wm-1K-1 measured on a sample with the no",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 24",
+      "property_category": "thermal_conductivity",
+      "matched_text": "κl = 0.62 \nWm",
+      "context_snippet": "th the power factor PF = 45 µWcm-1K-2 and the low lattice thermal conductivity κl = 0.62 Wm-1K-1 measured on a sample with the nominal ZnTe content x = 0.06, the maximum ZT value reached 1.2",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8ee00290h",
+      "source_page": "p. 26",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direction of SPS",
+      "context_snippet": "tensity of about 20 µCi was used. All tests were performed on samples oriented perpendicular to the pressing direction of SPS. Thermoelectric properties measurement: The electrical conductivity, σ, and the Seebeck coeffic",
+      "verification_status": "unverified"
+    }
+  ]
+}

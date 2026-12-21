@@ -1,0 +1,161 @@
+{
+  "pdf_filename": "BST_2021_10.3390_ma14247567.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.3390_ma14247567.pdf",
+  "doi": "10.3390/ma14247567",
+  "num_pages": 10,
+  "figures": [
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 2",
+      "caption": "Figure 1 shows the XRD patterns of the experimental samples of Bi0.5Sb1.5Te3(M)0.1"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 3",
+      "caption": "Figure 1. XRD patterns of Bi0.5Sb1.5Te3M0.1 (M = Ti, V, Nb, Mo, W, Ni, Pd and Cu)."
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 3",
+      "caption": "Figure 2 shows the energy bands of the"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 3",
+      "caption": "Figure 2. Band alignments at heterointerfaces between Bi0.5Sb1.5Te3 and secondary phases (NbTe2, NiTe2, W, TiTe2,"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Figure 3. Band alignments in a Bi0.5Sb1.5Te3–M heterojunction (M = semiconductor)."
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Figure 3 shows the energy bands of the Bi0.5Sb1.5Te3(M)0.1 (M = Pd, Mo, and Cu)"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Figure 3a. A possible ﬁltering barrier of 0.04 eV in Bi0.5Sb1.5Te3Pd0.1 is shown. In the"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Figure 3b. It formed a hole barrier of 0.26 eV, whereas"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Figure 4a. The σ value of the pristine BST sample was 767 S/cm at room tem-"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Figure 2), the decreasing slope of σ with increasing temperature was much lower than"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Figure 2);"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 5",
+      "caption": "Figure 4. Temperature dependences of the (a) electrical conductivity, (b) Seebeck coefﬁcient, and (c) power factor in"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 5",
+      "caption": "Figure 4b. The S values of all the samples were suppressed as"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 5",
+      "caption": "Figure 4c shows the temperature dependence of S2·σ (power factor) for the"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 5",
+      "caption": "Figure 5a. Firstly,"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 6",
+      "caption": "Figure 5. Temperature dependences of the (a) electrical conductivity, (b) Seebeck coefﬁcient, and (c) power factor in"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 6",
+      "caption": "Figure 5b. The S values for Bi0.5Sb1.5Te3 (M)0.1 (M = Mo, Pd, and Cu) were"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 6",
+      "caption": "Figure 5c. The power factor of Bi0.5Sb1.5Te3Pd0.1"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 6",
+      "caption": "Figure 6a,b, respectively. As shown in"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 7",
+      "caption": "Figure 6. (a) κtot and (b) κlatt as a function of temperature for Bi0.5Sb1.5Te3M0.1 (M = Ti, V, Nb, Ni and W); (c) κtot and (d)"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 7",
+      "caption": "Figure 6c,d. For the Bi0.5Sb1.5Te3Pd0.1 samples,"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 7",
+      "caption": "Figure 5a)"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 7",
+      "caption": "Figure 6 [28]. However, adding Nb or Pd, which form NbTe2 and PdTe2,"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 7",
+      "caption": "Figure 7a,b. In Figure 7a,"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 8",
+      "caption": "Figure 7b, the Pd-added samples, which showed a"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 8",
+      "caption": "Figure 7. Figure of merit zT of (a) Bi0.5Sb1.5Te3M0.1 (M = Ti, V, Nb, Mo and W) and (b) Bi0.5Sb1.5Te3M0.1 (M = Ni, Pd"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Table 1 lists the work"
+    },
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 4",
+      "caption": "Table 1. Work functions or band gap (Eg) and electron afﬁnity (χ) of the precipitates."
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.3390/ma14247567",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the SPS pressing direction",
+      "context_snippet": "re and 480 K using a ZEM-3 measurement system (Advanced- RIKO, Yokohama, Japan) perpendicular to the SPS pressing direction. The κ values were also computed from the theoretical density (ρs), heat capacity (Cp), and thermal",
+      "verification_status": "unverified"
+    }
+  ]
+}
