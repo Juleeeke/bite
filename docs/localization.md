@@ -17,7 +17,16 @@
 
 ## 导入范围和版本
 
-### 推荐方式：Zotero RDF 分级导入包（保留多级子分类、标签、本地 PDF 与阅读笔记）
+### 方式一：Zotero Web API v3 全自动增量同步（推荐）
+
+执行下列命令（API Key 仅通过环境变量传入，不写入仓库或磁盘），可直接通过 Zotero 官方 REST API 将文献库增量同步到 `01-热电材料 -> 01E-P型碲化铋综述` 及 11 个有序子分类（按 DOI 自动去重，零云空间占用挂载本地 PDF 链接附件与 5 篇富文本精读笔记）：
+
+```bash
+ZOTERO_API_KEY="<你的API_Key>" .venv/bin/python scripts/sync_zotero_api.py --dry-run
+ZOTERO_API_KEY="<你的API_Key>" .venv/bin/python scripts/sync_zotero_api.py
+```
+
+### 方式二：Zotero RDF 分级导入包（离线导入，保留多级子分类、标签、本地 PDF 与阅读笔记）
 
 执行下列命令，可在 `data/localization/zotero_export/` 生成标准 Zotero RDF 导入包（[01E-P型碲化铋综述.rdf](../data/localization/zotero_export/01E-P型碲化铋综述.rdf) 及相对路径 PDF 符号链接目录 `files/`）：
 
