@@ -39,6 +39,14 @@ def collapse_nums(nums):
 def clean_text(s):
     s = html.unescape(s or '')
     s = re.sub(r'<[^>]+>', '', s)
+    # Clean legacy IEEE /sub X/, /sup X/ and OSTI {sub X}, [sub X] markup
+    s = re.sub(r'/(?:sub|sup)\s+([^/]+)/', r'\1', s, flags=re.I)
+    s = re.sub(r'[\[{](?:sub|sup)\s+([^\}\]]+)[\]}]', r'\1', s, flags=re.I)
+    s = re.sub(r'\s+-\s+based\b', '-based', s)
+    # Separate chemical formulas glued directly to lowercase English words (e.g. Te3nanoparticles, Sexalloys)
+    s = re.sub(r'(Bi0\.5Sb1\.5Te3)(nanoparticles)\b', r'\1 \2', s)
+    s = re.sub(r'(Bi2Te3[−\-]xSex)(alloys)\b', r'\1 \2', s)
+    s = re.sub(r'\bBI2TE3/SB2TE3\b', 'Bi2Te3/Sb2Te3', s)
     return re.sub(r'\s+', ' ', s).strip()
 
 def compile_manuscript():

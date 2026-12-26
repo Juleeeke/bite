@@ -160,14 +160,19 @@ def build_typst_preamble(doc_title_short: str, is_si: bool = False) -> str:
   header: context {{
     if counter(page).get().first() > 1 {{
       set text(font: "Helvetica Neue", size: 7.5pt, fill: rgb("#5D6D7E"))
-      grid(
-        columns: (1fr, auto),
-        align: (left, right),
-        [{doc_title_short}],
-        [{header_right}]
-      )
-      v(-6pt)
-      line(length: 100%, stroke: 0.4pt + rgb("#CBD5E1"))
+      set par(justify: false, leading: 0.5em, spacing: 0pt, hanging-indent: 0pt)
+      block(
+        width: 100%,
+        inset: (bottom: 3.5pt),
+        stroke: (bottom: 0.45pt + rgb("#CBD5E1")),
+      )[
+        #grid(
+          columns: (1fr, auto),
+          align: (left + bottom, right + bottom),
+          [{doc_title_short}],
+          [{header_right}]
+        )
+      ]
     }}
   }},
   footer: context {{

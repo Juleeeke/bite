@@ -404,7 +404,7 @@ The authors declare no competing financial or non-financial interests.
 
 [47] T. Durst et al. Production of alloys of bismuth telluride for solar thermoelectric generators. *Solar Energy Materials* (1981). https://doi.org/10.1016/0165-1633(81)90029-0
 
-[48] J P Fleurial et al. Evaluation of the improvement in the figure of merit of Bi{sub 2}Te{sub 3} - based alloys with addition of ultrafine scattering centers. *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* (1993). https://doi.org/10.2172/10166870
+[48] J P Fleurial et al. Evaluation of the improvement in the figure of merit of Bi2Te3-based alloys with addition of ultrafine scattering centers. *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* (1993). https://doi.org/10.2172/10166870
 
 [49] J. Seo et al. Microstructural and Thermoelectric Properties of P-Type Te–Doped Bi0.5Sb1.5Te3 And N-Type SbI3-Doped Bi2Te2.85Se0.15 Compounds. *MRS Proceedings* (1997). https://doi.org/10.1557/proc-478-127
 
@@ -466,7 +466,7 @@ The authors declare no competing financial or non-financial interests.
 
 [78] K. A. Askerov et al. Influence of ionizing irradiation on the properties of thermoelectric coolers. *SPIE Proceedings* (1999). https://doi.org/10.1117/12.350909
 
-[79] R. Venkatasubramanian et al. Experimental evidence of high power factors and low thermal conductivity in Bi/sub 2/Te/sub 3//Sb/sub 2/Te/sub 3/ superlattice thin-films. *Fifteenth International Conference on Thermoelectrics. Proceedings ICT '96* (2002). https://doi.org/10.1109/ict.1996.553526
+[79] R. Venkatasubramanian et al. Experimental evidence of high power factors and low thermal conductivity in Bi2Te3/Sb2Te3 superlattice thin-films. *Fifteenth International Conference on Thermoelectrics. Proceedings ICT '96* (2002). https://doi.org/10.1109/ict.1996.553526
 
 [80] R. Venkatasubramanian et al. Phonon-blocking electron-transmitting structures. *Eighteenth International Conference on Thermoelectrics. Proceedings, ICT'99 (Cat. No.99TH8407)* (2003). https://doi.org/10.1109/ict.1999.843343
 
@@ -484,7 +484,7 @@ The authors declare no competing financial or non-financial interests.
 
 [87] Ryuta Kusakabe et al. Fabrication of (Bi2Te3)0.25(Sb2Te3)0.75 Thermoelectric Film by Radio Frequency Sputtering Target Prepared by MA-PCS Process. *Journal of the Japan Society of Powder and Powder Metallurgy* (2002). https://doi.org/10.2497/jjspm.49.412
 
-[88] L.M. Goncalves et al. Thermoelectric microstructures of BI/sub 2/TE/sub 3//SB/sub 2/TE/sub 3/ for a self-calibrated micropyrometer. *The 13th International Conference on Solid-State Sensors, Actuators and Microsystems, 2005. Digest of Technical Papers. TRANSDUCERS '05.* (2005). https://doi.org/10.1109/sensor.2005.1496564
+[88] L.M. Goncalves et al. Thermoelectric microstructures of Bi2Te3/Sb2Te3 for a self-calibrated micropyrometer. *The 13th International Conference on Solid-State Sensors, Actuators and Microsystems, 2005. Digest of Technical Papers. TRANSDUCERS '05.* (2005). https://doi.org/10.1109/sensor.2005.1496564
 
 [89] X. B. Zhao et al. Bismuth telluride nanotubes and the effects on the thermoelectric properties of nanotube-containing nanocomposites. *Applied Physics Letters* (2005). https://doi.org/10.1063/1.1863440
 
@@ -496,11 +496,11 @@ The authors declare no competing financial or non-financial interests.
 
 [93] V.T. Bublik et al. Influence of growth conditions on structure, composition homogeneity and mechanical properties of thermoelectric crystals for coolers. *XVI ICT '97. Proceedings ICT'97. 16th International Conference on Thermoelectrics (Cat. No.97TH8291)* (2002). https://doi.org/10.1109/ict.1997.666989
 
-[94] O.B. Sokolov et al. Peculiarities of production n-Bi/sub 2/(Te,Se)/sub 3/ and p-(Bi,Sb)/sub 2/Te/sub 3/ in conditions of structural superplasticity. *XVI ICT '97. Proceedings ICT'97. 16th International Conference on Thermoelectrics (Cat. No.97TH8291)* (2002). https://doi.org/10.1109/ict.1997.666990
+[94] O.B. Sokolov et al. Peculiarities of production n-Bi2(Te,Se)3 and p-(Bi,Sb)2Te3 in conditions of structural superplasticity. *XVI ICT '97. Proceedings ICT'97. 16th International Conference on Thermoelectrics (Cat. No.97TH8291)* (2002). https://doi.org/10.1109/ict.1997.666990
 
 [95] H. Scherrer et al. (Bi,Sb,Te,Se) alloys: relationship between elaboration methods and applications. *Seventeenth International Conference on Thermoelectrics. Proceedings ICT98 (Cat. No.98TH8365)* (2002). https://doi.org/10.1109/ict.1998.740331
 
-[96] A.I. Anukhin et al. Thermoelectric properties of (Bi,Sb)/sub 2/Te/sub 3/ solid solution with P-type conductivity. *Eighteenth International Conference on Thermoelectrics. Proceedings, ICT'99 (Cat. No.99TH8407)* (2003). https://doi.org/10.1109/ict.1999.843489
+[96] A.I. Anukhin et al. Thermoelectric properties of (Bi,Sb)2Te3 solid solution with P-type conductivity. *Eighteenth International Conference on Thermoelectrics. Proceedings, ICT'99 (Cat. No.99TH8407)* (2003). https://doi.org/10.1109/ict.1999.843489
 
 [97] Jun Jiang et al. Thermoelectric properties of p-type (Bi2Te3)x(Sb2Te3)1−x crystals prepared via zone melting. *Journal of Crystal Growth* (2005). https://doi.org/10.1016/j.jcrysgro.2004.12.144
 
@@ -512,11 +512,11 @@ The authors declare no competing financial or non-financial interests.
 
 [101] K. Park et al. Thermoelectric properties of p-type Te doped Bi0.5Sb1.5Te3 fabricated by powder extrusion. *Materials Science and Engineering: B* (2002). https://doi.org/10.1016/s0921-5107(01)00912-6
 
-[102] O.B. Sokolov et al. Bi/sub 0.5/Sb/sub 1.5/Te/sub 3/ plastic deformation occurring at temperatures below that of recrystallization. *Seventeenth International Conference on Thermoelectrics. Proceedings ICT98 (Cat. No.98TH8365)* (2002). https://doi.org/10.1109/ict.1998.740343
+[102] O.B. Sokolov et al. Bi0.5Sb1.5Te3 plastic deformation occurring at temperatures below that of recrystallization. *Seventeenth International Conference on Thermoelectrics. Proceedings ICT98 (Cat. No.98TH8365)* (2002). https://doi.org/10.1109/ict.1998.740343
 
 [103] H. Kohri et al. Control of grain size and crystal orientation for Bi-Sb-Te compounds. *Proceedings ICT2001. 20 International Conference on Thermoelectrics (Cat. No.01TH8589)* (2002). https://doi.org/10.1109/ict.2001.979837
 
-[104] H. Kitagawa et al. Thermoelectric properties of Bi/sub 2/Te/sub 3/-related materials prepared by pulse-current hot-pressing. *Proceedings ICT2001. 20 International Conference on Thermoelectrics (Cat. No.01TH8589)* (2002). https://doi.org/10.1109/ict.2001.979839
+[104] H. Kitagawa et al. Thermoelectric properties of Bi2Te3-related materials prepared by pulse-current hot-pressing. *Proceedings ICT2001. 20 International Conference on Thermoelectrics (Cat. No.01TH8589)* (2002). https://doi.org/10.1109/ict.2001.979839
 
 [105] Yuma Horio et al. Microstructure and Thermoelectric Properties of Hot-Pressed p-Type Bi0.5Sb1.5Te3 Alloys Prepared by Rapid Solidification Technique. *MATERIALS TRANSACTIONS* (2004). https://doi.org/10.2320/matertrans.45.3309
 
@@ -580,7 +580,7 @@ The authors declare no competing financial or non-financial interests.
 
 [135] J.L. Cui et al. Crystal structure analysis and thermoelectric properties of p-type pseudo-binary (Al2Te3)x–(Bi0.5Sb1.5Te3)1−x (x=0∼0.2) alloys prepared by spark plasma sintering. *Journal of Alloys and Compounds* (2008). https://doi.org/10.1016/j.jallcom.2007.05.063
 
-[136] P K Nguyen et al. Spark erosion: a high production rate method for producing Bi0.5Sb1.5Te3nanoparticles with enhanced thermoelectric performance. *Nanotechnology* (2012). https://doi.org/10.1088/0957-4484/23/41/415604
+[136] P K Nguyen et al. Spark erosion: a high production rate method for producing Bi0.5Sb1.5Te3 nanoparticles with enhanced thermoelectric performance. *Nanotechnology* (2012). https://doi.org/10.1088/0957-4484/23/41/415604
 
 [137] Xiaozong Chen et al. Preparation of nano-sized Bi2Te3 thermoelectric material powders by cryogenic grinding. *Progress in Natural Science: Materials International* (2012). https://doi.org/10.1016/j.pnsc.2012.04.006
 
@@ -970,11 +970,11 @@ The authors declare no competing financial or non-financial interests.
 
 [330] Takeo TOKIAI et al. Relationship between Thermoelectric Properties and Formation of Microstructure, and Compressive Strength and Grain Size of Bi-Te Materials. *Journal of the Ceramic Society of Japan* (1996). https://doi.org/10.2109/jcersj.104.109
 
-[331] V.A. Kutasov et al. Improved thermoelectric material of n-type based on (Bi,Sb)/sub 2/Te/sub 3/ for temperatures below 200 K. *Eighteenth International Conference on Thermoelectrics. Proceedings, ICT'99 (Cat. No.99TH8407)* (1999). https://doi.org/10.1109/ict.1999.843397
+[331] V.A. Kutasov et al. Improved thermoelectric material of n-type based on (Bi,Sb)2Te3 for temperatures below 200 K. *Eighteenth International Conference on Thermoelectrics. Proceedings, ICT'99 (Cat. No.99TH8407)* (1999). https://doi.org/10.1109/ict.1999.843397
 
 [332] Ajay Soni et al. Enhanced Thermoelectric Properties of Solution Grown Bi2Te3–xSex Nanoplatelet Composites. *Nano Letters* (2012). https://doi.org/10.1021/nl2034859
 
-[333] Xinzhi Cai et al. Improved thermoelectric properties of Bi2Te3−xSexalloys by melt spinning and resistance pressing sintering. *Journal of Physics D: Applied Physics* (2014). https://doi.org/10.1088/0022-3727/47/11/115101
+[333] Xinzhi Cai et al. Improved thermoelectric properties of Bi2Te3−xSex alloys by melt spinning and resistance pressing sintering. *Journal of Physics D: Applied Physics* (2014). https://doi.org/10.1088/0022-3727/47/11/115101
 
 [334] Mouna Gharsallah et al. Influence of Doping and Nanostructuration on n-Type Bi2(Te0.8Se0.2)3 Alloys Synthesized by Arc Melting. *Nanoscale Research Letters* (2017). https://doi.org/10.1186/s11671-016-1823-9
 
