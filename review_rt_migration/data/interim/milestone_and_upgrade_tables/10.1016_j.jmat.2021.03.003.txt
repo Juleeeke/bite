@@ -1,0 +1,1037 @@
+--- PAGE 1/11 ---
+Enhanced thermoelectric performance of Bi0.5Sb1.5Te3 via Ni-doping:
+A Shift of peak ZT at elevated temperature via suppressing intrinsic
+excitation
+Sahiba Bano a, b, D.K. Misra a, b, *, J.S. Tawale a, Sushil Auluck a
+a CSIR-National Physical Laboratory, Dr. K.S. Krishnan Marg, New Delhi, 110012, India
+b Academy of Scientiﬁc & Innovative Research (AcSIR), CSIR-NPL Campus, New Delhi, 110012, India
+a r t i c l e
+i n f o
+Article history:
+Received 17 November 2020
+Received in revised form
+25 February 2021
+Accepted 4 March 2021
+Available online 8 March 2021
+Keywords:
+Density functional theory
+Electronic transport
+Electron microscopy
+Bipolar thermal conductivity
+Thermoelectric performance and quality
+factor
+a b s t r a c t
+Bi2Te3-based thermoelectric (TE) materials have been demonstrated to be a potential candidate for
+mainly thermoelectric cooling/refrigeration applications. However, minority charge carriers excitation at
+high temperature reduces thermopower which restricts these materials for the use in power generation.
+In present work, substitution of Ni on Sb site in Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) actuates the
+system to supress the intrinsic excitation leading to shift in highest ZT to higher temperature regime. The
+Density functional theory (DFT) calculations and experimental results reveal that Ni in Bi0.5Sb1.5Te3
+provides the extra holes and slightly reduces the band gap Eg which enhances the s of Ni-doped
+Bi0.5Sb1.5-xNixTe3 samples and a at elevated temperature. Moreover, Ni-doping in Bi0.5Sb1.5Te3 also re-
+duces kL which is attributed to the phonon scattering due to mass ﬂuctuations and microstructural
+features such as grain boundary and strain ﬁeld domain observed from HRTEM investigation. These
+favourable condition leads to maximum ZT~1.38 at 433K for Bi0.5Sb1.46Ni0.04Te3 and ZTavg ~1.1 between
+300K and 503K. Interestingly the calculated theoretical TE conversion device efﬁciency h of
+Bi0.5Sb1.46Ni0.04Te3 (h~5.5%) was achieved to be nearly twice than the efﬁciency of matrix Bi0.5Sb1.5Te3
+(h~3%). Experimental electronic transport is well corroborated with theoretically estimated DFT results.
+© 2021 The Chinese Ceramic Society. Production and hosting by Elsevier B.V. This is an open access
+article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+1. Introduction
+Thermoelectric research has been intriguing topic because of its
+potential of direct conversion from heat into electricity and vice
+versa [1,2]. Thermoelectric materials can be used as potential can-
+didates for waste heat recovery, power source in space, and elec-
+tronics cooling etc. The efﬁciency of thermoelectric devices is
+measured in terms of large temperature gradient and material’s
+performance which is deﬁned as [3] h ¼
+
+THTC
+TH
+
+2
+664
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+1þZTm
+p
+1
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+1þZTmþ
+TC
+TH
+q
+3
+775 in
+which material’s property is basically dictated by dimensionless
+ﬁgure of merit (ZT), quantiﬁed as ZT ¼ (a2s/k) T where, s, a, and k is
+the electrical conductivity, Seebeck coefﬁcient, and total thermal
+conductivity respectively and T is temperature [4]. For, thermo-
+electric devices to be highly efﬁcient, primarily large Seebeck co-
+efﬁcient, high electrical conductivity and low thermal conductivity
+are essential. Though interdependencies of these parameters usu-
+ally limits to high ZT in normal conventional bulk crystalline ma-
+terials. However, decoupling of these parameters for optimizing
+high ZT has been witnessed through several strategies such as
+doping approach [5e8], nanostructuring,/nanocomposites [9e13],
+band engineering [14e17], solid-state alloying [18e20], mass ﬂuc-
+tuation [21e24] and defect engineering [25e28]. Adopting these
+strategies, many class of materials such as Bi2Te3 [5e7,29e31],
+AgPbmSbTe2þm (LAST) [32], PbTe [33,34], SiGe [35,36] and Zintl
+phase compounds [18,37e39] have been widely investigated for
+their high ZT.
+Among several thermoelectric materials, Bi2Te3-based thermo-
+electric materials have aroused extensive attention because it has
+been a potential candidate for low temperature applications. In this
+family of compounds, large numbers of paradigms have been
+established for achieving high ZT. However the ZT value falls down
+* Corresponding author. CSIR-National Physical Laboratory, Dr. K.S. Krishnan
+Marg, New Delhi, 110012, India.
+E-mail addresses: nplsahiba16@gmail.com (S. Bano), misradk@nplindia.org
+(D.K. Misra), tawalejst@nplindia.org (J.S. Tawale), sauluck@gmail.com (S. Auluck).
+Peer review under responsibility of The Chinese Ceramic Society.
+Contents lists available at ScienceDirect
+Journal of Materiomics
+journal homepage: www.journals.elsevier.com/journal-of-materiomics/
+https://doi.org/10.1016/j.jmat.2021.03.003
+2352-8478/© 2021 The Chinese Ceramic Society. Production and hosting by Elsevier B.V. This is an open access article under the CC BY-NC-ND license (http://
+creativecommons.org/licenses/by-nc-nd/4.0/).
+Journal of Materiomics 7 (2021) 1264e1274
+
+--- PAGE 2/11 ---
+above 373K due to intrinsic excitation (bi-polar conduction) in
+narrow band Bi3Te3-based thermoelectric materials at elevated
+temperature which limits its application in power generation
+[40e42]. Recently, many research advances either by enhancing the
+carrier concentrations or increasing the band gaps via doping
+approach have shown to suppress the bipolar inﬂuence in Bi2Te3-
+based materials to boost their TE performance at high temperature
+[43e45]. For instance, Zhu et al. [43] increased carrier concentra-
+tion by tuning the ratio of Bi/Sb and achieved the ZT~1.3 at 373K in
+Bi0.3Sb1.7Te3. On doping of Ag/In in Sb2Te3 enlarged Eg was observed
+which yields ZT~ 1 at 673K [46]. Kim et al. [47] was able to decrease
+kb and to increase of power factor by doping of Pb in Bi0.3Sb1.7Te3.
+Recently the Mn and Ag were used as an acceptor in Bi0.5Sb1.5Te3
+[48,49], to optimize high ZT ~1.25 at 400K and ZT ~1.3 at 430K
+respectively. Beside this, recently Pan et al. [50] added small
+amount of copper iodide (CuI) in Bi2Te2.2Se0.8-silicon carbide(SiC)
+which supressed the intrinsic excitation due to enhanced electrical
+conductivity and yielded ZT~0.9 at 475K.
+Keeping these facts in view, we have doped Ni at Sb site in
+Bi0.5Sb1.5-xTe3 to suppress the intrinsic excitation to increase
+effective carrier concentrations for achieving high ZT at elevated
+temperature. Interestingly, the maximum value of ZT ~1.38 was
+observed
+to
+be
+shifted
+at
+higher
+temperature
+433K
+for
+Bi0.5Sb1.46Ni0.04Te3 composition due to suppression of intrinsic
+excitation. A detailed study on the electrical and thermal transport
+mechanisms for materials exhibiting bipolar effects has also been
+elaborated.
+2. Experimental details
+2.1. Materials synthesis
+Raw materials Bi (99.8%), Sb (99.5%), Te (99.9%) and Ni (99.8%)
+were weighed according to stoichiometric compositions Bi0.5Sb1.5-
+xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) and ground for 30 min into
+the mortar pestle. The sealing of grounded powders was done at
+pressure of 106 torr in a quartz tube. The ingots were obtained by
+heating the sealed samples in a furnace at 800 C for 8 h followed
+by quenching at room temperature. The reacted ingots were
+smashed into a ﬁne powder and then loaded in a graphite die of
+diameter 12.7 mm. The powders were consolidated using spark
+plasma sintering at temperature 400 C and pressure 50 MPa. The
+sintering proﬁle is shown in Fig. 1.
+2.2. Characterization techniques
+Phase analysis was performed using X-ray diffraction ((PXRD,
+Model: Rigaku Mini Flex II) instrument which was operated at
+30 kV and 20 mA. Microstructure analysis and chemical composi-
+tions were conducted using scanning electron microscopy (SEM)
+equipped with energy dispersive spectroscopy (EDS) in SEM and
+HRTEM. The data of thermal diffusivity (D) was acquired by Laser
+ﬂash analysis (Lineseis, LFA 1000) on circular samples of diameter
+12.7 mm and thickness 1.4 mm. Density (r) of all samples was
+determined by Archimedes principle and the values were found to
+be 98% of theoretical value. The speciﬁc heat (CP) was estimated
+using 822e Mettler Toledo. The evaluation of thermal conductivity
+was estimated by the relation D  r  CP. The resistivity and See-
+beck coefﬁcient measurement were conducted from room tem-
+perature to 503K using ULVAC, ZEM-3.
+2.3. Computational details
+The electronic properties such as band structure and density of
+states (DOS) are calculated using DFT-based calculations with the all-
+electron full-potential linearized augmented plane wave (FP-LAPW)
+method as implemented in the WIEN2K code [51,52]. The electrical
+transport properties were calculated employing the BoltzTraP code
+[53]. The pristine Bi2Te3 and Sb2Te3 crystallize in the R-3m structure
+(spacegroup166).Thelatticeconstantsandtheatomicpositionswere
+taken from Ref. [54]. While the pristine structure has 5 atoms in the
+unit cell, the hexagonal structure has 15 atoms in the unit cell. We
+have used 2  2  1 supercells of 60 atoms in the unit cell. The
+Bi0.5Sb1.5Te3 unit cell corresponds to Bi_6Sb_18Te_3 and the doped
+Bi_0.5Sb_1.42 Ni_0.08 Te_3 corresponds to Bi6Sb_17Ni_1Te_36. The
+space-group for these compounds were P-3m (164) and P3m1 (164)
+respectively. The self-consistent calculations were carried out in the
+hexagonal unit with 64 k points in the irreducible Brillouin zone (IBZ).
+We have included spin-orbit coupling. We have used RKmax to be
+7.0it while Gmax is taken to be 12.0 (au) 1, and the DFT calculations
+were carried out with a self-consistent ﬁeld tolerance of 104 Ry. The
+electronic exchange-correlation energy was treated by the general-
+ized gradient approximation (GGA) [53]. The total and the angular
+momentum decomposition of the atoms projected DOS was calcu-
+lated using the same mesh for self-consistency. The electrical trans-
+port properties were calculated employing the BoltzTraP code [55]
+using 165 k-points inIBZ of the super cells. This corresponds to 2000 k
+in the pristine unit cell. A constant scattering time approximationwas
+invoked.
+3. Result and discussion
+3.1. Structural analysis
+The gross structural characterization of all samples Bi0.5Sb1.5-
+xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) were examined by XRD inves-
+tigation (Fig. 2). The single phase of only Bi0.5Sb1.5Te3 type phase
+with the rhombohedral crystal structure (space group R -3m) was
+observed for all samples. No other impurity peaks were detected
+suggesting the formation of single phase materials. The rietveld
+reﬁnement of all the samples was carried out by Full-prof software
+on powder XRD to ﬁnd the lattice parameters which are presented
+in Fig. 2(c). However, rietveld reﬁnement of optimized sample
+(Bi0.5Sb1.46Ni0.04Te3) of present work is shown in Fig. 2 (b) for
+representation. One can clearly notice from Fig. 2(c) that the both
+lattice parameters a and c decreases on increasing the Ni-
+concentration revealing the occupation of Ni (163 p.m.) at Sb site
+(206 p.m.) similar to other reports [48,49].
+Fig. 1. Sintering proﬁle of samples Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08).
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1265
+
+--- PAGE 3/11 ---
+Fig. 3 depicts the SEM images of Bi0.5Sb1.5-xNixTe3 (x ¼ 0.01, 0.04
+and 0.08). Micrographs of Ni-doped samples (Fig. 3(a), (c) and (e))
+reveal that Bi0.5Sb1.5-xNixTe3 (x ¼ 0.01, 0.04 and 0.08) exhibits
+layered type structure. The EDAX analysis of Bi0.5Sb1.5-xNixTe3
+(x ¼ 0.01, 0.04 and 0.08) reveals the presence of all the elements; Bi,
+Sb, Ni and Te. The original obtained data of EDAX are given in
+supporting information (S1). The average of quantiﬁed results ob-
+tained from the different regions of all samples are presented in
+Fig. 2. (a) X-ray diffraction peaks of samples Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) (b) Rietveld reﬁnement of optimized composition Bi0.5Sb1.46Ni0.04Te3 and (c) lattice
+parameters obtained from rietveld analysis for Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08).
+Fig. 3. (aef) SEM micrographs and corresponding EDAX of Bi0.5Sb1.5-xNixTe3 (x ¼ 0.01, 0.04 and 0.08).
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1266
+
+--- PAGE 4/11 ---
+table of EDAX spectrum and found close to their respective nominal
+compositions (Fig. 3(b), (d) and (f).
+Fig. 4 presents the TEM images of best performing composition
+Bi0.5Sb1.46Ni0.04Te3 of present work. Fig. 4(a) shows the bright ﬁeld
+image revealing highly densiﬁed and differently oriented grains
+with size ranging from 100 nm to 0.5 mm covering a wide range of
+phonon scattering. One of the regions (Fig. 4a) was magniﬁed and is
+shown in Fig. 4(b) envisaging the grains to be more clearly oriented
+in different directions. In addition to the differently oriented grains,
+a feature of strain ﬁled domain as marked by white arrow was also
+noticed that causes effective phonon scattering. High resolution
+transmission electron microscopy (HRTEM) obtained from a white
+dotted rectangular region marked in Fig. 4(b) is also shown in
+Fig. 4(c) which represents an atomic level resolution of lattice
+which is well indexed with (0 0 15) plane of Bi2Te3 type structure
+with space group R -3m. The SEAD pattern (Fig. 4d) obtained from
+one of the regions also conﬁrms the polycrystalline samples crys-
+tallized in Bi2Te3 type structure (Space group R 3 m #166) along [0
+0 1] zone axis.
+3.2. Density functional theory (DFT) analysis
+The band structure along with total DOS of Bi0.5Sb1.5Te3 and
+Bi05Sb1.42Ni0.08Te3 are presented in Fig. 5(a-d). The band gap
+~0.103 eV of Bi0.5Sb1.5Te3 from DFT calculations was estimated
+which compares well with band gap of Bi2Te3 (~0.11eV) [48]. The
+valence band in total DOS (Fig. 5(b) and (d)) is Te and conduction
+band is Bi/Sb. In case of Bi05Sb1.42Ni0.08Te3, the hump can be
+observed in total DOS which is due to Ni-doping. Therefore the
+Fermi level merged into the valence band showing the metallic
+electronic structure (Fig. 5(d)). Accordingly, increased hole con-
+centrations for Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) were
+noted in our Hall measurement which results enhanced electrical
+conductivity similar to experimental data.
+3.3. Thermoelectric properties
+The samples were subjected to electronic and thermal transport
+measurements to understand the impact of Ni on TE properties of
+Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08). The obtained data of
+electrical conductivity (s) and Seebeck coefﬁcient (a) of Bi0.5Sb1.5-
+xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) with increasing temperature
+are depicted in Fig. 6(a-b). The electrical conductivity of all samples
+(Fig. 6(a)) slightly decreases with increasing temperature up to
+~500 K demonstrating the metallic behaviour of the materials and
+there on remains only imperceptible changes indicating the ma-
+terials were more likely semi-metals. Regardless of temperature,
+the electrical conductivity of Bi0.5Sb1.5-xNixTe3 (0.01 x  0.08)
+increases with increasing Ni concentration. Increase in electrical
+conductivity is anticipated as Ni doping enhances the holes con-
+centration which is also witnessed with the Hall measurement as
+shown in Table 1. Obviously, a maximum value of electrical con-
+ductivity 2700 S/cm at 313K for Bi0.5Sb1.42Ni0.08Te3 (x ¼ 0.08) was
+observed which is ~440% larger than the value of electrical con-
+ductivity ~550 S/cm at 313Kof bare Bi0.5Sb1.5Te3 composition. Fig. 6
+(b) shows the temperature dependent Seebeck coefﬁcient of
+Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08).The positive value of
+Seebeck coefﬁcient (Fig. 6(b)) in the entire temperature range
+Fig. 4. (a) Low magniﬁcation bright ﬁeld TEM image of best performing sample Bi0.5Sb1.46Ni0.04Te3 showing highly densiﬁed grains oriented in different directions (marked by
+yellow dotted) (b) magniﬁed TEM image depicting a clear visibility of differently oriented grains and a signature of a region embodied with a feature of strain ﬁeld domain (marked
+with white arrow) (c) HRTEM image showing lattice resolution corresponding to (0 0 15) plane of Bi2Te3 type rhombohedral phase (R -3m) and (d) SAED patterns obtained from a
+region conﬁrming same Bi2Te3 type phase along zone axis of [001].
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1267
+
+--- PAGE 5/11 ---
+Fig. 5. Band structure and total density of states (DOS) of (aeb) Bi0.5Sb1.5Te3 and (ced) Bi05Sb1.42Ni0.08Te3 respectively.
+Fig. 6. The temperature dependence (a) electrical conductivity (b) Seebeck coefﬁcient (c) pisarenko plot showing the Seebeck coefﬁcient dependency on carrier concentration and
+(d) power factor of Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08).
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1268
+
+--- PAGE 6/11 ---
+demonstrates the materials to be a p-type conducting behaviour.
+Regardless of temperature, sharp decrease in Seebeck coefﬁcient at
+room temperature was observed due to Ni doping in Bi0.5Sb1.5Te3.
+For example the Seebeck coefﬁcient of an optimized Ni doped
+composition Bi0.5Sb1.46Ni0.04Te3 was found to be a ¼ 130 mV/K at
+313K which is much smaller than the Seebeck coefﬁcient of matrix
+Bi0.5Sb1.5Te3 (a ¼ 240 mV/K at 313K). A systematic decrease in
+Seebeck coefﬁcient at room temperature is obvious with the cor-
+responding increase in electrical conductivity at room temperature.
+In order to have better understanding of electronic transport, car-
+rier concentrations and mobility of all samples at room tempera-
+ture were calculated from the hall measurement data and are
+presented in Table 1. As one can clearly notice from Table 1 that nh
+monotonically increases on increasing the Ni concentration (x ¼ 0
+to 0.08) in Bi0.5Sb1.5-xNixTe3 and reaches to 4  1019cm3 for
+Bi0.5Sb1.42Ni0.08Te3 (x ¼ 0.08) which is approximately 4.5times
+higher than the pristine Bi0.5Sb1.5Te3 (nh ¼ 0.7  1019 cm3).
+Correspondingly,
+the
+mobility
+of
+all
+samples
+decreases
+on
+increasing Ni concentration (x ¼ 0 to 0.08 in Bi0.5Sb1.5-xNixTe3).
+Increased carrier concentration obviously indicates that Ni occupies
+the Sb site which provides extra holes to the system rather than
+preferring the interstitial site at van der Waals gap. Thus, Ni doped
+in Bi0.5Sb1.5Te3 act as a p-type dopant.
+In order to have better insight on Seebeck coefﬁcient, Pisarenko
+plot which describes the behaviour of Seebeck coefﬁcient with
+carrier concentration is also plotted using the simple electron
+transport model as [56]:
+a ¼
+ 
+8p2k2
+B
+3qh2
+!
+m*T
+ p
+3n
+2
+3
+(1)
+where kB is Boltzmann constant, m* is the effective mass, n is the
+carrier concentration and h is the Planck’s constant.
+The Pisarenko plot for Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and
+0.08) was constructed at room temperature which is shown in
+Fig. 6(c). As one can clearly notice that the experimental data fall on
+the single parabolic curve with m* ¼ 0.59me which suggests that
+present samples follow the single parabolic band (SPB) model. Thus
+obviously at room temperature, Ni doped Bi0.5Sb1.5-xNixTe3 (x ¼ 0,
+0.01, 0.04 and 0.08) samples hardly alter the electronic band
+structure.
+Therefore,
+increased
+carrier
+concentration
+due
+to
+increasing Ni concentration would be the cause of reduced Seebeck
+coefﬁcient of Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08). At higher
+temperature, the transition in peak of Seebeck coefﬁcient towards
+high temperature was observed for all samples which could be due
+to intrinsic excitation of material. The holes as a primary and
+electrons as minority carriers at high temperature in these p type
+materials contribute to the Seebeck coefﬁcient by a relation [57].
+a ¼ aese þ ahsh
+se þ sh
+(2)
+Where ae, ah, se and sh are contribution of electrons and holes in
+Seebeck coefﬁcient and electrical conductivity respectively. The
+electron and holes oppositely contributes in the total Seebeck co-
+efﬁcient. Therefore the Seebeck coefﬁcient of all samples decreases
+signiﬁcantly due to increase of minority charge carriers at elevated
+temperature. It should be noticed that amax in Bi0.5Sb1.5-xNixTe3
+(x ¼ 0, 0.01, 0.04 and 0.08) stabilizes at higher temperature side on
+increasing the Ni concentration which demonstrates that the
+enhanced majority charge carriers can inhibit the intrinsic excita-
+tion by reducing the Fermi level similar to an earlier reports [49]. In
+a semiconductor, the product of hole concentration (nh) and elec-
+tron (ne) concentration follow a law which is given below [57]:
+nhne¼ AT3expEg=kBT
+(3)
+where A is the temperature dependent constant and Eg is the band
+gap. The band gap of present samples was estimated using relation
+Eg ¼ 2eamaxTmax and is presented in Table 1. One can clearly see the
+minor reduction in band gap (though not drastic reduction) with
+increasing Ni concentration in Bi0.5Sb1.5-xNixTe3. If we consider
+almost same Eg, the quantity nhne in equation (3) remains constant
+at certain temperature. Therefore, the increased major charge car-
+riers (nh) will cause reduction in minority carrier concentrations
+(ne) to delay in intrinsic excitation in Ni-doped samples. For
+instance, Tmax corresponding to peak of amax for Bi0.5Sb1.42Ni0.08Te3
+was observed to be at 463K which is 120K larger than the Tmax
+(343K) of corresponding amax for matrix Bi0.5Sb1.5Te3. Hence the Ni-
+doped samples exhibit higher amax at elevated temperature than
+the bare Bi0.5Sb1.5Te3. Interestingly, the optimized composition
+Bi0.5Sb1.46Ni0.04Te3 exhibits higher a ¼ 170 mV/K at 463K than the
+matrix Seebeck coefﬁcient (a ¼ 150 mV/K at 463K) which is 13%
+enhanced Seebeck coefﬁcient.
+The calculated temperature dependent power factor (PF ¼ a2s)
+of Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) is depicted in
+Fig. 6(d). The enhanced power factor was achieved using Ni doping
+in Bi0.5Sb1.5Te3 for entire temperature range. The maximum PF
+value of 45 mW/cm K2 at 413 K was obtained for optimized
+composition Bi0.5Sb1.46Ni0.04Te3 which is 275% larger than that of
+bare Bi0.5Sb1.5Te3 matrix phase material (PF~ 12 mW/cm K2 at 413 K)
+and 73% higher than the recently reported Ag0.002Bi0.5Sb1.498Te3
+(PF~ 26 mW/cm K2 at 413 K) [49]. This enhancement can be
+attributed to a signiﬁcant improvement in s and slight increase of a
+at higher temperature due to delay in intrinsic excitation caused by
+increased majority carrier concentration. The DFT calculations were
+performed to have better understanding of the electrical transport
+property using Boltztrap code. The DFT calculated temperature
+dependence of Seebeck coefﬁcient and power factor graphs from
+50K to 1500K are presented in supporting information S1 which
+shows qualitatively the similar trend with experimental Seebeck
+coefﬁcient.
+The thermal conductivity of Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04
+and 0.08) as a function of temperature is presented in Fig. 8. The
+kTotal of Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) initially de-
+creases and then increases with increasing temperature. The in-
+crease of ktotal at elevated temperature is attributed to presence of
+intrinsic excitation of Bi2Te3-based materials. To understand the
+impact of Ni substitution on thermal conductivity, the ke, and kL
+were determined and presented in Fig. 7(a-c). The ke was calculated
+using Wiedemann-Franz law such as ke ¼ LsT, where L ¼ Lorentz
+number~ 1.60  108 V2 K2 [58]. The calculated ke of Bi0.5Sb1.5-
+Table 1
+Physical parameter obtained for Bi0.5Sb1.5-xNixTe3 (x ¼ 0 to 0.08) by hall measurement.
+Compositions
+Carrier concentrations (nh)
+Mobility (mh) (cm2/V s)
+Eg(eV)
+Bi0.5Sb1.5Te3
+0.7  1019/cm3
+499
+0.285
+Bi0.5Sb1.49Ni0.01Te3
+3.0  1019/cm3
+469
+0.241
+Bi0.5Sb1.46Ni0.04Te3
+3.8  1019/cm3
+395
+0.231
+Bi0.5Sb1.42Ni0.08Te3
+4.4  1019/cm3
+384
+0.230
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1269
+
+--- PAGE 7/11 ---
+xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) is plotted in Fig. 7(b) which is
+consistent with electrical conductivity data. The kLþkb (where
+kL ¼ lattice thermal conductivity and kb ¼ bipolar thermal con-
+ductivity) was determined by subtracting the electronics part from
+total thermal conductivity and is presented in Fig. 7(c). Interest-
+ingly the kLþkb decreases on increasing the Ni concentration in
+Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) for entire temperature
+range. Moreover, the lowest kLþkb was found to be 0.31(W/m K) at
+343K for Bi0.5Sb1.46Ni0.04Te3 which approximately equal to kmin
+~0.31 W/m K suggested by Cahill’s model [60] for this system and is
+in good agreement with recently reported data [48,49]. The
+reduced lattice thermal conductivity of Bi0.5Sb1.5-xNixTe3 (x ¼ 0,
+0.01, 0.04 and 0.08) can be attributed to signiﬁcant scattering pri-
+marily due to mass ﬂuctuation between Ni and Sb, mismatched
+lattices, boundary and strain ﬁeld domain as presented in Fig. 7(c)
+along with scattering mechanisms. Therefore Ni doping clearly
+inhibits the intrinsic excitation and results low kL at high
+temperature.
+The calculated ZT (ﬁgure of merit) with increasing temperature
+of Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) is shown in Fig. 8(a).
+The maximum ZT of matrix Bi0.5Sb1.5Te3 was obtained to be 1.09 at
+323K which is nearly at room temperature but on doping Ni in
+Bi0.5Sb1.5-xNixTe3, the maximum peak of ZT~ 1.38 of Bi0.5Sb1.46N-
+i0.04Te3 was optimized at relatively elevated temperature of 433 K.
+Therefore Ni-doping in Bi0.5Sb1.5Te3 drives the system to exhibit
+maximum ZT at relatively higher temperature. Interestingly, the ZTs
+of all doped samples Bi0.5Sb1.5-xNixTe3 were noted to higher in
+comparison to that of bare Bi0.5Sb1.5Te3 sample. The maximum ZT
+~1.38 at 433K of Bi0.5Sb1.46Ni0.04Te3; (x ¼ 0.04) was achieved which
+is 366% higher than the ZT ~0.29 at 433 K of commercial
+Bi0.5Sb1.5Te3 and 12% larger than ZT ~1.23 at 433K of recently re-
+ported Bi0.5Sb1.498Ag0.002Te3 materials [49]. For better visibility and
+for substantial improvement in ZT at high temperature of present
+sample Bi0.5Sb1.46Ni0.04Te3, we have also shown a comparison of ZT
+with recently published ZT of Bi2Te3-based materials at 433K as
+shown in Fig. 8(b) which stands for highest ZT at elevated tem-
+perature reported so far in this family of compounds. Further, the
+average ZT value was calculated using given equation [61]:
+ZTavg ¼
+ðTh
+Tc
+ZT dt
+Th  Tc
+(5)
+The average ZT was also estimated for optimized composition of
+present work using equation (5) which is observed to be ~1.1 and it
+is almost double than the average ZT of matrix Bi0.5Sb1.5Te3(ZTaver-
+age ~ 0.51) between 300K and 503K. Besides this we estimated the
+theoretical device conversion efﬁciency by conventional method
+for Bi0.5Sb1.46Ni0.04Te3; (x ¼ 0.04) which is presented in Fig. 8(c)
+using equation given below [3]:
+h ¼
+	DT
+Th
+
+0
+B
+B
+@
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+1 þ ZTavg
+p
+ 1
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+1 þ ZTavg
+p
+þ Tc
+Th
+1
+C
+C
+A
+(6)
+Interestingly, best performing composition Bi0.5Sb1.46Ni0.04Te3
+exhibits an efﬁciency of h~5.5% which is nearly twice than the
+matrix efﬁciency (h ~3.1%) that makes this material to be suitable
+for increasing the module efﬁciency.
+In order to have an idea of thermoelectric performance of ma-
+terial, output power density Pd is an important parameter which
+related to dimensions of TE legs and materials properties through
+CTD model [61]:
+Pd ¼
+ðPFÞengðTh  TcÞ2
+4L
+(7)
+Here PFeng ¼ engineering power factor, T ~ Th ¼ temperature of
+hot side and Tc ¼ temperature of cold side. The calculated Pd with
+the assumption of cubic TE legs of length L ¼ 0.2 cm and Tc ¼ 300K
+Fig. 7. (a) Thermal conductivity (kL) (b) electronic thermal conductivity (ke) and (c) kLþkb on increasing temperature from room temperature to 505K of Bi0.5Sb1.5-xNixTe3 (x ¼ 0,
+0.01, 0.04 and 0.08).
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1270
+
+--- PAGE 8/11 ---
+as shown in inset of ﬁgure which is presented in Fig. 9(a) The ZTeng
+was also determined using equation [62,63]:
+ZTeng ¼ ZengDT ¼
+ ðTh
+Tc
+aðTÞdT
+!2
+ðTh
+Tc
+rðTÞdT*
+ðTh
+Tc
+kðTÞdT
+DT
+(8)
+¼
+PFeng
+ðTh
+Tc
+kðThÞdT
+DT
+(9)
+Here ZTeng ¼ engineered ZT, the calculated ZTeng was shown in
+Fig. 9(b). One can clearly observe that ZTeng for Bi0.5Sb1.46Ni0.04Te3
+was observed to be higher than the ZTeng of Bi0.5Sb1.5Te3.
+3.4. Weighted mobility and quality factor
+The weighted mobility is an effective parameter to gauge the
+potential electrical transport properties and thermoelectric perfor-
+mance. Therefore, we have also calculated the critical thermoelectric
+quality factor, weighted mobility mw using experimental Seebeck and
+electrical conductivity data to understand the role of Ni in Bi0.5Sb1.5-
+xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) [64,65]. The mw can be estimated
+by using the below following expression as [66,67]:
+mw ¼
+3s
+8peF0ðhÞ
+ 
+h2
+2mekBT
+!
+3
+2
+(10)
+in which me, e and F0ðhÞare electron mass, electron charge and
+Fermi integral with n ¼ 0 [68] and can be characterized by:
+Fig. 8. (a) Temperature-dependent ﬁgure of merit ZT of Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) (b) Comparison of ZT of present work with recently reported ZT at 433K and (c)
+theoretical calculated device efﬁciency with DT of matrix Bi0.5Sb1.5Te3 and Bi0.5Sb1.46Ni0.04Te3.
+Fig. 9. (a) Output power density (Pd) and (b) ZTeng with DT of Bi0.5Sb1.5Te3 and optimized composition Bi0.5Sb1.46Ni0.04Te3.
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1271
+
+--- PAGE 9/11 ---
+F0ðhÞ ¼
+ð∞
+0
+xn
+1 þ exh dx
+(11)
+a ¼ ±kB
+e
+8
+>
+>
+>
+>
+>
+<
+>
+>
+>
+>
+>
+:
+	
+r þ 5
+2
+
+Frþ3
+2ðhÞ
+ðr þ 3=2ÞFrþ1=2ðhÞ  h
+9
+>
+>
+>
+>
+>
+=
+>
+>
+>
+>
+>
+;
+(12)
+Where r ¼ scattering factor, h ¼ reduced chemical potential and
+here r ¼ 1/2 [66]. The calculated mw with increasing temperature
+of Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) is presented in
+Fig.10(a). The mw increases on increasing the Ni content in Bi0.5Sb1.5-
+xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) at room temperature while with
+rising temperature, the mw decreases for all samples. This declines
+the trend of mw with temperature following the relation T3/2
+because of presence of acoustic pho non scattering [69]. The
+enhancement of weighted mobility is found to be extremely high at
+room temperature and approaching to mw~ 929 cm2 V1 s1 for
+Bi0.5Sb1.46Ni-0.04Te3 from mw~212 cm2 V1 s1 of undoped sample
+Bi0.5Sb1.5Te3.
+The several strategies deployed so far and several models
+relating to s, a and k thermoelectric parameters originates a
+dimensionless parameter so called quality factor (B) which gives
+direct estimation of performance of materials and is deﬁned by
+Refs. [70,71],
+B ¼ 5:745  106 m
+kL
+	m*
+m0
+
+3
+2
+T
+5
+2
+(13)
+Further, Weishu et al. [72] modiﬁed the expression of B by
+connecting few fundamental parameters U*(m
+	
+m*
+m0
+
+3
+2
+), kL and Eg for
+direct assessment of performance of thermoelectric materials and
+was further simpliﬁed as:
+B* ¼ 6:668  102U*
+kL
+Eg
+(14)
+Where Eg is band gap and kL is lattice thermal conductivity. The
+quality factor; B* has been considered as an effective tool to quickly
+identify the performance of materials instead of checking k, a and s.
+Higher the value of B*, larger the ZT of materials. Thus, the quality
+factor B* is usually considered as a guiding tool to explore better
+thermoelectric materials and provides an excellent means of
+additional control to optimize high ZT as U*, Eg and kL are not
+obviously dependent on each other.
+Therefore, the performance of material by plotting the esti-
+mated B*using equation (14) for Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04
+and 0.08) with ZT and carrier concentration is also displayed in
+Fig. 10(b). It should be noted that enhanced B* was achieved in Ni
+doped Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) samples. It was
+realized that a synergetic optimization in carrier concentration and
+quality factor B* takes place via Ni-doping in Bi0.5Sb1.5-xNixTe3
+which boosts the ZT value of Ni doped Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01,
+0.04 and 0.08) samples from ZT~ 0.29 of bare Bi0.5Sb1.5Te3 to ZT~
+1.38 of Bi0.5Sb1.46Ni0.04Te3 at 433K as obvious in Fig. 8(a).
+4. Conclusion
+In summary we have successfully synthesized a series of Ni
+doped Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and 0.08) materials. Ni
+doping on Sb site primarily enhances the carrier concentration and
+suppresses the excitation of minority charge carriers. This results to
+high electrical conductivity ~440% larger than the Bi0.5Sb1.5Te3 and
+enhanced Seebeck coefﬁcient at high temperature due to sup-
+pression of intrinsic charge carriers. In addition to this, Ni doping
+tends to substitute at Bi/Sb site which results the mass ﬂuctuations,
+tilted lattice planes and strain ﬁeld domains which substantially
+enhance the phonon scattering and reduces lattice thermal con-
+ductivity. As a result, high ZT ~1.38 at 433K and average ZT ~0.51
+between
+300K
+and
+500K
+was
+optimized
+for
+composition
+Bi0.5Sb1.46Ni0.04Te4. The theoretical TE conversion device efﬁciency
+for Bi0.5Sb1.46Ni0.04Te3 was noted to be around, h~5.1% which is
+much larger than that of matrix Bi0.5Sb1.5Te3 (h~3.1%). Further, we
+strongly believe that suitable variants of dopants in this family of
+compound can further maximize peak ZT at relatively higher tem-
+perature to extend the functionality of this class of materials for TE
+power generation.
+Declaration of competing interest
+There are no conﬂicts to declare.
+Acknowledgement
+This work is dedicated to our late great mentor, Prof S.
+Auluck who has passed away recently and has been the co-
+author in this work. One of the authors, SB greatly acknowl-
+edges ﬁnancial support P90802 from University Grant Commission
+Fig. 10. (a) Temperature dependence weighted mobility (b) quality factor and ZT with carrier concentrations (with increasing Ni content) in Bi0.5Sb1.5-xNixTe3 (x ¼ 0, 0.01, 0.04 and
+0.08).
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1272
+
+--- PAGE 10/11 ---
+INDIA Authors highly acknowledge Dr. Anupama Singh and Mr.
+Hemant Sharma for TE measurement. We highly acknowledge Dr.
+Jiji Pulikkotil for his kind support in DFT analysis. One of the au-
+thors, SA would like to acknowledge the use of the High-
+Performance Computing (HPC) facilities at the Physics Depart-
+ment of the Indian Institute of Technology in Kanpur (IITK), Intra-
+University Accelerator Centre (IUAC) in New Delhi, Institute of
+Mathematical Sciences (IMSC) in Chennai, and Council of Scientiﬁc
+and Industrial Research Fourth Paradigm Institute (CSIR-4PI) at
+Bengaluru and University of Hyderabad in Hyderabad.
+References
+[1] Rowe DM, Rowe David michael. Introduction. In: CRC handbook of thermo-
+electrics. https://doi.org/10.1016/S0960-1481(98)00512-6; 1995.
+[2] Nolas GS, Sharp J, Goldsmid J. Thermoelectrics: basic principles and new
+materials developments, vol. 45. Springer Science & Business Media; 2013.
+[3] Nolas GS, Sharp J, Thermoelectrics HJG. Basic principles and new materials
+developments. Thermoelectrics. Springer; 2001.
+[4] Snyder GJ, Toberer ES. Complex thermoelectric materials. Nat Mater 2008;7:
+105e14. https://doi.org/10.1038/nmat2090.
+[5] Bano S, Kumar A, Govind B, Khan AH, Ashok A, Misra DK. Room temperature
+Bi2Te3-based thermoelectric materials with high performance. J Mater Sci
+Mater
+Electron
+2020;31:8607e17.
+https://doi.org/10.1007/s10854-020-
+03396-6.
+[6] Bano S, Padmavati MVG, Singh A, Gandhi M, Upadhyay M, Dhakate SR, et al.
+Materials Science in Semiconductor Processing optimization of thermoelectric
+properties 2020;120:1e8.
+[7] Bano S, Govind B, Kumar A, Misra DK. Ni-doped Bi0.5Sb1.5Te3 single crystal: a
+potential functional material for thermoelectricity, topological insulator, and
+optoelectronics. J Mater Sci Mater Electron n.d. https://doi.org/10.1007/
+s10854-020-04128-6.
+[8] Bhardwaj A, Misra DK. Enhancing thermoelectric properties of a p-type
+Mg3Sb2- based Zintl phase compound by Pb substitution in the anionic
+framework. RSC Adv 2014;4:34552e60. https://doi.org/10.1039/C4RA04889J.
+[9] Lensch-Falk Pei J, Toberer ES, Medlin DL, Snyder GJ. Adv Funct Mater 2011;21:
+241.
+[10] Kumar A, Chaturvedi KM, Bhardwaj A, Govind B, Bano S, Misra D. Implication
+of nanostructuring of bulk nanocomposite Ti9Ni7Sn8 on the optimization of
+high thermoelectric performance. Mater Renew Sustain Energy 2020;9.
+https://doi.org/10.1007/s40243-020-00172-8.
+[11] Misra DK, Bhardwaj A, Singh S. Enhanced thermoelectric performance of a
+new half-Heusler derivative Zr 9 Ni 7 Sn 8 bulk nanocomposite: enhanced
+electrical conductivity and low thermal conductivity. J Mater Chem A 2014;2:
+11913e21.
+[12] Bhardwaj A, Misra DK, Pulikkotil JJ, Auluck S, Dhar A, Budhani RC. Implications
+of nanostructuring on the thermoelectric properties in half-Heusler alloys.
+Appl Phys Lett 2012;101. https://doi.org/10.1063/1.4754570.
+[13] Minnich AJ, Dresselhaus MS, Ren ZF, Chen G. Bulk nanostructured thermo-
+electric materials: current research and future prospects. Energy Environ Sci
+2009;2:466.
+[14] Duan S, Cui Y, Chen X, Yi W, Liu Y, Liu X. Ultrahigh thermoelectric perfor-
+mance realized in black phosphorus system by favorable band engineering
+through group VA doping. Adv Funct Mater 2019;29. 1904346.
+[15] Dong J, Sun F-H, Tang H, Pei J, Zhuang H-L, Hu H-H, et al. Medium-temper-
+ature thermoelectric GeTe: vacancy suppression and band structure engi-
+neering leading to high performance. Energy Environ Sci 2019;12:1396e403.
+[16] Moshwan R, Liu W-D, Shi X-L, Wang Y-P, Zou J, Chen Z-G. Realizing high
+thermoelectric properties of SnTe via synergistic band engineering and
+structure engineering. Nano Energy 2019;65. 104056.
+[17] Pei Y, Shi X, LaLonde A, Wang H, Chen L, Snyder GJ. Convergence of electronic
+bands for high performance bulk thermoelectrics. Nature 2011;473:66e9.
+https://doi.org/10.1038/nature09996.
+[18] Bhardwaj A, Rajput A, Shukla AK, Pulikkotil JJ, Srivastava AK, Dhar A, et al.
+Mg3Sb2-based Zintl compound: a non-toxic{,} inexpensive and abundant
+thermoelectric material for power generation. RSC Adv 2013;3:8504e16.
+https://doi.org/10.1039/C3RA40457A.
+[19] Gao P, Lu X, Berkun I, Schmidt RD, Case ED, Hogan TP. Reduced lattice thermal
+conductivity in Bi-doped Mg2Si0.4Sn0.6. Appl Phys Lett 2014;105:2e7.
+https://doi.org/10.1063/1.4901178.
+[20] Bhardwaj A, Shukla AK, Dhakate SR, Misra DK. Graphene boosts thermo-
+electric performance of a Zintl phase compound. RSC Adv 2015;5:11058e70.
+[21] Fu C, Bai S, Liu Y, Tang Y, Chen L, Zhao X, et al. Realizing high ﬁgure of merit in
+heavy-band p-type half-Heusler thermoelectric materials. Nat Commun
+2015;6:8144.
+[22] Zhang Q, He J, Zhu TJ, Zhang SN, Zhao XB, Tritt TM. High ﬁgures of merit and
+natural nanostructures in Mg 2 Si 0.4 Sn 0.6 based thermoelectric materials.
+Appl Phys Lett 2008;93. 102109.
+[23] Guan M, Zhao K, Qiu P, Ren D, Shi X, Chen L. Enhanced thermoelectric per-
+formance of quaternary Cu₂e₂ₓAg₂ₓSe₁eₓSₓ liquid-like chalcogenides. ACS
+Appl Mater Interfaces 2019.
+[24] Chauhan NS, Bathula S, Gahtori B, Kolen’ko YV, Dhar A. Enhanced thermo-
+electric performance in Hf-free p-type (Ti, Zr) CoSb half-heusler alloys.
+J Electron Mater 2019;48:6700e9.
+[25] Du Z, He J, Chen X, Yan M, Zhu J, Liu Y. Point defect engineering in thermo-
+electric study of InSb. Intermetallics 2019;112. 106528.
+[26] Feng Z, Zhang X, Wang Y, Zhang J, Jia T, Cao B, et al. Thermoelectric optimi-
+zation of AgBiS e 2 by defect engineering for room-temperature applications.
+Phys Rev B 2019;99. 155203.
+[27] An D, Chen S, Lu Z, Li R, Chen W, Fan W, et al. Low thermal conductivity and
+optimized thermoelectric properties of p-type TeeSb₂Se₃: synergistic effect of
+doping and defect engineering. 2019.
+[28] Mao J, Wu Y, Song S, Zhu Q, Shuai J, Liu Z, et al. Defect engineering for realizing
+high thermoelectric performance in n-type Mg3Sb2-based materials. ACS
+Energy Lett 2017;2:2245e50.
+[29] Poudel B, Hao Q, Ma Y, Lan Y, Minnich A, Yu B, et al. High-thermoelectric
+performance of nanostructured bismuth antimony telluride bulk alloys. Sci-
+ence 2008;320(80):634e8.
+[30] Yu S, Yang J, Wu Y, Han Z, Lu J, Xie Y, et al. A new low temperature one-step
+route to metal chalcogenide semiconductors: PbE, Bi 2 E 3 (E¼ S, Se, Te).
+J Mater Chem 1998;8:1949e51.
+[31] Anderson ME, Bharadwaya SSN, Schaak RE. Modiﬁed polyol synthesis of bulk-
+scale nanostructured bismuth antimony telluride. J Mater Chem 2010;20:
+8362e7. https://doi.org/10.1039/C0JM01424A.
+[32] Hsu KF, Loo S, Guo F, Chen W, Dyck JS, Uher C, et al. Cubic AgPbmSbTe2þ m:
+bulk
+thermoelectric
+materials
+with
+high
+ﬁgure
+of
+merit.
+Science
+2004;303(80):818e21.
+[33] Ahn K, Biswas K, He J, Chung I4, Dravid V, Kanatzidis MG. Energy Environ Sci
+2013;6:5.
+[34] Sootsman JR, Kong H, Uher C, D’Angelo JJ, Wu C, Hogan TP, et al. Large en-
+hancements in the thermoelectric power factor of bulk PbTe at high tem-
+perature by synergistic nanostructuring. Angew Chem 2008;120:8746e50.
+[35] Joshi G, Lee H, Lan Y, Wang X, Zhu G, Wang D, et al. Enhanced thermoelectric
+ﬁgure-of-merit in nanostructured p-type silicon germanium bulk alloys. Nano
+Lett 2008;8:4670e4.
+[36] Basu R, Bhattacharya S, Bhatt R, Roy M, Ahmad S, Singh A, et al. Improved
+thermoelectric performance of hot pressed nanostructured n-type SiGe bulk
+alloys. J Mater Chem A 2014;2:6922e30.
+[37] Brown SR, Kauzlarich SM, Gascoin F, Snyder GJ. Yb14MnSb11: new high ef-
+ﬁciency thermoelectric material for power generation. Chem Mater 2006;18:
+1873e7.
+[38] Snyder GJ, Christensen M, Nishibori E, Caillat T, Iversen BB. Disordered zinc in
+Zn 4 Sb 3 with phonon-glass and electron-crystal thermoelectric properties.
+Nat Mater 2004;3:458e63.
+[39] Bux SK, Zevalkink A, Janka O, Uhl D, Kauzlarich S, Snyder JG, et al. Glass-like
+lattice thermal conductivity and high thermoelectric efﬁciency in Yb 9 Mn 4.2
+Sb 9. J Mater Chem A 2014;2:215e20.
+[40] Zhang Q, Liao J, Tang Y, Gu M, Ming C, Qiu P, et al. Realizing a thermoelectric
+conversion efﬁciency of 12% in bismuth telluride/skutterudite segmented
+modules through full-parameter optimization and energy-loss minimized
+integration. Energy Environ Sci 2017;10:956e63.
+[41] Goldsmid HJ. Electronic refrigeration. Pion Ltd; 1986.
+[42] Tritt TM. Thermal conductivity: theory, properties, and applications. Springer
+Science & Business Media; 2005.
+[43] Hu L-P, Zhu T-J, Wang Y-G, Xie H-H, Xu Z-J, Zhao X-B. Shifting up the optimum
+ﬁgure of merit of P-type bismuth telluride-based thermoelectric materials for
+power generation by suppressing intrinsic conduction. NPG Asia Mater
+2014;6:e88.
+[44] Tang Z, Hu L, Zhu T, Liu X, Zhao X. High performance n-type bismuth telluride
+based alloys for mid-temperature power generation. J Mater Chem C 2015;3:
+10597e603.
+[45] Xu B, Agne MT, Feng T, Chasapis TC, Ruan X, Zhou Y, et al. Nanocomposites
+from solution-synthesized PbTe-BiSbTe Nanoheterostructure with Unity
+ﬁgure of merit at low-medium temperatures (500e600 K). Adv Mater
+2017;29. 1605140.
+[46] Hu LP, Zhu TJ, Yue XQ, Liu XH, Wang YG, Xu ZJ, et al. Enhanced ﬁgure of merit
+in antimony telluride thermoelectric materials by IneAg co-alloying for mid-
+temperature power generation. Acta Mater 2015;85:270e8.
+[47] Kim H, Lee KH, Yoo J, Youn J, Roh JW, Kim S, et al. Effect of substitutional Pb
+doping on bipolar and lattice thermal conductivity in p-type Bi0. 48Sb1.
+52Te3. Materials (Basel) 2017;10:763.
+[48] Qin H, Liu Y, Zhang Z, Wang Y, Cao J, Cai W, et al. Improved thermoelectric
+performance of p-type Bi 0.5 Sb 1.5 Te 3 through Mn doping at elevated
+temperature.
+Mater
+Today
+Phys
+2018;6:31e7.
+https://doi.org/10.1016/
+j.mtphys.2018.07.002.
+[49] Xing T, Liu R, Hao F, Qiu P, Ren D, Shi X, et al. Suppressed intrinsic excitation
+and enhanced thermoelectric performance in Ag: XBi0.5Sb1.5- xTe3. J Mater
+Chem C 2017;5:12619e28. https://doi.org/10.1039/c7tc04573e.
+[50] Pan Y, Aydemir U, Sun F, Wu C, Chasapis TC, Snyder GJ, Li J. Self-tuning n-type
+Bi2 (Te, Se) 3/SiC thermoelectric nanocomposites to realize high performances
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1273
+
+--- PAGE 11/11 ---
+up to 300 C. Adv Sci 2017;4. 1700259.
+[51] Blaha P, Schwarz K, Madsen GKH, Kvasnicka D, Luitz J. wien2k. An augment pl
+Waveþ local orbitals progr calc cryst prop. 2001.
+[52] Madsen GKH, Singh DJ. BoltzTraP. A code for calculating band-structure
+dependent quantities. Comput Phys Commun 2006;175:67e71.
+[53] Serrano-Sanchez F, Gharsallah M, Nemes NM, Biskup N, Varela M, Martínez JL,
+et al. Enhanced ﬁgure of merit in nanostructured (Bi,Sb)2Te3 with optimized
+composition, prepared by a straightforward arc-melting procedure. Sci Rep
+2017;7:6277. https://doi.org/10.1038/s41598-017-05428-4.
+[54] Perdew JP, Burke K, Ernzerhof M. Generalized gradient approximation made
+simple. Phys Rev Lett 1996;77:3865.
+[55] Kim K, Kim G, Lee H, Lee KH, Lee W. Band engineering and tuning thermo-
+electric transport properties of p-type Bi0. 52Sb1. 48Te3 by Pb doping for low-
+temperature power generation. Scripta Mater 2018;145:41e4.
+[56] Bhandari CM, Rowe DM. CRC Handbook of thermoelectrics. Boca Raton, FL:
+CRC Press; 1995. p. 49.
+[57] Xu Z, Wu H, Zhu T, Fu C, Liu X, Hu L, et al. Attaining high mid-temperature
+performance in (Bi, Sb) 2 Te 3 thermoelectric materials via synergistic opti-
+mization. NPG Asia Mater 2016;8:e302.
+[58] Li J, Tan Q, Li J, Liu D, Li F, Li Z, et al. BiSbTe-based nanocomposites with high
+ZT: the effect of SiC nanodispersion on thermoelectric properties. Adv Funct
+Mater 2013;23:4317e23.
+[60] Kaibe H, Tanaka Y, Sakata M, Nishida I. Anisotropic galvanomagnetic and
+thermoelectric properties of n-type Bi2Te3 single crystal with the composi-
+tion of a useful thermoelectric cooling material. J Phys Chem Solid 1989;50:
+945e50.
+[61] He R, Kraemer D, Mao J, Zeng L, Jie Q, Lan Y, et al. Achieving high power factor
+and output power density in p-type half-Heuslers Nb1-xTixFeSb. Proc Natl
+Acad Sci 2016;113:13576e81.
+[62] Kim HS, Liu W, Chen G, Chu C-W, Ren Z. Relationship between thermoelectric
+ﬁgure of merit and energy conversion efﬁciency. Proc Natl Acad Sci 2015;112:
+8205e10.
+[63] Kim HS, Liu W, Ren Z. The bridge between the materials and devices of
+thermoelectric power generators. Energy Environ Sci 2017;10:69e85.
+[64] Imasato K, Fu C, Pan Y, Wood M, Kuo JJ, Felser C, et al. Metallic n-type Mg3Sb2
+single crystals demonstrate the absence of ionized impurity scattering and
+enhanced thermoelectric performance. Adv Mater 2020;32. 1908218.
+[65] Zevalkink A, Smiadak DM, Blackburn JL, Ferguson AJ, Chabinyc ML, Delaire O,
+et al. A practical ﬁeld guide to thermoelectrics: fundamentals, synthesis, and
+characterization. Appl Phys Rev 2018;5. 21303.
+[66] Xiao Y, Wang D, Zhang Y, Chen C, Zhang S, Wang K, et al. Band sharpening and
+band alignment enable high quality factor to enhance thermoelectric per-
+formance in n-type PbS. J Am Chem Soc 2020;142:4051e60.
+[67] Zhao Q, Qin B, Wang D, Qiu Y, Zhao L-D. Realizing high thermoelectric per-
+formance in polycrystalline SnSe via silver doping and germanium alloying.
+ACS
+Appl
+Energy
+Mater
+2020;3:2049e54.
+https://doi.org/10.1021/
+acsaem.9b01475.
+[68] Qin B, He W, Zhao LD. Estimation of the potential performance in p-type SnSe
+crystals through evaluating weighted mobility and effective mass. J Mater
+2020;6:671e6. https://doi.org/10.1016/j.jmat.2020.06.003.
+[69] Kuo JJ, Kang SD, Imasato K, Tamaki H, Ohno S, Kanno T, et al. Grain boundary
+dominated charge transport in Mg 3 Sb 2-based compounds. Energy Environ
+Sci 2018;11:429e34.
+[70] Chasmar RP, Stratton R. The thermoelectric ﬁgure of merit and its relation to
+thermoelectric generators. Int J Electron 1959;7:52e72.
+[71] Tuomi D. Thermoelectricity: VII. The Seebeck quality factor, a semiconductor
+characterization tool. J Electrochem Soc 1984;131:2101.
+[72] Liu W, Zhou J, Jie Q, Li Y, Kim HS, Bao J, et al. New insight into the material
+parameter B to understand the enhanced thermoelectric performance of Mg 2
+Sn 1 x y Ge x Sb y. Energy Environ Sci 2016;9:530e9.
+Miss. Sahiba Bano is a Senior Research Fellow (SRF) at
+CSIR-National Physical Laboratory, New Delhi, India regis-
+tered for Ph.D. at the Academy of Scientiﬁc and Innovative
+Research (AcSIR), India. She is NET-JRF qualiﬁed (June
+2016). She completed Master degree in Physics from CCS
+University, India and graduation degree from Delhi Univer-
+sity (Kalindi College), India. Her current research interest
+focuses development of high ZT thermoelectric materials.
+Dr. D. K. Misra is a Ph.D. in Physics from Banaras Hindu
+University, India and is currently working in thermoelectric
+and magnetic materials at CSIR-National Physical Labora-
+tory, India with capacity of Principal Scientist. He has
+worked as Post-Doctoral Fellow at Advanced Materials
+Research Institute (AMRI), University of New Orleans,
+New Orleans, LA, United States, Post-Doctoral Research
+Associate at Department of Materials Science and Engineer-
+ing, Yonsei University, Seoul, South Korea under Brain
+Korea-21 programme, funded by Korean ministry of science
+and technology and Post Doctorate Research Associate
+(DRDO-IISC Joint Project) at Department of Materials Sci-
+ence and Engineering, Indian Institute of Science (IISc),
+Bangalore, Karnataka, India. He has published more than
+70 research papers in scientiﬁc journals of International
+repute and presented his research work in more than 25
+National and International conferences. He has been
+worked as Project Investigators of DRDO and CSIR Interna-
+tional Projects.
+Dr. J.S. Tawale is a technical ofﬁcer of scanning electron
+microscopy at CSIR-NPL. His research area focuses material
+science, electron microscopy, nanomaterials and humidity
+sensors.
+Dr. Sushil Auluck is a Ph.D in Physics from University of
+Chicago. He received master degree in Physics from Delhi
+University. His research interest is in Experimental: dhva
+effect measurements Theoretical : Electronic band struc-
+ture, Fermi surfaces, magnetism, Optical, transport prop-
+erties of metals and inter-metallic compounds using PPs,
+interpolation ,KKR,mixed basis,LMTO,FPLAPW,FLMTO
+methods. He has 270 published papers and received Delhi
+Univ Entrance Scholarship 1962-1965 and 1965-67, Career
+Award of Univ Grants Commission (India ) 1980.
+S. Bano, D.K. Misra, J.S. Tawale et al.
+Journal of Materiomics 7 (2021) 1264e1274
+1274

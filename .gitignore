@@ -28,3 +28,6 @@ data/interim/pdf_extraction/text_dumps/
 
 # Local Zotero file mapping, download logs and local-only exports
 data/localization/
+
+# Keep all PDFs local, including exported manuscripts and figures.
+*.[pP][dD][fF]

@@ -1,0 +1,868 @@
+--- PAGE 1/18 ---
+iScience
+Article
+Bismuth Telluride Thermoelectrics with 8% Module
+Efﬁciency for Waste Heat Recovery Application
+Amin
+Nozariasbmarz,
+Bed Poudel,
+Wenjie Li, Han
+Byul Kang,
+Hangtian Zhu,
+Shashank Priya
+aln192@psu.edu (A.N.)
+sup103@psu.edu (S.P.)
+HIGHLIGHTS
+Signiﬁcant improvement
+in design of bismuth
+telluride alloys is
+demonstrated
+High peak and average zT
+are obtained in both p-
+and n-type bismuth
+telluride alloys
+Thermoelectric generator
+with conversion efﬁciency
+of 8% is fabricated
+High efﬁciency
+accelerates the transition
+of TEGs for waste heat
+recovery
+Nozariasbmarz et al., iScience
+23, 101340
+July 24, 2020 ª 2020 The
+Authors.
+https://doi.org/10.1016/
+j.isci.2020.101340
+ll
+OPEN ACCESS
+
+--- PAGE 2/18 ---
+iScience
+Article
+Bismuth Telluride Thermoelectrics
+with 8% Module Efﬁciency
+for Waste Heat Recovery Application
+Amin Nozariasbmarz,1,2,* Bed Poudel,1 Wenjie Li,1 Han Byul Kang,1 Hangtian Zhu,1 and Shashank Priya1,*
+SUMMARY
+Thermoelectric generators (TEGs) offer cost-effective and sustainable solid-state
+energy conversion mechanism from wasted heat into useful electrical power.
+Thermoelectric (TE) materials based upon bismuth telluride (BiTe) systems are
+widely utilized in applications ranging from energy generation to sensing to cool-
+ing. There is demand for BiTe materials with high ﬁgure of merit (zT) and TEG
+modules with high conversion efﬁciency over intermediate temperatures
+(25C–250C). Here we provide fundamental breakthrough in design of BiTe-
+based TE materials and utilize them to demonstrate modules with outstanding
+conversion efﬁciency of 8%, which is 40% higher compared with state-of-the-
+art commercial modules. The average zT of 1.08 for p-type and 0.84 for n-type bis-
+muth telluride alloys is obtained between 25 and 250C. The signiﬁcant enhance-
+ment in zT is achieved through compositional and defect engineering in both p-
+and n-type materials. The high conversion efﬁciency accelerates the transition
+of TEGs for waste heat recovery.
+INTRODUCTION
+It is estimated that ~70% of the energy produced worldwide is rejected into the environment mostly in the
+form of waste heat (Forman et al., 2016). A sustainable, cost-effective, and efﬁcient way to recover some
+fraction of the wasted heat would have great impact on overall renewable energy production and in
+reducing carbon footprint. One of the promising ways to recover thermal energy is through thermoelectric
+generators (TEGs). TEGs are silent solid-state devices with no moving parts and utilize environmentally
+sustainable materials (Bell, 2008; Snyder and Toberer, 2008). The challenge with TEGs has been their
+low conversion efﬁciency, which is one of the main obstacles in their widespread application. The theoret-
+ical conversion efﬁciency (hmax) of TEGs is expressed by Equation (1) (Goldsmid, 1995):
+hmax =
+TH  TC
+TH
+
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+1 + ðzTÞavg
+q
+ 1
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+1 + ðzTÞavg
+q
++
+
+TC
+TH
+
+(Equation 1)
+where TC and TH are cold and hot side temperatures, respectively, and (zT)avg is the average thermoelectric
+(TE) materials ﬁgure-of-merit. zT is a dimensionless materials-dependent component that is deﬁned by
+Equation (2):
+zT = sS2
+k T
+(Equation 2)
+where s, S, k, and T are electrical conductivity, Seebeck coefﬁcient, total thermal conductivity (including
+electronic [kElectronic], lattice [kLattice], and bipolar [kBipolar] thermal conductivities), and absolute tempera-
+ture, respectively (Snyder and Toberer, 2008). The term sS2 is known as power factor (PF). It is known that
+high PF is an important factor toward enhancing the output power of a TEG (Liu et al., 2016; He et al., 2016);
+however, it is not sufﬁcient to improve TEG’s conversion efﬁciency, which is mainly dependent on zT.
+In the literature, the primary research focus has been on improving the peak zT, i.e., (zT)peak, by manipu-
+lating electron and phonon transport properties through different techniques such as nanoinclusions
+(Nozariasbmarz et al., 2016; Kang et al., 2020), band gap engineering (Pei et al., 2012; Zhu et al., 2018),
+1Department of Materials
+Science and Engineering,
+Pennsylvania State University,
+University Park, PA 16802,
+USA
+2Lead Contact
+*Correspondence:
+aln192@psu.edu (A.N.),
+sup103@psu.edu (S.P.)
+https://doi.org/10.1016/j.isci.
+2020.101340
+iScience 23, 101340, July 24, 2020 ª 2020 The Authors.
+This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+1
+ll
+OPEN ACCESS
+
+--- PAGE 3/18 ---
+formation of resonant dopant states (Chen et al., 2017; Tan et al., 2015), energy ﬁltering effect (Liang et al.,
+2017), all-scale hierarchical architectures (Biswas et al., 2012), and mitigation of lattice strain (Chen et al.,
+2015). These techniques do not assure high conversion efﬁciency of TEGs mainly due to the low (zT)avg
+or high device contact resistance. In general, the efﬁciency of a TEG can be improved by (1) high (zT)avg
+of TE materials (Equation 1), (2) large temperature gradient (Equation 1), (3) appropriate TEG design to
+minimize the heat loss (Rowe and Min, 1996; Kishore et al., 2020), and (4) small electrical and thermal con-
+tact resistances at the junction of TE materials and substrate mainly controlled by the quality of contact
+metallization of the TE materials, device fabrication process, soldering/brazing material, and interconnect
+electrodes (Bjørk, 2015; Nozariasbmarz et al., 2019a). All these factors should be considered in the design
+and fabrication of the TEGs with high efﬁciency. Fabrication of reliable low-resistance electrical contacts
+between TE legs and headers has been difﬁcult to accomplish in TE device fabrication (Joshi and Poudel,
+2016; Feng et al., 2013). At the device level, thermal contact resistance at the TE leg/metal interconnect
+junction and metal interconnect/ceramic substrate, as well as the thermal conductivity of the ceramic sub-
+strate affects the temperature distribution and drop across the TEG (Liu and Bai, 2019). Thus, a comprehen-
+sive strategy is required for designing high-efﬁciency TEGs that comprises materials for TE legs, soldering/
+brazing, metallization, interconnects, and headers (Kishore et al., 2020). This article addresses these as-
+pects ranging from materials to TE modules. We demonstrate p- and n-type bismuth telluride (BiTe) alloys
+with high (zT)avg leading to efﬁcient module performance for waste heat recovery application in the tem-
+perature range of 25 to 250C.
+RESULTS
+Theoretically, the conversion efﬁciency of TEGs is enhanced by augmented temperature difference (DT)
+and (zT)avg (Figure 1A). In ideal conditions, at a DT of 230C, the hmax of a module with (zT)avg equal to
+0.8, 1, 1.2, and 1.4 is 7.9%, 9.3%, 10.4%, and 11.5%, respectively. However, there is a deviation between
+the theoretical and experimental values of the efﬁciency mainly due to the parasitic losses through the
+TE legs and junctions. Also, the deviation arises because the actual TE leg temperature is lower than the
+measured external temperature of hot and cold side headers. Figure 1B shows the schematic of a single
+couple TEG module investigated in this study. Top and bottom headers are made of aluminum nitride
+(AlN), which has high thermal conductivity but low electrical conductivity, to efﬁciently conduct the heat
+from heater to TEG. The copper (Cu) interconnects provide the series electrical connection. The joining
+material makes electrical and thermal conduction between legs and headers; and ﬁnally, there are p-
+and n-type TE legs. The sample IDs, compositions, and synthesis process of the TE legs are deﬁned in Table
+S1 (see Transparent Methods). Type (I) module is constructed using Type (I)-p (Bi0.5Sb1.5Te3) and Type (I)-n
+(Bi2Te2.7Se0.3S0.01) materials, and Type (II) module is constructed using Type (II)-p (Bi0.4Sb1.6Te3) and Type
+(II)-n (Bi2Te2.7Se0.3S0.01Cu0.01) materials.
+To validate the performance of synthesized materials, single couple modules were fabricated using Type (I)
+and Type (II) materials (inset of Figure 1C). The performance of our modules is compared with a single
+couple fabricated using commercial p- and n-type materials acquired from Crystal Ltd. Type (II) module
+demonstrates 8% efﬁciency and 2.1 W/cm2 power density at DT = 230C, which is among the highest values
+reported in the literature for BiTe modules (Figures 1C and 1D). The efﬁciency and power of Type (I) module
+is found to be 6.7% and 0.92 W/cm2, respectively. The efﬁciency of both modules is ~15% less than theo-
+retical estimation (Figure 1A). Type (II) TEG module (inset of Figures 1C, S1, and S4) demonstrates 40% and
+15% higher conversion efﬁciency compared with the commercial crystalline materials and the best litera-
+ture value, respectively. A full TEG module comprises 18 couples, i.e., 36 p- and n- TE legs, thus it will
+exhibit 183 higher power compared with the single couple made using similar p- and n-type legs. Results
+in Figure 1E clearly demonstrate the quality of the module fabrication process where output power for full
+TEG module is found to be close to ~183 that of single couple over the wide temperature range.
+Figure 2 compares the TE properties of Type (I)-p, Type (II)-p, and commercial p-type BiTe alloys as function
+of temperature. The TE properties of commercial alloy are shown as a reference (Poudel et al., 2008). The
+electrical conductivity of all samples (Figure 2A) decreases with temperature due to the reduction of Hall
+mobility as a result of the electron-phonon scattering at high temperature. The electrical conductivity of
+Type (II)-p is higher than that of Type (I)-p in all temperature ranges, which is due to the higher carrier con-
+centration (Figures 2B and S2A). The difference between two samples compensates at higher tempera-
+tures. Carrier concentration in BiTe alloys is controlled through vacancies and antisite defects, wherein
+ll
+OPEN ACCESS
+2
+iScience 23, 101340, July 24, 2020
+iScience
+Article
+
+--- PAGE 4/18 ---
+Bi and Sb vacancies donate 3 holes and Te contributes 2 electrons, Bi on Te-site antisite defect donates one
+hole, and Te on Bi-site contributes one electron (Stterthwaite and Ure, 1957; Horak et al., 1986).
+The Seebeck coefﬁcient of Type (I)-p is higher up to ~200C; after that it converges to similar values as that
+of Type (II)-p (Figure 2B). At lower temperatures, due to lower carrier concentration in Type (I)-p, the elec-
+trical conductivity is lower as well. Higher carrier concentration generally results in lower absolute value of
+Seebeck coefﬁcient and higher electrical conductivity. Carrier concentration of Type (II)-p is higher than
+that of Type (I)-p up to 175C as Type (II)-p has higher doping. This explains why the Seebeck coefﬁcient
+of Type (II)-p is lower than that of Type (I)-p in this temperature range (Figures 2B and S2A). The PF of
+Type (II)-p is larger than Type (I)-p over all temperature ranges, which is due to its signiﬁcantly larger elec-
+trical conductivity (Figure 2C). This difference is constant at all temperature ranges. Type (II)-p and Type (I)-
+p samples have the maximum PF of 47 mW/cmK2 and 34 mW/cmK2, respectively. As shown in Figure 1D, the
+module fabricated from high-PF materials results in high output power.
+The combination of lattice and bipolar thermal conductivity (kLattice + kBipolar) of the samples is approxi-
+mately similar up to 200C, and then it deviates at high temperature (Figure 2D). The overall reduction
+of the total thermal conductivity of Type (II)-p up to 150C is due to the phonon scattering (Tritt, 2004),
+and it increases at higher temperatures due to the bipolar thermal conduction (Figure 2E). However, in
+Type (I)-p, the bipolar effect has shifted to room temperature and the total thermal conductivity monoton-
+ically increases with temperature. The notable drop in thermal conductivity of Type (I)-p is due to the reduc-
+tion in electronic part of thermal conductivity. This agrees with higher Seebeck coefﬁcient, i.e., reduced
+Figure 1. Conversion Efﬁciency, Output Power, and Components of Customized Single Couple TEG Module
+(A) Theoretical conversion efﬁciency (hmax) of TEGs versus temperature difference (DT) for different (zT)avg values. The
+black dashed arrow shows DT = 230C.
+(B) Schematic drawing of different components of customized single couple TEG module.
+(C) Conversion efﬁciency of the fabricated BiTe modules compared with commercial and state-of-the-art modules (Kuroki
+et al., 2014; Hao et al., 2016). The error bar indicates uncertainty of the conversion efﬁciency measurement. The inset is the
+actual fabricated single couple TEG module.
+(D) Output power density of the fabricated BiTe modules compared with commercial and state-of-the-art modules
+(Kuroki et al., 2014; Hao et al., 2016). The error bar indicates uncertainty of the output power measurement.
+(E) Comparison of the output power of single couple and full module (18 couples). The inset shows top and side views of
+the full module.
+See also Figures S1 and S4 and Table S1.
+ll
+OPEN ACCESS
+iScience 23, 101340, July 24, 2020
+3
+iScience
+Article
+
+--- PAGE 5/18 ---
+dopant concentration in Type (I)-p. The thermal conductivity of both samples is less than that of commercial
+p-type alloy in all temperature ranges.
+Figure 2F shows the comparison of the zT values versus temperature. Above 50C, zT of Type (II)-p is higher
+than that of Type (I)-p, and only at room temperature, Type (I)-p has higher zT. The (zT)peak of Type (I)-p and
+Type (II)-p is 1.3 and 1.25, respectively. The magnitude of zT~1.2 is maintained in a broad temperature
+range up to 150C in Type (II)-p resulting in high (zT)avg. Better TE properties above room temperature
+make this material suitable for low-grade waste heat recovery application, such as energy harvesting
+from hot-water pipes (Kishore et al., 2020). Type (I)-p with higher (zT)peak and lower thermal conductivity
+at room temperature is appropriate for speciﬁc applications that involve high heat sink/source contact
+resistance such as body heat harvesting (Nozariasbmarz et al., 2019a; 2020a, 2020b; Suarez et al., 2016)
+and body cooling (Kishore et al., 2019).
+Figure 3 compares the TE properties of the synthesized Type (I)-n and Type (II)-n BiTe alloys as function of
+temperature. The TE properties of a commercial n-type alloy are also shown for comparison (Hu et al.,
+2016). Similar to p-type samples, the electrical conductivity of both n-type samples (Figure 3A) decreases
+with temperature due to the reduction of Hall mobility as a result of the electron-phonon scattering at high
+temperatures. The electrical conductivity of Type (II)-n is higher than that of Type (I)-n in all temperature
+ranges (Figure 3A) due to the higher carrier concentration in Type (II)-n as shown in Figure S2B. This con-
+ﬁrms the donor behavior of Cu dopant. In n-type BiTe alloys, Se enhances Te vacancies, resulting in higher
+electronic contribution. Cu atoms can also enter the interstitial sites among four Te atoms, resulting in lat-
+tice expansion along <001> direction (Liu et al., 2011). Below 200C, Type (I)-n has higher absolute value of
+Seebeck coefﬁcient than Type (II)-n. Beyond 200C, their values converge (Figure 3B). The Seebeck
+Figure 2. Temperature-Dependent Thermoelectric Properties of the Synthesized p-Type Materials
+(A) Electrical conductivity.
+(B) Seebeck coefﬁcient.
+(C) Power factor (PF).
+(D) Lattice + bipolar thermal conductivity.
+(E) Total thermal conductivity.
+(F) zT for Type (I)-p, Type (II)-p, and commercial p-type BiTe alloys. The TE properties of commercial p-type alloy are
+shown for comparison.
+See also Figure S2A.
+ll
+OPEN ACCESS
+4
+iScience 23, 101340, July 24, 2020
+iScience
+Article
+
+--- PAGE 6/18 ---
+coefﬁcient of Type (II)-n barely changes with temperature. Carrier concentration of Type (II)-n is higher than
+Type (I)-n up to 175C. Type (II)-n has higher dopant concentration, which results in lower absolute value of
+Seebeck coefﬁcient compared to Type (I)-n in the temperature range considered here (Figures 3B and S2B).
+Both n-type samples have almost similar PF up to 100C. Above 100C, Type (II)-n has larger PF, mainly due
+to the higher electrical conductivity at elevated temperatures (Figure 3C). The maximum PF of both n-type
+samples is ~30 mW/cmK2, which is smaller than those of commercial n-type and all p-type samples. The
+magnitude of kLattice + kBipolar for the synthesized samples is similar at room temperature, and then it de-
+viates at higher temperatures due to the shifting of bipolar conduction to lower temperatures in Type (I)-n
+(Figure 3D). Addition of dopants shifts the onset temperature for bipolar effect to higher temperature by
+preventing the generation of minority carriers. The low kLattice of Type (II)-n is mainly due to the solid solu-
+tion alloying with sulfur and copper, which results in thermal conductivity reduction through point defect
+mechanism that induces localized strains and mass ﬂuctuations (Liu et al., 2013; Hu et al., 2014). As shown
+in Figure 3E, the total thermal conductivity of the synthesized samples is lower than that of commercial n-
+type alloy in all temperature ranges. The thermal conductivity of Type (I)-n is smaller than that of Type (II)-n
+up to 125C, after which it rapidly increases due to the strong bipolar effect. Although dopants are mainly
+used to tune the Fermi level by optimizing the carrier concentration, the alloying elements in Type (II)-n pro-
+vide atomic mass and size contrast compared with Bi-Te-Se matrix alloy, resulting in smaller thermal con-
+ductivity at high temperature.
+Figure 3F demonstrates zT comparison of n-type samples versus temperature. Type (I)-n has higher zT up to
+75C due to the smaller thermal conductivity in this temperature range. Above 100C, zT of Type (II)-n is
+higher due to the high PF and low thermal conductivity. The (zT)peak of Type (I)-n and Type (II)-n is 0.92
+and 0.9, respectively. In Type (II)-n, zT~0.9 is maintained in a broad temperature range from 50C to
+Figure 3. Temperature-Dependent Thermoelectric Properties of the Synthesized n-Type Materials
+(A) Electrical conductivity.
+(B) Seebeck coefﬁcient.
+(C) Power factor (PF).
+(D) Lattice + bipolar thermal conductivity.
+(E) Total thermal conductivity.
+(F) zT for Type (I)-n, Type (II)-n, and commercial n-type BiTe alloys. The TE properties of commercial n-type alloy are shown
+for comparison.
+See also Figure S2B.
+ll
+OPEN ACCESS
+iScience 23, 101340, July 24, 2020
+5
+iScience
+Article
+
+--- PAGE 7/18 ---
+150C, which results in high (zT)avg in this material. Type (I)-n has lower thermal conductivity and higher See-
+beck coefﬁcient and zT at room temperature, which makes this material appropriate for applications that
+require large contact resistance between TE and heat source/sink at room temperature such as wearable
+electronics (Nozariasbmarz et al., 2019a, 2019b; 2020a, 2020b). However, comparatively Type (I)-n is not the
+best candidate for power generation at high temperature due to its zT degradation. Instead, Type (II)-n is a
+more suitable candidate for TE power generation due to its high performance over the entire temperature
+range.
+The magnitude of (zT)avg for Type (II)-p and Type (II)-n materials is found to be 1.08 and 0.84, respectively
+(Figure 4A), which is 50% and 30% higher than that of commercial materials and among the best reported
+(zT)avg values for BiTe alloys. It should be noted that compared with Type (I) materials that have higher
+(zT)peak, Type (II) materials have ~20% higher (zT)avg, which results in 20% improvement in device conversion
+efﬁciency. These results conﬁrm the importance of search for TE materials with high (zT)avg to achieve
+elevated efﬁciencies in TEGs. Figure 4B shows the comparison of the X-ray diffraction (XRD) patterns of
+Type (I)-p, Type (II)-p, Type (I)-n, and Type (II)-n materials. All materials are pure, and the XRD patterns
+are approximately similar except for minor peak shifting due to the p- or n-type doping. Transmission elec-
+tron microscopic (TEM) image of Type (II)-p reveals microstructure consisting of high dislocation density
+(Figures 4C and S3A). The arrays of dislocations are shown by yellow arrows in Figure S3A. In p-type
+BiTe alloys, in addition to point defects, dislocations also contribute to transport properties by suppressing
+thermal conductivity (Poudel et al., 2008; Kim et al., 2015). TEM image of Type (II)-n shows a dislocation-free
+microstructure with sharp grain boundaries (Figures 4D and S3B). As mentioned earlier, one of the mech-
+anisms for zT enhancement in n-type BiTe is through increase of point defect density, which is created
+through alloying elements, i.e., sulfur and copper. For example, Cu atom increases the distance between
+two BiTe layers that are weekly bonded by van der Waals force (Liu et al., 2011; Bludska et al., 2004). The
+fringes on the surface of the grains in Type (II)-n are due to the lattice distortion and strain (Liu et al., 2011).
+Figure 4. (zT)avg, Phase Identiﬁcation, and Microstructure of the Synthesized Materials
+(A) Comparison of the (zT)avg of the synthesized Type (I) and Type (II) materials along with commercial materials.
+(B) XRD patterns of Type (I)-p, Type (II)-p, Type (I)-n, and Type (II)-n materials.
+(C) TEM image of Type (II)-p material.
+(D) TEM image of Type (II)-n material. Enlarged view of TEM images are shown in Figure S3.
+ll
+OPEN ACCESS
+6
+iScience 23, 101340, July 24, 2020
+iScience
+Article
+
+--- PAGE 8/18 ---
+DISCUSSION
+We report synthesis of p- and n-type BiTe materials and utilize them to demonstrate high-performance
+TEG modules for waste heat recovery application. Both p- and n-type BiTe alloys with high average and
+peak zT were synthesized via a combination of defect engineering and substitutional alloying. A record
+8% conversion efﬁciency and 2.1 W/cm2 power density in BiTe alloy-based modules was achieved. The
+TEG modules with high average zT-based BiTe alloys exhibit 40% higher efﬁciency compared with the
+commercial crystalline materials and 15% higher efﬁciency than the values reported in literature. This
+study reveals that high average zT and module design variables are critical factors in enhancing the ef-
+ﬁciency of TEGs.
+Limitations of the Study
+As literature and commercial thermoelectric generators have used different sizes of TE modules and TE leg
+sizes, accurate comparison of all different modules is limited. In addition, whereas efﬁciency measurement
+of a single couple module is relatively simple and can be standardized, measuring the efﬁciency of large-
+size modules is challenging mostly due to the inaccurate heat ﬂow measurement.
+Resource Availability
+Lead Contact
+Further information and requests for resources should be directed to and will be fulﬁlled by the Lead Con-
+tact, Amin Nozariasbmarz (aln192@psu.edu).
+Materials Availability
+This study did not generate new unique materials.
+Data and Code Availability
+Data in this study will be provided upon request from the corresponding author.
+METHODS
+All methods can be found in the accompanying Transparent Methods supplemental ﬁle.
+SUPPLEMENTAL INFORMATION
+Supplemental Information can be found online at https://doi.org/10.1016/j.isci.2020.101340.
+ACKNOWLEDGMENTS
+B.P. and W.L. acknowledge the ﬁnancial support from the DARPA MATRIX program (NETS). A.N. acknowl-
+edges the ﬁnancial support through NSF-CREST grant number HRD 1547771. B.P. acknowledges the ﬁnan-
+cial support from the National Science Foundation through I/UCRC Program. H.B.K. and S.P. acknowledge
+the ﬁnancial support through Ofﬁce of Naval Research through award number N00014-20-1-2602.
+AUTHOR CONTRIBUTIONS
+A.N. and B.P. conceived the idea; A.N. and B.P. designed and conducted the experiments; H.Z. performed
+the XRD measurements; S.P. supervised the research; All authors contributed to the discussions and writing
+of the manuscript.
+DECLARATION OF INTERESTS
+The authors declare no competing interests.
+Received: April 21, 2020
+Revised: June 22, 2020
+Accepted: June 30, 2020
+Published: July 24, 2020
+ll
+OPEN ACCESS
+iScience 23, 101340, July 24, 2020
+7
+iScience
+Article
+
+--- PAGE 9/18 ---
+REFERENCES
+Bell, L.E. (2008). Cooling, heating, generating
+power, and recovering waste heat with
+thermoelectric systems. Science 321, 1457–1461.
+Biswas, K., He, J.Q., Blum, I.D., Wu, C.I., Hogan,
+T.P., Seidman, D.N., Dravid, V.P., and Kanatzidis,
+M.G. (2012). High-performance bulk
+thermoelectrics with all-scale hierarchical
+architectures. Nature 489, 414–418.
+Bjørk, R. (2015). The universal inﬂuence of contact
+resistance on the efﬁciency of a thermoelectric
+generator. J. Electron. Mater. 44, 2869–2876.
+Bludska, J., Karamazov, S., Navratil, J., Jakubec,
+I., and Horak, J. (2004). Copper intercalation into
+Bi2Te3 single crystals. Solid State Ionics 171,
+251–259.
+Chen, L., Gao, S., Zeng, X., Dehkordi, A.M., Tritt,
+T.M., and Poon, S.J. (2015). Uncovering high
+thermoelectric ﬁgure of merit in (Hf,Zr)NiSn half-
+Heusler alloys. Appl. Phys. Lett. 107, 041902.
+Chen, L., Liu, Y., He, J., Tritt, T.M., and Poon, S.J.
+(2017). High thermoelectric ﬁgure of merit by
+resonant dopant in half-Heusler alloys. AIP Adv. 7,
+065208.
+Feng, S.P., Chang, Y.H., Yang, J., Poudel, B., Yu,
+B., Ren, Z., and Chen, G. (2013). Reliable contact
+fabrication on nanostructured Bi2Te3-based
+thermoelectric materials. Phys. Chem. Chem.
+Phys. 15, 6757–6762.
+Forman, C., Muritala, I.K., Pardemann, R., and
+Meyer, B. (2016). Estimating the global waste heat
+potential. Renew. Sust. Energ. Rev. 57, 1568–
+1579.
+Goldsmid, H.J. (1995). Conversion efﬁciency and
+ﬁgure-of-merit. In CRC Handbook of
+Thermoelectrics, D.M. Rowe, ed. (CRC Press),
+pp. 19–26.
+Hao, F., Qiu, P., Tang, Y., Bai, S., Xing, T., Chu,
+H.-S., Zhang, Q., Lu, P., Zhang, T., Ren, D., et al.
+(2016). High efﬁciency Bi2Te3-based materials
+and devices for thermoelectric power generation
+between 100 and 300 oC. Energy Environ. Sci. 9,
+3120–3127.
+He, R., Kraemer, D., Mao, J., Zeng, L., Jie, Q., Lan,
+Y., Li, C., Shuai, J., Kim, H.S., Liu, Y., et al. (2016).
+High power factor and power density in NbFeSb.
+PNAS 113, 13576–13581.
+Horak, J., Cermak, K., and Koudelka, L. (1986).
+Energy formation of antisite defects in doped
+Sb2Te3 and Bi2Te3 crystals. J. Phys. Chem. Sol. 47,
+805–809.
+Hu, L., Zhu, T., Liu, X., and Zhao, X. (2014). Point
+defect engineering of high-performance
+bismuth-telluride-based thermoelectric
+materials. Adv. Funct. Mater. 24, 5211–5218.
+Hu, X., Jood, P., Ohta, M., Kunii, M., Nagase, K.,
+Nishiate, H., Kanatzidis, M.G., and Yamamoto, A.
+(2016). Power generation from nanostructured
+PbTe-based thermoelectrics: comprehensive
+development from materials to modules. Energy
+Environ. Sci. 9, 517–529.
+Joshi, G., and Poudel, B. (2016). Efﬁcient and
+robust thermoelectric power generation device
+using hot-pressed metal contacts on
+nanostructured half-heusler alloys. J. Electron.
+Mater. 45, 6047–6051.
+Kang, H.B., Poudel, B., Li, W., Lee, H.,
+Saparamadu, U., Nozariasbmarz, A., Kang, M.G.,
+Gupta, A., Heremans, J.J., and Priya, S. (2020).
+Decoupled phononic-electronic transport in
+multi-phase n-type half-heusler nanocomposites
+enabling efﬁcient high temperature power
+generation. Mater. Today 36, 63–72.
+Kim, S.I., Lee, K.H., Mun, H.A., Kim, H.S., Hwang,
+S.W., Roh, J.W., Yang, D.J., Shin, W.H., Li, X.S.,
+Lee, Y.H., et al. (2015). Dense dislocation arrays
+embedded in grain boundaries for high-
+performance bulk thermoelectrics. Science 348,
+109–114.
+Kishore, R.A., Nozariasbmarz, A., Poudel, B., and
+Priya, S. (2020). Ultra high-performance
+thermoelectric generators for ﬁeld deployments.
+ACS Appl. Mater. Inter. 12, 10389–10401.
+Kishore, R.A., Nozariasbmarz, A., Poudel, B.,
+Sanghadasa, M., and Priya, S. (2019). Ultra-high
+performance wearable thermoelectric coolers
+with less materials. Nat. Comm. 10, 1765.
+Kuroki, T., Kabeya, K., Makino, K., Kajihara, T.,
+Kaibe, H., Hachiuma, H., Matsuno, H., and
+Fujibayashi, A. (2014). Thermoelectric generation
+using waste heat in steel works. J. Electron.
+Mater. 43, 2405–2410.
+Liang, Z.M., Boland, M.J., Butrouna, K., Strachan,
+D.R., and Graham, K.R. (2017). Increased power
+factors of organic-inorganic nanocomposite
+thermoelectric materials and the role of energy
+ﬁltering. J. Mater. Chem. A. 5, 15891–15900.
+Liu, W., and Bai, S. (2019). Thermoelectric
+interface materials: a perspective to the
+challenge of thermoelectric power generation
+module. J. Materiomics 5, 321–336.
+Liu, W., Kim, H.S., Jie, Q., and Ren, Z. (2016).
+Importance of high power factor in
+thermoelectric materials for power generation
+application: a perspective. Scripta Mater. 111,
+3–9.
+Liu, W., Lukas, K.C., McEnaney, K., Lee, S., Zhang,
+Q., Opeil, C.P., Chen, G., and Ren, Z. (2013).
+Studies on the Bi2Te3–Bi2Se3–Bi2S3 system for
+mid-temperature thermoelectric energy
+conversion. Energy Environ. Sci. 6, 552–560.
+Liu, W.-S., Zhang, Q., Lan, Y., Chen, S., Yan, X.,
+Zhang, Q., Wang, H., Wang, D., Chen, G., and
+Ren, Z. (2011). Thermoelectric property studies on
+Cu-doped n-type CuxBi2Te2.7Se0.3
+nanocomposites. Adv. Energy Mater. 1, 577–587.
+Nozariasbmarz, A., Roy, P., Zamanipour, Z.,
+Dycus, J.H., Cabral, M.J., LeBeau, J.M., Krasinski,
+J.S., and Vashaee, D. (2016). Comparison of
+thermoelectric properties of nanostructured
+Mg2Si, FeSi2, SiGe, and nanocomposites of SiGe-
+Mg2Si, SiGe-FeSi2. Apl. Mater. 4, 104814.
+Nozariasbmarz, A., Kishore, R.A., Poudel, B.,
+Saparamadu, U., Li, W., Cruz, R., and Priya, S.
+(2019a). High power density body heat energy
+harvesting. ACS Appl. Mater. Inter. 11, 40107–
+40113.
+Nozariasbmarz, A., Krasinski, J.S., and Vashaee,
+D. (2019b). N-type bismuth telluride
+nanocomposite materials optimization for
+thermoelectric generators in wearable
+applications. Materials 12, 1529.
+Nozariasbmarz, A., Collins, H., Dsouza, K., Polash,
+M.H., Hosseini, M., Hyland, M., Liu, J., Malhotra,
+A., Ortiz, F.M., Mohaddes, F., et al. (2020a).
+Review of wearable thermoelectric energy
+harvesting: from body temperature to electronic
+systems. Appl. Energ. 258, 114069.
+Nozariasbmarz, A., Suarez, F., Dycus, J.H., Cabral,
+M.J., LeBeau, J.M., O¨ ztu¨ rk, M.C., and Vashaee, D.
+(2020b). Thermoelectric generators for wearable
+body heat harvesting: material and device
+concurrent optimization. Nano Energy 67,
+104265.
+Pei, Y.Z., Wang, H., and Snyder, G.J. (2012). Band
+engineering of thermoelectric materials. Adv.
+Mater. 24, 6125–6135.
+Poudel, B., Hao, Q., Ma, Y., Lan, Y., Minnich, A.,
+Yu, B., Yan, X., Wang, D., Muto, A., Vashaee, D.,
+et al. (2008). High-thermoelectric performance of
+nanostructured bismuth antimony telluride bulk
+alloys. Science 320, 634–638.
+Rowe, D.M., and Min, G. (1996). Design theory of
+thermoelectric modules for electrical power
+generation. IEE Proc. - Sci. Meas. Technology
+143, 351–356.
+Snyder, G.J., and Toberer, E.S. (2008). Complex
+thermoelectric materials. Nat. Mater. 7, 105–114.
+Stterthwaite, C.B., and Ure, R.W., Jr. (1957).
+Electrical and thermal properties of Bi2Te3. Phys.
+Rev. 108, 1164.
+Suarez, F., Nozariasbmarz, A., Vashaee, D., and
+O¨ ztu¨ rk, M.C. (2016). Designing thermoelectric
+generators for self-powered wearable
+electronics. Energy Environ. Sci. 9, 2099–2113.
+Tan, G.J., Shi, F.Y., Hao, S.Q., Chi, H., Zhao, L.D.,
+Uher, C., Wolverton, C., Dravid, V.P., and
+Kanatzidis, M.G. (2015). Codoping in SnTe:
+enhancement of thermoelectric performance
+through synergy of resonance levels and band
+convergence. J. Am. Chem. Soc. 137, 5100–5112.
+Tritt, T.M. (2004). Thermal Conductivity: Theory,
+Properties, and Applications (Springer).
+Zhu, H., He, R., Mao, J., Zhu, Q., Li, C., Sun, J.,
+Ren, W., Wang, Y., Liu, Z., Tang, Z., et al. (2018).
+Discovery of ZrCoBi based half Heuslers with high
+thermoelectric conversion efﬁciency. Nat.
+Commun. 9, 2497.
+ll
+OPEN ACCESS
+8
+iScience 23, 101340, July 24, 2020
+iScience
+Article
+
+--- PAGE 10/18 ---
+iScience, Volume 23
+Supplemental Information
+Bismuth Telluride Thermoelectrics
+with 8% Module Efﬁciency
+for Waste Heat Recovery Application
+Amin Nozariasbmarz, Bed Poudel, Wenjie Li, Han Byul Kang, Hangtian Zhu, and Shashank
+Priya
+
+--- PAGE 11/18 ---
+SUPPLEMENTAL DATA ITEMS 
+ 
+ 
+Figure S1. Customized Single Couple TEG Module with Its Components. Related to Figure 1.  
+Fabricated single couple TEG module. The module consists of top and bottom AlN headers, copper 
+interconnects, joining material and thermoelectric legs. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 12/18 ---
+ 
+Figure S2. Carrier Concentration of P- and N-type Materials. Related to Figure 2 and Figure 3. 
+Temperature dependent carrier concentration of synthesized (A) p-type and (B) n-type BiTe alloys. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Type (I) - n 
+(B) 
+Type (II) - n 
+(A) 
+Type (I) - p 
+Type (II) - p 
+
+--- PAGE 13/18 ---
+ 
+Figure S3. Transmission Electron Microscopy (TEM) Images. Related to Figure 4.  
+TEM image of (A) Type (II)-p, and (B) Type (II)-n materials. The enlarged view of p-type material includes 
+numerous single and arrays of dislocations dispersed all over the sample indicated by yellow arrows. n-
+type material is dislocation free and the surface fringes are due to the lattice distortion as a result of Cu 
+doping. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 14/18 ---
+ 
+Figure S4. Module Fabrication Process. Related to Figure 1.  
+(A) Synthesized bismuth telluride disk by SPS, (B) diced legs from p- and n-type disks, (C) top and bottom 
+DBC headers with copper interconnect, (D) liquid metal, and (E) fabricated single couple TEG module. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A) 
+(B) 
+(C) 
+(D) 
+(E) 
+
+--- PAGE 15/18 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Table S1. List of sample ID, compositions, synthesis process and SPS condition of synthesized 
+materials, Related to Figure 1, Figure 2, and Figure 3 
+Sample ID 
+Type 
+Composition 
+Powder Synthesis 
+Process 
+SPS Temperature (ºC) 
+/ Soaking Time (min) 
+Type (I)-p 
+p-type 
+Bi0.5Sb1.5Te3+10%Extra Te 
+Melting + Ball Milling 
+520 / 2 
+Type (II)-p 
+p-type 
+Bi0.4Sb1.6Te3 
+Ingot + Ball Milling 
+520 / 2 
+Type (I)-n 
+n-type 
+Bi2Te2.7Se0.3S0.01 
+Ball Milling 
+450 / 2 
+Type (II)-n 
+n-type 
+Bi2Te2.7Se0.3S0.01Cu0.01 
+Ball Milling 
+450 / 2 
+
+--- PAGE 16/18 ---
+TRANSPARENT METHODS 
+Materials Synthesis 
+High-purity elements of Bi (99.9%, pieces), Sb (99.9%, shots), Te (99.9%, lumps), Se (99.9%, pellets), S 
+(99.9%, flakes), and Cu (99.999%, powder) were used to fabricate BiTe alloys. p- and n-type 
+nanostructured BiTe alloys were separately synthesized in powder form according to the stoichiometric 
+ratio of the raw elements listed in Table S1. The ingot of Type (I)-p was prepared by melting the raw 
+elements in a sealed quartz tube for 24 hours at 1000°C inside a conventional furnace and subsequent 
+quenching. The ingot was then loaded into a hardened steel vial along with steel balls with ball to powder 
+ratio of 1:1 and ball milled for 3 hours using SPEX mixer/mill (Model 8000D, SPEX SamplePrep) and clamp 
+speed of 1060 cycles per minute to obtain homogeneous powder. Nanostructured powder of Type (II)-p 
+was prepared by pulverizing and ball milling a commercial p-type ingot for 3 hours using the same 
+equipment. In order to prepare n-type powders, the elements for each composition were weighted and 
+loaded into a hardened steel vial along with steel balls, with ball to powder ratio of 1:1. The vial was sealed 
+inside an argon filled glovebox and the loads were subsequently milled for 13 hours using the same 
+equipment. 
+The synthesized p- and n-type alloys were then collected and consolidated in a cylindrical graphite die with 
+an inner diameter of 12.7 mm at different temperatures using spark plasma sintering (SPS) at 520ºC (for 
+p-type) and 450ºC (for n-type) under constant 30 MPa pressure for 2 minutes, to obtain the samples with 
+12.7 mm diameter and ~2 mm height. Two graphite foils were put on top and bottom of powder to protect 
+samples from sticking to graphite rods. The temperature was monitored using a K-type thermocouple 
+placed at the center of the die, close to the middle of the sample. The sample IDs, compositions, powder 
+synthesis process, SPS temperature and soaking time of the synthesized alloys are listed in Table S1. Type 
+(I) module is made using Type (I)-p and Type (I)-n materials, and Type (II) module is made using Type (II)-
+p and Type (II)-n materials. It should be noted that the reason of naming the samples as Type (I) and Type 
+(II) is due to the similar application temperature range of each type. 
+Structural Characterization 
+The phase identification and purity of the synthesized samples were characterized by X-ray diffraction 
+(XRD) using PANalytical Empyrean with Cu-Kα radiation in 2θ angle range of 10-60°. The microstructure 
+of the samples was investigated by transmission electron microscope (TEM) using a Talos F200X at 200 
+kV. The samples for TEM were prepared by focused-ion beam (FIB) technique. 
+Transport Properties Characterization 
+The thermal diffusivity (D) of the synthesized disks with 12.7 mm diameter and 2 mm thickness was 
+measured using an LFA-467 HT HyperFlash® instrument from room temperature to 250ºC. Specific heat 
+capacity (Cp) was measured using differential scanning calorimeter (Netztch DSC 214 Polyma). The 
+thermal conductivity (κ) of the samples was then calculated from the relationship κ=ρDCp, where ρ is the 
+mass density of the samples measured using Archimedes’ principle. After thermal conductivity 
+measurement, the sintered disks were then cut into rectangular 2 mm × 2 mm × 12.4 mm bars for electrical 
+conductivity and Seebeck coefficient measurement. The electrical conductivity and Seebeck coefficient 
+were simultaneously measured from room temperature to 250ºC using a commercially available ULVAC-
+RIKO ZEM-3 system. In order to check the anisotropy of the transport properties, a sample with 12.7 mm 
+diameter and 12.7 mm height was synthesized and measured in both perpendicular and parallel to the 
+pressing direction. The properties differ less than 5% in two directions. Carrier concentration was measured 
+using a Lakeshore-8400 series system from room temperature to 250ºC. Data was obtained over magnetic 
+fields up to 1.0 T, with a sample current excitation of 200 mA rms.  
+Thermoelectric Generator (TEG) Module Fabrication 
+The unicouple fabrication process is shown in Figure S4. The sintered n- and p-type BiTe disks were diced 
+into 1.8 mm × 1.8 mm × 1.92 mm legs using a wire saw (Figure S4-B). The legs were connected to top and 
+bottom substrates (Figure S4-C) using GaSn eutectic liquid metal to provide electrical and thermal contact 
+at the junction of thermoelectric leg/header (Figure S4-D).  
+ 
+
+--- PAGE 17/18 ---
+Module Characterization and Testing 
+The output power and conversion efficiency of the single couple TEGs were simultaneously measured 
+under vacuum condition from room temperature to 260ºC using a customized efficiency measurement 
+system (Nozariasbmarz et al., 2019). The hot side temperature was precisely controlled by a heater that 
+provides constant heat flow (Qin) to the top side of the module. TEG converts a portion of this heat into 
+output power (Pout) and rejects the rest (Qout) into the Q-meter which is connected to a water-cooled heatsink 
+(cold side) with constant temperature of ~20ºC. The open circuit voltage (Voc) and device voltage (Vd) were 
+recorded at a certain current using a voltmeter (KEITHLEY) and a power supply (KEITHLEY 2200-20-5). 
+Using this information, internal resistance (Ri) and Pout were then calculated. The temperatures of Q-meter, 
+hot and cold side were monitored using K-type thermocouples. The system was calibrated thoroughly to 
+minimize the heat loss. The efficiency (η) of the TEG is obtained by equation (S1): 
+where 𝑃𝑃𝑜𝑜𝑜𝑜𝑜𝑜=
+𝑉𝑉𝑜𝑜𝑜𝑜
+2
+4𝑅𝑅𝑖𝑖, and according to Fourier's law of heat conduction (Sobota, 2014), 𝑄𝑄𝑜𝑜𝑜𝑜𝑜𝑜= 𝜅𝜅𝜅𝜅ቀ
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑑𝑑ቁ, where 
+κ is the thermal conductivity of the Q-meter (here is brass), A is the cross-section area of the Q-meter, and 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑑𝑑 is the temperature gradient along the Q-meter which is measured by several thermocouples at specific 
+distances. The uncertainty of the power and efficiency measurement is ±5%. The output power of the full 
+module was measured in air from room temperature to 180°C using a customized system with similar Voc, 
+Vd and Ri measurement setup. The hot side temperature was controlled by a heater and the cold side 
+temperature was maintained at 20ºC using house water cooling circulation. The hot and cold side 
+temperatures were precisely monitored using K-type thermocouples. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+𝜂𝜂= 𝑃𝑃𝑜𝑜𝑜𝑜𝑜𝑜
+𝑄𝑄𝑖𝑖𝑖𝑖
+=
+𝑃𝑃𝑜𝑜𝑜𝑜𝑜𝑜
+𝑃𝑃𝑜𝑜𝑜𝑜𝑜𝑜+ 𝑄𝑄𝑜𝑜𝑜𝑜𝑜𝑜
+ 
+(S1) 
+
+--- PAGE 18/18 ---
+Supplemental References 
+Nozariasbmarz, A., Kishore, R.A., Poudel, B., Saparamadu, U., Li, W., Cruz, R., and Priya, S. (2019). High 
+Power Density Body Heat Energy Harvesting. ACS Appl. Mater. Inter. 11(43), 40107-40113. 
+Sobota, T. (2014). Fourier’s Law of Heat Conduction. In Encyclopedia of Thermal Stresses,  R.B. Hetnarski, 
+ed. (Springer), pp. 1769-1778. 

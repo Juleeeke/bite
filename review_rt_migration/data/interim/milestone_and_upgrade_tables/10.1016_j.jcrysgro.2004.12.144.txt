@@ -1,0 +1,597 @@
+--- PAGE 1/6 ---
+Journal of Crystal Growth 277 (2005) 258–263
+Thermoelectric properties of p-type (Bi2Te3)x(Sb2Te3)1x
+crystals prepared via zone melting
+Jun Jianga,b, Lidong Chena,, Shengqiang Baia, Qin Yaoa, Qun Wanga
+aState Key Laboratory of High Performance Ceramics and Superﬁne Microstructure, Shanghai Institute of Ceramics,
+Chinese Academy of Sciences, Shanghai 200050, PR China
+bGraduate School of the Chinese Academy of Sciences, Beijing 100080, PR China
+Received 8 July 2004; accepted 27 December 2004
+Communicated by D.W. Shaw
+Available online 2 February 2005
+Abstract
+In the present study, p-type (Bi2Te3)x(Sb2Te3)1x crystals with various chemical compositions (x ¼ 0; 0.05, 0.10, 0.16,
+0.20, 0.24 and 0.26) were fabricated through the zone melting method. Thermoelectric properties, including Seebeck
+coefﬁcient (a), electrical conductivity (s) and thermal conductivity (k), were measured in the temperature range of
+300–500 K. The inﬂuence of the variations of Bi2Te3 content (x) on the thermoelectric properties was studied. The
+increase of Bi2Te3 content (x) caused a decrease in hole concentration and thus a decrease of s and an increase of a: The
+maximum ﬁgure of merit (ZT ¼ a2sT=k) of 1.14 was obtained at about 350 K for the composition of 24% Bi2Te3–76%
+Sb2Te3 with 3 wt% excess Te.
+r 2005 Elsevier B.V. All rights reserved.
+PACS: 65.90.+i; 72.15.v; 72.15.Eb
+Keywords: A2. Zone melting; B1. Bi–Sb–Te; B2. Thermoelectric properties
+1. Introduction
+Early in the 1950s, work was carried out to
+improve thermoelectric properties of Bi2Te3-based
+materials through the solid solution approach
+based on Ioffe’s theories on thermoelectricity.
+Progress then slowed until a few years ago, with
+the advent of global problem of the destruction of
+ozone layer by refrigerant gases, research on
+thermoelectricity ﬂourished again as an alternative
+refrigeration
+technique
+[1].
+Bi2Te3-based
+solid
+solutions, including n-type Bi2(Te,Se)3 and p-type
+(Bi,Sb)2Te3, are the most important thermoelectric
+materials for refrigeration applications. They have
+ARTICLE IN PRESS
+www.elsevier.com/locate/jcrysgro
+0022-0248/$ - see front matter r 2005 Elsevier B.V. All rights reserved.
+doi:10.1016/j.jcrysgro.2004.12.144
+Corresponding
+author.
+State
+Key
+Laboratory
+of
+High Performance Ceramics and Superﬁne Microstructure,
+Shanghai Institute of Ceramics, Chinese Academy of Sciences,
+Shanghai 200050, PR China. Tel.: +86 21 52412520; fax:
++86 21 52413122.
+E-mail address: cld@mail.sic.ac.cn (L. Chen).
+
+--- PAGE 2/6 ---
+a rhombohedral structure and rank among the
+narrow-gap semiconductors, with space group
+R ¯3 m: They are composed of atomic layers in
+the order of Te(1)–Bi–Te(2)–Bi–Te(1) along the c-
+axis. The compounds have strong anisotropies
+on
+thermoelectric
+properties,
+as
+s11=s33  4;
+k11=k33  2 for single crystals [2]. These materials
+are generally grown by means of zone melting,
+Bridgman and Czochralski techniques. The uni-
+directionally solidiﬁed ingots exhibit the most
+excellent thermoelectric performance along the
+crystal growth direction [3–5].
+The ﬁgure of merit (ZT ¼ a2sT=k), which
+determines the utility of materials for thermo-
+electric
+applications,
+is
+very
+sensitive
+to
+the
+variations of composition. There have been several
+reports on the inﬂuence of chemical composition
+on thermoelectric properties of Bi2Te3–Sb2Te3
+solid solutions, which showed that the ﬁgure of
+merit could be improved by decreasing the lattice
+thermal conductivity with enhanced phonon scat-
+tering due to the lattice distortion, whereas there
+are many discrepancies in the published work.
+For instance, Yang et al. [6] prepared p-type
+(Bi2Te3)x(Sb2Te3)1x in the composition range of
+x ¼ 0:2020:30 and found that the ﬁgure of merit is
+less composition sensitive when xo0:25; while it
+decreased
+rapidly
+with
+increasing
+the
+Bi2Te3
+content when x40:25: A similar result was also
+reported by Heon et al. [7]. However, Kim et al. [8]
+prepared (Bi2Te3)x(Sb2Te3)1x materials in the
+composition range of x ¼ 0:1520:25 and found
+that the (Bi2Te3)0.2(Sb2Te3)0.8 alloy exhibits a
+maximum Z ðZ ¼ a2s=kÞ of 3.05  103/K. Most
+of the previous work has only focused on the
+thermoelectric properties at room temperature;
+however, though the measurements on tempera-
+ture dependence of thermoelectric properties is
+essential not only for understanding the basic
+transport mechanism involved but also for provid-
+ing necessary data for constructing thermoelectric
+devices for the applications in Peltier cooling or
+power generation.
+In the present study, p-type (Bi2Te3)x(Sb2Te3)1x
+thermoelectric materials in the composition range
+of x ¼ 020:26 have been prepared by the zone
+melting method. The inﬂuence of the Bi2Te3
+content on thermoelectric properties was studied.
+The results showed that the maximum ﬁgure of
+merit (ZT) reached 1.14 when x ¼ 0:24 doped with
+3 wt% Te.
+2. Experimental procedure
+The constituent elements of Bi, Sb and Te with a
+purity of 99.9% were weighted in the proper
+proportions of (Bi2Te3)x(Sb2Te3)1x doped with
+3 wt% Te. The Bi2Te3 content in the Bi–Sb–Te
+system varied from x ¼ 0 to 0.26. The mixtures
+were charged into a carbon-coated quartz tube
+that was sealed under 105 Torr. Subsequently,
+they were melted at 973 K and were stirred at a
+certain frequency using a rocking furnace to
+ensure the composition homogeneous. The melted
+sample
+was
+cooled
+in
+the
+furnace
+to
+room
+temperature. The crystal growth was then per-
+formed in a zone melting furnace at a temperature
+gradient of 25 K/mm and a growth rate of 0.6 mm/
+h. In this study, no attempts were made to grow
+single crystal materials; the resulting ingots con-
+sisted of very coarse grains with the (0 0 l) planes
+aligned approximately parallel to the growth
+direction.
+Electrical conductivity, carrier concentration
+and mobility were measured by the bar method
+using
+a
+Hall
+measurement
+system
+(Accent
+HL5500). For the Seebeck coefﬁcient measure-
+ment, two Pt–Pt/Rh thermocouples were attached
+to both ends of the bar-shaped sample, and one
+end was heated by a ﬁlm heater to generate
+temperature gradients in 3–5 K. The Seebeck
+coefﬁcient was obtained from the slope of thermo-
+electromotive force to the temperature difference.
+The thermal diffusivity was measured by the laser
+ﬂash method (Netzsch, LFA427) and the thermal
+conductivity was calculated from the values of
+density, speciﬁc heat and thermal diffusivity. All
+measurements were conducted along the direction
+parallel to the crystal-growth direction.
+3. Results and discussion
+Crystals
+in
+the
+compositions
+of
+(Bi2Te3)x-
+(Sb2Te3)1x doped with 3 wt% Te were grown by
+ARTICLE IN PRESS
+J. Jiang et al. / Journal of Crystal Growth 277 (2005) 258–263
+259
+
+--- PAGE 3/6 ---
+the zone melting method. Temperature depen-
+dence
+of
+electrical
+conductivity
+with
+various
+Bi2Te3 content was shown in Fig. 1. The chemical
+composition dependence of electrical conductivity
+at 300 K was also shown as an inset. s2T curve
+showed metal-like behavior, i. e. ds=dTo0; in the
+whole measurement temperature range and it was
+found that s decreased signiﬁcantly with increas-
+ing the Bi2Te3 content, e.g. from about 4.0  105
+(x ¼ 0) to 0.92  105 S/m (x ¼ 0:26) at 300 K. The
+corresponding value of Seebeck coefﬁcient was
+shown in Fig. 2. The Seebeck coefﬁcient at 300 K
+increased from about 97 to 226 mV/K by increasing
+the Bi2Te3 content from x ¼ 0 to 0.26.
+The electrical conductivity and Seebeck coefﬁ-
+cient are tightly related to the carrier (hole)
+concentration, which is greatly affected by the
+formation
+of
+antistructure
+defects
+in
+the
+p-
+type Bi–Sb–Te system. In the Bi2Te3 structure,
+the antistructure means that excess bismuth (or
+tellurium) enters the lattice by replacing the
+tellurium (or bismuth), which is denoted by BiTe
+or TeBi. Because of the two different crystal-
+lographic sites for tellurium, Te(1) and Te(2), there
+are three types of possible antistructure defects in
+the
+Bi–Sb–Te
+solid
+solutions,
+i.
+e.
+BiðSbÞTe1
+(occupation of Te(1) sites with Bi or Sb atoms),
+similar
+hereafter,
+BiðSbÞTe2
+and
+TeBi(Sb).
+The
+formation energies of the three possible antistruc-
+ture defects were reported as 0.47, 0.76, and
+0.94 eV, respectively [9]. Thus, in the p-type
+Bi2Te3–Sb2Te3 alloys, the holes are generally
+created by the antistructure defects generated by
+the occupation of Te sites with Bi and Sb atoms,
+which can be described as follows:
+Bi2Te3 ¼ 2Bi=
+Te þ 2V
+Bi þ V Te þ 3=2Te2ðgÞ þ 2 h;
+Sb2Te3 ¼ 2Sb=
+Te þ 2V 
+Sb þ V Te þ 3=2Te2ðgÞ þ 2 h
+where VTe is Te vacancy and V 
+BiðSbÞ is Bi(Sb)
+vacancy [10].
+The formation of antistructure defects in Sb2Te3
+and Bi2Te3 crystals was considered to be caused
+by the low polarity of Sb–Te and Bi–Te bonds,
+which is associated with the small difference in
+electronegativity between the component atoms
+(wSb ¼ 1.9, wBi ¼ 1.8 and wTe ¼ 2.1) [11]. A de-
+crease of difference in electronegativity will be
+favorable for an increase of ability to form the
+antistructure defects. Brebrick et al. [12] have
+studied the concentration of antistucture defects
+(Bi=
+Te and Sb=
+Te) in BixSb2xTe3 crystals with
+various compositions, and showed that the defect
+concentration of Sb=
+Te decreased monotonically
+from about 1020 cm3 by increasing the Bi atom
+content in the whole region, while that of Bi=
+Te
+went through a maximum at x ¼ 0:5: Similar work
+has been conducted by Stary et al. [13], and their
+result showed that the carrier concentration in
+ARTICLE IN PRESS
+300
+350
+400
+450
+500
+0
+1
+2
+3
+4
+5
+6
+0.00 0.05 0.10 0.15 0.20 0.25
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+x
+T=300K
+σ (105 S/m)
+0.00
+0.05
+0.10
+0.16
+0.20
+0.24
+0.26
+σ (105 S/m)
+Temperature (K)
+Fig. 1. Temperature dependence of electrical conductivity for
+(Bi2Te3)x(Sb2Te3)1x (chemical composition dependence of
+electrical conductivity at 300 K was inserted).
+300
+350
+400
+450
+500
+0
+50
+100
+150
+200
+250
+0.00 0.05 0.10 0.15 0.20 0.25
+100
+120
+140
+160
+180
+200
+220
+x
+T=300K
+α 
+α (µV/K)
+0.00
+0.05
+0.10
+0.16
+0.20
+0.24
+0.26
+α 
+α (µV/K)
+Temperature (K)
+Fig. 2. Temperature dependence of Seebeck coefﬁcient for
+(Bi2Te3)x(Sb2Te3)1x (chemical composition dependence of
+Seebeck coefﬁcient at 300 K was inserted).
+J. Jiang et al. / Journal of Crystal Growth 277 (2005) 258–263
+260
+
+--- PAGE 4/6 ---
+BixSb2xTe3 changed from
+8  1019 to
+0.5 
+1019 cm3 when x varied from 0 to 2.0. The hole
+concentration of (Bi2Te3)x(Sb2Te3)1x in the pre-
+sent study (Table 1) decreased with increasing
+Bi2Te3 content, which was 6.8  1019 cm3 for x ¼
+0 while it was 0.35  1019 cm3 for x ¼ 0:26: This
+tendency agreed with those previously reported.
+The decrease of hole concentration caused a
+decrease of s and an increase of a: As a result,
+the room temperature power factor (a2s) took a
+maximum value (about 54.8  104 W/m K2) at
+x ¼ 0:20:
+The thermal conductivity (k) is a sum of the
+electronic (kel), lattice (kph) and ambipolar (kam)
+components, i. e. k ¼ kel þ kph þ kam: According
+to the Wiedemann–Franz law, kel
+is directly
+proportional to the Lorenz constant (L ¼ 2.45 
+108 V2 K2), electrical conductivity (s), and tem-
+perature (T). The value calculated from kel ¼ LsT
+was in the range of 0.6–3.0 W/m K, while the value
+of k2kel at 300 K was in the range of 0.6–1.2 W/
+m K, as shown in Figs. 3(a)–(c), which indicated
+that the electronic component by the charge
+carrier (hole) was the main contributor of the
+thermal conductivity. The increase of Bi2Te3
+content decreased the hole concentration and
+consequently resulted in a decrease of the ratio
+of kel=k: Moreover, the total thermal conductivity
+below about 400 K decreased with increasing
+Bi2Te3 content, which could be attributed to two
+contributions, one was the decrease of electronic
+thermal conductivity (kel) due to the decrease of
+electrical conductivity and the other was the slight
+decrease of lattice component (kph) due to the
+increase of phonon scattering. For a ﬁxed materi-
+al, the increase of k2kel at higher temperatures
+might be attributed to an ambipolar contribution
+arising from the diffusion of electron-hole pairs
+with the onset of intrinsic contribution [14]. The
+transition temperature from extrinsic to intrinsic
+conduction shifted to lower temperature with
+increasing the Bi2Te3 content, that is, the tempera-
+ture at which k2kel reached its corresponding
+minimum value became lower, which was in
+agreement with the a2T curve as illustrated in
+ARTICLE IN PRESS
+Table 1
+Hole concentration (n), mobility (m) of (Bi2Te3)x(Sb2Te3)1x at
+300 K (the applied magnetic ﬁeld is perpendicular to the crystal
+growth direction)
+x
+0.00
+0.05
+0.10
+0.16
+0.20
+0.24
+0.26
+n (1019/cm3)
+6.8
+5.5
+3.9
+1.2
+0.62
+0.48
+0.35
+m (cm2/V s)
+214
+355
+375
+879
+1360
+1560
+1615
+1
+2
+3
+4
+5
+0.00 0.05 0.10 0.15 0.20 0.25
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+x
+T=300K
+κ (W/mK)
+κ (W/mK)
+1
+2
+3
+κel (W/mK)
+300
+350
+400
+450
+500
+0.5
+1.0
+1.5
+2.0
+0.00
+0.05
+0.10
+0.16
+0.20
+0.24
+0.26
+(c)
+(b)
+(a)
+κ-κel (W/mK)
+Temperature (K)
+Fig. 3. Temperature dependence of thermal conductivity (a) k;
+(b) kel; (c) k2kel for (Bi2Te3)x(Sb2Te3)1x (chemical composi-
+tion dependence of thermal conductivity at 300 K was inserted).
+J. Jiang et al. / Journal of Crystal Growth 277 (2005) 258–263
+261
+
+--- PAGE 5/6 ---
+Fig. 2. However, we note that the value of k2kel of
+the
+sample without Bi2Te3 (x ¼ 0)
+decreased
+monotonically, the temperature dependence of
+k2kel is close to 1/T relation, which meant that
+the ambipolar contribution for Sb2Te3 was slight
+in the whole measurement temperature range.
+Assuming the temperature dependence of kph term
+for all samples with different compositions (x)
+follows the 1/T relation and ambipolar diffusion is
+negligible at room temperature [15], then, the
+discrepancy between the experimental values of
+k2kel and the calculated ones from the 1/T
+relation was considered to be the kam components,
+which were estimated to range from 0.15 to
+1.48 W/m K when x varied from 0 to 0.26 at 500 K.
+The quality of thermoelectric materials was
+described by a dimensionless ﬁgure of merit, ZT,
+which is calculated from the equation, ZT ¼
+a2sT=k: Fig. 4 showed the temperature depen-
+dence of ZT value of (Bi2Te3)x(Sb2Te3)1x. With
+the increase of Bi2Te3 content, the maximum ZT
+value of the zone-melted crystals went through a
+maximum at x ¼ 0:24; which was about 1.14
+corresponding
+to
+the
+composition
+of
+24%
+Bi2Te3–76% Sb2Te3 with 3 wt% excess Te. As
+the hole concentration decreased, the maximum
+ZT value shifted to lower temperature, which was
+beneﬁcial to the utility of Bi2Te3-based materials
+for Peltier cooling around room temperature. For
+the samples containing less Bi2Te3 (xo0:20), e.g.
+x ¼ 0:16; it had a larger ZT value at higher
+temperature, which made it more valuable for
+power generation applications.
+4. Conclusions
+P-type (Bi2Te3)x(Sb2Te3)1x crystals with var-
+ious chemical compositions (x ¼ 0; 0.05, 0.10,
+0.16, 0.20, 0.24 and 0.26) were fabricated through
+the zone melting method. By increasing the Bi2Te3
+content in the Bi–Sb–Te system, the hole concen-
+tration decreased and consequently caused an
+increase in the Seebeck coefﬁcient and a decrease
+in electrical conductivity and thermal conductivity,
+thus resulting in an increase in ﬁgure of merit when
+xp0:24; the ﬁgure of merit then had a decrease
+when x ¼ 0:26: The maximum ZT value reached
+1.14 at about 350 K, corresponding to the compo-
+sition of 24% Bi2Te3–76% Sb2Te3 with 3 wt%
+excess Te.
+Acknowledgments
+This work was supported by Natural Science
+Foundation of China under Grant nos. 50325208
+and 50310353.
+References
+[1] G. Chen, M.S. Dresselhaus, G. Dresselhaus, J.P. Fleurial,
+T. Caillat, Int. Mater. Rev. 48 (2003) 1.
+[2] D.M. Rowe, CRC Handbook of Thermoelectrics, CRC
+Press, Boca Raton, 1994, p. 211.
+[3] O.B.
+Sokolov,
+S.
+Ya.
+Skipidarov,
+N.I.
+Duvankov,
+J. Crystal Growth 236 (2000) 181.
+[4] M.H. Ettenberg, J.R. Maddux, P.J. Taylor, W.A. Jesser,
+F.D. Rosi, J. Crystal Growth 179 (1997) 495.
+[5] V.S. Zemskov, A.D. Belaya, U.S. Beluy, G.N. Kozhemya-
+kin, J. Crystal Growth 212 (2000) 161.
+[6] J. Yang, T. Aizawa, A. Yamamoto, T. Ohta, J. Alloys and
+Compounds 309 (2000) 225.
+[7] P.H. Heon, W.C. Young, Y.B. Ji, D.S. Jae, J. Phys. Chem.
+Solids 55 (1994) 1233.
+[8] H.C. Kim, T.S. Oh, D.B. Hyun, J. Phys. Chem. Solids 61
+(2000) 743.
+[9] T. Thonhauser, Gun Sang Jeon, G.D. Mahan, J.O. Sofo,
+Phys. Rev. B 68 (2003) 205207.
+ARTICLE IN PRESS
+300
+350
+400
+450
+500
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+0.00
+0.05
+0.10
+0.16
+0.20
+0.24
+0.26
+ZT
+Temperature (K)
+Fig. 4. Temperature dependence of ﬁgure of merit ZT for
+(Bi2Te3)x(Sb2Te3)1x (chemical composition dependence of
+ﬁgure of merit ZT at 300 K was inserted).
+J. Jiang et al. / Journal of Crystal Growth 277 (2005) 258–263
+262
+
+--- PAGE 6/6 ---
+[10] J. Navratil, Z. Stary, T. Plechacek, Mat. Res. Bull. 31
+(1996) 1559.
+[11] J. Horak, K. Cermak, L. Koudelka, J. Phys. Chem. Solids
+47 (1986) 805.
+[12] R.F. Brebrick, J. Phys. Chem. Solids 30 (1969) 719.
+[13] Z. Stary, J. Horak, M. Stordeur, M. Stolzer, J. Phys.
+Chem. Solids 49 (1988) 29.
+[14] M. Imamuddin, A. Dupre, Phys. Stat. Sol. (a) 10 (1972) 415.
+[15] R. Berman, Thermal Conduction in Solids, Clarendon
+Press, Oxford, p. 47.
+ARTICLE IN PRESS
+J. Jiang et al. / Journal of Crystal Growth 277 (2005) 258–263
+263

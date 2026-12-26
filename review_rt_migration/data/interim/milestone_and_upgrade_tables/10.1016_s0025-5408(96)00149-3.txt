@@ -1,0 +1,400 @@
+--- PAGE 1/8 ---
+Pergamon 
+MaterialsResearchBulletin,Vol. 
+31,No. 12,pp. 15S9-1566.1996 
+Copyright 0 1996 Elwier Science Ltd 
+Printed in the USA. All rights reserved 
+002%5408/96 $15.00 +.OO 
+PII SOO25-5408(96)00149-3 
+THERMOELECTRIC PROPERTIES OF P-TYPE ANTIMONY BISMUTH 
+TELLURIDE ALLOYS PREPARED BY COLD PRESSING 
+J. Navrhtil, Z. Starf and T. Plechz%ek 
+Joint Laboratory of Solid State Chemistry of the Academy of Sciences of the 
+Czech Republic and University of Pardubice, 
+Studentska 84,530 09 Pardubice, Czech Republic 
+(Refereed) 
+(Received April 15, 1996; Accepted May 28, 1996) 
+ABSTRACT 
+Sbz_,BiXTe3 (x = 0.43-0.51) thermoelectric materials were prepared by the 
+powder metallurgy method. The effects of grinding and sintering processes 
+on the Seebeck coefficient, electrical conductivity, and thermoelectric figure 
+of merit were investigated. For different particle sizes, a shift in maximum of 
+Z = f(x) dependence was found. This shift can be explained by the presence 
+of point defects and their interaction. Cold-pressed material with Z - 3.1 x 
+lo5 K-’ was prepared. 
+KEYWORDS: A. layered compounds, A. semiconductors, D. defects, D. 
+electrical properties 
+INTRODUCTION 
+Solid solutions of composition about Sb,.sBio.sTe3 are one of the best p-type thermoelectric 
+materials at room temperature, due to existence of minimum in lattice thermal conductivity 
+XL in the B&Te3-SbzTe3 alloys (1). Other thermoelectric properties (electrical conductivity <J, 
+Seebeck coefficient S , and electronic thermal conductivity hE) are strongly dependent on the 
+free-carrier concentration. Because undoped alloys of this composition are too degenerate to 
+provide the highest value of thermoelectric 
+figure of merit Z, one has to lower this 
+degeneracy by doping to decrease free-carrier concentration toward its optimal value. 
+Overstoichiometric tellurium content used to be applied (2,3) to decrease anti-site defect 
+concentration of Sb’T,-type, which is present in relatively large quantity in Sb-rich solid 
+solutions of these alloys (4). 
+Cold-pressed thermoelectric materials usually exhibit smaller values of Z, in comparison 
+with their crystalline counterparts. However, the considerable practical advantages of cold 
+1559 
+
+--- PAGE 2/8 ---
+1560 
+J. NAVRATIL et al. 
+Vol. 31, No. 12 
+press technology (5) have revived interest in solving this problem. Cold press technology 
+consists of several steps that affect properties of the final material differently. In ref. 6 the 
+authors explain the changes caused by the grinding, pressing, and sintering processes, by the 
+formation of several kinds of vacancies and their different mobility. In our work (7), we 
+have tried to account also for the influence of anti-site defects which are present in large 
+concentration in starting crystalline material. One can say that a donor-like effect is ob- 
+served in the cold-pressed materials during the steps of cold press technology. 
+In our present work we have studied undoped cold-pressed materials in the neighborhood 
+of composition of Sb, sBiosTe3, supposing that optimization of (T, S, and ha values could be 
+achieved by the above-mentioned steps only. We have studied thermoelectric properties (T, 
+S, and Z of cold-pressed materials prepared from two different particle sizes. 
+EXPERIMENTAL 
+P-type polycrystalline 
+ingots of composition of Sb*_,Bi,Te, (x = 0.43-0.51) were syn- 
+thesized from pure elements at 1123 K for 48 hours. The ingots were crushed into powder 
+and two size fractions 130-300 l.trn and cl30 pm were separated by sieving. Samples with 
+dimensions about 4 x 2 x 2 mm3 were prepared with the cold press method. Uni-axial 
+pressure about 1200 MPa was applied. Compacted samples were then annealed at 800 K for 
+1 hour. Temperature dependence of the Seebeck coefftcient, electrical conductivity, and 
+thermoelectric figure of merit were measured at 100-400 K. Thermoelectric figure of merit 
+was measured by means of modified Harman method, which was derived from the equation 
+for stable heat flow in the sample: 
+SxIxT=hxAT, 
+(1) 
+where S is the Seebeck coefficient, I is the electrical current, T is the temperature of cold 
+junction of the sample, h is the thermal conductivity, and AT is the temperature difference 
+on the sample. Equation 1 is valid in the case of small electrical current and consequently 
+small heat exchange with the ambient. The figure of merit was calculated from the equation 
+z= U--U_ 
+u _T 
+(2) 
+where U- = (R x I) and U_ = (R x I) + (S x AT). The AT is taken from equation 1. The dc 
+and ac currents were about 180 mA, and ac current frequency 
+rectangular characteristic. 
+RESULTS AND DISCUSSION 
+was about 17 Hz with 
+The donor-like effect of the grinding, pressing, and sintering process as a whole is evident 
+Tom Figures 1 and 2, where temperature dependences of the electrical conductivity d and 
+Seebeck coefficient S of Sbi 51Bi0.49Te3 
+samples are presented. One can see obvious decrease 
+in electrical conductivity in cold-pressed samples, in comparison with the bulk sample. The 
+smaller the particle size, the bigger the decrease of the d observed. As concentration of free 
+carriers decreases, the Seebeck coefficient of the pressed samples increases (see Fig. 2). 
+
+--- PAGE 3/8 ---
+Vol. 3 1, No. 12 
+BISMUTH TELLURIDE 
+1561 
+_ 6E+5 
+. 
+0” 
+s m “I 
+” 
+” 
+” 
+’ 
+” 
+100 
+200 
+300 I(K) 
+400 
+FIG. 1 
+Temperature dependence of the electrical conductivity of Sbl.SIBi0.49Te3 
+samples (0 bulk, 0 
+130-300 pm, w <13Opm). 
+As follows from Figure 3, the above-mentioned processes cause suppression of free- 
+carrier concentration near to its optimal values from the point of view of thermoelectric 
+figure of merit as far as its absolute value is concerned. 
+The detailed study of thermoelectric properties of cold-pressed materials in the neighbor- 
+hood of composition Sbl.JBi0.STe3 was then carried out. We measured temperature de- 
+pendences of CJ, S, and Z in the 100-400 K temperature range. Only some of the temperature 
+dependences of the samples with particle size of 13&300 pm are presented in Figures 4-6 
+_ 200 
+7 
+I 
+t 
+UJ 150 
+100 
+200 
+3oo T(K1 400 
+FIG. 2 
+Temperature dependences of the Seebeck coefficient of Sbl.slBio.49Tes samples (0 bulk, Cl 
+130-300 l.trn, n <13Opm). 
+
+--- PAGE 4/8 ---
+1562 
+.I. NAVILd;TIL et al. 
+Vol. 3 1, No. 12 
+3 
+7 
+x 
+? 
+0 
+Ij 
+2 
+1 
+0’ 
+’ 
+’ 
+’ 
+J 
+100 
+200 
+3oo 
+T[ K 1 
+400 
+FIG. 3 
+Temperature 
+dependences 
+of thermoelectric 
+figure of merit Z of Sb,.slBio49TeJ samples (@ 
+bulk, q 130-300 pm, l <13Opm). 
+because of easy survey. It can be seen from Figures 4 and 5 that while S values decrease 
+with increasing 
+content of antimony, 
+a values increase. 
+The optimal concentration 
+of free carriers from thermoelectric 
+point of view is achieved at 
+composition 
+of Sb1.53Bi0.47Te3 for particle sizes from 130 to 300 pm (see Fig. 6). The maxi- 
+mum of Z lies close to ambient temperature 
+and has value 3.12 x 10e3 K-‘. This fact is evi- 
+6E+5 
+2E+5 
+100 
+200 
+300 
+T[K) 
+400 
+FIG, 4 
+Temperature 
+dependences 
+of electrical 
+conductivity 
+of some Sbz.,Bi,TeJ cold-pressed 
+sam- 
+ples (0 x = 0.51, + x = 0.47, 0 x = 0.45, Ax = 0.43). 
+
+--- PAGE 5/8 ---
+Vol. 31, No. 12 
+BISMUTH TELLURIDE 
+1563 
+IT 
+- 
+‘I 
+I 
+* 
+‘I 
+r 
+200 - 
+,‘7i 
+,, ;&* **=- 
+.,’ 
+_-- 
+‘; 
+? ;i l 
+/ 
+X 
+. . i 
+4. 
+i 
+5 
+i/h cz 
+y-i;& 
+ho- 
+*+ ;- 
+.-z,- 
++;j:- 
+: *a- 
+*; 
+.‘ 
+(!- 
+100 - 
+.f- 
+'- 
+2*_*- 
++ 
+. 
+.* 
+-:.i" 
+50Pt""'S'*"*" 
+100 
+200 
+300 T(K) 
+400 
+FIG. 5 
+Temperature dependences of Seebeck coefficient of some Sbz.XBi,Te3 cold-pressed samples 
+(0 x = 0.51, + x = 0.47, . x = 0.45, Ax = 0.43). 
+dent from Figure 7, where Z = f(x) dependences of Sbz,Bi,Te, cold-pressed samples at 300 
+K are presented. In the Figure 8 are shown cs = f(x) and S = f(x) dependences. Average 
+values of CJ and S are plotted on this figure. Only ranges of measured maximum and mini- 
+mum values of CJ are drawn. The variance from average values of Seebeck coefficient at 
+corresponding composition does not exceed 5%. A decrease of CJ values and an increase of S 
+values with increasing bismuth content are obvious. 
+100 
+T(K) 
+4oo 
+FIG. 6 
+Temperature dependences of thermoelectric figure of merit of some Sbz.,Bi,Te3 cold-pressed 
+samples(El x=0.51,+x = 0.47, 0 x= 0.45, Ax = 0.43). 
+
+--- PAGE 6/8 ---
+1564 
+J. NAVRATIL el al 
+Vol. 31. No. 12 
+3.0 
+* 
+1 
+2.5 1 
+i 
+i 
+i 
+; 
+, 
+, 
+, 
+/ 
+I 
+I 
+I 
+0.45 
+x 
+0.50 
+FIG. 7 
+The dependences of Z = f(x) of Sb2.,Bi,Te3 cold-pressed samples with particle size 130- 
+300pm at 300 K. The full circles represent average values of Z from six samples of each 
+composition. The vertical lines represent a range of Z values between minimum and maxi- 
+mum measured value for each studied composition. 
+The Z values of samples pressed from powders with particle size less then 130 pm are 
+shown in the Figure 9. From this figure, one can see a shift in maximum of Z values toward 
+lower bismuth content in Sbz_,Bi,Te3 samples, in comparison with samples prepared from 
+130-300 pm particle size. This observation is in accordance with our presumption of donor- 
+like effect of the grinding, pressing, and sintering processes. It can be explained by a model 
+based on an idea from lonescu et al. (6), who proposed that vacancies V’Bi(sb) andVoTe are 
+produced by mechanical treatment. The ratio of cation vacancies/anion vacancies is about 
+1.2E+5 
+8.OE+41 
+, 
+, 
+, 
+, 
+, 
+; 
+, 
+, jI* 
+0.45 
+X 
+0.50 
+FIG. 8 
+The dependence cr =f(x) and S = f(x) of Sbz_,Bi,Te, cold-pressed samples with particle size 
+130-300p.m at 300 K (m electrical conductivity, Cl Seebeck coefficient. 
+
+--- PAGE 7/8 ---
+Vol. 3 1, No. 12 
+BISMUTH TELLURIDE 
+1565 
+3.0 - 
+. 
+7 Y 
+0 
+7 
+_ 
+0 
+I 
+N2.tl - 
+. 
+! 
+_ 
+i 
+; I 
+- 
+. 
+- 
+_ 
+l 
+_ 
+. 
+2.6 - 
+. 
+. 
+2.4 
+, 
+. 
+. 
+. 
+1 
+. 
+0.45 
+X 
+0.50 
+FIG. 9 
+The dependence of Z = f(x) of Sbz_XBi,TeJ cold-pressed samples with particle size ~130 pm 
+at 300 K. 
+2:3. We have proposed (7) an interaction of such vacancies with anti-site defects of Sb’r, or 
+Bi’r, type that are present in Sb-rich Sb2-,Bi,Tes crystalline materials in relatively large 
+concentration. This interaction can be described by the following equation: 
+2 V’s,, + 3 VoTe + Sb’T, + 
+v’Sb 
++ Sb”sb + 4 V%e + 3 e’ 
+(3) 
+The same scheme is valid for Bi’rc anti-site defects. The process described in equation 3 
+occurs, in our opinion, during the sintering process. 
+Now we can explain the observed shift of maximum of Z = f(x) dependence in samples 
+prepared from different particle sizes: the less bismuth content in Sbl_,Bi,TeJ alloys, the 
+greater the free-carrier (hole) concentration. The greater hole concentration is caused by the 
+presence of a large concentration of negatively charged anti-site defects (4). In finer ground 
+powders, more vacancies of both types come into existence. The decrease of free-carrier 
+concentration is thus greater in finer ground samples. It is obvious that optimal value of free- 
+carrier concentration can be achieved with finer particles in Sbz_,Bi,Te3 alloys with large 
+concentration of holes, i.e., in alloys with large Sb content. 
+CONCLUSION 
+During the grinding, pressing, and sintering processes in the preparation of cold-pressed 
+thermoelectric materials of Sbl_xBi,Tq composition (x = 0.4330.51), changes in the 
+thermoelectric properties (electrical conductivity, Seebeck coefftcient and thermoelectric 
+figure of merit) of these materials take place. A donor-like effect of the processes can be 
+explained by presence of several kinds of point defects (anion and cation vacancies and anti- 
+site defects) and their interaction. In dependence on particle size, a relatively 
+high 
+thermoelectric 
+figure of merit can be achieved from different compositions 
+in the 
+
+--- PAGE 8/8 ---
+1566 
+J. NAVRATIL et al. 
+Vol. 31. No. 12 
+neighborhood 
+of Sbl sBiosTe3 alloys. P-type cold-pressed 
+materials 
+with value of 
+thermoelectric figure of merit up to 3.12 x 1 0m3 K-’ at ambient temperature were prepared, 
+i.e., almost 90% of the Z value of the best crystalline p-types. Under these circumstances, 
+the cold press method seems to be more interesting for applications. 
+ACKNOWLEDGMENTS 
+The support of the Grant Agency of the Czech Republic via grant 106/93/2160 is 
+acknowledged with thanks. 
+REFERENCES 
+I 
+W.M. Yim and R.D. Rosi, Solid-State Electronics 15, 112 1 (1972). 
+2. 
+K. Smirous and L. Stourac, Z. Naturforsch. 14a, 848 (1959). 
+3. 
+A.F. Semizorov, Inorg. Mater. 3 l(6), 73 1 (1995). 
+4. 
+M. Stordeur, Thesis B, Universitat Halle Wittenberg (1986). 
+5. 
+H.J. Goldsmid, Electronic Refrigeration, Pion Ltd., London (1986). 
+6. 
+R. Ionescu, J. Jaklovszky, N. Nistor and A. Chiculita, Phys. Stat. Sol. (a) 27,27 (1975). 
+7. 
+Z. Stary, J. Navratil and T. Plechfik. 
+in Proc. XIII Int. Conf. Thermoelectr., Kansas City, p. 
+286 (1994). 

@@ -1,0 +1,858 @@
+--- PAGE 1/11 ---
+Thermoelectric Performance and Stability of Industrially Zone-
+Melted P‑Type BiSbTe Alloys with High Te Doping
+Weiqiang Cao, Jianan Lyu,* Ziao Wang, Mingqi Zhang, Yonggao Yan, Dongwang Yang,*
+and Xinfeng Tang*
+Cite This: ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: In the preparation process of p-type BiSbTe alloys, conventional
+powder metallurgy techniques often use excess Te to optimize the performance.
+Large-scale industrial zone melting also attempts to compensate for Te during raw
+material preparation. However, it is unclear whether the thermoelectric
+performance of p-type BiSbTe improves with excess Te in industrial production
+as well as the thermal stability of the material and devices. This study focuses on p-
+type zone-melted BiSbTe materials with different doping and solid solution
+contents. The results show that 3 wt % Te doping increases the maximum ZT from
+0.94 to 1.11, with the peak shifting from 393 to 343 K. After annealing at 380 °C,
+the ZT of the material containing 3 wt % Te decreases to 0.98. After annealing at
+250 °C for 1000 h, the ZT value of the sample decreases by 8% overall, with Te
+secondary phases still present within the bulk. Reliability tests indicate that the
+ACR change rate of the chemically treated device (p: Bi0.48Sb1.52Te3 + 3 wt % Te,
+n: Bi2Te2.79Se0.21) is nearly 11%, significantly higher than the 5.07% observed in the
+chemically untreated device (p: Bi0.48Sb1.52Te3 + 3 wt % Te, n: Bi2Te2.79Se0.21). TEM and EPMA results reveal that elemental Te and
+Ni formed massive NiTe grains at the barrier layer interface. These grains’ growth leads to interfacial voids and cracks, increasing the
+interfacial contact resistance.
+KEYWORDS: thermoelectric, stability, p-type BiSbTe, zone melting, industrial preparation
+1. INTRODUCTION
+Thermoelectric (TE) materials, which can directly convert
+heat and electric energy into each other,1−3 play a crucial role
+in the contemporary energy domain.4−6 Given the continuous
+rise in global energy demand and the challenges faced by
+traditional energy sourcessuch as resource scarcity and
+environmental pollution7−9the research, development, and
+application of high-efficiency TE materials have emerged as a
+focal point of scientific inquiry.10−13 This focus not only aims
+to achieve efficient energy utilization and recovery14−16 but
+also seeks to address energy supply needs in specialized
+environments.17−19
+Bi2Te3-based materials20−22 are among the most extensively
+utilized high-efficiency TE materials near room temper-
+ature.23,24 Their unique crystal structure and electronic
+properties confer superior thermoelectric conversion perform-
+ance.25 Through doping or solid solution design, the crystal
+structure, electronic structure, and carrier transport properties
+of Bi2Te3
+26−30 can be precisely regulated at the atomic level,
+thereby optimizing its average figure of merit (ZT) within the
+300−500 K range, which enhances the conversion efficiency of
+thermoelectric generators (TEGs).31−34
+Over the past seven decades, researchers have conducted
+extensive studies on the composition optimization,35−38
+microstructure regulation,25,32,33,39 mechanical property en-
+hancement,11,40,41 and preparation processes41−45 of p-type
+BiSbTe compounds, with excessive Te doping being widely
+employed. In 2005, Jiang et al.37 prepared a 24% Bi2Te3-76%
+Sb2Te3 alloy with 3 wt % excess Te using the zone-melting
+method, achieving a peak ZT value of ∼1.14 at approximately
+350 K. Kim et al.46 discovered that introducing 25 wt % excess
+Te during the synthesis of Bi0.5Sb1.5Te3 thin strips via melt-
+spinning (MS) technology could introduce high concen-
+trations of dislocation defects at grain boundaries, significantly
+reducing lattice thermal conductivity and resulting in an
+ultrahigh ZT value of ∼1.86. Yun et al.47 observed that liquid-
+phase sintered Te-excess samples provided preferential
+orientation of bulk particles along the measured direction,
+increased hole carrier concentration, and submicron-sized Sb
+precipitates acted as phonon scattering centers, leading to
+enhanced power factor and reduced lattice thermal con-
+Received:
+January 23, 2025
+Revised:
+February 17, 2025
+Accepted:
+February 19, 2025
+Published: February 24, 2025
+Research Article
+www.acsami.org
+© 2025 American Chemical Society
+14301
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 2/11 ---
+ductivity. Pan et al.48 through a two-step sintering process with
+excess Te, lower reduction of mobility and decreased thermal
+conductivity were simultaneously achieved in (Bi, Sb)2Te3. By
+further optimization of carrier concentration, the produced
+material showed a ZT value of ∼1.38 at 323 K. Qiu et al.49
+introduced excessive Te in the ultrafine thermal explosion
+reaction and discharge plasma sintering process, enhancing
+orientation texture in the (00l) direction and forming high-
+density line defects within p-Bi2Te3, achieving a ZT value of
+∼1.4 at 350 K. Zhai et al.50 reduced lattice thermal
+conductance by alloying Se, and adjusted the carrier
+concentration with excess Te, reaching a peak ZT value of
+∼0.80 at 400 K.
+To meet the demands of mass production in industrial
+settings, the traditional zone-melting (ZM) method is
+commonly used for preparing n/p-type BiSbTe.36,51 As one
+of the earliest preparation technologies for Bi2Te3, this method
+has matured considerably. The ingot is first melted and then
+Figure 1. Composition and morphology of the p-type BiSbTe based samples. (a) XRD patterns of BixSb2‑xTe3 + 3 wt %Te bulk samples; (b)
+XRD patterns of Bi0.52Sb1.48Te3 and Bi0.48Sb1.52Te3 + yTe bulk samples; (c) SEM image of Bi0.48Sb1.52Te3 + 3 wt %Te bulk; (d) elemental mappings
+of Te, Sb, and Bi in (c).
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14302
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 3/11 ---
+slowly passed through a heating ring with a temperature
+gradient from top to bottom via lifting. Low-melting-point
+impurities gradually converge at the bottom as ingot pulled up,
+however, due to the low melting point of Te, some Te
+elements also converge at the bottom, leading to a slight loss of
+Te in the actual composition of the zone-melted sample.52
+Therefore, in industrial production, a pinch of Te is added to
+compensate for this loss.
+Despite extensive research on improving the thermoelectric
+performance of p-type BiSbTe by excess Te, the thermoelectric
+performance and thermal stability of commercially available
+zone-melted p-type BiSbTe with excess Te doping remain
+unclear. Practical applications of TE devices often involve
+complex temperature environments53,54 and prolonged oper-
+ation times.55−57 To ensure stable and reliable device
+performance, it is essential to understand the evolution of
+material properties under varying temperature and time
+conditions.58−62 Consequently, studying material heat treat-
+ments such as annealing and aging is of paramount importance.
+In this study, ZM p-type BiSbTe containing different
+dopants and solid solution contents was systematically
+investigated regarding their structure, composition, thermo-
+electric properties, and variations under various heat treatment
+conditions. The results show that 3 wt %Te doping increases
+the maximum ZT from 0.94 to 1.11, with the peak shifting
+from 393 to 343 K. After annealing at 380 °C, the ZT of the
+material containing 3 wt %Te decreases to 0.98. After
+annealing at 250 °C for 1000 h, the ZT value of the sample
+decreases by 8% overall, with Te secondary phases still present
+within the bulk. Device reliability tests indicate that the AC
+resistance (ACR) change rate of devices containing 3 wt %Te
+is nearly 11%, significantly higher than the 5.07% observed in
+Bi0.48Sb1.52Te3 materials. TEM and EPMA results reveal that
+elemental Te and Ni formed massive NiTe grains at the barrier
+layer interface. These grains’ growth leads to interfacial voids
+and cracks, increasing the interfacial contact resistance.
+2. EXPERIMENTAL SECTION
+2.1. Sample Preparation. To prepare the BixSb2‑xTe3 and
+BixSb2‑xTe3 + yTe, crushed Te (99.99%), Bi (99.99%), and Sb
+(99.99%) ingots were vacuum-sealed in a quartz tube with the doping
+agent according to the stoichiometric ratio. The sealed tube was then
+placed in a rocking melting furnace for melting at 650 °C for 30−60
+min. Following this, the molten material was vertically positioned
+within a zone-refining furnace with a melting zone of 3−4 cm,
+operating at 600−700 °C and advancing at a rate of 2.5−3 cm h−1.
+This process gave an oriented single-crystal rod with a diameter of
+approximately 28 mm and a length of 25−30 cm. The prepared
+Figure 2. Thermoelectric properties of p-type BiSbTe based samples (a) electrical conductivity σ; (b) Seebeck coefficient α; (c) total thermal
+conductivity κ; (d) figure-of-merit ZT.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14303
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 4/11 ---
+BixSb2‑xTe3 and BixSb2‑xTe3 + yTe crystal rods were sliced into 1.6
+mm thick wafers along the crystal growth direction using a diamond
+wire multiwire cutting machine. Both surfaces of the wafers were
+coated with approximately 60 μm thick nickel layers via arc spraying,
+followed by electroplating of 1−2 μm thick nickel layers and 5−7 μm
+thick tin layers on both sides. The electroplated wafers were then
+diced into 1.4 × 1.4 mm TE legs using a precision cutting machine.
+All n-type TE legs utilized the same n-type Bi2Te2.79Se0.21. The Pb−Sn
+solder paste was used to connect the TE legs with the copper
+electrodes on the Al2O3 substrate.
+2.2. Thermoelectric Properties. Phase identification of the
+prepared samples was conducted using powder X-ray diffraction
+(XRD) (PANalytical Empyrean, Netherlands). Field Emission
+Scanning Electron Microscopy (FESEM, SU8000, Hitachi) is utilized
+for microscopic morphology characterization. Electron probe micro-
+analysis (JXA-8230, JEOL, Japan) was used to obtain backscattered
+electron images and compositional analysis. Electrical transport
+properties, including conductivity (σ) and Seebeck coefficient (α),
+were simultaneously measured by using a commercial ZEM-3
+instrument (UlvacRiko, Inc.). Carrier concentration and mobility
+measurements over the temperature range of 298−523 K were
+performed using equipment from Quantum Design (USA). Thermal
+diffusivity was measured by laser flash analysis (LFA-457, Netzsch,
+Germany). Differential scanning calorimetry (DSC) was carried out
+using a Q20 instrument (TA Instruments, USA).
+3. RESULTS AND DISCUSSION
+Figure 1a and b present the XRD patterns of ZM p-type
+BiSbTe samples with varying dopants and solid solution
+contents. The vertical lines at the bottom of the figure
+represent the diffraction peaks from the Bi0.5Sb1.5Te3 database
+(PDF#49−1713). All of the diffraction patterns align well with
+the standard peaks of Bi0.5Sb1.5Te3. A minor peak correspond-
+ing to elemental Te is visible in the XRD pattern due to the
+addition of 3 wt % Te to the sample. Figure 1c and d display
+the electron probe microanalysis (EPMA) results for
+Bi0.48Sb1.52Te3 + 3 wt %Te samples, clearly showing the
+second phase of Te within the Bi0.48Sb1.52Te3. The EPMA
+images also confirm the uniform distribution of the Te, Sb, and
+Bi elements. The process of performance regulation by Bi
+doping can be found in Figure S1. Ultimately, we selected
+Bi0.48Sb1.52Te3 for comparison.
+The thermoelectric properties of ZM p-type BiSbTe samples
+with different dopants and solid solution contents were further
+characterized. Figure 2 illustrates the temperature-dependent
+curves of electrical conductivity σ, Seebeck coefficient α,
+thermal conductivity κ, and ZT near room temperature. As
+shown in Figure 2a, the electrical conductivity decreases with
+increasing Te solid solution content, dropping by 52% at 3 wt
+%Te, indicating a transition to semimetallic. The addition of a
+small amount of Bi did not significantly alter the conductivity.
+Meanwhile, the Seebeck coefficient of the Bi0.48Sb1.52Te3
+sample increases by nearly 40% to 228 μV K−1, with its peak
+shifting toward lower temperatures. Regarding thermal
+conductivity, it decreases at low temperatures but increases
+at higher temperatures as the Te content in the solid solution
+rises. Near room temperature, the thermal conductivity reaches
+its minimum at 3 wt %Te. This is because excessive Te will
+accumulate at the grain boundaries, thereby generating many
+defects in the P-type BiSbTe grains. This enhances phonon
+scattering and reduces the lattice thermal conductivity.37,46,49
+Consequently, the ZT peak value remains relatively stable, but
+the corresponding temperature decreases to 50 °C due to the
+changes in the Seebeck coefficient and thermal conductivity.
+To enhance the internal homogeneity and stability of the
+material, samples were annealed at 380 °C for 100 h. Figure 3a
+shows that the conductivity of Bi0.48Sb1.52Te3 + 3 wt %Te
+gradually decreases during annealing, stabilizing after 40−50 h.
+Further aging tests were conducted on these samples by
+annealing them at 250 °C for 1000 h, simulating real-world
+usage conditions (Figure 3b). At 250 °C, the performance of
+Bi0.48Sb1.52Te3 + 3 wt %Te remains stable. This stability can be
+attributed to the initial high thermal motion energy of atoms
+during annealing at 380 °C, which causes defects such as
+dislocations and vacancies to migrate, aggregate, or interact,
+affecting carrier scattering mechanisms. After 40−50 h, the
+microstructure reaches a stable state, leading to minimal
+changes in carrier scattering and thus stabilizing the
+conductivity. The result of long-term annealing and aging of
+Bi0.48Sb1.52Te3 and Bi0.48Sb1.52Te3 + 3 wt %Te at different
+temperatures is presented in Figure S2. Bi0.48Sb1.52Te3 also
+exhibits a better thermal stability. After annealing at temper-
+atures below 250 °C for 1000 h, the change rate of electrical
+conductivity is less than 0.5%. However, for the Bi0.48Sb1.52Te3
++ 3 wt %Te sample, even when annealed at 100 °C, the
+electrical conductivity will decrease by 5% as time goes by.
+The thermoelectric properties of samples annealed at 380 °C
+for 100 h and 250 °C for 1000 h are shown in Figure 4. The
+Figure 3. Room temperature electrical conductivity σ of p-type BiSbTe based samples as a function of annealing time at different
+temperatures (a) 380 °C anneal 100 h; (b) 250 °C anneal 1000 h.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14304
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 5/11 ---
+trends in property variations are consistent with those from
+previous annealing tests, with no significant changes in the
+thermoelectric properties of Bi0.48Sb1.52Te3 before and after
+annealing at both temperatures. For the Bi0.48Sb1.52Te3 + 3 wt
+%Te sample, the overall conductivity decreased by nearly 30%
+after annealing at 380 °C, attributed to a reduction in carrier
+concentration, while the Seebeck coefficient increased by 10%
+at low temperatures. After annealing at 250 °C for 1000 h, the
+conductivity decreased by only 8%. Thermal conductivity
+generally increases at higher temperatures and slightly
+decreases at lower temperatures. The ZT values exhibit a
+downward trend due to reduced conductivity and increased
+Seebeck coefficient, yet the room temperature performance
+remains superior to that of the unannealed Bi0.48Sb1.52Te3
+sample. The maximum ZT of the 3 wt %Te-doped sample
+increased from 0.94 to 1.11, with the peak shifting from 393 to
+343 K. After annealing at 380 °C, the ZT of Bi0.48Sb1.52Te3 + 3
+wt % Te decreased to 0.98, a reduction of 12%, while after
+annealing at 250 °C for 1000 h, ZT decreased by 8%.
+The carrier concentration and mobility of the sample were
+measured both before and after annealing, as detailed in Table
+1. Upon excessive solid dissolution of Te, Te atoms
+incorporate into the lattice. Given the potential discrepancy
+in atomic size among Te, Bi, and Sb atoms, this migration can
+induce lattice distortion. Such distortion generates a localized
+stress field that scatters carriers, leading to a decrease in carrier
+concentration and altered mobility. Annealing treatments at
+different temperatures also have a significant impact on the
+carrier concentration and mobility. When annealed at 380 °C,
+atoms have high thermal motion energy, causing defects (such
+as dislocations and vacancies) to migrate, aggregate, or interact
+with each other. These changes in defects alter the carrier
+scattering mechanism, thus affecting the carrier concentration
+and mobility.
+The crystal structure of the material was further charac-
+terized using XRD. After heat treatment at 380 °C for 100 h,
+Figure 4. Thermoelectric properties of p-type BiSbTe based samples after heat treatment (a) electrical conductivity σ; (b) Seebeck coefficient
+α; (c) total thermal conductivity κ; (d) figure-of-merit ZT.
+Table 1. Carrier Concentration and Mobility of the BiSbTe
+Alloys at Room Temperature
+n
+μ
+component
+1019 cm−3
+cm2 V−1 s−1
+Bi0.48Sb1.52Te3
+4.9
+208.0
+Bi0.48Sb1.52Te3
+9.4
+50.7
+380 °C annealed
+Bi0.48Sb1.52Te3
+6.8
+129.7
+250 °C annealed
+Bi0.48Sb1.52Te3 + 3 wt %Te
+2.8
+230.6
+Bi0.48Sb1.52Te3 + 3 wt %Te
+1.7
+138.2
+380 °C annealed
+Bi0.48Sb1.52Te3 + 3 wt %Te
+2.0
+113.7
+250 °C annealed
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14305
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 6/11 ---
+the orientation factors of the (00l) crystal face for
+Bi0.48Sb1.52Te3 and Bi0.48Sb1.52Te3 + 3 wt %Te improved, as
+shown in Figure 5. Elevated temperatures facilitate intensified
+diffusion of impurities and intrinsic atoms within the material,
+promoting directional growth of the (00l) crystal face and
+enhancing its orientation, thereby altering material properties.
+When the temperature was reduced and annealed at 250 °C for
+1000 h, atoms underwent further rearrangement, with small
+grains gradually growing or merging, resulting in the
+disappearance of some minor peaks. However, this had
+minimal impact on performance. During this process, the
+peak of the Te element also gradually diminished, primarily
+due to its volatilization.
+Figure 6 illustrates the DSC heat flow curves of
+Bi0.48Sb1.52Te3 and Bi0.48Sb1.52Te3 + 3 wt %Te during heating
+and cooling processes. The DSC results indicate that
+Bi0.48Sb1.52Te3 samples exhibit similar heat flow curves
+regardless of heat treatment without extraneous peaks. In
+contrast, the Bi0.48Sb1.52Te3 + 3 wt %Te sample shows a
+melting endothermic peak of Te near 725 K. The deviation in
+Figure 5. XRD pattern of the p-type BiSbTe based samples after heat treatment (a) Bi0.48Sb1.52Te3; (b) Bi0.48Sb1.52Te3 + 3 wt %Te.
+Figure 6. Heat flow curves of Bi0.48Sb1.52Te3& Bi0.48Sb1.52Te3+ 3 wt %Te samples (a) before anneal; (b) 380 °C annealed; (c) 250 °C annealed.
+Figure 7. Backscattered electron images of the p-type BiSbTe based samples. (a) Bi0.48Sb1.52Te3, (i) before anneal, (ii) 380 °C annealed, (iii)
+250 °C annealed; (b) Bi0.48Sb1.52Te3 + 3 wt %Te, (i) before anneal, (ii) 380 °C annealed, (iii) 250 °C annealed.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14306
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 7/11 ---
+the temperature points corresponding to absorption and
+exothermic peaks near 693 K is attributed to overshoot and
+hysteresis during the DSC heating and cooling cycles, a
+common phenomenon. Therefore, the DSC results further
+confirm the presence of residual Te elements in Bi0.48Sb1.52Te3
++ 3 wt %Te samples annealed at 250 °C for 1000 h. The SEM
+image in Figure 7 also corroborates the existence of Te
+elements, albeit with reduced grain size compared to
+preannealing conditions.
+To assess the stability of these materials in practical power
+generation applications involving large temperature differences,
+samples of Bi0.48Sb1.52Te3 and Bi0.48Sb1.52Te3 + 3 wt %Te,
+postannealing at 380 °C were used to fabricate conventional
+devices for reliability testing. All n-type TE legs utilized the
+same n-type Bi2Te2.79Se0.21. The test setup is illustrated in
+Figure 8a, with the hot end fixed at 250 °C and the cold end
+fixed at 50 °C. ACR changes were monitored periodically.
+From the perspective of practical applications, the stability of
+the electrical properties of thermoelectric devices during
+operation is of utmost importance. The ACR change rate
+can directly reflect the degree of change in the electrical
+properties of the device over time. When the ACR change rate
+is low, it means that during long-term operation, electrical
+parameters such as the resistance of the device fluctuate
+slightly. This indicates that the internal structure and
+composition of the device are relatively stable, enabling it to
+maintain a good working state continuously, thus reflecting a
+high level of reliability. As shown in Figure 8b, after 1000 h of
+reliability testing, the ACR change rate for the device prepared
+with Bi0.48Sb1.52Te3 material was only 5.07%, while that for the
+Bi0.48Sb1.52Te3 + 3 wt %Te device approached 11%, indicating
+nearly double the performance deterioration.
+The materials have good high-temperature stability; there-
+fore, the degradation in device performance is primarily
+attributed to interface reactions. Postreliability testing, the
+devices were sectioned and polished to observe interface
+reactions, as depicted in Figure 9. Figure 9a outlines the “π”
+structure of the TEG, with respective observations of the hot-
+end interfaces. Figure 9bi presents the SEM image of the
+Bi0.48Sb1.52Te3 device interface, showing limited Ni diffusion of
+a few micrometers and sparse voids in the welding layer. In
+contrast, Figure 9bii illustrates the interface of the
+Bi0.48Sb1.52Te3 + 3 wt %Te device, revealing numerous voids
+between the Ni and Bi0.48Sb1.52Te3 + 3 wt %Te interface and
+cracks within the Ni layer. Transmission electron microscopy
+(TEM) characterization of the interface reaction revealed
+extensive grain formation at the Ni- Bi0.48Sb1.52Te3 + 3 wt %Te
+interface, with Te and Ni elements predominantly concen-
+trated, as shown in Figures 10a and b. Selected area electron
+diffraction (SAED) of this grain, presented in Figure 10c,
+confirms the formation of NiTe with good crystallinity and
+orientation. This further proves that the formation of
+interfacial voids and cracks is due to sparse grain boundaries
+and the formation of Kirkendall voids.63 In the p-type BiSbTe
+doped with Te, Te exists in the form of second-phase particles
+inside it, resulting in some Te being in direct contact with Ni.
+Under such circumstances, there is a significant difference in
+the reaction rates of Ni with Te and p-type BiSbTe, causing
+cracks and holes to appear at the interface and increasing the
+interfacial resistance. Even if the Te at the interface is
+completely reacted, Ni will continue to react with the p-type
+BiSbTe, which is also the reason for the performance
+degradation of conventional thermoelectric devices. Therefore,
+for thermoelectric devices used for a long time, it is necessary
+to avoid using p-type BiSbTe with excessive Te doping or to
+change the barrier layer process. In the Bi0.48Sb1.52Te3 device,
+Ni and Bi0.48Sb1.52Te3 exhibit excellent bonding, as shown in
+Figure S4.
+Therefore, in actual production, it is necessary to optimize
+the doping amount and heat treatment process according to
+the requirements of the thermoelectric performance and
+stability in specific application scenarios. For applications
+with high requirements for thermoelectric performance and
+short usage times, the Te doping amount can be appropriately
+increased to enhance the ZT value. For applications that
+Figure 8. Reliability test of high-temperature power generation of the device (a) schematic diagram of the reliability test; (b) device ΔACR
+curve over time.
+Figure 9. a (a) SEM image of a thermoelectric unit; (b) Sample
+interface line scan, (i) Bi0.48Sb1.52Te3, (ii) Bi0.48Sb1.52Te3 + 3 wt %Te.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14307
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 8/11 ---
+require long - term stable operation, the doping amount should
+be reduced and the heat treatment process should be
+optimized to ensure material stability. By establishing a cost
+- performance model, comprehensively considering the costs of
+raw materials, preparation processes, and the benefits brought
+by performance improvements, the optimal combination of
+process parameters can be determined to maximize economic
+benefits.
+4. CONCLUSION
+In this study, we investigated the reliability of ZM p-type
+BiSbTe materials with varying dopants and solid solution
+contents as well as their devices. The peak ZT value did not
+change significantly with increasing Te content but shifted
+toward lower temperatures. After annealing at 380 °C for 100
+h, the conductivity of Bi0.48Sb1.52Te3 + 3 wt %Te decreased and
+stabilized after approximately 40−50 h. No significant changes
+were observed in sample performance after aging at 250 °C for
+1000 h. Postannealing, the overall conductivity of
+Bi0.48Sb1.52Te3 + 3 wt %Te decreased by about 30%, while
+the thermal conductivity coefficient increased slightly at low
+temperatures. Although the overall ZT value decreased, the
+room temperature performance was better than that of
+Bi0.48Sb1.52Te3. Excessive Te solution leads to a decrease in
+carrier concentration and mobility due to lattice distortion.
+DSC and SEM analyses confirmed the presence of Te in
+Bi0.48Sb1.52Te3 + 3 wt %Te samples annealed at 250 °C for
+1000 h. Reliability tests indicate that the ACR change rate of
+the chemically treated device (p: Bi0.48Sb1.52Te3 + 3 wt %Te, n:
+Bi2Te2.79Se0.21) is nearly 11%, significantly higher than the
+5.07% observed in the chemically untreated device (p:
+Bi0.48Sb1.52Te3 + 3 wt %Te, n: Bi2Te2.79Se0.21). TEM and
+EPMA analyses revealed that Te and Ni formed numerous
+NiTe grains at the barrier layer interface, leading to grain
+growth, interface voids, and cracks, which increased the
+interface contact resistance.
+■ASSOCIATED CONTENT
+Data Availability Statement
+The data that support the findings of this study are available
+from the corresponding author upon reasonable request.
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsami.5c01688.
+Thermoelectric properties of p-type BiSbTe with
+different doping amounts, conductivity change of
+annealing at different temperatures for 1000h, XRD
+pattern of zone-melted ingot precipitate, characterization
+of the microstructure of the Bi0.48Sb1.52Te3 device hot-
+end interface (PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Jianan Lyu −State Key Laboratory of Advanced Technology
+for Materials Synthesis and Processing, Wuhan University of
+Technology, Wuhan 430070, China; Email: jenkin@
+whut.edu.cn
+Dongwang Yang −State Key Laboratory of Advanced
+Technology for Materials Synthesis and Processing, Wuhan
+University of Technology, Wuhan 430070, China;
+orcid.org/0000-0002-6096-4261; Email: ydongwang@
+whut.edu.cn
+Xinfeng Tang −State Key Laboratory of Advanced
+Technology for Materials Synthesis and Processing, Wuhan
+University of Technology, Wuhan 430070, China;
+orcid.org/0000-0002-0715-5529; Email: tangxf@
+whut.edu.cn
+Authors
+Weiqiang Cao −State Key Laboratory of Advanced
+Technology for Materials Synthesis and Processing, Wuhan
+University of Technology, Wuhan 430070, China
+Ziao Wang −State Key Laboratory of Advanced Technology
+for Materials Synthesis and Processing, Wuhan University of
+Technology, Wuhan 430070, China
+Figure 10. Microstructure of the hot-end interface (a) HAADF-STEM image of Ni/Bi0.48Sb1.52Te3+3 wt %Te interface; (b) elemental mappings
+of (i) Ni, (ii) Te, and (iii) Bi in (a); (ci) HAADF-STEM image of interface reaction area, (cii) SAED image of the region in (ci).
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14308
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 9/11 ---
+Mingqi Zhang −State Key Laboratory of Advanced
+Technology for Materials Synthesis and Processing, Wuhan
+University of Technology, Wuhan 430070, China
+Yonggao Yan −State Key Laboratory of Advanced Technology
+for Materials Synthesis and Processing, Wuhan University of
+Technology, Wuhan 430070, China
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsami.5c01688
+Author Contributions
+D.W.Y. and X.F.T. conceived the project; W.Q.C. and Z.A.W.
+completed the reliability experiment and tested the perform-
+ance of devices; W.Q.C., J.N.L., and Z.A.W. carried out the
+SEM and TEM experiment and analyzed the data. W.Q.C. and
+Y.G.Y. made the devices. J.N.L., M.Q.Z., and Y.G.Y. and
+analyzed the experimental data; J.N.L., D.W.Y., and W.Q.C.
+cowrote the manuscript. All authors have approved the final
+version of the manuscript.
+Notes
+The authors declare no competing financial interest.
+■ACKNOWLEDGMENTS
+We acknowledge support from the Key-Area Research and
+Development
+Program
+of
+Guangdong
+Province
+(2024B0101040002).
+■REFERENCES
+(1) Cao, T.; Shi, X.; Li, M.; Hu, B.; Chen, W.; Liu, W.; Lyu, W.;
+MacLeod, J.; Chen, Z. Advances in bismuth-telluride-based thermo-
+electric devices: Progress and challenges. eScience 2023, 3 (3),
+No. 100122.
+(2) Al-Shetwi, A. Q.; Atawi, I. E.; Abuelrub, A.; Hannan, M. A.
+Techno-economic assessment and optimal design of hybrid power
+generation-based renewable energy systems. Technol. Soc. 2023, 75,
+No. 102352.
+(3) Zhu, S.; Fan, Z.; Feng, B.; Shi, R.; Jiang, Z.; Peng, Y.; Gao, J.;
+Miao, L.; Koumoto, K. Review on Wearable Thermoelectric
+Generators: From Devices to Applications. Energies 2022, 15 (9),
+3375.
+(4) Shi, X. L.; Zou, J.; Chen, Z. Advanced Thermoelectric Design:
+From Materials and Structures to Devices. Chem. Rev. 2020, 120 (15),
+7399−7515.
+(5) Tang, X.; Li, Z.; Liu, W.; Zhang, Q.; Uher, C. A comprehensive
+review on Bi2Te3-based thin films: Thermoelectrics and beyond.
+Interdiscip. Mater. 2022, 1 (1), 88−115.
+(6) He, J.; Tritt, T. M. Advances in thermoelectric materials
+research: Looking back and moving forward. Science 2017, 357
+(6358), No. eaak9997.
+(7) Le, W.; Yang, W.; Sheng, W.; Shuai, J. Research Progress of
+Interfacial Design between Thermoelectric Materials and Electrode
+Materials. ACS Appl. Mater. Interfaces 2023, 15 (10), 12611−12621.
+(8) Zhu, Q.; Gao, F.; Ma, H.; Liu, Z.; Guo, J.; Zhang, L. Failure
+behavior of flip chip solder joint under coupling condition of thermal
+cycling and electrical current. J. Mater. Sci.: Mater. Electron. 2018, 29
+(6), 5025−5033.
+(9) Zhu, T.; Hu, L.; Zhao, X.; He, J. New Insights into Intrinsic
+Point Defects in V2VI3 Thermoelectric Materials. Adv. Sci. 2016, 3
+(7), No. 1600004.
+(10) Yin, L. C.; Liu, W. D.; Li, M.; Wang, D. Z.; Wu, H.; Wang, Y.;
+Zhang, L.; Shi, X. L.; Liu, Q.; Chen, Z. G. Interstitial Cu: An Effective
+Strategy for High Carrier Mobility and High Thermoelectric
+Performance in GeTe. Adv. Funct. Mater. 2023, 33 (25),
+No. 2301750.
+(11) Zhang, C.; Lai, Q.; Wang, W.; Zhou, X.; Lan, K.; Hu, L.; Cai,
+B.; Wuttig, M.; He, J.; Liu, F.; Yu, Y. Gibbs Adsorption and Zener
+Pinning Enable Mechanically Robust High-Performance Bi2Te3
+-Based Thermoelectric Devices. Adv. Sci. 2023, 10 (26), No. 2302688.
+(12) Zhu, L. F.; Deng, S.; Zhao, L.; Li, G.; Wang, Q.; Li, L.; Yan, Y.;
+Qi, H.; Zhang, B. P.; Chen, J.; Li, J. F. Heteroalent-doping-enabled
+atom-displacement fluctuation leads to ultrahigh energy-storage
+density in AgNbO3-based multilayer capacitors. Nat. Commun.
+2023, 14 (1), 1166.
+(13) Zhu, Y. K.; Jin, Y.; Zhu, J.; Dong, X.; Liu, M.; Sun, Y.; Guo, M.;
+Li, F.; Guo, F.; Zhang, Q.; Liu, Z.; Cai, W.; Sui, J. Design of N-Type
+Textured Bi2Te3 with Robust Mechanical Properties for Thermo-
+electric Micro-Refrigeration Application. Adv. Sci. 2023, 10,
+No. 2206395.
+(14) Xie, G.; Li, Y.; Wu, C.; Cao, M.; Chen, H.; Xiong, Y.; Xu, Y.;
+Xie, H.; Yu, W. Dual response multi-function smart window: An
+integrated system of thermochromic hydrogel and thermoelectric
+power generation module for simultaneous temperature regulation
+and power generation. Chem. Eng. J. 2024, 481, No. 148531.
+(15) Zhang, T.; Guan, X.; Zhang, Z.; Wang, B.; Qu, J.; Zeng, W.; Ye,
+X.; Guo, L. Photothermal catalytic hydrogen production coupled with
+thermoelectric waste heat utilization and thermal energy storage for
+continuous power generation. Nano Energy 2024, 121, No. 109273.
+(16) Kraemer, D.; Jie, Q.; McEnaney, K.; Cao, F.; Liu, W.;
+Weinstein, L. A.; Loomis, J.; Ren, Z.; Chen, G. Concentrating solar
+thermoelectric generators with a peak efficiency of 7.4%. Nat. Energy
+2016, 1 (11), 16153.
+(17) Qin, B.; Wang, D.; Hong, T.; Wang, Y.; Liu, D.; Wang, Z.; Gao,
+X.; Ge, Z. H.; Zhao, L. D. High thermoelectric efficiency realized in
+SnSe crystals via structural modulation. Nat. Commun. 2023, 14 (1),
+1366.
+(18) Wang, Z. Y.; Guo, J.; Wang, Y.; Zhang, Y. X.; Feng, J.; Ge, Z. H.
+Realizing High Thermoelectric Properties in Bi2S3 Bulk via Band
+Engineering and Nanorods Compositing. Small 2023, 20 (23),
+No. 2310306.
+(19) Xiong, Y.; Shen, Z.; Yuan, S.; Liu, Y.; Jin, T.; Liang, Y.;
+Masrour, R.; Niu, G.; Xu, L. Ion migration mediated high Seebeck
+effect in halide perovskites and application in infrared detection.
+Chem. Eng. J. 2023, 477, No. 147168.
+(20) Guo, J.; Yang, J.; Ge, Z. H.; Jiang, B.; Qiu, Y.; Zhu, Y. K.; Wang,
+X.; Rong, J.; Yu, X.; Feng, J.; He, J. Realizing High Thermoelectric
+Performance in Earth-Abundant Bi2S3 Bulk Materials via Halogen
+Acid Modulation. Adv. Funct. Mater. 2021, 31 (37), No. 2102838.
+(21) Xu, X.; Xie, L.; Lou, Q.; Wu, D.; He, J. Boosting the
+Thermoelectric Performance of Pseudo-Layered Sb2Te3(GeTe)n via
+Vacancy Engineering. Adv. Sci. 2018, 5 (12), No. 1801514.
+(22) Qiu, J.; Yan, Y.; Luo, T.; Tang, K.; Yao, L.; Zhang, J.; Zhang,
+M.; Su, X.; Tan, G.; Xie, H.; Kanatzidis, M. G.; Uher, C.; Tang, X. 3D
+Printing of highly textured bulk thermoelectric materials: mechan-
+ically robust BiSbTe alloys with superior performance. Energy Environ.
+Sci. 2019, 12 (10), 3106−3117.
+(23) Pan, Y.; Li, J. F. Bismuth telluride. Thermoelectr. Energy Convers.
+2021, 45−67.
+(24) Pei, J.; Cai, B.; Zhuang, H.; Li, J. Bi2Te3-based applied
+thermoelectric materials: research advances and new challenges. Natl.
+Sci. Rev. 2020, 7 (12), 1856−1858.
+(25) Zhuang, H.; Hu, H.; Pei, J.; Su, B.; Li, J.; Jiang, Y.; Han, Z.; Li,
+J. High ZT in p-type thermoelectric (Bi,Sb)2Te3 with built-in
+nanopores. Energy Environ. Sci. 2022, 15 (5), 2039−2048.
+(26) Xie, W.; Tang, X.; Yan, Y.; Zhang, Q.; Tritt, T. M. Unique
+nanostructures and enhanced thermoelectric performance of melt-
+spun BiSbTe alloys. Appl. Phys. Lett. 2009, 94 (10), No. 102111.
+(27) Hao, F.; Qiu, P.; Tang, Y.; Bai, S.; Xing, T.; Chu, H.; Zhang,
+Q.; Lu, P.; Zhang, T.; Ren, D.; Chen, J.; Shi, X.; Chen, L. High
+efficiency Bi2Te3-based materials and devices for thermoelectric
+power generation between 100 and 300 °C. Energy Environ. Sci. 2016,
+9 (10), 3120−3127.
+(28) Jabar, B.; Qin, X.; Li, D.; Zhang, J.; Mansoor, A.; Xin, H.; Song,
+C.; Huang, L. Achieving high thermoelectric performance through
+constructing coherent interfaces and building interface potential
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14309
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 10/11 ---
+barriers in n-type Bi2Te3/Bi2Te2.7Se0.3 nanocomposites. J. Mater.
+Chem. A 2019, 7 (32), 19120−19129.
+(29) Tan, M.; Deng, Y.; Wang, Y. Ordered structure and high
+thermoelectric properties of Bi2(Te,Se)3 nanowire array. Nano Energy
+2014, 3, 144−151.
+(30) Xu, Z.; Yao, J.; Yang, G.; Lai, T. Ultrafast dynamics of
+photoexcited carriers and coherent phonons in ultrathin Bi2Te3
+thermoelectric films. Sci. China: Phys., Mech. Astron. 2021, 65 (1),
+No. 217312.
+(31) He, Z.; Peng, J.; Lei, C.; Xie, S.; Zou, D.; Liu, Y. Prediction of
+superior thermoelectric performance in unexplored doped-BiCuSeO
+via machine learning. Mater. Des. 2023, 229, No. 111868.
+(32) Shi, Q.; Chen, X.; Chen, Y.; Zhao, X.; He, W.; Zhou, C.; Ang,
+R. Broadening temperature plateau of high zTs in PbTe doped
+Bi0.3Sb1.7Te3 through defect carrier regulation and multi-scale phonon
+scattering. Mater. Today Phys. 2022, 22, No. 100610.
+(33) Yang, G.; Sang, L.; Yun, F. F.; Mitchell, D. R. G.; Casillas, G.;
+Ye, N.; See, K.; Pei, J.; Wang, X.; Li, J. F.; Snyder, G. J.; Wang, X.
+Significant Enhancement of Thermoelectric Figure of Merit in
+BiSbTe-Based Composites by Incorporating Carbon Microfiber.
+Adv. Funct. Mater. 2021, 31 (15), No. 2008851.
+(34) Zhu, B.; Liu, X.; Wang, Q.; Qiu, Y.; Shu, Z.; Guo, Z.; Tong, Y.;
+Cui, J.; Gu, M.; He, J. Realizing record high performance in n-type
+Bi2Te3-based thermoelectric materials. Energy Environ. Sci. 2020, 13
+(7), 2106−2114.
+(35) Chen, S.; Liu, K.; Luo, T.; Liao, L.; Yang, Z.; Zhong, S.; Wu, J.;
+Su, X.; Poudeu, P. F. P.; Zhang, Q.; Tang, X. Structural evolution and
+thermoelectric performance in (GeTe)m(Sb2Te3)n compounds. Mater.
+Today Phys. 2024, 45, No. 101455.
+(36) Chen, S.; Luo, T.; Li, J.; Liao, L.; Liu, Y.; Yang, Z.; Zhong, S.;
+Wu, J.; Su, X.; Yan, Y.; Poudeu Poudeu, P. F.; Zhang, Q.; Tang, X.
+Synergistic regulation of texture and low-angle grain boundaries
+enables mechanically robust p-type Bi2Te3-based compounds with
+superior thermoelectric performance. Mater. Today Energy 2025, 48,
+No. 101788.
+(37) Jiang, J.; Chen, L.; Bai, S.; Yao, Q.; Wang, Q. Thermoelectric
+properties of p-type (Bi2Te3)x(Sb2Te3)1−x crystals prepared via zone
+melting. J. Cryst. Growth 2005, 277 (1−4), 258−263.
+(38) Zheng, G.; Su, X.; Xie, H.; Shu, Y.; Liang, T.; She, X.; Liu, W.;
+Yan, Y.; Zhang, Q.; Uher, C.; Kanatzidis, M. G.; Tang, X. High
+thermoelectric performance of p-BiSbTe compounds prepared by
+ultra-fast thermally induced reaction. Energy Environ. Sci. 2017, 10
+(12), 2638−2652.
+(39) Zhuang, H. L.; Pei, J.; Cai, B.; Dong, J.; Hu, H.; Sun, F. H.; Pan,
+Y.; Snyder, G. J.; Li, J. F. Thermoelectric Performance Enhancement
+in BiSbTe Alloy by Microstructure Modulation via Cyclic Spark
+Plasma Sintering with Liquid Phase. Adv. Funct. Mater. 2021, 31 (15),
+No. 2009681.
+(40) Chen, S.; Luo, T.; Yang, Z.; Zhong, S.; Su, X.; Yan, Y.; Wu, J.;
+Poudeu Poudeu, P. F.; Zhang, Q.; Tang, X. Regulation of dynamic
+recrystallization in p-type Bi2Te3-based compounds leads to high
+thermoelectric performance and robust mechanical properties. Mater.
+Today Phys. 2024, 46, No. 101524.
+(41) Zheng, Y.; Zhang, Q.; Su, X.; Xie, H.; Shu, S.; Chen, T.; Tan,
+G.; Yan, Y.; Tang, X.; Uher, C.; Snyder, G. J. Mechanically Robust
+BiSbTe Alloys with Superior Thermoelectric Performance: A Case
+Study of Stable Hierarchical Nanostructured Thermoelectric Materi-
+als. Adv. Energy Mater. 2014, 5 (5), No. 1401391.
+(42) Seo, S.; Jeong, Y.; Oh, M.; Yoo, B. Effect of hydrogen annealing
+of ball-milled Bi0.5Sb1.5Te3 powders on thermoelectric properties. J.
+Alloys Compd. 2017, 706, 576−583.
+(43) Welch, R.; Hobbis, D.; Birnbaum, A. J.; Nolas, G.; LeBlanc, S.
+Nano- and Micro-Structures Formed during Laser Processing of
+Selenium Doped Bismuth Telluride. Adv. Mater. Interfaces 2021, 8
+(15), No. 2100185.
+(44) Zhao, L.; Zhang, B.; Li, J.; Zhou, M.; Liu, W.; Liu, J.
+Thermoelectric and mechanical properties of nano-SiC-dispersed
+Bi2Te3 fabricated by mechanical alloying and spark plasma sintering. J.
+Alloys Compd. 2008, 455 (1−2), 259−264.
+(45) Yao, L.; Yang, D.; Yan, Y.; Tang, X. Laser-induced Self-
+propagating High-temperature Synthesis of Skutterudite. Journal of
+Inorganic Materials 2023, 38 (7), 815.
+(46) Kim, S. I.; Lee, K. H.; Mun, H. A.; Kim, H. S.; Hwang, S. W.;
+Roh, J. W.; Yang, D. J.; Shin, W. H.; Li, X. S.; Lee, Y. H.; Snyder, G. J.;
+Kim, S. W. Dense dislocation arrays embedded in grain boundaries for
+high-performance bulk thermoelectrics. Science 2015, 348 (6230),
+109.
+(47) Kim, Y.; Lydia, R.; Kim, J.; Lin, C.; Ahn, K.; Rhyee, J.
+Enhancement of thermoelectric properties in liquid-phase sintered
+Te-excess bismuth antimony tellurides prepared by hot-press
+sintering. Acta Mater. 2017, 135, 297−303.
+(48) Pan, Y.; Qiu, Y.; Witting, I.; Zhang, L.; Fu, C.; Li, J.; Huang, Y.;
+Sun, F.; He, J.; Snyder, G. J.; Felser, C.; Li, J. Synergistic modulation
+of mobility and thermal conductivity in (Bi,Sb)2Te3 towards high
+thermoelectric performance. Energy Environ. Sci. 2019, 12 (2), 624−
+630.
+(49) Qiu, J.; Yan, Y.; Xie, H.; Luo, T.; Xia, F.; Yao, L.; Zhang, M.;
+Zhu, T.; Tan, G.; Su, X.; Wu, J.; Uher, C.; Jiang, H.; Tang, X.
+Achieving superior performance in thermoelectric Bi0.4Sb1.6Te3.72 by
+enhancing texture and inducing high-density line defects. Sci. China
+Mater. 2021, 64 (6), 1507−1520.
+(50) Zhai, R.; Zhu, T. Improved thermoelectric properties of zone-
+melted p-type bismuth-telluride-based alloys for power generation.
+Rare Metals 2022, 41 (5), 1490−1495.
+(51) Cao, W.; Wang, Z.; Yang, D.; Yan, Y.; Su, X.; Tang, X.
+Roadmap for Power Generation of Industrial Hot Extruded Bi2Te3-
+Based Thermoelectric Device in Real-World Heat Sources. ACS Appl.
+Mater. Interfaces 2024, 16 (16), 65058−65067.
+(52) Reiss, H. Mathematical methods for zone-melting processes.
+JOM 1954, 6 (9), 1053−1059.
+(53) Lyu, J.; Yang, D.; Liu, Y.; Li, J.; Zhang, Z.; Li, Z.; Liu, M.; Liu,
+W.; Ren, Z.; Liu, H.; Wu, J.; Tang, X.; Yan, Y. The Failure Mechanism
+of Micro Thermoelectric Devices under the Action of the Temper-
+ature Field. ACS Appl. Mater. Interfaces 2024, 16 (13), 16505−16514.
+(54) Zhu, W.; Wei, P.; Zhang, J.; Li, L.; Zhu, W.; Nie, X.; Sang, X.;
+Zhang, Q.; Zhao, W. Fabrication and Excellent Performances of
+Bismuth Telluride-Based Thermoelectric Devices. ACS Appl. Mater.
+Interfaces 2022, 14 (10), 12276−12283.
+(55) Xiao, Y.; Lyu, J.; Li, Z.; Liu, M.; Liu, W.; Ren, Z.; Liu, H.; Yang,
+D.; Yan, Y. Hygrothermal Stability of Bi2Te3-based Thermoelectric
+Materials. Journal of Inorganic Materials 2023, 38 (7), 800.
+(56) Jiang, C.; Fan, X.; Rong, Z.; Zhang, C.; Li, G.; Feng, B.; Hu, J.;
+Xiang, Q. Elemental Diffusion and Service Performance of Bi2Te3-
+Based Thermoelectric Generation Modules with Flexible Connection
+Electrodes. J. Electron. Mater. 2017, 46 (2), 1363−1370.
+(57) Jiang, C.; Fan, X.; Hu, J.; Feng, B.; Xiang, Q.; Li, G.; Li, Y.; He,
+Z. Thermal Stability of Zone Melting p-Type (Bi, Sb)2Te3 Ingots and
+Comparison with the Corresponding Powder Metallurgy Samples. J.
+Electron. Mater. 2018, 47 (7), 4038−4046.
+(58) Xue, Z.; Lu, W.; Cui, W.; Lin, W.; Sun, C.; Sang, X. Atomic-
+Resolution Interfacial Reaction Mechanism between Bi2Te3-Based
+Alloys and Ni Electrodes. ACS Appl. Mater. Interfaces 2024, 16 (23),
+30598−30606.
+(59) Xie, L.; Yin, L.; Yu, Y.; Peng, G.; Song, S.; Ying, P.; Cai, S.; Sun,
+Y.; Shi, W.; Wu, H.; Qu, N.; Guo, F.; Cai, W.; Wu, H.; Zhang, Q.;
+Nielsch, K.; Ren, Z.; Liu, Z.; Sui, J. Screening strategy for developing
+thermoelectric interface materials. Science 2023, 382 (6673), 921−
+928.
+(60) Jiang, C.; Fan, X.; Hu, J.; Feng, B.; Xiang, Q.; Li, G.; Li, Y.; He,
+Z. Degraded thermal stability of p-type Bi2Te3-based polycrystalline
+bulks for thermoelectric power generation at service temperature of
+473 K. J. Mater. Sci.: Mater. Electron. 2017, 28 (20), 15731−15738.
+(61) Hua, S.; Yang, D.; Tang, H.; Yuan, X.; Zhan, R.; Xu, Z.; Lyu, J.;
+Xiao, Y.; Yan, Y.; Tang, X. Effect of Surface Treatment of n-type
+Bi2Te3-based Materials on the Properties of Thermoelectric Units.
+Journal of Inorganic Materials 2023, 38 (2), 163−169.
+(62) Bao, X.; Hou, S.; Wu, Z.; Wang, X.; Yin, L.; Liu, Y.; He, H.;
+Duan, S.; Wang, B.; Mao, J.; Cao, F.; Zhang, Q. Mechanical properties
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14310
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 11/11 ---
+of thermoelectric generators. Journal of Materials Science & Technology
+2023, 148, 64−74.
+(63) Lin, Y.; Wu, X.; Li, Y.; Cheng, F.; Liu, W.; Ge, B. Revealing
+multi-stage growth mechanism of Kirkendall voids at electrode
+interfaces of Bi2Te3-based thermoelectric devices with in-situ TEM
+technique. Nano Energy 2022, 102, No. 107736.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.5c01688
+ACS Appl. Mater. Interfaces 2025, 17, 14301−14311
+14311
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​17/​9/​14301/​40509624/​am5c01688.​pdf?download=true by BEIHANG UNIV user on 21 December 2026

@@ -1,0 +1,916 @@
+--- PAGE 1/9 ---
+Enhanced thermoelectric performance and atomic-resolution
+interfacial structures in BiSbTe thermo-electro-magnetic
+nanocomposites incorporating magnetocaloric LaFeSi nanoparticles
+Lin Xing a, 1, Wenjun Cui a, b, 1, Xiahan Sang a, b, **, Fengxia Hu c, Ping Wei a, b,
+Wanting Zhu a, Xiaolei Nie a, Qingjie Zhang a, Wenyu Zhao a, *
+a State Key Laboratory of Advanced Technology for Materials Synthesis and Processing, Wuhan University of Technology, Wuhan, 430070, China
+b NRC (Nanostructure Research Centre), Wuhan University of Technology, Wuhan, 430070, China
+c State Key Laboratory for Magnetism, Institute of Physics, Chinese Academy of Sciences, Beijing, 100190, China
+a r t i c l e
+i n f o
+Article history:
+Received 18 December 2020
+Received in revised form
+30 January 2021
+Accepted 21 February 2021
+Available online 26 February 2021
+Keywords:
+Thermoelectrics
+Magnetocaloric materials
+Bi2Te3
+La(Fe,Si)13
+Microstructure
+Thermoelectric properties
+a b s t r a c t
+Incorporating magnetic nanoparticles in thermoelectric (TE) materials introduce magnetic interfaces
+with additional electron and phonon scattering mechanism for high TE performance. However, the in-
+ﬂuence of heterogeneous interfaces between magnetic nanoparticles and TE matrix on electronic and
+thermal transport remains elusive in the thermo-electric-magnetic nanocomposites. Here, using p-type
+TE material Bi0$3Sb1$7Te3 (BST) as matrix and magnetocaloric (MC) material La(Fe0$92Co0.08)11.9Si1.1 (LFS)
+nanoparticles as a second phase, TE/MC nanocomposites xLFS/BST (x ¼ 0.1%, 0.2%, 0.3% and 0.4%) were
+synthesized using spark plasma sintering method. The atomic-resolution interfacial structures demon-
+strate that Te vacancies originating from LFS-BST interfacial reaction decreases the hole concentration of
+the LFS/BST nanocomposites and enhances the Seebeck coefﬁcient. The LFS/BST nanocomposites exhibit
+lower thermal conductivity due to enhanced phonon scattering by interfaces and defects. All the
+nanocomposites have higher ZT than BST matrix, with 0.2%LFS/BST nanocomposite achieving highest
+ZT ¼ 1.11 at 380 K. At working current 1.4 A, the device fabricated using 0.2%LFS/BST nanocomposite
+achieves maximal cooling temperature 4.9 K, which is 58% higher than the matrix. Moreover, the MC
+properties are retained in all the nanocomposites, which make them a promising candidate to achieve
+high TE performance and dual TE/MC properties for future applications.
+© 2021 The Chinese Ceramic Society. Production and hosting by Elsevier B.V. This is an open access
+article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+1. Introduction
+Thermoelectric (TE) material can directly and reversibly convert
+electrical energy to thermal energy. TE cooling devices made of TE
+material have many advantages such as high reliability, low noise,
+small volume, and long life time [1,2], and are widely used for ap-
+plications such as space generator, chip cooling, micro-refrigerator,
+car cushion cooling, car exhaust power generator, and solar-
+thermoelectric hybrid generator [3e6]. The conversion efﬁciency
+of TE materials depends on the ﬁgure of merit deﬁned as ZT ¼ a2sT
+=k, where T, a, s, and k represent temperature, the Seebeck coefﬁ-
+cient, electrical conductivity, and thermal conductivity, respectively
+[7e9]. High TE performance requires high ZT by increasing a and s
+while reducingk. However, it is difﬁcult to simultaneously enhance
+a and s as they are oppositely inﬂuenced by carrier concentration
+[1,10,11]. Numerous methods have been proposed to improve ZT
+through band engineering [12], texture engineering [13], nano-
+structure engineering [14], superlattices [15], defect engineering
+[16], and energy ﬁltering [17,18]. Despite the above mentioned ef-
+forts, compared with conventional vapor-compression refrigera-
+tion, the cooling performance of TE materials is still severely
+limited by low ZT [19].
+Recently, simultaneous optimization of a, s, and k is achieved
+when magnetic nanoparticles are added as a second phase in TE
+materials, providing a promising path to increase ZT and cooling
+* Corresponding author.
+** Corresponding author. State Key Laboratory of Advanced Technology for Ma-
+terials Synthesis and Processing, Wuhan University of Technology, Wuhan, 430070,
+China.
+E-mail
+addresses:
+xhsang@whut.edu.cn
+(X.
+Sang),
+wyzhao@whut.edu.cn
+(W. Zhao).
+Peer review under responsibility of The Chinese Ceramic Society.
+1 These two authors contributed equally.
+Contents lists available at ScienceDirect
+Journal of Materiomics
+journal homepage: www.journals.elsevier.com/journal-of-materiomics/
+https://doi.org/10.1016/j.jmat.2021.02.013
+2352-8478/© 2021 The Chinese Ceramic Society. Production and hosting by Elsevier B.V. This is an open access article under the CC BY-NC-ND license (http://
+creativecommons.org/licenses/by-nc-nd/4.0/).
+Journal of Materiomics 7 (2021) 998e1006
+
+--- PAGE 2/9 ---
+performance [20,21]. However, the inﬂuence of heterogeneous in-
+terfaces between magnetic nanoparticles and TE matrix on elec-
+tronic and thermal transport remains elusive in the thermo-
+electric-magnetic nanocomposites. Moreover, some magnetic ma-
+terials have large magnetic entropy change during magnetic
+ordering transition, which can be used for another important
+cooling technique, i.e., magnetocaloric (MC) cooling [22]. It is
+interesting to speculate whether incorporating MC nanoparticles
+bring up positive or negative inﬂuence on the TE performance, and
+where MC nanoparticles can retain their MC properties in the
+nanocomposites, especially how heterogeneous interfaces affect
+the electronic and thermal transport in the nanocomposites.
+However, so far such nanocomposites have not been synthesized
+and their properties have not yet been investigated.
+In this work, a series of TE/MC nanocomposites had been syn-
+thesized using p-type Bi0$3Sb1$7Te3 (BST) as TE matrix and La(Fe,
+Si)13 (LFS) nanoparticles as MC second phase in order to investigate
+how the atomic-resolution interfacial structures inﬂuences ther-
+mal, electric, and magnetic properties of such TE/MC nano-
+composites. Bi2Te3-based alloys are the best TE materials at room
+temperature and the only TE material system that has been used for
+commercial room-temperature cooling devices [23,24]. LFS-based
+MC materials exhibit large magnetic entropy change around room
+temperature
+due
+the
+ﬁrst-order
+ferromagnetic-paramagnetic
+transformation [25e27]. The Curie temperature of LFS can be tuned
+through varying Si composition or doping transition metal ele-
+ments at the Fe site [28e31], which gives ﬂexibility to ensure that
+the cooling performance of both TE and MC materials peak at
+around the same temperature.
+2. Experimental section
+2.1. Sample preparation
+Commercial p-type Bi0$3Sb1$7Te3 ingots prepared by zone
+melting were used as starting materials. LFS bulk material was
+provided by the Institute of Physics, the Chinese Academy of Sci-
+ences. The Bi0$3Sb1$7Te3 ingots were ground into ﬁne powders and
+then passed through a 120 mesh to obtain powders with diameters
+less than 125 mm. LFS powders were prepared using ball-milling for
+24 h. The LFS and BST powder with different weight ratio was
+mixed thoroughly using ultrasonic dispersion in ethanol solution.
+The mixture was then centrifuged for 10 min and the obtained
+precipitates were dried in a vacuum drying oven at 70 C for 2h. The
+obtained nanocomposite powders were loaded into a 415 mm
+diameter graphite die and sintered at 723 K for 5 min under 50 MPa
+pressure by SPS (SPS-1050; Dr Sinter) to obtain a dense bulk
+nanocomposite.
+2.2. Characterization
+X-ray diffraction spectra were collected using a Panalytical
+X’pert Pro powder X-ray diffractometer using Cu Ka1 characteristic
+X-ray radiation with wavelength l ¼ 1.54056 Å. Chemical analysis
+was performed using JEOL JXA-8100 type electron probe micro-
+analysis (EPMA) operated at 20 kV and equipped with an energy
+dispersive spectrometer (EDS) and a wavelength dispersive spec-
+trometer (WDS). Fractured surfaces were characterized using a
+ﬁeld-emission scanning electron microscope (FESEM, Hitachi-
+SU8020).
+TEM samples were prepared using Helios NanoLab G3 UC
+focused ion beam (FIB). Scanning transmission electron microscopy
+was performed using a Thermo Fisher double aberration-corrected
+Titan Themis operated at 300 kV and equipped with four SDD EDS
+detectors. A Fishione high angle annular dark ﬁeld (HAADF)
+detector was used to acquire STEM images with an inner angle of
+80 mrad and outer angle of 200 mrad.
+2.3. Properties measurement
+The hysteresis loop curves (MH curves) and thermomagnetic
+curves (M-T curves) of the samples were measured using VersaLab
+vibrating sample magnetometer (VSM) module, a multi-VSM
+manufactured by Quantum Design, USA. The magnetic entropy
+change DS were calculated from magnetization curves measured by
+the VSM.
+Hall coefﬁcients were obtained by linearly ﬁtting the Hall
+voltage (DVxy) vs. magnetic ﬁeld (H) curve [21]. DVxy was measured
+with current I ¼ 250 mA and H ¼ 0.05e1.2T. Above the saturation
+magnetic ﬁeld, the DVxy-H curve at the range of 0.5e1.2 T was used
+to linearly ﬁt the slope kH in order to eliminate anomalous Hall
+effect from LFS. The hall coefﬁcient (RH) can be calculated by the
+formula RH ¼ kHd = ðim0 Þ, where m0 is the vacuum permeability and
+d is the sample thickness. The carrier concentration and mobility
+were calculated using the equation n ¼ 1 = ðeRH Þ and m ¼ RH  s,
+where e ¼ 1.6  1019 C, and s is the electrical conductivity.
+Electrical conductivity and Seebeck coefﬁcient of the samples at
+300 Ke500 K were measured simultaneously using the standard
+four-probe method using the ZEM-3 electrical performance test
+system. Thermal transport was calculated using the equation k ¼ l
+ r  CP, where l is the thermal diffusivity coefﬁcient, r the bulk
+density and CP the speciﬁc heat capacity. l was measured at
+300 Ke500 K using Germany Netzsch LFA 457 type thermal diffu-
+sivity test device with laser perturbation method. r was obtained
+using an Archimedes method (Sartorius, YDK01), and CP was
+measured using a TA Q2000 differential scanning calorimeter. kL
+was obtained using the equation kL¼k-kE where kE is calculated
+using the Wiedemann-Franz Law from equation kE ¼ LsT where L is
+the Lorenz number and L was calculated using the equation L ¼ 1:5
+þexp ð  jS j =116 Þ [32]. Due to strong anisotropy of BST crystal
+structure, the transport properties of all the samples were
+measured along the in-plane direction.
+3. Results and discussion
+A series of TE/MC nanocomposites xLFS/BST (x means weight
+percent 0, 0.1%, 0.2%, 0.3% and 0.4%) were prepared using ultrasonic
+dispersion and spark plasma sintering (SPS). The bulk LFS has small
+amount of a-Fe second phase, which was revealed by secondary
+electron imaging (SEI) and backscattered electron imaging (BEI).
+The
+actual
+composition
+La(Fe0$92Co0.08)11.76Si1.24
+of
+LFS
+was
+measured using electron probe microanalysis (EPMA). Atomic-
+resolution scanning transmission electron microscopy (STEM)
+combined with atomic-resolution energy dispersive spectroscopy
+(EDS) conﬁrm that LFS particles exhibit typical cubic crystal
+structure with Si atomic partially replacing Fe atoms (Fig. 2a-e).
+All xLFS/BST nanocomposites are mainly consisted of BST matrix
+as indicated by X-ray diffraction (XRD) of JCPDS 49e1713 (Fig. 1a).
+The LFS nanoparticles are mostly found at boundaries between
+large BST grains as shown in the SEM image of the fractured surface
+of 0.2% LFS/BST (Fig. 1b-c). The average size of LFS nanoparticles is
+around 100 nm according to SEM images. Chemical composition
+analysis using the electron probe microanalysis (EPMA) clearly
+shows LFS nanoparticles at BST grain boundaries may cause Te to
+enrich at the same place where LFS appears (Fig. 1d-j). The
+microstructure of LFS at the grain boundaries are again examined
+using STEM and EDS (Fig. 2f-o). The LFS region enclosed by BTS
+grains (Fig. 2f) shows non-uniform distribution of La, Fe and Si el-
+ements (Fig. 2j-l), indicating a complex microstructure. Atomic
+resolution TEM image (Fig. 2m) acquired from the LFS region shows
+L. Xing, W. Cui, X. Sang et al.
+Journal of Materiomics 7 (2021) 998e1006
+999
+
+--- PAGE 3/9 ---
+small nanograins with spacings (Fig. 2m) and fast Fourier transform
+pattern (Fig. 2o) that match well with LFS crystal structure.
+Therefore, in the nanocomposite, the LFS nanoparticles are made of
+nanograins and noncrystalline either from ball-milling or from the
+SPS process.
+It has been reported that Te tends to react with Fe and Co to form
+transition metal tellurides such as FeTe2 and CoTe2 [33]. In the 0.4%
+LFS/BST sample, we found regions of iron and cobalt tellurides at
+the LFS/BST interface formed during the SPS process, which were
+investigated using STEM and EDS (Fig. 3a-h). The elemental map-
+pings show FeeTe-rich regions (enclosed by red dashed lines) and
+CoeTe-rich region (enclosed by green dashed lines) close to an LFS
+grain (white dashed line). Both Fe telluride and Co telluride
+observed at the LFS/BST interface have the same NiAs-type hex-
+agonal-close packed structure (Fig. 3i) [34], as conﬁrmed by
+atomic-resolution high angle annular dark ﬁeld (HAADF) and
+annular bright ﬁeld (ABF) STEM images along [100] and [201] zone
+axes, which match very well with the projected crystal structure
+model (Fig. 3j-m). ABF imaging was used to enhance the contrast of
+light elements such as Fe and Co atoms, which are not clearly visible
+in HAADF STEM images compared with heavier Te atoms. Although
+FeTe and CoTe are mutually solvable [34], EDS maps show that the
+grains contain exclusively Fe or Co. To form FeTe and CoTe at the
+interface, Te atoms diffuse away from the BST matrix and leave Te
+vacancies in the matrix:
+Bi2Te3 þ 3Fe
+Fe ¼ 2Bi
+Bi þ 3FeTe þ 3V
+Te þ 6e0
+(1)
+Bi2Te3 þ 3Co
+Co ¼ 2Bi
+Bi þ 3CoTe þ 3V
+Te þ 6e0
+(2)
+As the Te vacancy concentration further increases, antisite de-
+fects can form,
+Bi
+Bi
+Sb
+Sb
+ þ V
+Te þ 2e0 ¼ Bi0
+Te
+Sb0
+Te
+ þ V
+000
+Bi
+V
+000
+Sb
+ þ 4h
+(3)
+Formation of point defects can greatly inﬂuence electrical and
+thermal properties as will be shown later.
+Despite the interfacial reaction between LFS and BST during the
+SPS process, LFS remains in all the xLFS/BST nanocomposites as
+shown in Fig. 2, which renders the nanocomposite magnetic
+properties. The magnetic hysteresis loops of LFS powder, BST ma-
+trix and 0.2%LFS/BST were measured at around room temperature
+of 300 K and the results are shown in Fig. 4a-c. Before mixing, the
+Fig. 1. Phase constituents and microstructure of xLFS/BST. (a) XRD patterns of the as-prepared LFS and xLFS/BST. SEM images of the fraction surfaces of xLFS/BST nanocomposites
+with (b) x ¼ 0 and (c) x ¼ 0.2%. (d) A typical BEI image acquired from 0.4%LFS/BST. (eej) Surface elemental mappings for Bi (e), Sb (f), Te (g), La (h), Fe (i), and Si (j).
+Fig. 2. Crystal structure and chemical analysis of LSF particles in the composite. (aee) Crystal structure model (a), HAADF-STEM image (b), and corresponding atomic resolution EDS
+mappings (cee) of an LFS particle before ball-milling. (fel) STEM image (f) and EDS mappings of (g) Bi, (h) Sb, (i) Te, (j) La, (k) Fe, and (l) Si of LFS region enclosed by BST grains. (m)
+Enlarged HRTEM image of white box in (f). (n) Fourier transform pattern of white box in (m). (o) Fourier transform pattern of yellow box in (m).
+L. Xing, W. Cui, X. Sang et al.
+Journal of Materiomics 7 (2021) 998e1006
+1000
+
+--- PAGE 4/9 ---
+LFS powder shows strong ferromagnetism (Fig. 4a), while BST is
+diamagnetic (Fig. 4b). The mere 0.2 wt% doping of LFS in BST
+completely changes the overall magnetic property from diamag-
+netic to weak ferromagnetic (Fig. 4c). The Curie temperature (Tc) of
+LFS is around 313 K as measured using magnetization versus
+temperature (M-T) curve and its derivative (dM/dT-T) curve under
+500 Oe magnetic ﬁeld (Fig. 4d). Compared with Tc ¼ 301 K as re-
+ported in the literature [31], here the increased Curie temperature
+is attributed to the increase in Si content in LFS powder [31,35,36].
+Because neither FeTe nor CoTe is ferromagnetic [34], the magnetic
+behavior of the nanocomposite must be from LFS. This is also
+conﬁrmed by exploring how the entropy change DS varies in the
+Fig. 3. Structure and chemical analysis of 0.4%LFS/BST. HAADF-STEM image of 0.4%LFS/BST (a) and corresponding STEM-EDS elemental maps of (b) Bi, (c) Sb, (d) Te, (e) La, (f) Fe, (g)
+Co and (h) Si. FeTe, CoTe and LFS grains are indicated by red, green and white dashed lines, respectively. (iem) Crystal structure model (i), and HAADF and ABF STEM images of NiAs-
+type (Fe/Co)Te along (jek) [100] zone axis and (lem) [201] zone axis. Atom columns have bright contrast in HAADF STEM images and dark contrast in ABF STEM images. The scale
+bars are 0.5 nm.
+Fig. 4. Measured magnetic properties. M-H curves of (a) LFS powder (b) Bi0$3Sb1$7Te3 matrix and (c) 0.2%LFS/BST nanocomposites at 300K. (d) M-T curve and dM/dT-T curve of LFS
+powder measured at 500 Oe. Temperature dependence of the magnetic entropy change DS at different magnetic ﬁelds H for LFS powder (e) and 0.2%LFS/BST nanocomposites (f).
+L. Xing, W. Cui, X. Sang et al.
+Journal of Materiomics 7 (2021) 998e1006
+1001
+
+--- PAGE 5/9 ---
+nanocomposites. Using Maxwell relationship, DS is deﬁned as a
+function of temperature and magnetic ﬁeld: ΔSðT ; HÞ ¼ RH
+0
+ð vM =
+vTÞHdH [26,36,37]. For the LFS powder, as temperature increases,
+DS increases when approaching Curie temperature and then de-
+creases, and higher magnetic ﬁelds lead to higher DS (Fig. 4e).
+Under
+magnetic
+ﬁeld
+2
+T,
+DS
+reaches
+maximum
+value
+4.93 J kg1 K1 at 313 K (Fig. 4). After ball milling, the maximal DS
+decreases to 0.92 J kg1 K1, as mechanical deformation causes LFS
+to decompose. The magnetic entropy change DS of 0.2%LFS/BST
+nanocomposite shows similar peaks also around Curie temperature
+(Fig. 4f). The peak location shifts as magnetic ﬁeld increases, sug-
+gesting the behavior of itinerant-electron metamagnetic transition
+[38,39]. The largest DS (8.6  104 J kg1 K1 under 2 T) of 0.2%LFS/
+BST nanocomposite is roughly 0.1% of the maximal DS of LFS after
+ball-milling, indicating that roughly half of the LFS nanoparticles
+survived interfacial reaction and contribute to the magnetic prop-
+erties of the nanocomposites.
+The temperature-dependent electrical conductivity s and See-
+beck coefﬁcient a for BST matrix and all xLFS/BST nanocomposites
+are summarized in Fig. 5a and b. The negative temperature
+dependence of s for all the samples indicate metallic conduction
+behavior, while s follows the T1.5 rule, showing a typical acoustic
+phonon scattering behavior [40]. However, the s does not change
+much with doping except 0.4%LFS/BST (Fig. 5a). The a values of all
+samples are positive, indicating the major carriers are holes with p-
+type conduction behavior (Fig. 5b). As temperature increases, the a
+increases initially and then decreases due to the intrinsic excitation,
+which leads to performance degradation at high temperature. All
+xLFS/BST have larger a than BST, and the a reaches maximum for
+x ¼ 0.3%. The combination of stable s and signiﬁcant increase in the
+a of xLFS/BST nanocomposites results in a positive effect on elec-
+trical transport properties. Namely, the power factor (a2s) of all
+xLFS/BST nanocomposites are higher than that of BST matrix
+(Figs. 5c), and 0.3%LFS/BST has the highest a2s, which is 12% higher
+than BST. Thus, the improvement of power factor plays an impor-
+tant role in the enhancement of TE performance.
+The Hall voltage DVxy was measured from 300K to 500 K for all
+samples (Fig. 5d). The hall coefﬁcient was calculated using the
+formula RH ¼ kHd = ðim0 Þ, where kH was ﬁtted from the linear
+segment of DVxy-H curve in order to eliminate anomalous Hall ef-
+fect from LFS, m0 the vacuum permeability, and d the sample
+thickness. The carrier concentration (n) and mobility (m) from 300 K
+to 500 K were calculated using RH ¼ 1/ne and m ¼ sRH (Fig. 5e). For
+all the samples, as temperature increases, the n initially decreases
+and then increases due to intrinsic excitation [40,41]. All the xLFS/
+BST samples exhibit lower n and higher m than BST, while the in-
+ﬂuence is the most prominent for the sample with x ¼ 0.1%. Te in
+BST tends to react with Fe or Co in LSF, leaving Te vacancies in BST
+matrix as shown in Eqs. (1) and (2). The Te vacancies can generate
+electrons to neutralize holes, decrease hole concentration, and in-
+crease m [42,43]. The interfacial band alignment between the BST
+and tellurides also makes sure that the interfaces do not necessarily
+reduce the carrier mobility [34]. As the content of LSF increases
+(x  0.2%), the carrier concentration increases again because
+excessive Te vacancies promote formation of BiTe 0 or SbTe 0 antisite
+defects to generate holes (Eq. (2)), which increases n and decreases
+m [44].
+We further analyzed the reasons for the change of a. For
+degenerate semiconductors, the a from the Mott equation can be
+expressed as [45]:
+a ¼ p2kB
+2T
+3e
+1
+n
+vnðEÞ
+vE
+þ 1
+m
+vmðEÞ
+vE
+
+E¼Ef
+(4)
+where kB, e, Ef are Boltzmann constant, carrier charge and Fermi
+Fig. 5. Electrical properties of xLFS/BST. Temperature dependences of (a) electrical conductivity, (b) Seebeck coefﬁcient, and (c) power factor. (d) Hall voltage versus magnetic ﬁeld
+at 300 K for different samples. The insert shows the enlarged curves at low H. (e) Carrier concentration n as a function of T, and the inset plots the mobility m versus T. (f) The
+Pisarenko plot using the SPB model with m* ¼ 1.04m0 for BST matrix, with data from the nanocomposites at 300 K.
+L. Xing, W. Cui, X. Sang et al.
+Journal of Materiomics 7 (2021) 998e1006
+1002
+
+--- PAGE 6/9 ---
+energy, respectively. If the bands have a parabolic energy-
+momentum dispersion relation, Eq. (4) can be expressed as [46]:
+a ¼ p2kB
+2T
+3e
+2
+641
+n
+vnðEÞ
+vE
+þ r  1
+2
+E
+3
+75
+E¼Ef
+(5)
+where r is scattering parameter. According to Eq. (5), a is closely
+related to n and r. Both the decrease of n and the increase of r can
+increase the a. Thus, the smaller n of the xLFS/BST nanocomposites
+can increase the a. According to the single band parabolic (SPB)
+model, the a and n can be expressed as [47]:
+a ¼ kB
+e
+"
+ð5=2 þ rÞFrþ3=2ðhÞ
+ð3=2 þ rÞFrþ1=2ðhÞ  h
+#
+(6)
+n ¼ 4pð2m*kBTÞ3=2
+h3
+F1=2ðhÞ
+(7)
+FiðhÞ ¼
+ð∞
+0
+ci
+1 þ expðc  hÞ dc
+(8)
+where m* and h are the effective mass and Planck’s constant,
+respectively. The parameter h is called the reduced Fermi level, h ¼
+EF =kBT, where EF is the Fermi level. For acoustic phonon scattering,
+r is 0.5, the effective mass m* ¼ 1.04m0 (where m0 is the free
+electron mass) was obtained for BST matrix at 300 K by utilizing the
+measured a and n values. Assuming that the effective mass is
+constant in all samples, the r values of all samples can be calculated
+using Eqs. (6)e(8). The r ﬁrst increased from 0.5 to 0.36 and then
+decreased to 0.52, indicating that the LFS nanoparticles can
+enhance carrier scattering (Table 1). Further, the Pisarenko plot
+using the SPB model with m* ¼ 1.04m0 for BST matrix at 300 K is
+shown in Fig. 5f. For xLFS/BST samples, when x  0.3%, the a lies
+above the black curve due to the enhancement of the r. Compared
+with the matrix, the n of the sample with x ¼ 0.3% is almost the
+same, but the a is greatly increased, indicating that the increase in
+the a is mainly due to the increase of the r. The increase of r results
+from enhanced scattering at the interfaces between BST and the LFS
+nanoparticles. It should be noted that magnetic scattering from LFS
+might also contribute to the increase of r.
+The temperature-dependent thermal transport properties and
+ZT values for BST matrix and all the xLFS/BST nanocomposites are
+summarized in Fig. 6. Thermal conductivity k and lattice thermal
+conductivity kL of all the samples have negative temperature
+dependence until intrinsic excitation happens at around 400 K,
+above which the thermal conductivity increases with carrier con-
+centration (Fig. 6a, c). Except for 0.4%LFS/BST, the carrier thermal
+conductivity kE of other xLFS/BST nanocomposites exhibits a
+negative temperature relationship and does not change much with
+the x due to the increase of electrical conductivity (Fig. 6b). The k of
+xLFS/BST nanocomposites ﬁrst decreases and then increases with
+the increase of the x due to the change of kL. For xLFS/BST nano-
+composites, small amount of LFS (x  0.2%) introduces Te vacancies
+and LFS/BST interfaces that enhance phonon scattering and
+decrease thermal conductivity. For x>0.2%, the high k of LFS starts
+to dominates, and the overall thermal conductivity increases as x
+further increases.
+The ZT values can be calculated using the above-measured pa-
+rameters for the pristine BST and all the xLFS/BST nanocomposites
+at the temperature range 300e500 K. As the temperature increases,
+the ZT values of all samples initially increase and then decrease
+(Fig. 6d) again due to the intrinsic excitation. It is worth noting that
+the ZT values of all the nanocomposites are improved compared to
+that of BST matrix, indicating that with careful choice of material
+system, MC/TE nanocomposite can achieve enhanced TE perfor-
+mance. The maximum ZT value is roughly 1.11 at 380 K for 0.2%LFS/
+BST, which is a 12% increase compared to the pristine BST.
+Comparing with BST matrix, the improved ZT of 0.2%LFS/BST
+mainly beneﬁts from an increased power factor. Here surprisingly
+both the electrical conductivity and Seebeck coefﬁcient are boosted
+by LFS. Here, the reduced carrier concentration enhances the See-
+beck coefﬁcient, but does not inﬂuence the electrical conductivity
+because the mobility increases due to the presence of LFS (Fig. 5).
+Although the nanocomposite shows clear magnetic entropy change
+until 320 K (Fig. 4c), the transport properties of the samples with
+low LFS are not signiﬁcantly inﬂuence by magnetism (Figs. 5 and 6).
+This is mainly due to the reduced carrier concentration induced by
+the interfacial reaction between LFS and BST. More detailed studies
+on those samples with higher LFS and the interfacial structure
+would be necessary to understand the inﬂuence of magnetic en-
+tropy change on TE performance, but that may also accompany the
+deterioration of transport properties as shown in 0.4%LFS/BST.
+Two single-leg TE devices (2.5  3.0  11.0 mm3) were fabri-
+cated using BST and 0.2%LFS/BST nanocomposites, respectively, to
+compare their cooling performance. The heating-side temperature
+(Th) and cooling-side temperature (Tc) were measured for different
+working currents (I) (Fig. 7). Generally, Th rapidly increases and Tc
+rapidly decreases until equilibrium is obtained over time. The
+cooling performance can be characterized by the working tem-
+perature difference DT ¼ Th e Tc and cooling temperature difference
+DTc ¼ Tamb e Tc at equilibrium, where Tamb is the ambient temper-
+ature. As I increases, both DT and DTc ﬁrst increase from Peltier
+effect, and reach maximal values at optimal working current
+I ¼ 1.4A. After that, DT and DTc start to deteriorate due to increased
+Joule heat. At Iopt, DTc of 0.2%LFS/BST is 4.9 K, which is 58% higher
+than DTc ¼ 3.1 K for BST. DT is 18.6 K for 0.2%LFS/BST, larger than
+15.1K for BST. Therefore, the enhanced ZT value of 0.2%LFS/BST
+nanocomposite results in enhanced cooling performance.
+4. Conclusion
+In summary, a series of xLFS/BST (x ¼ 0, 0.1%, 0.2%, 0.3% and 0.4%)
+thermo-electric-magnetic nanocomposites have been successfully
+synthesized by a combination method of ultrasonic dispersion and
+SPS process, and the inﬂuence of atomic-resolution structures at
+LFS/BST interface on electronic and thermal transport were
+Table 1
+Charge transport properties and scattering parameters of xLFS/BST at 300 K.
+Samples
+X
+RH (102 cm3/C)
+m (cm2/V$s)
+n (1019 cm3)
+s (104 S/m)
+a (mV/K)
+r
+BST
+0
+0.171
+260.61
+3.65
+15.24
+160.49
+0.50
+0.1%LFS/BST
+0.1%
+0.177
+272.58
+3.52
+15.40
+164.19
+0.48
+0.2%LFS/BST
+0.2%
+0.174
+270.39
+3.60
+15.54
+165.57
+0.44
+0.3%LFS/BST
+0.3%
+0.172
+258.86
+3.63
+15.05
+171.22
+0.36
+0.4%LFS/BST
+0.4%
+0.169
+270.91
+3.68
+16.03
+157.76
+0.52
+L. Xing, W. Cui, X. Sang et al.
+Journal of Materiomics 7 (2021) 998e1006
+1003
+
+--- PAGE 7/9 ---
+systematically investigated. The atomic-resolution interface struc-
+tures reveals formation of Fe and Co tellurides through interfacial
+interaction, triggering formation of Te vacancies that can decrease
+the hole concentration and increase the Seebeck coefﬁcient.
+Enhanced phonon scattering induced by Te vacancies and LFS/BST
+interfaces lowers the lattice thermal conductivity. The combined
+effects lead to higher ZT and better cooling performance than that
+of BST matrix. More importantly, the nanocomposites retain mag-
+netic entropy change like magnetocaloric materials. This work
+provides a promising route to achieve high TE performance and
+dual MC/TE properties by incorporating magnetocaloric nano-
+particles into bulk TE materials.
+Fig. 6. Thermal properties and ZT of xLFS/BST. Temperature dependences of (a) thermal conductivity, (b) carrier thermal conductivity, (c) lattice thermal conductivity, (d) ZT of xLFS/
+BST nanocomposites.
+Fig. 7. Cooling performance of xLFS/BST and the BST matrix. Time dependence of Tc and Th for BST and 0.2%LFS/BST under different working currents I.
+L. Xing, W. Cui, X. Sang et al.
+Journal of Materiomics 7 (2021) 998e1006
+1004
+
+--- PAGE 8/9 ---
+Declaration of competing interest
+The authors declare that they have no known competing
+ﬁnancial interests or personal relationships that could have
+appeared to inﬂuence the work reported in this paper.
+Acknowledgements
+This work was supported by National Natural Science Founda-
+tion of China (Nos. 11834012, 51620105014, 91963207, 91963122,
+51902237),
+National
+Key
+R&D
+Program
+of
+China
+(No.2018YFB0703603, 2019YFA0704900, SQ2018YFE010905), and
+Foshan Xianhu Laboratory of the Advanced Energy Science and
+Technology Guangdong Laboratory (XHT 2020e004). EPMA ex-
+periments were performed at the Center for Materials Research and
+Testing of Wuhan University of Technology. The S/TEM work was
+performed at the Nanostructure Research Center (NRC), which is
+supported by the Fundamental Research Funds for the Central
+Universities (WUT: 2019III012GX).
+References
+[1] Snyder GJ, Toberer ES. Complex thermoelectric materials. Nat Mater 2008;7:
+105e14. https://doi.org/10.1038/nmat2090.
+[2] Bell LE. Cooling, heating, generating power, and recovering waste heat with
+thermoelectric systems. Science 2008;321:1457e61. https://doi.org/10.1126/
+science.1158899.
+[3] Yang JH, Stabler FR. Automotive applications of thermoelectric materials.
+J
+Electron
+Mater
+2009;38:1245e51.
+https://doi.org/10.1007/s11664-009-
+0680-z.
+[4] Sarbu I, Dorca AA. Comprehensive review of solar thermoelectric cooling
+systems. Int J Energy Res 2018;42:395e415. https://doi.org/10.1002/er.3795.
+[5] Ullah KR, Saidur R, Ping HW, Akikur RK, Shuvo NHA. Review of solar thermal
+refrigeration and cooling methods. Renew Sustain Energy Rev 2013;24:
+499e513. https://doi.org/10.1016/j.rser.2013.03.024.
+[6] Riffat SB, Ma XL. Thermoelectrics: a review of present and potential applica-
+tions.
+Appl
+Therm
+Eng
+2003;23:913e35.
+https://doi.org/10.1016/S1359-
+4311(03)00012-7.
+[7] DiSalvo FJ. Thermoelectric cooling and power generation. Science 1999;285:
+703e6. https://doi.org/10.1126/science.285.5428.703.
+[8] Luo YB, Yang JY, Jiang QH, Li WX, Dan Z, Zhou ZW, Cheng YD, Ren YY, Xu H.
+Progressive regulation of electrical and thermal transport properties to high-
+performance CuInTe2 thermoelectric materials. Adv Energy Mater 2016;6:
+1600007. https://doi.org/10.1002/aenm.201600007.
+[9] Zhang CH, Peng ZP, Li Z, Yu LG, Khor KA, Xiong QH. Controlled growth of
+bismuth antimony telluride BixSb2xTe3 nanoplatelets and their bulk ther-
+moelectric nanocomposites. Nanomater Energy 2015;15:688e96. https://
+doi.org/10.1016/j.nanoen.2015.05.022.
+[10] Zhao WY, Wei P, Zhang QJ, Dong CL, Liu LS, Tang XF. Enhanced thermoelectric
+performance in barium and indium double-ﬁlled skutterudite bulk materials
+via orbital hybridization induced by indium ﬁller. J Am Chem Soc 2009;131:
+3713e20. https://doi.org/10.1021/ja8089334.
+[11] Liu YF, Zhou MH, He J. Towards higher thermoelectric performance of Bi2Te3
+via
+defect
+engineering.
+Scripta
+Mater
+2016;111:39e43.
+https://doi.org/
+10.1016/j.scriptamat.2015.06.031.
+[12] Kim H-S, Heinz NA, Gibbs ZM, Tang Y, Kang SD, Snyder GJ. High thermo-
+electric performance in (Bi0.25Sb0.75)2Te3 due to band convergence and
+improved by carrier concentration control. Mater Today 2017;20:452e9.
+https://doi.org/10.1016/j.mattod.2017.02.007.
+[13] Luo YB, Du CF, Liang QH, Zheng Y, Zhu BB, Hu HL, Khor KA, Xu JW, Yan QY,
+Kanatzidis MG. Enhancement of thermoelectric performance in CuSbSe2
+nanoplate-based pellets by texture engineering and carrier concentration
+optimization.
+Small
+2018;14:1803092.
+https://doi.org/10.1002/
+smll.201803092.
+[14] Pan Y, Aydemir U, Grovogui JA, Witting IT, Hanus R, Xu Y, Wu J, Wu CF,
+Sun FH, Zhuang HL, Dong JF, Li JF, Dravid VP, Snyder GJ. Melt-centrifuged
+(Bi,Sb)2Te3: engineering microstructure toward high thermoelectric efﬁ-
+ciency. Adv Mater 2018:e1802016. https://doi.org/10.1002/adma.201802016.
+[15] Venkatasubramanian R, Siivola E, Colpitts T, O’Quinn B. Thin-ﬁlm thermo-
+electric devices with high room-temperature ﬁgures of merit. Nature
+2001;413:597e602. https://doi.org/10.1038/35098012.
+[16] Li Z, Xiao C, Zhu H, Xie Y. Defect chemistry for thermoelectric materials. J Am
+Chem Soc 2016;138:14810e9. https://doi.org/10.1021/jacs.6b08748.
+[17] Li JH, Tan Q, Li JF, Liu DW, Li F, Li ZY, et al. BiSbTe-based nanocomposites with
+High ZT: the effect of SiC nanodispersion on thermoelectric properties. Adv
+Funct Mater 2013;23:4317e23. https://doi.org/10.1002/adfm.201300146.
+[18] Pakdel A, Guo QS, Nicolosi V, Mori T. Enhanced thermoelectric performance of
+BieSbeTe/Sb2O3 nanocomposites by energy ﬁltering effect. J Mater Chem
+2018;6:21341e9. https://doi.org/10.1039/c8ta08238c.
+[19] He W, Zhang G, Zhang XX, Ji J, Li GQ, Zhao XD. Recent development and
+application of thermoelectric generator and cooler. Appl Energy 2015;143:
+1e25. https://doi.org/10.1016/j.apenergy.2014.12.075.
+[20] Zhao WY, Liu ZY, Wei P, Zhang QJ, Zhu WT, Su XL, Tang XF, Yang JH, Liu Y,
+Shi J, Chao YM, Lin SQ, Pei YZ. Magnetoelectric interaction and transport
+behaviours in magnetic nanocomposite thermoelectric materials. Nat Nano-
+technol 2017;12:55e60. https://doi.org/10.1038/nnano.2016.182.
+[21] Zhao WY, Liu ZY, Sun ZG, Zhang QJ, Wei P, Mu X, Zhou HY, Li CC, Ma SF, He DQ,
+Ji PX, Zhu WT, Nie XL, Su XL, Tang XF, Shen BG, Dong XL, Yang JH, Liu Y, Shi J.
+Superparamagnetic enhancement of thermoelectric performance. Nature
+2017;549:247. https://doi.org/10.1038/nature23667.
+[22] Franco V, Blazquez JS, Ipus JJ, Law JY, Moreno-Ramírez LM, Conde A. Mag-
+netocaloric effect: from materials research to refrigeration devices. Prog
+Mater Sci 2018;93:112e232. https://doi.org/10.1016/j.pmatsci.2017.10.005.
+[23] Poudel B, Hao Q, Ma Y, Lan YC, Minnich A, Yu B, Yan X, Wang DZ, Muto A,
+Vashaee D, Chen XY, Liu JM, Dresselhaus MS, Chen G, Ren ZF. High-thermo-
+electric performance of nanostructured bismuth antimony telluride bulk al-
+loys. Science 2008;320:634e8. https://doi.org/10.1126/science.1156446.
+[24] Liu WS, Zhang QY, Lan YC, Chen S, Yan X, Zhang Q, Wang H, Wang DZ, Chen G,
+Ren ZF. Thermoelectric property studies on Cu-doped n-type CuxBi2Te2.7Se0.3
+nanocomposites. Adv Energy Mater 2011;1:577e87. https://doi.org/10.1002/
+aenm.201100149.
+[25] Hu FX, Shen BG, Sun JR, Cheng ZH, Rao GH, Zhang XX. Inﬂuence of negative
+lattice expansion and metamagnetic transition on magnetic entropy change in
+the compound LaFe11.4Si1.6. Appl Phys Lett 2001;78:3675e7. https://doi.org/
+10.1063/1.1375836.
+[26] Hu FX, Shen BG, Sun JR, Wang GJ, Cheng ZH. Very large magnetic entropy
+change near room temperature in LaFe11.2Co0.7Si1.1. Appl Phys Lett 2002;80:
+826e8. https://doi.org/10.1063/1.1447592.
+[27] Fujita A, Akamatsu Y, Fukamichi K. Itinerant electron metamagnetic transition
+in La(FexSi1-x)13 intermetallic compounds. J Appl Phys 1999;85:4756e8.
+https://doi.org/10.1063/1.370471.
+[28] Kuz’min MD, Richter M. Mechanism of the strong magnetic refrigerant per-
+formance of LaFe13-xSix. Phys Rev B 2007;76:3398e407. https://doi.org/
+10.1103/PhysRevB.76.092401.
+[29] Chen X, Chen YG, Tang YB. Phase relation of LaFe11.6Si1.4 compounds annealed
+at different high-temperature and the magnetic property of LaFe11.6exCoxSi1$4
+compounds. Bull Mater Sci 2012;35:175e82. https://doi.org/10.1007/s12034-
+012-0273-y.
+[30] Hansen BR, Kuhn LT, Bahl CRH, Lundberg M, Ancona-Torres C, Katter M.
+Properties of magnetocaloric La(Fe,Co,Si)13 produced by powder metallurgy.
+J
+Magn
+Magn
+Mater
+2010;322:3447e54.
+https://doi.org/10.1016/
+j.jmmm.2010.06.043.
+[31] Hu FX, Gao J, Qian XL, Ilyn M, Tishin AM, Sun JR, Shen BG. Magnetocaloric
+effect in itinerant electron metamagnetic systems La(Fe1xCox)11.9Si1.1. J Appl
+Phys 2005;97:10M303. https://doi.org/10.1063/1.1847071.
+[32] Kim HS, Gibbs ZM, Tang YL, Wang H, Snyder GJ. Characterization of Lorenz
+number with Seebeck coefﬁcient measurement. Apl Mater 2015;3:041506.
+https://doi.org/10.1063/1.4908244.
+[33] Shin WH, Roh JW, Ryu B, Chang HJ, Kim HS, Lee S, Seo WS, Ahn K. Enhancing
+thermoelectric performances of bismuth antimony telluride via synergistic
+combination of multiscale structuring and band Alignment by FeTe2 incor-
+poration.
+ACS
+Appl
+Mater
+Interfaces
+2018;10:3689e98.
+https://doi.org/
+10.1021/acsami.7b18451.
+[34] Terzieff P. Lattice parameter and magnetic properties of Fe-Co-Te alloys with
+nickel arsenide structure. Solid State Commun 1984;50:151e4. https://
+doi.org/10.1016/0038-1098(84)90928-1.
+[35] Fujieda S, Fujita A, Fukamichi K. Large magnetocaloric effect in La(FexSi1x)13
+itinerant-electron
+metamagnetic
+compounds.
+Appl
+Phys
+Lett
+2002;81:
+1276e8. https://doi.org/10.1063/1.1498148.
+[36] Fujita A, Fujieda S, Hasegawa Y, Fukamichi K. Itinerant-electron metamagnetic
+transition and large magnetocaloric effects in La(FexSi1-x)13 compounds and
+their
+hydrides.
+Phys
+Rev
+B
+2003;67:552e5.
+https://doi.org/10.1103/
+physrevb.67.104416.
+[37] Chen X, Chen YG, Tang YB, Xiao DQ. The system study of 1:13 phase forma-
+tion, the magnetic transition adjustment, and magnetocaloric property in
+La(Fe,Co)13xSix alloys. J Magn Magn Mater 2014;368:155e68. https://doi.org/
+10.1016/j.jmmm.2014.04.020.
+[38] Liu J, He C, Zhang MX, Yan AR. A systematic study of the microstructure, phase
+formation and magnetocaloric properties in off-stoichiometric La-Fe-Si alloys.
+Acta Mater 2016;118:44e53. https://doi.org/10.1016/j.actamat.2016.07.039.
+[39] Fukamichi K, Fujita A, Fujieda S. Large magnetocaloric effects and thermal
+transport properties of La(FeSi)13 and their hydrides. J Alloys Compd
+2006;408e412:307e12. https://doi.org/10.1016/j.jallcom.2005.04.022.
+[40] Hu WH, Zhou HY, Mu X, He DQ, Ji PX, Hou WK, et al. Preparation and ther-
+moelectric properties of graphite/Bi0.5Sb1.5Te3 composites. J Electron Mater
+2017;47:3344e9. https://doi.org/10.1007/s11664-017-5908-8.
+[41] Xing T, Liu RH, Hao F, Qiu PF, Ren DD, Shi X, Chen LD. Suppressed intrinsic
+excitation and enhanced thermoelectric performance in AgxBi0.5Sb1.5xTe3.
+J Mater Chem C 2017;5:12619e28. https://doi.org/10.1039/c7tc04573e.
+[42] Satterthwaite CB, Ure RW. Electrical and thermal properties of Bi2Te3. Phys
+Rev 1957;108:1164e70. https://doi.org/10.1103/PhysRev.108.1164.
+[43] Liang TH, Yang SQ, Chen Z, Yang QX. High thermoelectric performance of p-
+type Bi0.5Sb1.5Te3þxTe crystals prepared via gradient freezing. Adv Mater Res
+L. Xing, W. Cui, X. Sang et al.
+Journal of Materiomics 7 (2021) 998e1006
+1005
+
+--- PAGE 9/9 ---
+2012;621:167e71. https://doi.org/10.4028/www.scientiﬁc.net/AMR.621.167.
+[44] Zhu TJ, Hu LP, Zhao XB, He J. New insights into intrinsic point defects in V2VI3
+thermoelectric materials. Adv Sci 2016;3:1600004. https://doi.org/10.1002/
+advs.201600004.
+[45] Li YY, Li D, Qin XY, Yang XH, Liu YF, Zhang J, Dou YC, Song CJ, Xin HX.
+Enhanced thermoelectric performance through carrier scattering at hetero-
+junction potentials in BiSbTe based composites with Cu3SbSe4 nanoinclusions.
+J Mater Chem C 2015;3:7045e52. https://doi.org/10.1039/c5tc01318f.
+[46] Dou YC, Qin XY, Li D, Li YY, Xin HX, Zhang J, et al. Enhanced thermoelectric
+performance of BiSbTe-based composites incorporated with amorphous Si3N4
+nanoparticles. RSC Adv 2015;5:34251e6. https://doi.org/10.1039/c5ra04428f.
+[47] Pei YZ, May AF, Snyder GJ. Self-tuning the carrier concentration of PbTe/Ag2Te
+composites with excess Ag for high thermoelectric performance. Adv Energy
+Mater 2011;1:291e6. https://doi.org/10.1002/aenm.201000072.
+Lin Xing received his B.S. degree from Wuhan University of
+Technology (WUT) in 2018. Currently, he is working to-
+ward the M.S. degree at State Key Laboratory of Advanced
+Technology
+for
+Materials
+Synthesis
+and
+Processing
+(SKLATMSP) of WUT, China. His research interest is
+focused on the composite of thermoelectric materials and
+magnetic card materials.
+Wenjun Cui is currently studying for his Ph.D at Wuhan
+University of Technology (WUT) of China. He received his
+M.S. degree from WUT in 2020 and B$S degree from
+Tongling University in 2018. His research focuses on elec-
+tron microscopy and thermo-electric-magnetic materials.
+Xiahan Sang is a professor at Wuhan University of Tech-
+nology. He received a B. E. degree from Wuhan University
+in 2005, a Master’s degree from Institute of Metal
+Research, Chinese Academy of Science in 2008, and ob-
+tained his Ph.D. in Materials Science from University of
+Pittsburgh in 2012. His research focuses on the micro-
+structure characterization of thermo-electric-magnetic
+materials, and development of novel quantitative TEM
+techniques.
+Fengxia Hu is a Professor at Institute of Physics, Chinese
+Academy of Science since 2008. She received her Ph.D in
+Physics at Institute of Physics, Chinese Academy of Science
+in 2002 with major of condensed matter physics. Her
+current research interests focus on magnetocaloric effect,
+its physics and magnetic refrigerant applications of various
+intermetallics and oxides, such as Fe-based NaZn13-type
+materials, NiMn-based Heusler alloys, and etc. Current in-
+terest also includesoxide spintronics and interface orbital
+reconstruction and spin regulation.
+Ping Wei is currently working at SKLATMSP of WUT as an
+associate professor. He received his B.S. degree at Shan-
+dong University in 2005, M.S. degree in 2009 and Ph.D. in
+2012 at WUT. His research focuses on the performance
+optimization and structural characterization of thermo-
+electric materials.
+Wanting Zhu received her M. S. degree from WUT in 2013.
+Now, she is a Ph.D. candidate in WUT and works as a labo-
+ratory technician at Center for Materials Research and
+Analysis of WUT, China. Her research focuses on the electron
+microscopy and artiﬁcially tilted multilayer thermoelectric
+devices.
+Xiaolei Nie received her M. S. degree from Tianjin Uni-
+versity in 2012. Now she is a Ph.D. candidate in WUT and
+works as a laboratory technician at Center for Materials
+Research and Analysis of WUT, China. Her research focuses
+on the microanalysis and chemical composition analysis of
+thermoelectric materials.
+Qingjie Zhang received his M.S. degree in 1984 and Ph.D.
+degree in 1990 from Huazhong University of Science and
+Technology. Currently, he is the academician of the Chi-
+nese Academy of Sciences, the president of WUT, and di-
+rector
+of
+SKLATMSP.
+His
+research
+focuses
+on
+the
+thermoelectric
+materials
+and
+the
+related
+application
+technology.
+Wenyu Zhao received his M.S. degree in 1996 at China
+University of Geosciences and Ph.D. degree in 2004 at
+WUT. He started to work at SKLATMSP of WUT as a full
+professor since 2008. His research interests include ther-
+moelectric materials, magnetic thermoelectric materials,
+magnetic ferrite materials, novel structure thermoelectric
+devices, and thermoelectric application technology.
+L. Xing, W. Cui, X. Sang et al.
+Journal of Materiomics 7 (2021) 998e1006
+1006

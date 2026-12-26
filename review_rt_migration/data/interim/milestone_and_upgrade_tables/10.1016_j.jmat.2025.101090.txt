@@ -1,0 +1,795 @@
+--- PAGE 1/9 ---
+Research paper
+Atomic-defect-suppressed pristine p-type Bi0.3Sb1.7Te3 as robust 
+high-performance thermoelectrics for power generation and cooling
+Qi Zhao a,b,1, Zhen Fan b,1,*, Yi Wang b,c, Qiulin Liu b,c, Xuejuan Dong b, Xiaowei Wu b,c, 
+Zhicheng Shan b,c, Hangtian Zhu b,c, Zhiliang Li a,**, Shufang Wang a,***, 
+Huaizhou Zhao b,****
+a Hebei Key Lab of Optic-Electronic Information and Materials, Key Laboratory of High-Precision Computation and Application of Quantum Field Theory of 
+Hebei Province, College of Physics Science and Technology, Hebei University, Baoding, 071002, Hebei, China
+b Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing, 100190, China
+c School of Physical Science, University of Chinese Academy of Sciences, Beijing, 100049, China
+a r t i c l e i n f o
+Article history:
+Received 13 April 2025
+Received in revised form 
+12 May 2025
+Accepted 13 May 2025
+Available online 30 May 2025
+Keywords:
+p-type (Bi,Sb)2Te3
+Thermoelectric
+Mechanial strength
+Defect suppression
+Band gap modulation
+a b s t r a c t
+High-strength high-performance p-type (Bi,Sb)2Te3 are of pivotal importance for near-room- 
+temperature thermoelectric conversions, the reliable synthesis and fabrication has been viewed of 
+imperative priority. It is known that the energy-favorable formation of anti-site SbTe
+’ 
+and vacancy vSb
+''' 
+acceptor defects from high-temperature syntheses results in additional charge carriers and scattering 
+centers for electrical and phonon transport. However, how p-type (Bi,Sb)2Te3 with minimal lattice 
+defects function remains to be scrutinized. Herein, we present the synergistic enhancements of me­
+chanical robustness and thermoelectric property in crystallographic-defect-suppressed pristine (Bi, 
+Sb)2Te3 through a simple mechanical alloying combined with spark-plasma-sintering (SPS) process. The 
+SbTe
+’ 
+and vSb
+''' acceptor defects were efﬁci ciently restrained, contributing to markedly increased charge 
+carrier mobilities. A slightly enlarged band gap of 0.24 eV underpinned enhanced thermoelectric per­
+formance for pristine Bi0.3Sb1.7Te3 over a wide temperature range, delivering high zT300 K of 1.16 and 
+zTave of 1.21 over 300–473 K. Interestingly, the conﬁne ned in-situ grain coarsening during SPS with uniform 
+dispersive nanopores readily endowed an ultra-high compressive strength of 206 MPa, surpassing that 
+of reported (Bi,Sb)2Te3 so far. A 7-pair module (coupled with n-Bi2Te3) was fabricated, demonstrating a 
+competitive ΔT over 70 K at Thot = 300 K. Furthermore, a power-generation module coupled with n- 
+Mg3SbBi registered a cutting-edge thermoelectric conversion efﬁci ciency of 9.5% at a temperature 
+gradient of 250 K. The strategy eliminates the need of complex processing nor extrinsic doping for 
+pristine (Bi,Sb)2Te3, demonstrating great potentials in thermoelectric power generation and cooling 
+applications.
+© 2025 The Authors. Published by Elsevier B.V. on behalf of The Chinese Ceramic Society. This is an open 
+access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+1. Introduction
+Thermoelectric (TE) materials can reversely convert between 
+heat and electricity without the needs of mechanical movement, 
+which have been viewed as an important approach in waste heat 
+recovery and solid-state cooling applications [1–5]. The conversion 
+efﬁci ciency of TE materials is typically governed by the dimen­
+sionless ﬁgure of merit, zT = S2σT/κ, where S, σ, κ, and T represent 
+the Seebeck coefﬁci cient, electrical conductivity, thermal conduc­
+tivity and absolute temperature, respectively. For almost two de­
+cades, a myriad of new materials, e.g. Half-Heusler alloys, high- 
+entropy alloys, chalcogenides and Zintl phases, have been dis­
+closed and emerged as high-performance candidates [6–9]. 
+Various strategies through band engineering (e.g. perfect band 
+convergence, hyperconvergence and band gap enlargement) and 
+phonon engineering strategies have been correspondingly pro­
+posed and conﬁrm rmed effective for the enhancement of TE prop­
+erties 
+[10–13]. 
+However, 
+most 
+state-of-the-art 
+TEs 
+still 
+* Corresponding author. 
+** Corresponding author. 
+*** Corresponding author. 
+**** Corresponding author.
+E-mail addresses: fanzhen@iphy.ac.cn (Z. Fan), phd-lzl@hbu.edu.cn (Z. Li), 
+sfwang@hbu.edu.cn (S. Wang), hzhao@iphy.ac.cn (H. Zhao).
+1 Co-ﬁrs rst authors.
+Contents lists available at ScienceDirect
+Journal of Materiomics
+journal homepage: www.journals.elsevier.com/journal-of-materiomics/
+https://doi.org/10.1016/j.jmat.2025.101090
+2352-8478/© 2025 The Authors. Published by Elsevier B.V. on behalf of The Chinese Ceramic Society. This is an open access article under the CC BY-NC-ND license (http:// 
+creativecommons.org/licenses/by-nc-nd/4.0/).
+Journal of Materiomics 11 (2025) 101090
+
+--- PAGE 2/9 ---
+demonstrate limited room-temperature zT values (typically below 
+unity). This performance gap at near room temperatures currently 
+leaves the Bi2Te3-based material system, despite its relatively low 
+zT at elevated temperatures above 373 K and high material costs, as 
+the only commercialized system in markets [14]. Although lots of 
+efforts have been devoted to high-performance n-type counter­
+parts of Bi2(Te,Se)3, the development of high-performance high- 
+strength p-type (Bi,Sb)2Te3 materials over a wide temperature 
+range still imposes imperative importance to meet the growing 
+demands for both enhanced energy conversion efﬁci ciency and 
+service durability of Bi2Te3-based thermoelectric modules.
+The inferior TE performance of intrinsic p-type (Bi,Sb)2Te3 at 
+elevated temperatures above 373K have been revealed and 
+ascribed to the narrow band gap and the excitation of minor- 
+charger-carrier transport, while the poor mechanical strength 
+arises from the ease of cleavage along the Te—Te van der Waals 
+layer within the R3m layered structure [15]. To overcome low zT 
+performance from the conventional zone melting method and 
+broaden the operational temperature range for bulk Bi2Te3, stra­
+tegies 
+including 
+nano-structuring 
+and 
+composite/bandgap/ 
+phonon engineering have been employed to optimize charge- 
+carrier and phonon transport; innovative methods including 
+thermomechanical processing, 3D printing, melt spinning, hy­
+drothermal synthesis and liquid-phase sintering, etc., have been 
+proposed to bring the room-temperature zT up to ca.1.2 or over 
+[16–20]. Despite the complexity of above approaches, (Bi,Sb)2Te3 
+materials were essentially synthesized at elevated temperatures in 
+most cases. However, given that the vapor pressures of Te are more 
+than 2 magnitudes higher than Sb and Bi (compared in Fig. S1) at ≥
+750 K, the favorable loss of Te in vapor and formation of anti-site 
+SbTe
+’ and cationic vacancy vSb
+''' defects are unavoidable (Fig. 1a) in 
+high-temperature synthesis. Since both types of crystallographic 
+defects are acceptor and contribute to additional charge carriers, 
+extrinsic dopants were commonly used, yet resulted in limited 
+enhancement of zT values above 400 K [21]. Nevertheless, carrier 
+concentrations may remain unoptimized for p-type (Bi,Sb)2Te3 
+compositions with larger band gaps, i.e. commonly adopted in 
+suppressing bipolar conduction for intrinsic TE materials [22]. 
+These pose whether pristine (Bi,Sb)2Te3 with minimal lattice de­
+fects exhibit superior thermoelectric performance an open ques­
+tion to date.
+Previous empirical studies suggested the slightly increase in 
+band gap with higher Sb contents in (Bi,Sb)2Te3 [23]. Notably, the 
+Bi0.3Sb1.7Te3 with higher zT values than the lower-Sb-content 
+compositions have been achieved (either by compositing with 
+SiC or in Te-rich conditions) exclusively through the room- 
+temperature mechanical alloying (MA) followed by subsequent 
+SPS methods [16,24]. However, apart from the as-claimed mech­
+anism of suppressed electrical transport, other comprehensive 
+underlying effects remain to be elucidated. Nozariasbmarz et al. 
+reported the improved electrical properties and zT values in 
+Bi0.5Sb1.5Te3 and Bi0.4Sb1.6Te3 by high-energy ball-milling either 
+the commercial ingots or raw elemental precursors [25]. Sb-rich or 
+Te inclusions were probed in the samples, leaving the “structure- 
+transport property” relationships of single-phase (Bi,Sb)2Te3 with 
+minimal defects to be scrutinized. In terms of mechanical strength 
+of (Bi,Sb)2Te3, the hot-extrusion procedure against the pre- 
+synthesized material can introduce fabricated textures into 
+layered-structured bulk polycrystals with compressive strength of 
+ca. 132 MPa and has been commercialized [26,27]. Very recently, 
+combined annealing and hot-forging treatments against (Bi, 
+Sb)2Te3/SiC composites have highlighted the state-of-the-art 
+compressive strength of 224 MPa in the material and demon­
+strated applications in miniature thermoelectric coolers [16]. 
+Alternative efﬁci cient synthesis strategies with simple fabrication 
+toward high-strength high-performance p-type (Bi,Sb)2Te3 prod­
+ucts remain largely to be explored up to date.
+Herein, we present the crystallographic defects suppression in 
+pristine p-type (Bi,Sb)2Te3 with signiﬁca cant synergistic enhance­
+ment in TE property and mechanical robustness through room- 
+temperature MA synthesis combined with SPS approaches under 
+Ar atmosphere (Fig. 1a). The favorable loss of Te during synthesis 
+was mitigated, efﬁci ciently restraining SbTe
+’ and vSb
+''' acceptor defects 
+and contributing to markedly increased charge carrier mobilities. 
+Further optimization of Bi/Sb ratios enabled the continuous 
+modulation of the electronic band gap and electronic-phonon 
+decoupling in the BixSb2–xTe3 system, delivering high zT values in 
+pristine Bi0.3Sb1.7Te3 (Fig. 1b). Meantime, the randomly oriented 
+ﬁne particles of ca. 1.42 μm with uniform dispersive nanopores 
+endowed an ultra-high compressive strength of 206 MPa (Fig. 1c 
+and d). The fabricated seven-pair cooling and power-generation 
+modules exhibited a high cooling ΔT303 K of 70.4 K and a cutting- 
+edge conversion efﬁci ciency of 9.5% at ΔT = 250 K, respectively 
+(Fig. 1b). The straightforward scalable synthesis strategy un­
+derpins both high TE performance and exceptional mechanical 
+strength in pristine (Bi,Sb)2Te3, exhibiting bright potential in 
+thermoelectric cooling and power-generation applications.
+2. Experimental section
+The synthesis of the samples and the experimental procedures 
+employed in this study are provided in the Materials and Methods 
+section of the Electronic Supplementary Information ﬁle.
+3. Results and discussion
+3.1. Synthesis and materials characterization
+Lattice defects-suppressed pristine BixSb2–xTe3 (x = 0.3, 0.4, 0.5) 
+samples were initially obtained through high-energy ball-milling 
+of stochiometric elemental precursors under argon atmosphere at 
+room temperature (full details available in the Electronic Supple­
+mentary Information ﬁle, ESI). Otherwise, a set of control experi­
+ment was performed under a static vacuum of 10−3 Pa at 1223 K 
+for the synthesis of nominated Bi0.5Sb1.5Te3 through a conven­
+tional melting method (details in ESI) for comparison purposes. In 
+this case, Te reactant consistently exhibited vapor pressures of 
+more than 2 orders of magnitude higher than Sb and Bi, as illus­
+trated in Fig. S1, where the favorable formation of SbTe
+’ 
+and vSb
+''' 
+lattice defects can be expected. The synthesized control sample 
+was milled into powders for 10 min. Both crystallographic defects- 
+suppressed pristine BixSb2–xTe3 (x = 0.3, 0.4, 0.5) and the control 
+Bi0.5Sb1.5Te3 samples were ﬁnally obtained through a subsequent 
+SPS process under Ar atmosphere at 793 K for 2 min. Powder X-ray 
+diffraction (PXRD) patterns conﬁrm rmed the phase purity of all 
+samples (Fig. 2a, Fig. S2) and excluded the presence of any sec­
+ondary phases. Rietveld reﬁnement against all samples afﬁrm rmed 
+the trigonal R-3m structure (Space Group No.166, JCPDS 49–1713, 
+Fig. 2a, Fig. S2–S3, Tables S1–S5, details available in ESI). Interest­
+ingly, for the Bi0.5Sb1.5Te3 control sample, reﬁnement results sug­
+gested the partial site-occupancy-factor of Sb, SOF(Sb), of 0.726(5) 
+deviating from the theoretical value of 0.75, indicating the pres­
+ence of minor amount of vSb
+''' defects originating from the Te loss 
+during synthesis and formation of SbTe
+’ . These acceptor defects 
+corresponded to higher hole concentrations in this control sample 
+c.f. pristine Bi0.5Sb1.5Te3, from the MA + SPS'ed approach (available 
+in the Transport Properties subsection below). Contrastively, 
+Rietveld reﬁne nements against all our defect-suppressed pristine 
+samples consistently exhibited SOF(Sb) close to theoretical values 
+Q. Zhao, Z. Fan, Y. Wang et al. 
+Journal of Materiomics 11 (2025) 101090
+2
+
+--- PAGE 3/9 ---
+(Fig. 2a, Fig. S3, Table S4–S5, ESI), afﬁrm rming the negligible amounts 
+of cationic vacancies from the MA + SPS'ed routes. This is expected 
+based on the initial room-temperature MA synthesis in contrast to 
+scenarios at elevated temperatures, which effectively suppressed 
+Te loss and the according formation of anti-site SbTe
+’ and vacancy 
+vSb
+''' defects, initially demonstrating its efﬁca cacy in crystallographic 
+defect control.
+The mid-resolution transmission electron microscopy (TEM) 
+image shows the ball-milled products were composed of nano 
+powders ranging from a few tens to ca. 100 nm; the high- 
+resolution TEM image and the selected-area electron diffraction 
+(SAED) further indicate that such particles were nano agglomer­
+ates of smaller polycrystalline crystallites of a few nm with rich 
+grain boundaries (Fig. 2b and c). The diffusive diffraction spots in 
+Fig. 2c may also indicate the strains and ﬂuctuation of lattice pa­
+rameters in the ball-milled nano agglomerates. Notably, post SPS 
+highly crystalline grains but with no obvious preferred orienta­
+tions in pristine BixSb2–xTe3 were deﬁne ned by the scanning electron 
+microscopy (SEM) images in Fig. 2d and Fig. S5a–f. Energy- 
+dispersive spectroscopy (EDS) and elemental mapping (EM) ana­
+lyses further conﬁrm rm that the elemental compositions were 
+consistent with their nominal stoichiometry (Fig. S5g–l, Table S6, 
+ESI). High-resolution TEM images in Fig. 2e and f shows that, 
+contrasting with as-ball-milled products, the SPS'ed sample as 
+highly crystalline with single-crystalline SAED patterns and 
+absence of grain boundaries and dislocations as typical features. 
+Additionally, uniformly dispersed nanoscale pores were observed 
+in Fig. 2d, which were previously reported to help alleviate stress 
+and strain around voids, thus suppressing crack propagation and 
+reducing thermal conductivity [34,35]. The EBSD image in Fig. 2g 
+and Fig. S6 reveals an average grain size of ca. 1.42 μm. These 
+micro-structural evolution features, i.e. the conﬁne ned in-situ grain 
+coarsening with dispersive nanopores, are expected to promote 
+the enhanced material mechanical strength, analogy to the hot- 
+extruded commercial counterparts with rich grain boundaries 
+[34,36,37]. Indeed, the mechanical robustness was experimentally 
+validated in Fig. 2h, where an ultrahigh compressive strength of 
+206 MPa was registered, outperforming that from most other re­
+ported fabrication methods and ranking among one of the highest 
+values [16,26,28–33,38].
+3.2. Transport properties
+The highly crystalline and vacancy-suppressed pristine 
+BixSb2–xTe3 samples showed slightly increased band gaps from ca. 
+0.21 eV–0.24 eV with the decrease of x from 0.5 to 0.3(Fig. 2i), in 
+agreement with Kim et al.’s previous study, [23], which can be 
+expected to mitigate the detrimental bipolar effects in this 
+narrow-band-gap material system. This is further analyzed with 
+electrical and thermal transport properties. All MA + SPS'ed 
+samples show isotropic transport properties in this work, in 
+excellent agreement with the random orientation of lattice plaines 
+detected from the EBSD characterization (Fig. 2g). Only physical 
+properties along the pressing direction are presented below 
+Fig. 1. Schematic of the devised strategy in the synergistic enhancement of TE property and mechanical strength. (a) Schematic in restraining SbTe
+’ and vSb
+''' lattice defects, the 
+modulation of electronic band gap through Bi/Sb content adjustment; (b) The improvement in zT300 K and zTave (300–473 K) in pristine BixSb2–xTe3 (x = 0.5, 0.4 and 0.3) and 
+modules performances in max cooling ΔT and TE conversion efficiency (inset: photographs of the Peltier cooling and power-generation modules); (c) Schematic of the limited in- 
+situ grain coarsening during the single-step SPS process; (d) Product compressive strength compared to state-of-the-art values based on various reported methods [16,26,28–33].
+Q. Zhao, Z. Fan, Y. Wang et al. 
+Journal of Materiomics 11 (2025) 101090
+3
+
+--- PAGE 4/9 ---
+(properties perpendicular to the pressing direction available in ESI, 
+Fig. S9).
+As shown in Fig. 3a, the MA + SPS'ed pristine Bi0.5Sb1.5Te3 sample 
+exhibited a contrastively low charge carrier concentration (nH) of 
+1.07 × 1019 cm−3 c.f. that of 2.23 × 1019 cm−3 of the defective 
+Bi0.5Sb1.5Te3 control sample from the melting method, in excellent 
+agreement with the above structural analysis on lattice anti-site 
+SbTe
+’ and vacancy vSb
+''' defects and the corresponding effects on nH. 
+Besides, the crystallographic defects imposed detrimental effects on 
+charge carrier mobility (μH, Fig. 3a). The defective Bi0.5Sb1.5Te3 
+control sample had a room-temperature μH of 214.5 cm2⸱V−1⸱s−1; 
+the vacancy-suppressed pristine BixSb2–xTe3 samples demonstrated 
+consistent and high μH values of 246.0–251.9 cm2⸱V−1⸱s−1, i.e. ~17% 
+increase compared to the defective sample. The nearly identical μH 
+values of the latter reinforced the negligible defective structural 
+ﬂuctuations with different Bi/Sb compositions. The n increased from 
+1.07 × 1019 cm−3 to 2.93 × 1019 cm−3 when x decreased from 0.5 to 
+0.3, potentially attributed to differences in electronegativity and 
+outer-orbital electron conﬁgu gurations of constituent Sb and Bi within 
+the lattice [39]. The temperature-dependent Seebeck coefﬁci cient (S) 
+curves in Fig. 3b are in well accordance with both (i) the increased 
+band gap with a higher Sb content, i.e. higher onset temperatures of 
+bipolar conduction and (ii) the increase trend in nH, i.e. a higher nH 
+corresponding to a lower room-temperature S and a higher onset 
+temperature of bipolar conduction. Notably, the Pisarenko plot in 
+Fig. S7 shows that all our MA + SPS'ed and control samples 
+exhibited a density-of-state effective mass (m*) of 1.2 me, indicating 
+that the minor amount of anti-site SbTe
+’ 
+and vacancy vSb
+''' defects 
+imposed no obvious effects on the band structure of bulk SPS'ed 
+pellets, despite acting as detrimental scattering centers of charge 
+carriers. The temperature-dependent electrical conductivity (σ) 
+showed a trend consistent with n for all pristine BixSb2–xTe3 sam­
+ples, while the defective Bi0.5Sb1.5Te3 showed relatively rapid decay 
+in σ at higher temperatures (Fig. 3c). Fig. 3d displays the power 
+factor (PF) of all samples. The Bi0.5Sb1.5Te3 control sample with a 
+higher nH = 2.23 × 1019 cm−3 showed higher PF values than the 
+Fig. 2. Characterization of pristine BixSb2–xTe3 samples. (a) Profile plot of the Rietveld refinement against the PXRD dataset of MA + SPS'ed pristine Bi0.3Sb1.7Te3, inset: plot of the 
+refined crystallographic structure; (b, c) Medium-resolution and high-resolution TEM images of ball-milled Bi0.3Sb1.7Te3 powders, inset in (c): SAED corresponding to (c); (d) 
+Cross-sectional SEM image of MA + SPS'ed pristine Bi0.3Sb1.7Te3; (e, f) High-resolution TEM images and electron diffraction pattern of the MA + SPS'ed pristine Bi0.3Sb1.7Te3 sample 
+along with the inverse fast Fourier transform (IFFT) of selected Area 2 in (e); (g) Electron back scattering diffraction (EBSD) image of pristine Bi0.3Sb1.7Te; (h) Compressive strength 
+profiles of MA + SPS'ed pristine BixSb2–xTe3 (x = 0.3, 0.4 and 0.5) samples; (i) Measured band gaps of MA + SPS'ed pristine BixSb2–xTe3 samples (x = 0.3, 0.4 and 0.5) based on 
+Fourier-transform infrared (FTIR) spectroscopy.
+Q. Zhao, Z. Fan, Y. Wang et al. 
+Journal of Materiomics 11 (2025) 101090
+4
+
+--- PAGE 5/9 ---
+MA + SPS'ed pristine Bi0.5Sb1.5Te3 sample; However, considering the 
+unchanged m*, its almost identical PF c.f. the MA + SPS'ed pristine 
+Bi0.4Sb1.6Te3 sample (nH = 1.51 × 1019 cm−3) essentially is in line 
+with the inferior μH. The MA + SPS'ed pristine Bi0.3Sb1.7Te3 had the 
+highest PF values across the entire temperature range from 300 K to 
+473 K, i.e. PF300 K = 45.6 and PF473 K = 24.4 μW⸱cm−1⸱K−2. A high PF is 
+crucial for out power output and cooling heat ﬂux in practical ap­
+plications, afﬁrm rming the potential of our synthesis approach.
+Fig. 4a shows the total (κtot) and electronic thermal conduc­
+tivity (κe). Due to its relatively high κe, the pristine Bi0.3Sb1.7Te3 
+sample exhibited the highest κtot of 1.18 W⸱m−1⸱K−1 at 300 K. 
+However, its widened band gap and high nH effectively suppress 
+the bipolar diffusion effect at elevated temperatures, resulting in a 
+remarkably low κtot of 1.14 W⸱m−1⸱K−1 at 476 K, which is the lowest 
+among all samples. By subtracting κe from κtot, the sum of bipolar- 
+diffusion and lattice thermal conductivity (κbip + κL) was further 
+analyzed (full details available in Materials and Methods in ESI, 
+Fig. 4b). The pristine Bi0.3Sb1.7Te3 sample exhibited the lowest 
+κbip +κL from 300 K to 473 K, conﬁrm rming that the widening band 
+gap (although very mild) and higher nH contributes effectively in 
+suppressing the bipolar thermal conductivities. Contrastively, 
+Fig. 4b suggest the onset of bipolar thermal conductivity even at 
+300 K for the pristine Bi0.5Sb1.5Te3 and Bi0.4Sb1.6Te3; As the 
+defective Bi0.5Sb1.5Te3 control sample had a higher nH, the sup­
+pression of the bipolar effect was also observed (further results 
+will be discussed later by optimizing the charge carrier concen­
+tration nH). Fig. 4c summarizes the ﬁgure of merit (zT) values of our 
+pristine BixSb2–xTe3 samples. The pristine Bi0.3Sb1.7Te3 sample 
+demonstrated superior zT values across the entire 300–473 K range 
+due to its optimized n and widened band gap. zT300 K increased 
+from 1.04 (pristine Bi0.5Sb1.5Te3) to 1.16 (pristine Bi0.3Sb1.7Te3); 
+notably, corresponding zTave from 300 K to 473 K increased from 
+0.69 to 1.21, representing a signiﬁca cant 75.4% improvement. 
+Meantime, the peak zT of 1.04, 1.17 and 1.29 were registered at 300, 
+325 K and 373 K, respectively, for pristine Bi0.5Sb1.5Te3, 
+Bi0.4Sb1.6Te3 and Bi0.3Sb1.7Te3, i.e. corresponding to right shift trend 
+in line with the band gap and nH. Although the Bi0.5Sb1.5Te3 control 
+sample exhibited a peak temperature of 350 K, its peak zT was 
+lower than our pristine Bi0.4Sb1.6Te3(with a lower nH), indicating 
+the advantages of our approaches in zT advancement. Additionally, 
+comparisons with p-type (Bi,Sb)2Te3 by hot-extrusion method etc. 
+in literature in Fig. 4c further highlighted not only the high overall 
+zT values but also the wide temperature range corresponding to 
+the superior TE properties, [40–44],suggesting the bright poten­
+tials of the high-strength pristine Bi0.3Sb1.7Te3 in both high- 
+performance TE conversion and cooling applications.
+3.3. Substitutional Pb doping and charger carrier concentration 
+optimization
+Pb has been recently unveiled as an effective p-type dopant in 
+Bi2Te3 in modulating hole concentrations [45,46]. Our reliable 
+synthesis routes toward lattice defects suppression enables 
+effective substitutional doping (by Pb at the Sb site) to ﬁnely tune 
+the charge carrier concentration nH. The nH values were adjusted 
+and optimized, therefore, to highlight the role of increased band 
+gap in suppressing bipolar effects in pristine Bi0.3Sb1.7Te3.
+Substitutional Pb doping was performed during the MA process 
+towards BixSb2–x–yPbyTe3 (y = 0.003 and 0.005). Both PXRD and 
+SEM/EM results conﬁrm rmed the successful synthesis of phase-pure 
+uniform BixSb2–x–yPbyTe3 samples with identical microstructural 
+features compared to pristine BixSb2–xTe3 (Fig. S10–S11, ESI). 
+Fig. 3. Electrical transport properties of pristine BixSb2–xTe3 and the Bi0.5Sb1.5Te3 control sample. (a) Room-temperature charge carrier concentration (nH) and Hall mobility (μH) at 
+300 K; (b–d) Temperature-dependent Seebeck coefficient (S), electrical conductivity (σ) and power factor (PF), respectively.
+Q. Zhao, Z. Fan, Y. Wang et al. 
+Journal of Materiomics 11 (2025) 101090
+5
+
+--- PAGE 6/9 ---
+Fig. S21 conﬁrm rms the linear increase of nH versus Pb content in the 
+ﬁnal BixSb2–x–yPbyTe3 samples. The Pisarenko plot in Fig. S22 sug­
+gested that the minor amount of substitutional doping did not 
+change m*; Fig. S15c, Fig. S17c and Fig. S19c. afﬁrm rm that the change 
+of nH imposed negligible effects on μH. Detailed transport prop­
+erties were provided in Fig. S15–S21 in ESI. For the Bi0.4Sb1.6Te3 and 
+Bi0.5Sb1.5Te3 compositions, the increase in nH exhibited distinctive 
+suppression effects on the bipolar effect (Fig. S17–S20), which also 
+increased the electrical conductivity (σ) markedly and contributed 
+to the signiﬁca cant enhancements in PF from 300 K to 473 K, peering 
+that of the pristine Bi0.3Sb1.7Te3 (Fig. S17d and Fig. S19d). Notably, 
+the Bi0.5Sb1.497Pb0.003Te3 sample registered much higher PF values 
+than the defective Bi0.5Sb1.5Te3 control sample (Fig. S19d). Mean­
+time, the increase of nH effectively suppressed the bipolar thermal 
+conductivities in BixSb2–x–yPbyTe3 (Fig. S16c, Fig. S18c and 
+Fig. S20c). However, the crystallographic defects in the 
+Bi0.5Sb1.5Te3 control sample provided extra scattering sources for 
+phonons, 
+which 
+exhibited 
+lower 
+κbip 
++
+κL 
+values 
+c.f. 
+Bi0.5Sb1.497Pb0.003Te3 (Fig. S20c). Further increasing nH of the 
+Bi0.3Sb1.7Te3 composition did not contributed to the obvious 
+enhancement of PF, which however, resulted in the signiﬁca cant 
+increase in thermal conductivity and in turn the reduction in low- 
+temperature zT values, suggesting the deviation from the optimal 
+range of nH (Fig. S15–S16). Fig. 4d summarizes the zT values of all 
+pristine BixSb2–xTe3 and substitutionally-doped BixSb2–x–yPbyTe3 
+samples. 
+The 
+optimal 
+range 
+of 
+nH 
+was 
+identiﬁed ed 
+as 
+2.7–3.5 × 1019 cm−3 for the lattice defects-suppressed (Bi,Sb)2Te3. 
+Additionally, for the composition of a lower Bi content, a higher nH 
+of 3.71 × 1019 cm−3 (Fig. S7) was observed in pristine 
+Bi0.25Sb1.75Te3. Although a similar μH was maintained, both the 
+higher thermal conductivities and slightly lower power factors 
+yielded unsatisﬁed ed zT values in Bi0.25Sb1.75Te3 (Fig. S8). For the 
+compositions with high Bi concentrations, although the nH-opti­
+mized Bi0.5Sb1.5Te3 and Bi0.4Sb1.6Te3 compositions exhibited 
+comparative zT values, they either had zT300 K or zT473 K lower than 
+the pristine Bi0.3Sb1.7Te3 sample. This highlights the role of 
+increased band gap in underpinning a wide temperature range of 
+high TE performance, i.e. balancing both high room-temperature 
+zT and a high zTave.
+3.4. Performance of power generation and TE cooling modules
+Given the high zTave and excellent mechanical strength of 
+pristine Bi0.3Sb1.7Te3, the 7-pair TE power generation module 
+pairing with n-type Mg3SbBi was fabricated based on our recent 
+study [47]. Fig. 5a shows the output voltage at different temper­
+ature gradients. The slope of output voltage versus current reﬂec ects 
+the internal resistance of the device, which increased with rising 
+operating temperature. The open-circuit voltages measured at 
+temperature differences of 250 K and 300 K reached 0.68 eV and 
+0.83 V, respectively. Fig. 5b and c illustrate the output power and 
+power generation efﬁci ciencies, both exhibiting an initial increase 
+followed by a subsequent decrease with increasing circuit load. 
+Due to the inﬂue uence of the Peltier and the joule heating effects, the 
+currents corresponding to maximum output power may differ 
+from that at maximum efﬁci ciencies. At temperature gradients of 
+Fig. 4. Thermal transport properties and figure of merits zT of pristine BixSb2–xTe3 and the Bi0.5Sb1.5Te3 control sample. (a, b) Temperature-dependent total and electronic thermal 
+conductivity (κtot and κe) and lattice + bipolar thermal conductivity (κbip + κL); (c) Temperature-dependent zT values in comparison with literature; (d) Summary of zT values for all 
+MA + SPS'ed pristine BixSb2–xTe3 and Pb-doped BixSb2–x–yPbyTe3 samples in this study, demonstrating effects of charge carrier concentration (unit: cm−3) on TE property 
+optimization.
+Q. Zhao, Z. Fan, Y. Wang et al. 
+Journal of Materiomics 11 (2025) 101090
+6
+
+--- PAGE 7/9 ---
+250 K and 300 K, the maximum output power registered 0.25 W 
+and 0.33 W, with corresponding TE conversion efﬁci ciencies of 9.5% 
+and 10.0%, respectively. Fig. 5d shows the TE conversion efﬁci ciency 
+of our fabricated Bi0.3Sb1.7Te3/Mg3SbBi device, exhibiting 2.1%, 
+4.4%, 6.4%, 8.3% and 9.5% at temperature gradients of 50, 100, 150, 
+200 K and 250 K, respectively. To the best of our knowledge, the 
+max efﬁci ciency of 9.5% ranked among the highest in reported full 
+Bi2Te3-based and p-(Bi,Sb)2Te3/n-Mg3(Sb,Bi)2 single-stage mod­
+ules. [28,42–44,48–54]. The results highlighted a signiﬁca cant 
+advantage in power conversion efﬁci ciency of our lattice defects 
+suppressed pristine Bi0.3Sb1.7Te3 at temperature differences of 
+200–300 K. Additionally, a seven-pair Peltier cooling module, i.e. 
+pristine Bi0.3Sb1.7Te3 coupled with commercial n-type Bi2Te3 TE 
+legs, was further constructed and tested. The measured maximum 
+cooling temperature differences were 70.4, 78.7 K and 86.4 K at the 
+hot-side temperature of 300, 325 K and 350 K, respectively. 
+Compared to commercial thermoelectric coolers and previously 
+reported, the cooling performance of our device was also among 
+the highest reported levels, as shown in Fig. 5f [26,55–60]. The 
+results highlighted the potential of pristine Bi0.3Sb1.7Te3 as a 
+promising p-type material in sub-ambient temperature solid-state 
+cooling.
+Fig. 5. Performance of the power-generation and Peltier cooling modules. (a–d) Output voltage (a), output power (b), and conversion efficiency (c) profiles versus output current at 
+different temperature gradients, and (d) the corresponding maximum conversion efficiency at different temperature gradients of the power-generation module compared to 
+literature studies [28,42–44,48–54]; and (e, f) the cooling temperature difference versus applying current at different hot-side temperatures and maximum cooling temperature 
+differences of the Peltier cooling module compared to state-of-the-art research and commercial products [26,55–60].
+Q. Zhao, Z. Fan, Y. Wang et al. 
+Journal of Materiomics 11 (2025) 101090
+7
+
+--- PAGE 8/9 ---
+4. Conclusions
+In summary, synergistic enhancements of mechanical robust­
+ness and thermoelectric property over a wide temperature range 
+were endowed in lattice defect-suppressed pristine p-type (Bi, 
+Sb)2Te3. The room-temperature mechanochemical synthesis efﬁ­
+ciently restrained SbTe
+’ and vSb
+''' acceptor defects and contributed to 
+markedly increased charge carrier mobilities accordingly. Further 
+optimization of Bi/Sb ratios and substitutional doping achieved 
+ﬁne modulation of electronic band gap, charge carrier concentra­
+tion and electronic-phonon decoupling in the BixSb2–xTe3 system. 
+Within the optimal charge carrier range, a slightly enlarged band 
+gap underpinned superior thermoelectric properties over a wide 
+temperature range in pristine Bi0.3Sb1.7Te3, delivering high zT300 K 
+of 1.16 and zTave of 1.21 over 300–473 K. Microstructural analyses 
+unveil the conﬁne ned in-situ grain coarsening, from ball-milled 
+nano-agglomerates into randomly oriented ﬁne particles of ca. 
+1.42 μm with uniformly dispersed nanopores, at the single-step 
+SPS readily endowed an ultra-high compressive strength of 
+206 MPa, surpassing that of commercial hot-extruded (Bi,Sb)2Te3 
+products and registering one of the highest reported values. The 
+fabricated 7-pair Peltier cooling module (coupled with n-Bi2Te3) 
+demonstrated competitive maximum ΔT over 70 K at Th = 300 K; 
+the power-generation module (coupled with n-Mg3SbBi) regis­
+tered a cutting-edge thermoelectric conversion efﬁci ciency of 9.5% 
+at a temperature gradient of 250 K, outperforming state-of-the-art 
+full Bi2Te3-based and p-(Bi,Sb)2Te3/n-Mg3(Sb,Bi)2 single-stage 
+modules. The straightforward scalable strategy eliminates the 
+need of complex processing nor extrinsic doping. The high- 
+strength high-performance pristine Bi0.3Sb1.7Te3 product initially 
+demonstrated bright potentials in both power generation and sub- 
+ambient temperature Peltier cooling applications.
+CRediT authorship contribution statement
+Qi Zhao: Writing – original draft, Methodology, Investigation, 
+Formal analysis, Data curation, Conceptualization. Zhen Fan: 
+Writing – review & editing, Methodology, Investigation, Formal 
+analysis, Data curation, Conceptualization. Yi Wang: Methodology, 
+Formal analysis, Data curation, Conceptualization. Qiulin Liu: 
+Methodology, Formal analysis. Xuejuan Dong: Methodology. 
+Xiaowei Wu: Methodology. Zhicheng Shan: Methodology. 
+Hangtian Zhu: Methodology. Zhiliang Li: Writing – review & 
+editing, Visualization, Supervision, Software, Funding acquisition, 
+Conceptualization. Shufang Wang: Writing – review & editing, 
+Visualization, Validation, Supervision, Software, Methodology, 
+Funding acquisition, Conceptualization. Huaizhou Zhao: Writing – 
+review & editing, Visualization, Supervision, Software, Resources, 
+Methodology, Funding acquisition, Conceptualization.
+Declaration of competing interest
+The authors declare that they have no known competing 
+ﬁnancial interests or personal relationships that could have 
+appeared to inﬂue uence the work reported in this paper.
+Acknowledgements
+The authors acknowledge the funding support of National Key 
+Research and Development Program of China (Grant No. 
+2022YFB3803900). Z.F. and H.Z.Z. thank the Chinese Academy of 
+Science (CAS) for the grant under the CAS Speciﬁc c Research As­
+sistant Funding program for Z.F. S.F.W., Z.L.L., and Q.Z. acknowledge 
+the funding support from Hebei Provincial Department of Science 
+and Technology (236Z4403G, 246Z4401G), Research Innovation 
+Team Project of Hebei University (150000321008), Science 
+Research Project of Hebei Education Department (Grant No. 
+JZX2024008). Dr. Jiawei Yang (Institute of Physics, Chinese Acad­
+emy of Science) and Mr. Pengcheng Pan (Institute of Physics, Chi­
+nese Academy of Science) & Mr. Zhi Gao (Hebei University) were 
+acknowledged for the assistance in module testing and SEM 
+characterization, respectively. This work is supported by the 
+Research Platform of Material Genome and the Synergic Extreme 
+Condition User Facility in Huairou, Beijing China, and also sup­
+ported by the Engineering Research Center of Zero-carbon Energy 
+Buildings and Measurement Techniques, Ministry of Education.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at 
+https://doi.org/10.1016/j.jmat.2025.101090.
+References
+[1] Yang X, Ni H, Yu X, Cao B, Xing J, Chen Q, et al. Roles of concentration- 
+dependent Cu doping behaviors on the thermoelectric properties of n-type 
+Mg3Sb1.5Bi0.5. J Materiomics 2024;10:154–62.
+[2] Zhang L, Shen W, Zhang Z, Fang C, Wang Q, Wan B, et al. Stabilizing n-type 
+cubic AgBiSe2 
+thermoelectric materials through alloying with PbS. 
+J Materiomics 2024;10:70–7.
+[3] Li W, Dun S, Xiao B, Wang J, Yaer X, Ying C, et al. High thermoelectric 
+properties of Cu2TeAg2Te composite with Fe addition and non-stoichiometric 
+Te. J Materiomics 2024;10:37–44.
+[4] Zhou J, Zhu W, Zhang Q, Han G, Liu Y, Guo Z, et al. Enhanced electrical and 
+mechanical properties of Bi2Te3-based thermoelectric thick ﬁlms enabled by 
+a practical dynamic regulation strategy. J Materiomics 2024;10:480–9.
+[5] Li Z, Yang X, Gao Z, Wang J, Xue Y, Wang J, et al. Remarkable average ther­
+moelectric performance of the highly oriented Bi(Te, Se)-based thin ﬁlms and 
+devices. J Materiomics 2024;10:366–76.
+[6] Li W, Ghosh S, Liu N, Poudel B. Half-Heusler thermoelectrics: advances from 
+materials fundamental to device engineering. Joule 2024;8:1274–311.
+[7] Shi X, Song S, Gao G, Ren Z. Global band convergence design for high- 
+performance thermoelectric power generation in Zintls. Sci Technol 
+Humanit 2024;384:757–62.
+[8] Zhao L-D, Lo S-H, Zhang Y, Sun H, Tan G, Uher C, et al. Ultralow thermal 
+conductivity and high thermoelectric ﬁgure of merit in SnSe crystals. Nature 
+2014;508:373–7.
+[9] Yang J, Li G, Zhu H, Chen N, Lu T, Gao J, et al. Next-generation thermoelectric 
+cooling modules based on high-performance Mg3(Bi,Sb)2 material. Joule 
+2022;6:193–204.
+[10] Shenoy US, D GK, Bhat DK. A case of perfect convergence of light and heavy 
+hole valence bands in SnTe: the role of Ge and Zn co-dopants. Mater Adv 
+2022;3:5941–6.
+[11] Shenoy US, Bhat DK. Tuning the electronic structure of rhombohedral and 
+cubic GeTe for thermoelectric application: inﬂue uence of molybdenum doping. 
+J Phys Chem Solids 2024;188:111943.
+[12] Bhat DK, Shenoy US. Mg/Ca doping ameliorates the thermoelectric properties 
+of GeTe: inﬂue uence of electronic structure engineering. J Alloys Compd 
+2020;843:155989.
+[13] Shenoy US, Bhat DK. Molybdenum as a versatile dopant in SnTe: a promising 
+material for thermoelectric application. Energy Adv 2022;1:9–14.
+[14] Han Z, Gui Z, Zhu YB, Qin P, Zhang B-P, Zhang W, et al. The electronic 
+transport channel protection and tuning in real space to boost the thermo­
+electric performance of Mg3+δSb2–yBiy near room temperature. Research 
+2020:1672051.
+[15] Zheng G, Su X, Liang T, Lu Q, Yan Y, Uher C, et al. High thermoelectric per­
+formance of mechanically robust n-type Bi2Te3−xSex prepared by combustion 
+synthesis. J Mater Chem A 2015;3:6603–13.
+[16] Zhuang H-L, Cai B, Pan Y, Su B, Jiang Y, Pei J, et al. Strong and efﬁci cient bis­
+muth telluride-based thermoelectrics for Peltier microcoolers. Nat Sci Rev 
+2024;11:nwae329.
+[17] Xu S, Horta S, Lawal A, Maji K, Lorion M, Iba~nez M. Interfacial bonding en­
+hances thermoelectric cooling in 3D-printed materials. Sci Technol Humanit 
+2025;387:845–50.
+[18] Deng R, Su X, Hao S, Zheng Z, Zhang M, Xie H, et al. High thermoelectric 
+performance in Bi0.46Sb1.54Te3 nanostructured with ZnTe. Energy Environ Sci 
+2018;11:1520–35.
+[19] Chen Z, Lin MY, Xu GD, Chen S, Zhang JH, Wang MM. Hydrothermal syn­
+thesized nanostructure Bi–Sb–Te thermoelectric materials. J Alloys Compd 
+2014;588:384–7.
+[20] Zhuang H, Pei J, Cai B, Dong J, Hu H, Sun F, et al. Thermoelectric performance 
+enhancement in BiSbTe alloy by microstructure modulation via cyclic spark 
+plasma sintering with liquid phase. Adv Funct Materials 2021;31:2009681.
+[21] Singh NK, Pandey J, Acharya S, Soni A. Charge carriers modulation and 
+Q. Zhao, Z. Fan, Y. Wang et al. 
+Journal of Materiomics 11 (2025) 101090
+8
+
+--- PAGE 9/9 ---
+thermoelectric performance of intrinsically p-type Bi2Te3 by Ge doping. 
+J Alloys Compd 2018;746:350–5.
+[22] Zhu T, Liu Y, Fu C, Heremans JP, Snyder JG, Zhao X. Compromise and synergy 
+in high-efﬁci ciency thermoelectric materials. Adv Mater 2017;29:1605884.
+[23] Kim H-S, Heinz NA, Gibbs ZM, Tang Y, Kang SD, Snyder GJ. High thermo­
+electric performance in (Bi0.25Sb0.75)2Te3 due to band convergence and 
+improved by carrier concentration control. Mater Today 2017;20:452–9.
+[24] Pan Y, Qiu Y, Witting I, Zhang L, Fu C, Li J-W, et al. Synergistic modulation of 
+mobility and thermal conductivity in (Bi,Sb)2Te3 towards high thermoelectric 
+performance. Energy Environ Sci 2019;12:624–30.
+[25] Poudel B, Hao Q, Ma Y, Lan Y, Minnich A, Yu B, et al. High-thermoelectric 
+performance of nanostructured bismuth antimony telluride bulk alloys. Sci 
+Technol Humanit 2008;320:634–8.
+[26] Lu T, Wang B, Li G, Yang J, Zhang X, Chen N, et al. Synergistically enhanced 
+thermoelectric and mechanical performance of Bi2Te3 via industrial scalable 
+hot extrusion method for cooling and power generation applications. Mater 
+Today Phys 2023;32:101035.
+[27] Liu M, Zhang X, Zhang S, Pei Y. Ag2Se as a tougher alternative to n-type Bi2Te3 
+thermoelectrics. Nat Commun 2024;15:6580.
+[28] Zheng G, Su X, Xie H, Shu Y, Liang T, She X, et al. High thermoelectric per­
+formance of p-BiSbTe compounds prepared by ultra-fast thermally induced 
+reaction. Energy Environ Sci 2017;10:2638–52.
+[29] Wang W, Sun Y, Feng Y, Qin H, Zhu J, Guo F, et al. High thermoelectric per­
+formance bismuth telluride prepared by cold pressing and annealing facili­
+tating large scale application. Mater Today Phys 2021;21:100522.
+[30] Jaldurgam FF, Ahmad Z, Touati F, Ashraf AA, Bhadra J, Altahtamouni T, et al. 
+Thermal and mechanical stability of microwave sintered cold compact bis­
+muth telluride thermoelectric material. Mater Today Commun 2022;31: 
+103345.
+[31] Qiu J, Yan Y, Luo T, Tang K, Yao L, Zhang J, et al. 3D Printing of highly textured 
+bulk thermoelectric materials: mechanically robust BiSbTe alloys with su­
+perior performance. Energy Environ Sci 2019;12:3106–17.
+[32] Zheng Y, Zhang Q, Su X, Xie H, Shu S, Chen T, et al. Mechanically robust 
+BiSbTe alloys with superior thermoelectric performance: a case study of 
+stable hierarchical nanostructured thermoelectric materials. Adv Energy 
+Mater 2015;5:1401391.
+[33] Zhao P, Yu F, Wang B, Zhao H, Chen C, Wang D, et al. Porous bismuth anti­
+mony telluride alloys with excellent thermoelectric and mechanical prop­
+erties. J Mater Chem A 2021;9:4990–9.
+[34] Chen J-J, Xie H, Liu L-Z, Guan H, You Z, Zou L, et al. Strengthening gold with 
+dispersed nanovoids. Sci Technol Humanit 2024;385:629–33.
+[35] Wu C, Wei T, Sun F, Li J. Nanoporous PbSe–SiO2 thermoelectric composites. 
+Adv Sci 2017;4:1700199.
+[36] Cheng H-P, Le PH, Tuyen LTC, Jian S-R, Chung Y-C, Teng I-J, et al. Effects of 
+substrate temperature on nanomechanical properties of pulsed laser 
+deposited Bi2Te3 Films. Coatings (Oakv) 2022;12:871.
+[37] Cordero ZC, Knight BE, Schuh CA. Six decades of the Hall–Petch effect – a 
+survey of grain-size strengthening studies on pure metals. Int Mater Rev 
+2016;61:495–512.
+[38] Zhang Y, Wen Y, Yan Q. In-situ generated particle synchronous enhancement 
+of strength and toughness in pressureless sintered Ti3AlC2 layered ceramics. 
+Ceram Inter 2023;49:34890–900.
+[39] Dong X, Zhu J, Zhu Y, Liu M, Xie L, Qu N, et al. Understanding of isoelectronic 
+alloying induced energy gap variation for a large enhancement of thermo­
+electric power factor. Phys Rev B 2024;109:155203.
+[40] Chen S, Luo T, Li J, Liao L, Liu Y, Yang Z, et al. Synergistic regulation of texture 
+and low-angle grain boundaries enables mechanically robust p-type Bi2Te3- 
+based compounds with superior thermoelectric performance. Mate Today 
+Energy 2025;48:101788.
+[41] Cao W, Wang Z, Yang D, Yan Y, Su X, Tang X. Roadmap for power generation 
+of industrial hot extruded Bi2 Te3 -based thermoelectric device in real-world 
+heat sources. ACS Appl Mater Interfaces 2024;16:65058–67.
+[42] Zhang W, Al-Maythalony BA, Gao F, Wu F, Zhao W, Xu P, et al. Thermally 
+stable inorganic Bi0.4Sb1.6Te3/metal–organic framework (MOF) composites 
+with 1-by-1 nm pore engineering towards mid-temperature thermoelectrics. 
+Energy Environ Sci 2024;17:5679–90.
+[43] Shi Q, Chen X, Chen Y, Zhao X, He W, Zhou C, et al. Broadening temperature 
+plateau of high zTs in PbTe doped Bi0.3Sb1.7Te3 through defect carrier regu­
+lation and multi-scale phonon scattering. Materials Today Physics 2022;22: 
+100610.
+[44] Li H, Chen L, Guo Z, Wu G, Tan X, Zhang Q, et al. Ultra-low lattice thermal 
+conductivity realizing ultra-high performance Bi0.48Sb1.52Te3 -based ther­
+moelectric material and module. Energy Environ Sci 2024;17:6091–101.
+[45] Zhang Z, Tao Q, Bai H, Tang H, Cao Y, Shi Y, et al. Regulation of exciton for 
+high thermoelectric performance in (Bi, Sb)2Te3 alloys via doping with Pb 
+and multi-scale microstructure. J Eur Ceram Soc 2021;41:7703–10.
+[46] Lin C-C, Ginting D, Lydia R, Lee MH, Rhyee J-S. Thermoelectric properties and 
+extremely low lattice thermal conductivity in p-type Bismuth Tellurides by 
+Pb-doping and PbTe precipitation. J Alloys Compd 2016;671:538–44.
+[47] Guo K, Zhang X, Fan Z, Wang Y, Yang J, Zhu H, et al. Rational manipulation of 
+Ag vacancies for lattice plainiﬁca cation and superior thermoelectric perfor­
+mance in α-MgAgSb. Chem Eng J 2025;507:160515.
+[48] Zhang Q, Yuan M, Pang K, Zhang Y, Wang R, Tan X, et al. High-performance 
+industrial-grade p-Type (Bi,Sb)2Te3 thermoelectric enabled by a stepwise 
+optimization strategy. Adv Mater 2023;35:2300338.
+[49] Zhu Y, Sun Y, Zhu J, Song K, Liu Z, Liu M, et al. Mediating point defects endows 
+n-Type Bi2Te3 with high thermoelectric performance and superior mechan­
+ical robustness for power generation application. Small (Weinh) 2022;18: 
+2201352.
+[50] Zhuang H-L, Hu H, Pei J, Su B, Li J-W, Jiang Y, et al. High ZT in p-type ther­
+moelectric (Bi,Sb)2Te3 with built-in nanopores. Energy Environ Sci 2022;15: 
+2039–48.
+[51] Zhu B, Liu X, Wang Q, Qiu Y, Shu Z, Guo Z, et al. Realizing record high per­
+formance in n-type Bi2Te3 -based thermoelectric materials. Energy Environ 
+Sci 2020;13:2106–14.
+[52] Nozariasbmarz A, Poudel B, Li W, Kang HB, Zhu H, Priya S. Bismuth telluride 
+thermoelectrics with 8% module efﬁci ciency for waste heat recovery applica­
+tion. iScience 2020;23:101340.
+[53] Ahmad A, Zhu B, Wang Z, Gui Z, Wang W, Wang T, et al. Largely enhanced 
+thermoelectric performance in p-type Bi2Te3 -based materials through en­
+tropy engineering. Energy Environ Sci 2024;17:695–703.
+[54] Li R, Ou W, Zhu J, Deng Q, Tan X, Zhao Q, et al. Exceptional thermoelectric and 
+mechanical performance in (Bi, Sb)2Te3 matrix facilitated by AgInSe2 alloy­
+ing. Chem Eng J 2024;497:154624.
+[55] Liu D, Bai S, Wen Y, Peng J, Liu S, Shi H, et al. Lattice plainiﬁca cation and band 
+engineering lead to high thermoelectric cooling and power generation in n- 
+type Bi2Te3 with mass production. Nat Sci Rev 2025;12:nwae448.
+[56] Yu Z, Chai R, Sun Y, Wu H, Dong X, Jiang X, et al. High performance dual- 
+mode module for power generation and cooling based on optimized 
+BiSbTe. Materials Today Physics 2024;44:101433.
+[57] Jin K, Yang Z, Fu L, Lou Y, Xu P, Huang M, et al. All-Inorganic halide perov­
+skites boost high-ranged ﬁgure-of-merit in Bi0.4Sb1.6Te3 for thermoelectric 
+cooling and low-grade heat recovery. ACS Nano 2024;18:13924–38.
+[58] Zhu W, Wei P, Zhang J, Li L, Zhu W, Nie X, et al. Fabrication and excellent 
+performances of bismuth telluride-based thermoelectric devices. ACS Appl 
+Mater Interfaces 2022;14:12276–83.
+[59] Cho H, Yun J-H, Back SY, Lee J-S, Kang N, Jang Y-I, et al. Superior thermo­
+electric cooling performance by suppressing bipolar diffusion effect and 
+enhancing anisotropic texture in p-/n-type Bi2Te3 based compounds. J Alloys 
+Compd 2021;888:161572.
+[60] Ying P, Wilkens L, Reith H, Rodriguez NP, Hong X, Lu Q, et al. A robust 
+thermoelectric module based on MgAgSb/Mg3(Sb,Bi)2 with a conversion ef­
+ﬁciency of 8.5% and a maximum cooling of 72 K. Energy Environ Sci 2022;15: 
+2557–66.
+Q. Zhao, Z. Fan, Y. Wang et al. 
+Journal of Materiomics 11 (2025) 101090
+9
