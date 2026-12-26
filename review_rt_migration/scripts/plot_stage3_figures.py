@@ -258,7 +258,7 @@ def make_fig1():
     ax_c.legend(loc='upper left', frameon=True, framealpha=0.94, edgecolor='#D5D8DC')
     panel_label(ax_c, 'c', x=-0.13, y=1.04)
 
-    save_fig(fig, 'Fig1_Historical_Peak_Migration')
+    save_fig(fig, 'Fig2_Historical_Peak_Migration')
 
 
 # =============================================================================
@@ -416,7 +416,7 @@ def make_fig2():
     ax_d.set_yticks([])
     panel_label(ax_d, 'd', x=-0.08, y=1.04)
 
-    save_fig(fig, 'Fig2_High_zTmax_Trap_and_Integrals')
+    save_fig(fig, 'Fig4_High_zTmax_Trap_and_Integrals')
 
 
 # =============================================================================
@@ -564,7 +564,7 @@ def make_fig3():
     ax_d.legend(loc='upper right', fontsize=7.6, frameon=True, framealpha=0.94, edgecolor='#D5D8DC')
     panel_label(ax_d, 'd')
 
-    save_fig(fig, 'Fig3_Degeneracy_Pisarenko_Bandgap')
+    save_fig(fig, 'Fig5_Degeneracy_Pisarenko_Bandgap')
 
 
 # =============================================================================
@@ -661,7 +661,7 @@ def make_fig4():
     ax_c.grid(alpha=0.22, lw=0.6)
     panel_label(ax_c, 'c')
 
-    save_fig(fig, 'Fig4_Lorenz_Inelastic_Decoupling')
+    save_fig(fig, 'Fig6_Lorenz_Inelastic_Decoupling')
 
 
 # =============================================================================
@@ -765,7 +765,7 @@ def make_fig5():
     ax_c.legend(h1 + h2, l1 + l2, loc='upper right', fontsize=7.0, frameon=True, framealpha=0.94, edgecolor='#D5D8DC')
     panel_label(ax_c, 'c')
 
-    save_fig(fig, 'Fig5_Data_Credibility_Audits')
+    save_fig(fig, 'Fig7_Data_Credibility_Audits')
 
 
 # =============================================================================
@@ -888,7 +888,7 @@ def make_fig6():
     ax_c.grid(axis='x', alpha=0.22, lw=0.6)
     panel_label(ax_c, 'c')
 
-    save_fig(fig, 'Fig6_Process_Mechanism_QualityFactor')
+    save_fig(fig, 'Fig9_Process_Mechanism_QualityFactor')
 
 
 # =============================================================================
@@ -1027,7 +1027,7 @@ def make_fig7():
     ax_c.set_ylabel('n-type BTS near-RT $zT_{n,\\mathrm{RT}}$')
     panel_label(ax_c, 'c')
 
-    save_fig(fig, 'Fig7_Device_Cooling_Codesign')
+    save_fig(fig, 'Fig10_Device_Cooling_Codesign')
 
 
 if __name__ == '__main__':

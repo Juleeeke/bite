@@ -173,5 +173,5 @@ All datasets and analysis scripts are archived under `review_rt_migration/` to g
 | `data/device_cooling_validation.csv` | 15 module tests | `T_h_K`, `zT_p_near_Th`, `zT_n_lo/mid/hi`, `zT_couple_lo/mid/hi`, `dT_max_ideal_lo/mid/hi_K`, `dT_max_exp_K`, `derating_ratio_mid_pct` |
 | `data/cooling_counterfactual_simulation.csv` | 22 scenarios | `regime`, `sample`, `T_max_K`, `zT_max`, `zT_RT`, `n_leg_scenario`, `zT_couple`, `dT_max_ideal_K`, `dT_practical_est_80pct_K` |
 | `scripts/physics_lib.py` & analysis pipeline scripts | 7 computation scripts | End-to-end curation, algebraic closure validation ($\pm 5\%$ threshold), SPB/inelastic Lorenz physics, Spearman/Wilcoxon statistics, and cooling solver |
-| Figure-rendering script (`scripts/`) | 7 publication figures | Direct CSV-to-figure renderer outputting vector PDF + 300 DPI PNG pairs in `figures/` |
+| Figure-rendering scripts (`scripts/`) | 10 publication figures | Direct CSV-to-figure renderer, physics schematic, and high-DPI literature collages outputting PDF + 300 DPI PNG pairs in `figures/` |
 | `scripts/compile_and_audit_manuscript.py` | Compiler & auditor | Deterministic sequential `[1..N]` bibliography compiler and automated consistency checker |

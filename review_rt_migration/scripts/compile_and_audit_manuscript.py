@@ -150,19 +150,23 @@ def compile_manuscript():
     leaks_si = leak_pat.findall(SI_MD.read_text(encoding='utf-8')) if SI_MD.exists() else []
     print(f"4. Internal ID leaks -> Main: {len(leaks_main)} {leaks_main[:5]} | SI: {len(leaks_si)} {leaks_si[:5]}")
 
-    # 5. All 7 figures exist (PDF + PNG) and embedded in manuscript
+    # 5. All 10 figures exist (PDF + PNG) and embedded in manuscript
     expected_figs = [
-        'Fig1_Historical_Peak_Migration',
-        'Fig2_High_zTmax_Trap_and_Integrals',
-        'Fig3_Degeneracy_Pisarenko_Bandgap',
-        'Fig4_Lorenz_Inelastic_Decoupling',
-        'Fig5_Data_Credibility_Audits',
-        'Fig6_Process_Mechanism_QualityFactor',
-        'Fig7_Device_Cooling_Codesign',
+        'Fig1_Crystal_Defects_Migration_Physics',
+        'Fig2_Historical_Peak_Migration',
+        'Fig3_Nanostructuring_Phonon_Scattering_Overview',
+        'Fig4_High_zTmax_Trap_and_Integrals',
+        'Fig5_Degeneracy_Pisarenko_Bandgap',
+        'Fig6_Lorenz_Inelastic_Decoupling',
+        'Fig7_Data_Credibility_Audits',
+        'Fig8_RT_Pullback_Mechanisms_Overview',
+        'Fig9_Process_Mechanism_QualityFactor',
+        'Fig10_Device_Cooling_Codesign',
     ]
     missing_files = [f for f in expected_figs if not (FIG_DIR / f"{f}.png").exists() or not (FIG_DIR / f"{f}.pdf").exists()]
     missing_embed = [f for f in expected_figs if f not in body_part]
-    print(f"5. Figure files missing: {missing_files} | Missing embeds in manuscript: {missing_embed}")
+    missing_caps = [i for i in range(1, 11) if f"**Figure {i}." not in body_part]
+    print(f"5. Figure files missing: {missing_files} | Missing embeds: {missing_embed} | Missing captions: {missing_caps}")
 
     # 6. Key Stage 2 statistics alignment check
     body_norm = body_part.replace(r'\%', '%').replace('−', '-')
