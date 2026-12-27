@@ -17,8 +17,7 @@ import zipfile
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-ROOT = Path('/Users/juleyau/code/综述')
-RT = ROOT / 'review_rt_migration'
+RT = Path(__file__).resolve().parents[1]
 MS_DIR = RT / 'manuscript'
 FIG_DIR = RT / 'figures'
 EXP_DIR = RT / 'export'

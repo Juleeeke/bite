@@ -1,3 +1,2 @@
 ﻿record_id,doi,first_author,year,sample_label,T_rt_K,S_300K_uVK,sigma_300K_Scm,kappa_300K_WmK,PF_calc_uWcmK2,zT_300K_reported,zT_300K_calc,closure_err_pct,data_source_type,anisotropy_tier
 RT-002,10.2320/matertrans1989.35.428,K. Hasezaki,1994,MA+HP 723 K,300.0,200.0,480.0,0.9,19.2,0.6,0.64,6.67,原文表格或正文直接给出,未报告测试方向
-RT-091,10.1002/advs.202200432,Haixu Qin,2022,Bi0.4Sb1.6Te2.97 (delta=-0.03),303.15,141.7,1375.0,1.428,27.61,0.625,0.5861,-6.22,全曲线数字化读取,严格同轴匹配

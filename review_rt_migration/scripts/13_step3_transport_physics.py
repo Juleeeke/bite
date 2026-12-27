@@ -20,8 +20,8 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import physics_lib as pl
 
-ROOT = Path('/Users/juleyau/code/综述')
-RT_DATA = ROOT / 'review_rt_migration/data'
+RT_DIR = Path(__file__).resolve().parents[1]
+RT_DATA = RT_DIR / 'data'
 DB_CSV = RT_DATA / 'bst_zt_peak_migration_db.csv'
 PHYS_CSV = RT_DATA / 'bst_physics_recalculated.csv'
 LORENZ_CSV = RT_DATA / 'lorenz_inelastic_sensitivity.csv'
@@ -83,24 +83,36 @@ for r in db_rows:
         'process_family': r.get('process_family', ''),
         'mechanism_family': r.get('mechanism_family', ''),
         'anisotropy_tier': r.get('anisotropy_tier', ''),
+        'peak_topology': r.get('peak_topology', ''),
+        'paired_shift_group': r.get('paired_shift_group', ''),
         'migration_quadrant': r.get('migration_quadrant', ''),
         'data_source_type': r.get('data_source_type', ''),
         'closure_status': r.get('closure_status', ''),
+        'ctrl_closure_status': r.get('ctrl_closure_status', ''),
         'in_high_conf_core': r.get('in_high_conf_core', ''),
         'left_boundary_censored': r.get('left_boundary_censored', ''),
+        'T_start_K': r.get('T_start_K', ''),
         'T_rt_K': fmt(trt, 1),
         'T_max_K': fmt(tmax, 1),
+        'ctrl_T_max_K': fmt(ctmax, 1),
         'T_shift_from_300K': fmt(tmax - 300.0, 1) if tmax is not None else '',
         'zT_max': fmt(zmax, 4),
+        'ctrl_zT_max': fmt(czmax, 4),
         'zT_300K': fmt(z300, 4),
+        'ctrl_zT_300K': fmt(cz300, 4),
         'R_RT': fmt(z300 / zmax, 4) if (z300 is not None and zmax is not None and zmax > 0) else '',
         'delta_T_max_K': fmt(tmax - ctmax, 1) if (tmax is not None and ctmax is not None) else '',
+        'RT_gain_pct': fmt((z300 / cz300 - 1.0) * 100.0, 2) if (z300 is not None and cz300 is not None and cz300 > 0) else '',
+        'peak_gain_pct': fmt((zmax / czmax - 1.0) * 100.0, 2) if (zmax is not None and czmax is not None and czmax > 0) else '',
+        'RT_minus_peak_pp': fmt(((z300 / cz300) - (zmax / czmax)) * 100.0, 2) if (z300 is not None and cz300 is not None and cz300 > 0 and zmax is not None and czmax is not None and czmax > 0) else '',
         'lnR_zT_RT': fmt(math.log(z300 / cz300), 4) if (z300 and cz300 and z300 > 0 and cz300 > 0) else '',
         'lnR_zT_max': fmt(math.log(zmax / czmax), 4) if (zmax and czmax and zmax > 0 and czmax > 0) else '',
         'S_300K_uVK': fmt(S, 2),
         'sigma_300K_Scm': fmt(sig, 2),
         'kappa_300K_WmK': fmt(kap, 4),
         'p_H_300K_1e19': fmt(pH, 3),
+        'ctrl_p_H_300K_1e19': fmt(cpH, 3),
+        'delta_ln_pH': fmt(math.log(pH / cpH), 4) if (pH and cpH and pH > 0 and cpH > 0) else '',
         'T_Smax_K': fmt(t_smax, 1),
         'S_max_uVK': fmt(s_max, 2),
         # STRICT Goldsmid-Sharp: ONLY from T_Smax_K & S_max_uVK

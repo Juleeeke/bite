@@ -163,8 +163,15 @@ def solve_cooling_dT_max(T_h_K: float, zT_couple: float) -> tuple[float, float, 
 
 
 def couple_zT_from_legs(zT_p: float, zT_n: float) -> float:
-    """Matched-geometry p-n couple dimensionless figure of merit: ((sqrt(zTp) + sqrt(zTn))/2)^2."""
-    return ((math.sqrt(zT_p) + math.sqrt(zT_n)) / 2.0) ** 2
+    """
+    Exact matched-geometry p-n couple dimensionless figure of merit under
+    equal-magnitude opposite-sign Seebeck assumption (S_p = -S_n = |S|) at
+    common reference temperature T:
+        (zT)_pair = 4 / (1/sqrt(zT_p) + 1/sqrt(zT_n))^2.
+    Derived directly from Z_couple = (S_p - S_n)^2 / (sqrt(rho_p*kappa_p) + sqrt(rho_n*kappa_n))^2
+    by substituting sqrt(rho_i*kappa_i) = |S| * sqrt(T / zT_i).
+    """
+    return 4.0 / ((1.0 / math.sqrt(zT_p) + 1.0 / math.sqrt(zT_n)) ** 2)
 
 
 if __name__ == '__main__':

@@ -13,8 +13,7 @@ import csv, json, re, html
 from pathlib import Path
 from collections import Counter
 
-ROOT = Path('/Users/juleyau/code/综述')
-RT = ROOT / 'review_rt_migration'
+RT = Path(__file__).resolve().parents[1]
 POOL_CSV = RT / 'data/literature_pool_verified.csv'
 DRAFT_MD = RT / 'manuscript/BST_RT_Migration_Review_EN_draft.md'
 FINAL_MD = RT / 'manuscript/BST_RT_Migration_Review_EN.md'
@@ -170,9 +169,30 @@ def compile_manuscript():
 
     # 6. Key Stage 2 statistics alignment check
     body_norm = body_part.replace(r'\%', '%').replace('−', '-')
-    key_numbers = ['379', '390', '215', '201', '159', '103', '373', '355', '320', '-0.856', '-0.251', '+0.032', '1.623', '37.2%', '51.1%', '0.175', '0.840', '81.0', '72.0', '85.2']
+    key_numbers = [
+        '377', '390', '215', '201', '159', '103', '383', '46',
+        '373', '363', '325', '26/26', '-12.5', '16/16', '-12.2',
+        '-0.219', '-0.107', '+0.694', '+0.829',
+        '1.625', '41.2%', '48.1%', '37.5%', '0.176', '0.837',
+        '81.0', '71.2', '85.7', '70.4', '65.0',
+    ]
     missing_nums = [n for n in key_numbers if n not in body_norm]
     print(f"6. Key quantitative anchors missing from manuscript body: {missing_nums}")
+
+    # 7. Print compiled ref numbers for third-party panels in Figs. 3 & 8
+    panel_dois = [
+        ('Fig. 3a (Poudel 2008)', '10.1126/science.1156446'),
+        ('Fig. 3b (Shen 2010)', '10.1039/c0ee00012d'),
+        ('Fig. 3c (Kim 2015)', '10.1126/science.aaa4166'),
+        ('Fig. 3d (Suh 2015)', '10.1016/j.nanoen.2015.02.001'),
+        ('Fig. 8a (Zhao 2025)', '10.1016/j.jmat.2025.101090'),
+        ('Fig. 8b (Qiu 2019)', '10.1039/c9ee02044f'),
+        ('Fig. 8c (Tan 2024)', '10.1002/advs.202400870'),
+        ('Fig. 8d (Li 2024)', '10.1016/j.scib.2024.04.034'),
+    ]
+    print("\n=== COMPILED REF NUMBERS FOR FIGS. 3 & 8 ===")
+    for lbl, d in panel_dois:
+        print(f"  {lbl:25s} -> [{doi_to_num.get(d)}]")
 
 if __name__ == '__main__':
     compile_manuscript()

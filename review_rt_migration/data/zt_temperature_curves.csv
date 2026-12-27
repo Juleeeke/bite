@@ -1,399 +1,384 @@
-﻿doi,study,period_era,material_type,sample_role,sample_label,anisotropy_axis,T_K,zT,T_start_K,left_boundary_censored,source_method
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,303.0,1.0400,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,323.0,1.1000,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,348.0,1.0800,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,373.0,1.0400,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,398.0,0.9400,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,423.0,0.7700,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,448.0,0.6200,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,473.0,0.4900,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,303.0,1.1500,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,323.0,1.2300,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,348.0,1.2800,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,373.0,1.3500,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,398.0,1.3100,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,423.0,1.2800,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,448.0,1.1200,303.0,False,core14_audited_curve
-10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,473.0,0.9600,303.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,300.0,0.9100,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,350.0,1.0100,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,400.0,0.9900,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,450.0,0.8200,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,500.0,0.5500,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,300.0,1.0300,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,350.0,1.2000,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,400.0,1.1000,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,450.0,0.9300,300.0,False,core14_audited_curve
-10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,500.0,0.6200,300.0,False,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,303.0,2.2800,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,326.0,2.1200,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,349.0,1.9900,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,372.0,1.8600,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,394.0,1.7300,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,417.0,1.5800,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,440.0,1.4300,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,463.0,1.2900,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,486.0,1.1700,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,509.0,1.0500,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,532.0,0.9400,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,555.0,0.8600,303.0,True,core14_audited_curve
-10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,573.0,0.7700,303.0,True,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,300.0,1.0200,300.0,True,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,350.0,1.0000,300.0,True,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,400.0,0.8000,300.0,True,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,450.0,0.4900,300.0,True,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,500.0,0.2300,300.0,True,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,300.0,1.0300,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,350.0,1.2400,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,400.0,1.3200,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,425.0,1.3000,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,450.0,1.2100,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,500.0,0.9200,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,300.0,0.9300,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,350.0,1.1600,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,400.0,1.2900,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,425.0,1.3100,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,450.0,1.2600,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,500.0,1.0100,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,300.0,0.7600,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,350.0,1.0200,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,400.0,1.1800,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,450.0,1.2300,300.0,False,core14_audited_curve
-10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,500.0,1.1200,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,300.0,0.8500,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,325.0,0.9400,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,350.0,0.9900,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,375.0,1.0000,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,400.0,0.9800,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,425.0,0.9200,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,450.0,0.8300,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,475.0,0.7200,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,BM x=0,严格同轴匹配,500.0,0.6100,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,300.0,1.0700,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,325.0,1.1600,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,350.0,1.2100,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,375.0,1.2300,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,400.0,1.2000,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,425.0,1.1300,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,450.0,1.0200,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,475.0,0.9000,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0,严格同轴匹配,500.0,0.7400,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,300.0,1.1000,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,325.0,1.1700,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,350.0,1.2700,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,375.0,1.2800,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,400.0,1.2600,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,425.0,1.1800,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,450.0,1.1000,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,475.0,0.9700,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,500.0,0.8200,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,300.0,1.1700,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,325.0,1.2400,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,350.0,1.3300,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,375.0,1.3600,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,400.0,1.3400,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,425.0,1.2900,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,450.0,1.1800,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,475.0,1.0300,300.0,False,core14_audited_curve
-10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,500.0,0.9200,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,300.0,0.8500,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,325.0,0.8700,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,350.0,0.8700,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,375.0,0.8400,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,400.0,0.7600,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,425.0,0.6600,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,450.0,0.5400,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,475.0,0.4200,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST,严格同轴匹配,500.0,0.3200,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,300.0,1.6700,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,325.0,1.8400,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,350.0,1.9500,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,375.0,1.9700,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,400.0,1.8300,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,425.0,1.6800,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,450.0,1.4700,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,475.0,1.2200,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,500.0,0.9300,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,300.0,1.7400,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,325.0,1.8600,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,350.0,1.9100,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,375.0,1.9200,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,400.0,1.8500,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,425.0,1.6800,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,450.0,1.4600,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,475.0,1.2700,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,500.0,1.0200,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,300.0,1.5400,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,325.0,1.7300,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,350.0,1.8700,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,375.0,1.9200,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,400.0,1.8000,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,425.0,1.6700,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,450.0,1.5100,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,475.0,1.3000,300.0,False,core14_audited_curve
-10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,500.0,0.9400,300.0,False,core14_audited_curve
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,150.0,0.3000,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,200.0,0.5100,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,250.0,0.7400,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,275.0,0.8500,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,300.0,0.9360,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,325.0,0.9600,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,350.0,0.9620,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,375.0,0.9380,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,400.0,0.8600,150.0,False,visual_pdf_fig6_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,150.0,0.1200,150.0,False,visual_pdf_fig3_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,200.0,0.2500,150.0,False,visual_pdf_fig3_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,250.0,0.4000,150.0,False,visual_pdf_fig3_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,300.0,0.5500,150.0,False,visual_pdf_fig3_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,325.0,0.6200,150.0,False,visual_pdf_fig3_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,350.0,0.6700,150.0,False,visual_pdf_fig3_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,375.0,0.7100,150.0,False,visual_pdf_fig3_harman
-10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,400.0,0.7300,150.0,False,visual_pdf_fig3_harman
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,300.0,1.0000,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,325.0,1.1200,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,350.0,1.1400,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,375.0,1.0600,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,400.0,0.9100,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,425.0,0.7500,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,450.0,0.6100,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,475.0,0.5000,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,500.0,0.4200,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,300.0,0.7800,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,325.0,0.8800,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,350.0,0.9500,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,375.0,0.9900,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,400.0,0.9900,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,425.0,0.9300,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,450.0,0.8500,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,475.0,0.7600,300.0,False,visual_pdf_fig4
-10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,500.0,0.6500,300.0,False,visual_pdf_fig4
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,298.0,1.2000,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,323.0,1.3200,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,348.0,1.3800,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,373.0,1.4000,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,398.0,1.3600,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,423.0,1.2600,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,448.0,1.1500,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,473.0,1.0300,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,523.0,0.8000,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,298.0,1.0000,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,323.0,1.0200,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,348.0,0.9800,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,373.0,0.8900,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,398.0,0.7800,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,423.0,0.6400,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,448.0,0.5100,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,473.0,0.4000,298.0,False,visual_pdf_fig2E
-10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,523.0,0.2500,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,298.0,1.1500,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,323.0,1.2300,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,348.0,1.2900,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,373.0,1.3000,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,398.0,1.2400,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,423.0,1.1400,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,448.0,1.0200,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,473.0,0.9000,298.0,False,visual_pdf_fig2E
-10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,523.0,0.7000,298.0,False,visual_pdf_fig2E
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,严格同轴匹配,300.0,1.3200,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,严格同轴匹配,325.0,1.2200,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,严格同轴匹配,350.0,1.0800,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,严格同轴匹配,375.0,0.9500,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,严格同轴匹配,400.0,0.8100,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,严格同轴匹配,420.0,0.6800,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,严格同轴匹配,300.0,0.9000,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,严格同轴匹配,325.0,0.8400,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,严格同轴匹配,350.0,0.7500,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,严格同轴匹配,375.0,0.6700,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,严格同轴匹配,400.0,0.5900,300.0,True,visual_pdf_fig4f
-10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,严格同轴匹配,420.0,0.5200,300.0,True,visual_pdf_fig4f
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,严格同轴匹配,300.0,1.7200,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,严格同轴匹配,320.0,1.8600,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,严格同轴匹配,340.0,1.8000,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,严格同轴匹配,360.0,1.6600,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,严格同轴匹配,380.0,1.4800,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,严格同轴匹配,400.0,1.3000,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,严格同轴匹配,440.0,0.9500,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,严格同轴匹配,480.0,0.7000,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),严格同轴匹配,300.0,1.0000,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),严格同轴匹配,320.0,1.0400,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),严格同轴匹配,340.0,1.0300,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),严格同轴匹配,360.0,0.9600,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),严格同轴匹配,380.0,0.8500,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),严格同轴匹配,400.0,0.7300,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),严格同轴匹配,440.0,0.5300,300.0,False,visual_pdf_fig1C
-10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),严格同轴匹配,480.0,0.3700,300.0,False,visual_pdf_fig1C
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,300.0,1.3500,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,325.0,1.4400,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,350.0,1.5000,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,375.0,1.5200,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,396.0,1.5200,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,425.0,1.4400,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,450.0,1.3200,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,473.0,1.1800,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,300.0,0.9700,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,325.0,1.0400,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,350.0,1.0600,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,375.0,1.0300,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,400.0,0.9700,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,425.0,0.8700,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,450.0,0.7600,300.0,False,visual_pdf_fig6b
-10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,473.0,0.6500,300.0,False,visual_pdf_fig6b
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,300.0,1.0400,300.0,False,visual_pdf_fig6h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,316.0,1.1000,300.0,False,visual_pdf_fig6h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,350.0,1.0500,300.0,False,visual_pdf_fig6h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,375.0,0.9600,300.0,False,visual_pdf_fig6h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,400.0,0.8600,300.0,False,visual_pdf_fig6h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,450.0,0.6600,300.0,False,visual_pdf_fig6h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,500.0,0.4800,300.0,False,visual_pdf_fig6h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,525.0,0.4000,300.0,False,visual_pdf_fig6h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,300.0,0.5100,300.0,False,visual_pdf_fig4h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,325.0,0.5800,300.0,False,visual_pdf_fig4h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,350.0,0.6400,300.0,False,visual_pdf_fig4h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,375.0,0.6900,300.0,False,visual_pdf_fig4h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,400.0,0.7100,300.0,False,visual_pdf_fig4h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,415.0,0.7200,300.0,False,visual_pdf_fig4h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,450.0,0.6700,300.0,False,visual_pdf_fig4h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,500.0,0.5000,300.0,False,visual_pdf_fig4h
-10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,525.0,0.3900,300.0,False,visual_pdf_fig4h
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,298.0,1.2800,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,323.0,1.3000,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,348.0,1.1900,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,373.0,1.0800,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,398.0,0.9600,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,423.0,0.8600,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,448.0,0.7500,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,473.0,0.6400,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,523.0,0.4600,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,298.0,1.2100,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,323.0,1.2400,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,348.0,1.2500,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,373.0,1.2400,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,398.0,1.2100,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,423.0,1.1500,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,448.0,1.0600,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,473.0,0.9600,298.0,False,visual_pdf_fig2F
-10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,523.0,0.7200,298.0,False,visual_pdf_fig2F
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,298.0,1.2000,298.0,True,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,313.0,1.1600,298.0,True,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,328.0,1.1200,298.0,True,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,343.0,1.0600,298.0,True,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,358.0,1.0200,298.0,True,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,373.0,1.0000,298.0,True,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,388.0,0.9900,298.0,True,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,408.0,0.9800,298.0,True,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,298.0,0.9800,298.0,False,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,313.0,1.0000,298.0,False,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,328.0,1.0200,298.0,False,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,348.0,1.0400,298.0,False,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,373.0,1.0400,298.0,False,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,388.0,1.0400,298.0,False,visual_pdf_fig6e
-10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,408.0,1.0300,298.0,False,visual_pdf_fig6e
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,300.0,0.8900,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,320.0,0.9900,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,340.0,1.0500,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,360.0,1.1000,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,380.0,1.1100,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,400.0,1.0900,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,420.0,1.0600,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,450.0,0.9800,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,500.0,0.8100,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,300.0,0.7800,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,320.0,0.8600,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,340.0,0.9200,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,360.0,0.9600,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,380.0,0.9900,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,400.0,1.0000,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,420.0,0.9800,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,450.0,0.9200,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,500.0,0.7500,300.0,False,visual_pdf_fig6d
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,313.0,0.8200,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,333.0,0.9000,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,353.0,0.9800,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,373.0,1.0800,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,393.0,1.2200,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,413.0,1.3200,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,433.0,1.3800,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,453.0,1.2800,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,473.0,1.1500,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,503.0,0.9200,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,313.0,1.0500,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,323.0,1.0900,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,343.0,0.9800,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,363.0,0.8000,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,383.0,0.6200,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,403.0,0.4500,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,433.0,0.2900,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,473.0,0.1900,313.0,False,visual_pdf_fig8a
-10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,503.0,0.1400,313.0,False,visual_pdf_fig8a
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,303.0,0.6250,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,323.0,0.6900,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,348.0,0.7700,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,373.0,0.8500,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,398.0,0.9200,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,423.0,0.9700,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,448.0,1.0000,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,473.0,1.0060,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,498.0,0.9700,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,523.0,0.9000,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,303.0,1.1700,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,323.0,1.2400,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,348.0,1.2800,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,373.0,1.2100,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,398.0,1.0800,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,423.0,0.9200,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,448.0,0.7700,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,473.0,0.6500,303.0,False,visual_pdf_fig4f
-10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,523.0,0.4600,303.0,False,visual_pdf_fig4f
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,298.0,0.9300,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,323.0,0.9900,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,343.0,1.0100,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,363.0,0.9900,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,383.0,0.9400,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,403.0,0.8500,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,423.0,0.7400,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,448.0,0.5900,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,473.0,0.4500,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,523.0,0.2300,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,298.0,0.7200,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,323.0,0.8000,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,343.0,0.8700,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,363.0,0.9100,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,393.0,0.9400,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,423.0,0.9000,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,448.0,0.8300,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,473.0,0.7200,298.0,False,visual_pdf_fig2d
-10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,523.0,0.4800,298.0,False,visual_pdf_fig2d
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,300.0,1.1600,300.0,False,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,325.0,1.2400,300.0,False,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,350.0,1.2800,300.0,False,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,373.0,1.2900,300.0,False,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,400.0,1.2600,300.0,False,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,425.0,1.2000,300.0,False,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,450.0,1.1200,300.0,False,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,473.0,1.0200,300.0,False,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,300.0,1.0400,300.0,True,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,325.0,1.0100,300.0,True,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,350.0,0.9300,300.0,True,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,373.0,0.8000,300.0,True,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,400.0,0.6400,300.0,True,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,425.0,0.5000,300.0,True,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,450.0,0.3700,300.0,True,visual_pdf_fig4c
-10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,473.0,0.2700,300.0,True,visual_pdf_fig4c
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,300.0,1.6730,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,325.0,1.8100,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,350.0,1.9200,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,375.0,1.9700,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,400.0,1.9200,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,425.0,1.8000,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,450.0,1.6100,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,475.0,1.3800,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,mod,SGF-RM Bi0.48Sb1.52Te3.03 (BST-1),严格同轴匹配,500.0,1.1500,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,300.0,1.0500,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,325.0,1.0700,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,350.0,1.0100,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,375.0,0.9000,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,400.0,0.7700,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,425.0,0.6400,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,450.0,0.5200,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,475.0,0.4200,300.0,False,visual_pdf_fig1g
-10.1038/s41467-025-62611-2,Zhou 2025,2018-2026,p-BST 主表,ctrl,Raw BST ingot,严格同轴匹配,500.0,0.3300,300.0,False,visual_pdf_fig1g
+﻿doi,study,period_era,material_type,sample_role,sample_label,anisotropy_axis,T_K,zT,Z_raw_1e3_perK,T_start_K,left_boundary_censored,peak_topology,source_category,source_method
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,303.0,1.0400,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,323.0,1.1000,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,348.0,1.0800,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,373.0,1.0400,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,398.0,0.9400,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,423.0,0.7700,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,448.0,0.6200,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,ctrl,0 mol%,严格同轴匹配,473.0,0.4900,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,303.0,1.1500,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,323.0,1.2300,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,348.0,1.2800,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,373.0,1.3500,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,398.0,1.3100,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,423.0,1.2800,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,448.0,1.1200,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1002/advs.202400870,Xian Yi Tan 2024,2018-2026,p-BST 主表,mod,1 mol%,严格同轴匹配,473.0,0.9600,,303.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,300.0,0.9100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,350.0,1.0100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,400.0,0.9900,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,450.0,0.8200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ∥,严格同轴匹配,500.0,0.5500,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,300.0,1.0300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,350.0,1.2000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,400.0,1.1000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,450.0,0.9300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s10853-022-07698-4,Babu Madavali 2022,2018-2026,p-BST 主表,mod,HP ⊥,严格同轴匹配,500.0,0.6200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,303.0,2.2800,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,326.0,2.1200,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,349.0,1.9900,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,372.0,1.8600,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,394.0,1.7300,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,417.0,1.5800,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,440.0,1.4300,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,463.0,1.2900,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,486.0,1.1700,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,509.0,1.0500,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,532.0,0.9400,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,555.0,0.8600,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1007/s40243-024-00293-4,Ranu Bhatt 2025,2018-2026,p-BST 主表,mod,MG-5Te,未报告测试方向,573.0,0.7700,,303.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,300.0,1.0200,,300.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,350.0,1.0000,,300.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,400.0,0.8000,,300.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,450.0,0.4900,,300.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,500.0,0.2300,,300.0,True,left_boundary,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,300.0,1.0300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,350.0,1.2400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,400.0,1.3200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,425.0,1.3000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,450.0,1.2100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.03,严格同轴匹配,500.0,0.9200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,300.0,0.9300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,350.0,1.1600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,400.0,1.2900,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,425.0,1.3100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,450.0,1.2600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.05,严格同轴匹配,500.0,1.0100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,300.0,0.7600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,350.0,1.0200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,400.0,1.1800,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,450.0,1.2300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.1c23736,Chul-hee Lee 2022,2018-2026,p-BST 主表,mod,Cu 0.07,严格同轴匹配,500.0,1.1200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,300.0,0.8500,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,325.0,0.9400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,350.0,0.9900,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,375.0,1.0000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,400.0,0.9800,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,425.0,0.9200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,450.0,0.8300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,475.0,0.7200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,BM x=0,严格同轴匹配,500.0,0.6100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,300.0,1.0700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,325.0,1.1600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,350.0,1.2100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,375.0,1.2300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,400.0,1.2000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,425.0,1.1300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,450.0,1.0200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,475.0,0.9000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,ctrl,PBM x=0,严格同轴匹配,500.0,0.7400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,300.0,1.1000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,325.0,1.1700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,350.0,1.2700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,375.0,1.2800,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,400.0,1.2600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,425.0,1.1800,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,450.0,1.1000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,475.0,0.9700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.15,严格同轴匹配,500.0,0.8200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,300.0,1.1700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,325.0,1.2400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,350.0,1.3300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,375.0,1.3600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,400.0,1.3400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,425.0,1.2900,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,450.0,1.1800,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,475.0,1.0300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1021/acsami.2c16646,Duo Liu 2022,2018-2026,p-BST 主表,mod,PBM x=0.3,严格同轴匹配,500.0,0.9200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,300.0,0.8500,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,325.0,0.8700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,350.0,0.8700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,375.0,0.8400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,400.0,0.7600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,425.0,0.6600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,450.0,0.5400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,475.0,0.4200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,ctrl,BST,严格同轴匹配,500.0,0.3200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,300.0,1.6700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,325.0,1.8400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,350.0,1.9500,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,375.0,1.9700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,400.0,1.8300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,425.0,1.6800,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,450.0,1.4700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,475.0,1.2200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-1,严格同轴匹配,500.0,0.9300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,300.0,1.7400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,325.0,1.8600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,350.0,1.9100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,375.0,1.9200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,400.0,1.8500,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,425.0,1.6800,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,450.0,1.4600,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,475.0,1.2700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-10,严格同轴匹配,500.0,1.0200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,300.0,1.5400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,325.0,1.7300,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,350.0,1.8700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,375.0,1.9200,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,400.0,1.8000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,425.0,1.6700,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,450.0,1.5100,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,475.0,1.3000,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1038/s41467-025-62611-2,Min Zhou 2025,2018-2026,p-BST 主表,mod,BST-S,严格同轴匹配,500.0,0.9400,,300.0,False,interior,core14_digitized_curve,core14_audited_curve
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,150.0,0.3000,2.000,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,200.0,0.5100,2.550,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,250.0,0.7375,2.950,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,275.0,0.8498,3.090,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,300.0,0.9360,3.120,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,325.0,0.9815,3.020,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,350.0,0.9800,2.800,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,375.0,0.9450,2.520,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,mod,Cold-pressed Sb1.53Bi0.47Te3 (130-300 μm),未报告测试方向,400.0,0.9000,2.250,150.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,150.0,0.1050,0.700,150.0,False,right_boundary,visual_pdf_digitized,visual_pdf_fig3_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,200.0,0.2300,1.150,150.0,False,right_boundary,visual_pdf_digitized,visual_pdf_fig3_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,250.0,0.3750,1.500,150.0,False,right_boundary,visual_pdf_digitized,visual_pdf_fig3_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,300.0,0.5460,1.820,150.0,False,right_boundary,visual_pdf_digitized,visual_pdf_fig3_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,325.0,0.6175,1.900,150.0,False,right_boundary,visual_pdf_digitized,visual_pdf_fig3_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,350.0,0.6720,1.920,150.0,False,right_boundary,visual_pdf_digitized,visual_pdf_fig3_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,375.0,0.7125,1.900,150.0,False,right_boundary,visual_pdf_digitized,visual_pdf_fig3_harman
+10.1016/s0025-5408(96)00149-3,Navrátil 1996,1980-1999,p-BST 主表,ctrl,Melt-grown bulk Sb1.51Bi0.49Te3 ingot,未报告测试方向,380.0,0.7144,1.880,150.0,False,right_boundary,visual_pdf_digitized,visual_pdf_fig3_harman
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,300.0,1.0000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,325.0,1.1200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,350.0,1.1400,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,375.0,1.0600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,400.0,0.9100,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,425.0,0.7500,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,450.0,0.6100,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,475.0,0.5000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,mod,ZM (Bi2Te3)0.24(Sb2Te3)0.76 + 3 wt% Te,严格同轴匹配,500.0,0.4200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,300.0,0.7800,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,325.0,0.8800,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,350.0,0.9500,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,375.0,0.9900,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,400.0,0.9900,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,425.0,0.9300,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,450.0,0.8500,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,475.0,0.7600,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1016/j.jcrysgro.2004.12.144,Jiang 2005,2000-2007,p-BST 主表,ctrl,ZM (Bi2Te3)0.16(Sb2Te3)0.84,严格同轴匹配,500.0,0.6500,,300.0,False,plateau,visual_pdf_digitized,visual_pdf_fig4
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,298.0,1.2000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,323.0,1.3200,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,348.0,1.3800,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,373.0,1.4000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,398.0,1.3600,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,423.0,1.2600,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,448.0,1.1500,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,473.0,1.0300,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,mod,BM+HP Nanocrystalline BiSbTe,严格同轴匹配,523.0,0.8000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,298.0,1.0000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,323.0,1.0200,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,348.0,0.9800,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,373.0,0.8900,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,398.0,0.7800,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,423.0,0.6400,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,448.0,0.5100,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,473.0,0.4000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1126/science.1156446,Poudel 2008,2008-2017,p-BST 主表,ctrl,SOA Commercial BiSbTe Ingot,严格同轴匹配,523.0,0.2500,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,298.0,1.1500,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,323.0,1.2300,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,348.0,1.2900,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,373.0,1.3000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,398.0,1.2400,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,423.0,1.1400,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,448.0,1.0200,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,473.0,0.9000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1021/nl8009928,Ma 2008,2008-2017,p-BST 主表,mod,Elemental BM+HP NC BiSbTe,严格同轴匹配,523.0,0.7000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2E
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,异轴混测风险,300.0,1.3200,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,异轴混测风险,325.0,1.2200,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,异轴混测风险,350.0,1.0800,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,异轴混测风险,375.0,0.9500,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,异轴混测风险,400.0,0.8100,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,mod,Hot-forged BST-A,异轴混测风险,420.0,0.6800,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,异轴混测风险,300.0,0.9000,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,异轴混测风险,325.0,0.8400,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,异轴混测风险,350.0,0.7500,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,异轴混测风险,375.0,0.6700,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,异轴混测风险,400.0,0.5900,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1039/c0ee00012d,Shen 2010,2008-2017,p-BST 主表,ctrl,As-HP BST-O,异轴混测风险,420.0,0.5200,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4f
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,未报告测试方向,300.0,1.7200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,未报告测试方向,320.0,1.8600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,未报告测试方向,340.0,1.8000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,未报告测试方向,360.0,1.6600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,未报告测试方向,380.0,1.4800,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,未报告测试方向,400.0,1.3000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,未报告测试方向,440.0,0.9500,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,mod,Liquid-phase compacted Te-MS BST,未报告测试方向,480.0,0.7000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),未报告测试方向,300.0,1.0000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),未报告测试方向,320.0,1.0400,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),未报告测试方向,340.0,1.0300,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),未报告测试方向,360.0,0.9600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),未报告测试方向,380.0,0.8500,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),未报告测试方向,400.0,0.7300,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),未报告测试方向,440.0,0.5300,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1126/science.aaa4166,Kim 2015,2008-2017,p-BST 主表,ctrl,Zone-melted Ingot (Kim 2015 ref),未报告测试方向,480.0,0.3700,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig1C
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,300.0,1.3500,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,325.0,1.4400,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,350.0,1.5000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,375.0,1.5150,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,396.0,1.5200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,425.0,1.4400,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,450.0,1.3200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,mod,Bi0.4Sb1.6Te3 - 8 mol% FeTe2,严格同轴匹配,473.0,1.1800,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,300.0,0.9700,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,325.0,1.0400,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,350.0,1.0600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,375.0,1.0300,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,400.0,0.9700,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,425.0,0.8700,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,450.0,0.7600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1021/acsami.7b18451,Shin 2018,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3,严格同轴匹配,473.0,0.6500,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6b
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,300.0,1.0400,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,316.0,1.1000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,350.0,1.0500,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,375.0,0.9600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,400.0,0.8600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,450.0,0.6600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,500.0,0.4800,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,mod,SLM Annealed ||BD,严格同轴匹配,525.0,0.4000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,300.0,0.5100,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,325.0,0.5800,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,350.0,0.6400,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,375.0,0.6900,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,400.0,0.7100,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,415.0,0.7200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,450.0,0.6700,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,500.0,0.5000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1039/c9ee02044f,Qiu 2019,2018-2026,p-BST 主表,ctrl,SLM As-printed ||BD,严格同轴匹配,525.0,0.3900,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4h
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,303.0,1.3200,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,328.0,1.2200,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,348.0,1.1900,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,373.0,1.1000,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,398.0,1.0100,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,423.0,0.8900,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,448.0,0.7700,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,473.0,0.6300,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,498.0,0.5100,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,mod,Type (I)-p (RT-anchored),严格同轴匹配,523.0,0.4200,,303.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,303.0,1.2300,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,328.0,1.2400,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,348.0,1.2500,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,373.0,1.2400,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,398.0,1.2200,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,423.0,1.1500,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,448.0,1.0900,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,473.0,0.9700,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,498.0,0.8400,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.1016/j.isci.2020.101340,Nozariasbmarz 2020,2018-2026,p-BST 主表,ctrl,Type (II)-p (mid-T plateau),严格同轴匹配,523.0,0.7000,,303.0,False,plateau,visual_pdf_digitized,visual_pdf_fig2F
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,298.0,1.2000,,298.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,313.0,1.1600,,298.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,328.0,1.1200,,298.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,343.0,1.0600,,298.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,358.0,1.0200,,298.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,373.0,1.0000,,298.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,388.0,0.9900,,298.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,mod,SPS-MW-A40 (Bi0.17Sb0.83)2Te3-5%glass,未报告测试方向,408.0,0.9800,,298.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,298.0,0.9800,,298.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,313.0,1.0000,,298.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,328.0,1.0200,,298.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,348.0,1.0400,,298.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,373.0,1.0400,,298.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,388.0,1.0400,,298.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6e
+10.3390/en13174524,Nozariasbmarz 2020 (En),2018-2026,p-BST 主表,ctrl,SPS-MW-A0,未报告测试方向,408.0,1.0300,,298.0,False,plateau,visual_pdf_digitized,visual_pdf_fig6e
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,300.0,0.8900,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,320.0,0.9900,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,340.0,1.0500,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,360.0,1.1000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,380.0,1.1100,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,400.0,1.0900,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,420.0,1.0600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,450.0,0.9800,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,mod,0.2%LFS/Bi0.3Sb1.7Te3,严格同轴匹配,500.0,0.8100,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,300.0,0.7800,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,320.0,0.8600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,340.0,0.9200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,360.0,0.9600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,380.0,0.9900,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,400.0,1.0000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,420.0,0.9800,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,450.0,0.9200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.02.013,Xing 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.3Sb1.7Te3,严格同轴匹配,500.0,0.7500,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig6d
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,313.0,0.7200,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,333.0,0.8400,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,353.0,0.9400,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,373.0,1.0600,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,393.0,1.2000,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,413.0,1.3300,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,433.0,1.3800,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,453.0,1.3000,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,473.0,1.2100,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,mod,Bi0.5Sb1.46Ni0.04Te3,未报告测试方向,503.0,1.0000,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,313.0,1.0200,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,323.0,1.0900,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,343.0,1.0000,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,363.0,0.8300,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,383.0,0.6200,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,403.0,0.4800,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,433.0,0.3000,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,473.0,0.1700,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1016/j.jmat.2021.03.003,Bano 2021,2018-2026,p-BST 主表,ctrl,Pristine Bi0.5Sb1.5Te3,未报告测试方向,503.0,0.1300,,313.0,False,interior,visual_pdf_digitized,visual_pdf_fig8a
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,303.0,0.6100,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,323.0,0.6900,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,348.0,0.7900,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,373.0,0.8900,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,398.0,0.9500,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,423.0,0.9850,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,448.0,1.0020,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,473.0,1.0060,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,498.0,0.9980,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,mod,Nanotwin Bi0.4Sb1.6Te2.97 (δ=-0.03),严格同轴匹配,523.0,0.9500,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,303.0,1.2400,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,323.0,1.3600,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,348.0,1.2900,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,373.0,1.2000,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,398.0,0.9800,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,423.0,0.8000,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,448.0,0.6300,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,473.0,0.4900,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,498.0,0.3700,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1002/advs.202200432,Qin 2022,2018-2026,p-BST 主表,ctrl,Pristine Bi0.4Sb1.6Te3 (δ=0),严格同轴匹配,523.0,0.2700,,303.0,False,interior,visual_pdf_digitized,visual_pdf_fig4f
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,298.0,0.9300,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,323.0,0.9900,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,343.0,1.0100,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,363.0,0.9900,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,383.0,0.9400,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,403.0,0.8500,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,423.0,0.7400,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,448.0,0.5900,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,473.0,0.4500,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,mod,ZM Bi0.48Sb1.52Te3 + 3 wt% Te,严格同轴匹配,523.0,0.2300,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,298.0,0.7200,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,323.0,0.8000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,343.0,0.8700,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,363.0,0.9100,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,393.0,0.9400,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,423.0,0.9000,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,448.0,0.8300,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,473.0,0.7200,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1021/acsami.5c01688,Cao 2025,2018-2026,p-BST 主表,ctrl,ZM Bi0.48Sb1.52Te3 undoped,严格同轴匹配,523.0,0.4800,,298.0,False,interior,visual_pdf_digitized,visual_pdf_fig2d
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,300.0,1.1600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,325.0,1.2400,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,350.0,1.2800,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,373.0,1.2900,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,400.0,1.2600,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,425.0,1.2000,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,450.0,1.1200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,mod,MA+SPS pristine Bi0.3Sb1.7Te3,严格同轴匹配,473.0,1.0200,,300.0,False,interior,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,300.0,1.0400,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,325.0,1.0100,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,350.0,0.9300,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,373.0,0.8000,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,400.0,0.6400,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,425.0,0.5000,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,450.0,0.3700,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4c
+10.1016/j.jmat.2025.101090,Zhao 2025,2018-2026,p-BST 主表,ctrl,MA+SPS pristine Bi0.5Sb1.5Te3,严格同轴匹配,473.0,0.2700,,300.0,True,left_boundary,visual_pdf_digitized,visual_pdf_fig4c

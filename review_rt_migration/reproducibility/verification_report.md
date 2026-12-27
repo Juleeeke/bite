@@ -1,300 +1,254 @@
-# Independent Numerical Verification Report
+# Independent Numerical Verification Report (Post-Audit Revision)
 
-> **Audit Summary:** **242 / 242 PASS (100.0%)** | **Failed:** `0` | **Generated:** `2026-12-27 08:12:13 UTC`
-> **Script:** `reproducibility/verify_all_manuscript_numbers.py` (reads **only** the 8 archival CSV files in `data/`; zero JSON caches loaded).
+> **Audit Summary:** **208 / 208 PASS (100.0%)** | **Failed:** `0` | **Generated:** `2026-12-27 09:35:16 UTC`
+> **Script:** `reproducibility/verify_all_manuscript_numbers.py` (reads **only** the 8 archival CSV files in `data/` and compiled `manuscript/BST_RT_Migration_Review_EN.md`; zero JSON caches loaded).
 
 ## Executive Summary by Domain
 
 | Domain | Checks Run | Passed | Failed | Pass Rate |
 | :--- | :---: | :---: | :---: | :---: |
-| 1. Corpus & Stratification | 25 | 25 | 0 | 100.0% |
-| 2. Era Evolution (Table 2) | 64 | 64 | 0 | 100.0% |
-| 3. High-zT_max Trap & Integrals | 27 | 27 | 0 | 100.0% |
-| 4. Transport Physics & Lorenz | 66 | 66 | 0 | 100.0% |
-| 5. Metrological Credibility Audits | 25 | 25 | 0 | 100.0% |
-| 6. Cooling Validation & Counterfactuals | 35 | 35 | 0 | 100.0% |
-| **Total** | **242** | **242** | **0** | **100.0%** |
+| 1. Corpus & Stratification | 31 | 31 | 0 | 100.0% |
+| 2. Era Evolution & Shift Groups (Table 2) | 40 | 40 | 0 | 100.0% |
+| 3. Pillar A Paired Gains, Sensitivity & Curves | 50 | 50 | 0 | 100.0% |
+| 4. Pillar B Transport & Lorenz Stress Test | 50 | 50 | 0 | 100.0% |
+| 5. Metrological Credibility Audits | 15 | 15 | 0 | 100.0% |
+| 6. Exact Harmonic Cooling & 300 K Sensitivity | 22 | 22 | 0 | 100.0% |
+| **Total** | **208** | **208** | **0** | **100.0%** |
 
 ## 1. Corpus & Stratification
 
 | # | Metric | Manuscript Location | Recomputed from CSV | Manuscript Cited | Status |
 | :-: | :--- | :--- | :---: | :---: | :---: |
 | 1 | Total Crossref/OpenAlex-verified DOIs | Abstract, Sec. 1, Table 1 | `390` | `390` | **PASS** |
-| 2 | Primary bulk & device studies in pool | Abstract, Sec. 1, Table 1 | `379` | `379` | **PASS** |
-| 3 | Foundational review & methodology DOIs | Sec. 1, Data Avail. | `11` | `11` | **PASS** |
-| 4 | Verified pool count (1980-1999) | SI Table S1 | `52` | `52` | **PASS** |
-| 5 | Verified pool share (1980-1999) | SI Table S1 | `13.3 %` | `13.3 %` | **PASS** |
-| 6 | Verified pool count (2000-2007) | SI Table S1 | `61` | `61` | **PASS** |
-| 7 | Verified pool share (2000-2007) | SI Table S1 | `15.6 %` | `15.6 %` | **PASS** |
-| 8 | Verified pool count (2008-2017) | SI Table S1 | `103` | `103` | **PASS** |
-| 9 | Verified pool share (2008-2017) | SI Table S1 | `26.4 %` | `26.4 %` | **PASS** |
-| 10 | Verified pool count (2018-2026) | SI Table S1 | `174` | `174` | **PASS** |
-| 11 | Verified pool share (2018-2026) | SI Table S1 | `44.6 %` | `44.6 %` | **PASS** |
-| 12 | Total extracted quantitative records | Abstract, Sec. 1, Table 1 | `215` | `215` | **PASS** |
-| 13 | Unique publications (DOIs) in DB | Abstract, Sec. 1 | `201` | `201` | **PASS** |
-| 14 | p-BST primary records | Sec. 1 | `190` | `190` | **PASS** |
-| 15 | n-BTS companion records | Sec. 1, Sec. 5.5 | `19` | `19` | **PASS** |
-| 16 | Classical binary Bi2Te3 baselines | Sec. 1 | `6` | `6` | **PASS** |
-| 17 | High-conf core rule exact 215/215 match | SI Sec. S1.2 | `159 (exact=True)` | `159 (exact=True)` | **PASS** |
-| 18 | High-confidence full-text core (total) | Abstract, Sec. 1 | `159` | `159` | **PASS** |
-| 19 | High-confidence full-text core (p-BST) | Sec. 1 | `145` | `145` | **PASS** |
-| 20 | Strictly co-directional core (total) | Abstract, Sec. 1 | `103` | `103` | **PASS** |
-| 21 | Strictly co-directional core (p-BST) | Sec. 1 | `93` | `93` | **PASS** |
-| 22 | Unextrapolated zT(T) curve series | Abstract, Sec. 3.2 | `48` | `48` | **PASS** |
-| 23 | Unextrapolated zT(T) measured points | Abstract, Sec. 3.2 | `398` | `398` | **PASS** |
-| 24 | Single-stage Peltier cooling datasets | Abstract, Sec. 6.2 | `15` | `15` | **PASS** |
-| 25 | Counterfactual cooling scenarios | Table 1, Sec. 6.3 | `22` | `22` | **PASS** |
+| 2 | Primary bulk & device studies in pool | Abstract, Sec. 1, Table 1 | `377` | `377` | **PASS** |
+| 3 | Benchmark reviews & methodology DOIs | Abstract, Sec. 1 | `13` | `13` | **PASS** |
+| 4 | Unique references cited inline in manuscript | Sec. 1, Table 1 | `340` | `340` | **PASS** |
+| 5 | Quantitative DB DOIs cited inline | SI Sec. S1.2, S5.3 | `184` | `184` | **PASS** |
+| 6 | Quantitative DB DOIs archived in SI Table S6 | SI Sec. S1.2, Table S6 | `17` | `17` | **PASS** |
+| 7 | Verified pool count (1980-1999) | SI Table S1 | `52` | `52` | **PASS** |
+| 8 | Verified pool share (1980-1999) | SI Table S1 | `13.3 %` | `13.3 %` | **PASS** |
+| 9 | Verified pool count (2000-2007) | SI Table S1 | `61` | `61` | **PASS** |
+| 10 | Verified pool share (2000-2007) | SI Table S1 | `15.6 %` | `15.6 %` | **PASS** |
+| 11 | Verified pool count (2008-2017) | SI Table S1 | `103` | `103` | **PASS** |
+| 12 | Verified pool share (2008-2017) | SI Table S1 | `26.4 %` | `26.4 %` | **PASS** |
+| 13 | Verified pool count (2018-2026) | SI Table S1 | `174` | `174` | **PASS** |
+| 14 | Verified pool share (2018-2026) | SI Table S1 | `44.6 %` | `44.6 %` | **PASS** |
+| 15 | Total extracted quantitative records | Abstract, Sec. 1, Table 1 | `215` | `215` | **PASS** |
+| 16 | Unique publications (DOIs) in DB | Abstract, Sec. 1 | `201` | `201` | **PASS** |
+| 17 | p-BST primary records | Sec. 1 | `190` | `190` | **PASS** |
+| 18 | n-BTS companion records | Sec. 1, Sec. 5.5 | `19` | `19` | **PASS** |
+| 19 | Classical binary Bi2Te3 baselines | Sec. 1 | `6` | `6` | **PASS** |
+| 20 | Abstract-only / secondary DB rows (all excluded from core) | Sec. 4.3, SI Table S5 | `50` | `50` | **PASS** |
+| 21 | High-conf core rule exact 215/215 match | SI Sec. S1.2 | `159 (exact=True)` | `159 (exact=True)` | **PASS** |
+| 22 | High-confidence full-text core (total) | Abstract, Sec. 1 | `159` | `159` | **PASS** |
+| 23 | High-confidence full-text core (p-BST) | Sec. 1 | `145` | `145` | **PASS** |
+| 24 | Strictly co-directional core (total) | Abstract, Sec. 1 | `103` | `103` | **PASS** |
+| 25 | Strictly co-directional core (p-BST) | Sec. 1 | `93` | `93` | **PASS** |
+| 26 | Deduplicated unextrapolated zT(T) curve series | Abstract, Sec. 3.2 | `46` | `46` | **PASS** |
+| 27 | Extracted zT(T) curve points (total) | Abstract, Sec. 3.2 | `383` | `383` | **PASS** |
+| 28 | Curve points from multi-study digitized benchmark tables | Sec. 3.2, SI Table S4 | `133` | `133` | **PASS** |
+| 29 | Curve points visually digitized directly from primary PDFs | Sec. 3.2, SI Table S4 | `250` | `250` | **PASS** |
+| 30 | Experimental single-stage Peltier module tests | Abstract, Sec. 6.2 | `19` | `19` | **PASS** |
+| 31 | Static 300 K cooling sensitivity scenarios | Table 1, Sec. 6.3 | `24` | `24` | **PASS** |
 
-## 2. Era Evolution (Table 2)
+## 2. Era Evolution & Shift Groups (Table 2)
 
 | # | Metric | Manuscript Location | Recomputed from CSV | Manuscript Cited | Status |
 | :-: | :--- | :--- | :---: | :---: | :---: |
-| 1 | 1980–1999 p-BST N (Full / Core / Co-Dir -> Full) | Sec. 2.1, Table 2 | `10` | `10` | **PASS** |
+| 1 | 1980–1999 p-BST N (Full) | Sec. 2.1, Table 2 | `10` | `10` | **PASS** |
 | 2 | 1980–1999 p-BST N (Core) | Table 2 | `5` | `5` | **PASS** |
 | 3 | 1980–1999 p-BST N (Co-Dir) | Table 2 | `4` | `4` | **PASS** |
-| 4 | 1980–1999 sole continuous T_max (Navrátil 1996) | Table 2, Fig. 2b | `320.0 K` | `320.0 K` | **PASS** |
-| 5 | 1980–1999 median zT_300K (Full DB) | Sec. 2.1, Table 2 | `0.806` | `0.806` | **PASS** |
+| 4 | 1980–1999 Navrátil plateau start T_max | Sec. 2.1, Table 2 | `325.0 K` | `325.0 K` | **PASS** |
+| 5 | 1980–1999 median zT_300K (Full) | Sec. 2.1, Table 2 | `0.806` | `0.806` | **PASS** |
 | 6 | 1980–1999 median zT_300K (Core) | Sec. 2.1, Table 2 | `0.775` | `0.775` | **PASS** |
-| 7 | 1980–1999 Navrátil R_RT | Sec. 2.1, Table 2 | `0.975` | `0.975` | **PASS** |
-| 8 | 2000–2007 p-BST N (Full) | Table 2 | `10` | `10` | **PASS** |
-| 9 | 2000–2007 p-BST N (Core) | Table 2 | `5` | `5` | **PASS** |
-| 10 | 2000–2007 p-BST N (Co-Dir) | Table 2 | `5` | `5` | **PASS** |
-| 11 | 2000–2007 median T_max (Full) | Sec. 2.2, Table 2 | `350.0 K` | `350.0 K` | **PASS** |
-| 12 | 2000–2007 median T_max (Core) | Sec. 2.2, Table 2 | `350.0 K` | `350.0 K` | **PASS** |
-| 13 | 2000–2007 median T_max (Co-Dir) | Sec. 2.2, Table 2 | `350.0 K` | `350.0 K` | **PASS** |
-| 14 | 2000–2007 median zT_max (Full) | Table 2 | `1.12` | `1.12` | **PASS** |
-| 15 | 2000–2007 median zT_max (Core) | Sec. 2.2, Table 2 | `1.10` | `1.10` | **PASS** |
-| 16 | 2000–2007 median zT_300K (Core) | Sec. 2.2, Table 2 | `1.00` | `1.00` | **PASS** |
-| 17 | 2000–2007 median R_RT (Full) | Table 2 | `0.914` | `0.914` | **PASS** |
-| 18 | 2000–2007 median R_RT (Core) | Sec. 2.2, Table 2 | `0.877` | `0.877` | **PASS** |
-| 19 | 2000–2007 median p_H (Core) | Sec. 2.2, Table 2 | `0.93 ×10^19 cm^-3` | `0.93 ×10^19 cm^-3` | **PASS** |
-| 20 | 2008–2017 p-BST N (Full) | Table 2 | `50` | `50` | **PASS** |
-| 21 | 2008–2017 p-BST N (Core) | Table 2 | `33` | `33` | **PASS** |
-| 22 | 2008–2017 p-BST N (Co-Dir) | Table 2 | `20` | `20` | **PASS** |
-| 23 | 2008–2017 median T_max (Full) | Abstract, Sec. 3.1, Table 2 | `373.0 K` | `373.0 K` | **PASS** |
-| 24 | 2008–2017 median T_max (Core) | Abstract, Sec. 3.1, Table 2 | `373.0 K` | `373.0 K` | **PASS** |
-| 25 | 2008–2017 median T_max (Co-Dir) | Abstract, Sec. 3.1, Table 2 | `373.0 K` | `373.0 K` | **PASS** |
-| 26 | 2008–2017 T_max Q25 (Full) | Sec. 3.1, Table 2 | `320.8 K` | `321.0 K` | **PASS** |
-| 27 | 2008–2017 T_max Q75 (Full) | Sec. 3.1, Table 2 | `389.8 K` | `390.0 K` | **PASS** |
-| 28 | 2008–2017 median zT_max (Full) | Table 2 | `1.30` | `1.30` | **PASS** |
-| 29 | 2008–2017 median zT_max (Core) | Table 2 | `1.24` | `1.24` | **PASS** |
-| 30 | 2008–2017 median zT_max (Co-Dir) | Table 2 | `1.27` | `1.27` | **PASS** |
-| 31 | 2008–2017 median zT_300K (Full) | Table 2 | `1.20` | `1.20` | **PASS** |
-| 32 | 2008–2017 median zT_300K (Core) | Table 2 | `1.185` | `1.185` | **PASS** |
-| 33 | 2008–2017 median R_RT (Core) | Table 2 | `0.956` | `0.956` | **PASS** |
-| 34 | 2008–2017 median p_H (Full) | Table 2 | `2.95 ×10^19 cm^-3` | `2.95 ×10^19 cm^-3` | **PASS** |
-| 35 | 2008–2017 median p_H (Core) | Abstract, Sec. 3.1, Table 2 | `2.90 ×10^19 cm^-3` | `2.90 ×10^19 cm^-3` | **PASS** |
-| 36 | 2008–2017 median p_H (Co-Dir) | Sec. 3.1, Table 2 | `3.00 ×10^19 cm^-3` | `3.00 ×10^19 cm^-3` | **PASS** |
-| 37 | 2008–2017 paired ΔT_max median (Full) | Sec. 3.1 | `40.0 K` | `40.0 K` | **PASS** |
-| 38 | 2008–2017 paired ΔT_max mean (Full) | Sec. 3.1 | `32.1 K` | `32.1 K` | **PASS** |
-| 39 | 2018–2026 p-BST N (Full) | Table 2 | `120` | `120` | **PASS** |
-| 40 | 2018–2026 p-BST N (Core) | Table 2 | `102` | `102` | **PASS** |
-| 41 | 2018–2026 p-BST N (Co-Dir) | Table 2 | `64` | `64` | **PASS** |
-| 42 | 2018–2026 median T_max (Full) | Sec. 5, Table 2 | `355.0 K` | `355.0 K` | **PASS** |
-| 43 | 2018–2026 T_max Q25 (Full) | Table 2 | `345.5 K` | `346.0 K` | **PASS** |
-| 44 | 2018–2026 T_max Q75 (Full) | Table 2 | `380.0 K` | `380.0 K` | **PASS** |
-| 45 | 2018–2026 median T_max (Core) | Sec. 5, Table 2 | `355.0 K` | `355.0 K` | **PASS** |
-| 46 | 2018–2026 median T_max (Co-Dir) | Sec. 5, Table 2 | `373.0 K` | `373.0 K` | **PASS** |
-| 47 | 2018–2026 median zT_max (Core) | Table 2 | `1.28` | `1.28` | **PASS** |
-| 48 | 2018–2026 median zT_max (Co-Dir) | Table 2 | `1.30` | `1.30` | **PASS** |
-| 49 | 2018–2026 median zT_300K (Full) | Table 2 | `1.071` | `1.071` | **PASS** |
-| 50 | 2018–2026 median zT_300K (Core) | Table 2 | `1.11` | `1.11` | **PASS** |
-| 51 | 2018–2026 median zT_300K (Co-Dir) | Table 2 | `1.14` | `1.14` | **PASS** |
-| 52 | 2018–2026 median R_RT (Core) | Table 2 | `0.913` | `0.914` | **PASS** |
-| 53 | 2018–2026 median p_H (Full) | Table 2 | `2.79 ×10^19 cm^-3` | `2.79 ×10^19 cm^-3` | **PASS** |
-| 54 | 2018–2026 median p_H (Core) | Table 2 | `2.75 ×10^19 cm^-3` | `2.75 ×10^19 cm^-3` | **PASS** |
-| 55 | High-T right-shifted quadrant N (p-BST) | Sec. 3.2 | `57` | `57` | **PASS** |
-| 56 | High-T right-shifted median T_max | Sec. 3.2 | `380.0 K` | `380.0 K` | **PASS** |
-| 57 | High-T right-shifted median zT_max | Sec. 3.2 | `1.31` | `1.31` | **PASS** |
-| 58 | High-T right-shifted median R_RT | Sec. 3.2 | `0.858` | `0.858` | **PASS** |
-| 59 | High-T right-shifted median zT_300K | Sec. 3.2 | `1.145` | `1.145` | **PASS** |
-| 60 | RT left-shifted quadrant N (p-BST) | Sec. 3.2, Table 2 | `25` | `25` | **PASS** |
-| 61 | RT left-shifted median T_max | Sec. 3.2, Table 2 | `320.0 K` | `320.0 K` | **PASS** |
-| 62 | RT left-shifted median zT_max | Sec. 3.2, Table 2 | `1.18` | `1.18` | **PASS** |
-| 63 | RT left-shifted median zT_300K | Sec. 3.2, Table 2 | `1.18` | `1.18` | **PASS** |
-| 64 | RT left-shifted median R_RT | Sec. 3.2, Table 2 | `1.000` | `1.000` | **PASS** |
+| 7 | 1980–1999 Navrátil R_RT | Sec. 2.1, Table 2 | `0.954` | `0.954` | **PASS** |
+| 8 | 2000–2007 median T_max (Full) | Sec. 2.2, Table 2 | `350.0 K` | `350.0 K` | **PASS** |
+| 9 | 2000–2007 median T_max (Core) | Sec. 2.2, Table 2 | `350.0 K` | `350.0 K` | **PASS** |
+| 10 | 2000–2007 median T_max (Co-Dir) | Sec. 2.2, Table 2 | `350.0 K` | `350.0 K` | **PASS** |
+| 11 | 2000–2007 sparse Hall p_H count (from 2 Jiang studies) | Sec. 2.2, Table 2 | `4` | `4` | **PASS** |
+| 12 | 2000–2007 median p_H (Core) | Sec. 2.2, Table 2 | `0.93 ×10^19 cm^-3` | `0.93 ×10^19 cm^-3` | **PASS** |
+| 13 | 2008–2017 p-BST N (Full / Core / Co-Dir -> Full) | Table 2 | `50` | `50` | **PASS** |
+| 14 | 2008–2017 p-BST N (Core) | Table 2 | `32` | `32` | **PASS** |
+| 15 | 2008–2017 p-BST N (Co-Dir) | Table 2 | `19` | `19` | **PASS** |
+| 16 | 2008–2017 median T_max (Full) | Abstract, Sec. 3.1, Table 2 | `373.0 K` | `373.0 K` | **PASS** |
+| 17 | 2008–2017 median T_max (Core) | Abstract, Sec. 3.1, Table 2 | `373.0 K` | `373.0 K` | **PASS** |
+| 18 | 2008–2017 median T_max (Co-Dir) | Abstract, Sec. 3.1, Table 2 | `373.0 K` | `373.0 K` | **PASS** |
+| 19 | 2008–2017 median zT_300K (Core) | Table 2 | `1.17` | `1.17` | **PASS** |
+| 20 | 2008–2017 median p_H (Core) | Abstract, Sec. 3.1, Table 2 | `2.89 ×10^19 cm^-3` | `2.89 ×10^19 cm^-3` | **PASS** |
+| 21 | 2008–2017 median p_H (Co-Dir) | Abstract, Sec. 3.1, Table 2 | `3.00 ×10^19 cm^-3` | `3.00 ×10^19 cm^-3` | **PASS** |
+| 22 | 2008–2017 paired ΔT_max median (Full) | Sec. 3.1 | `40.0 K` | `40.0 K` | **PASS** |
+| 23 | 2008–2017 paired ΔT_max median (Core) | Sec. 3.1 | `50.0 K` | `50.0 K` | **PASS** |
+| 24 | 2018–2026 p-BST N (Full) | Table 2 | `120` | `120` | **PASS** |
+| 25 | 2018–2026 p-BST N (Core) | Table 2 | `103` | `103` | **PASS** |
+| 26 | 2018–2026 p-BST N (Co-Dir) | Table 2 | `65` | `65` | **PASS** |
+| 27 | 2018–2026 median T_max (Full) | Sec. 5, Table 2 | `363.0 K` | `363.0 K` | **PASS** |
+| 28 | 2018–2026 median T_max (Core) | Sec. 5, Table 2 | `363.0 K` | `363.0 K` | **PASS** |
+| 29 | 2018–2026 median T_max (Co-Dir) | Sec. 5, Table 2 | `373.0 K` | `373.0 K` | **PASS** |
+| 30 | 2018–2026 median zT_300K (Core) | Table 2 | `1.08` | `1.08` | **PASS** |
+| 31 | 2018–2026 median zT_300K (Co-Dir) | Table 2 | `1.12` | `1.12` | **PASS** |
+| 32 | Pure paired group N: Right-shifted (ΔT_max >= +10 K) | Table 2 | `33` | `33` | **PASS** |
+| 33 | Pure paired group median T_max: Right-shifted (ΔT_max >= +10 K) | Table 2 | `375.0 K` | `375.0 K` | **PASS** |
+| 34 | Pure paired group median R_RT: Right-shifted (ΔT_max >= +10 K) | Table 2 | `0.871` | `0.871` | **PASS** |
+| 35 | Pure paired group N: Near-zero shift (|ΔT_max| < 10 K) | Table 2 | `31` | `31` | **PASS** |
+| 36 | Pure paired group median T_max: Near-zero shift (|ΔT_max| < 10 K) | Table 2 | `350.0 K` | `350.0 K` | **PASS** |
+| 37 | Pure paired group median R_RT: Near-zero shift (|ΔT_max| < 10 K) | Table 2 | `0.925` | `0.925` | **PASS** |
+| 38 | Pure paired group N: Left-shifted (ΔT_max <= -10 K) | Table 2 | `16` | `16` | **PASS** |
+| 39 | Pure paired group median T_max: Left-shifted (ΔT_max <= -10 K) | Table 2 | `334.0 K` | `334.0 K` | **PASS** |
+| 40 | Pure paired group median R_RT: Left-shifted (ΔT_max <= -10 K) | Table 2 | `0.945` | `0.945` | **PASS** |
 
-## 3. High-zT_max Trap & Integrals
+## 3. Pillar A Paired Gains, Sensitivity & Curves
 
 | # | Metric | Manuscript Location | Recomputed from CSV | Manuscript Cited | Status |
 | :-: | :--- | :--- | :---: | :---: | :---: |
-| 1 | Spearman T_max vs R_RT sample size | Abstract, Sec. 3.2 | `79` | `79` | **PASS** |
-| 2 | Spearman ρ (T_max vs R_RT) | Abstract, Sec. 3.2 | `-0.8564` | `-0.8564` | **PASS** |
-| 3 | Spearman p (T_max vs R_RT) | Abstract, Sec. 3.2 | `8.26e-24` | `8.26e-24` | **PASS** |
-| 4 | Spearman T_max vs zT_300K sample size | Abstract, Sec. 3.2 | `79` | `79` | **PASS** |
-| 5 | Spearman ρ (T_max vs zT_300K) | Abstract, Sec. 3.2 | `-0.2508` | `-0.2508` | **PASS** |
-| 6 | Spearman p (T_max vs zT_300K) | Abstract, Sec. 3.2 | `0.0258` | `0.0258` | **PASS** |
-| 7 | Spearman T_max vs zT_max sample size | Abstract, Sec. 3.2 | `132` | `132` | **PASS** |
-| 8 | Spearman ρ (T_max vs zT_max) | Abstract, Sec. 3.2 | `0.0322` | `0.0322` | **PASS** |
-| 9 | Spearman p (T_max vs zT_max) | Abstract, Sec. 3.2 | `0.714` | `0.714` | **PASS** |
-| 10 | Paired RT vs peak log-gain pairs | Sec. 3.2 | `67` | `67` | **PASS** |
-| 11 | Geometric-mean RT gain (paired core) | Sec. 3.2 | `25.65 %` | `25.65 %` | **PASS** |
-| 12 | Geometric-mean peak gain (paired core) | Sec. 3.2 | `28.06 %` | `28.06 %` | **PASS** |
-| 13 | Wilcoxon signed-rank p (RT vs peak gain) | Sec. 3.2 | `0.286` | `0.286` | **PASS** |
-| 14 | Independent trapezoidal integral cross-check (48 curves) | Sec. 3.2, SI Sec. S5 | `max |Δ| = 5.00e-05` | `< 1.00e-04` | **PASS** |
-| 15 | Deduplicated modified curves spanning 300–450 K | Sec. 3.2, Fig. 4d | `27` | `27` | **PASS** |
-| 16 | Lee 2022 Cu 0.07 rank shift | Sec. 3.2, Fig. 4d | `-9` | `-9` | **PASS** |
-| 17 | Lee 2022 Cu 0.05 rank shift | Sec. 3.2, Fig. 4d | `-8` | `-8` | **PASS** |
-| 18 | Lee 2022 Cu 0.03 rank shift | Sec. 3.2, Fig. 4d | `-5` | `-5` | **PASS** |
-| 19 | Nozariasbmarz 2020 Type(I)-p rank shift | Sec. 3.2, Fig. 4d | `4` | `4` | **PASS** |
-| 20 | Qiu 2019 SLM Annealed rank shift | Sec. 3.2, Fig. 4d | `3` | `3` | **PASS** |
-| 21 | Zhao 2025 pristine Bi0.3Sb1.7Te3 rank shift | Sec. 3.2, Fig. 4d | `3` | `3` | **PASS** |
-| 22 | Lee 2022 Cu 0.07 zT_avg(300–350 K) | Sec. 3.2 | `0.890` | `0.890` | **PASS** |
-| 23 | Lee 2022 Cu 0.05 zT_avg(300–350 K) | Sec. 3.2 | `1.045` | `1.045` | **PASS** |
-| 24 | Qin 2022 Nanotwin zT_avg(300–350 K) | Sec. 3.2 | `0.701` | `0.701` | **PASS** |
-| 25 | Qin 2022 Pristine zT_avg(300–350 K) | Sec. 3.2 | `1.237` | `1.237` | **PASS** |
-| 26 | Nozariasbmarz 2020 Type(I)-p zT_avg(300–350 K) | Sec. 3.2 | `1.264` | `1.264` | **PASS** |
-| 27 | Zhao 2025 pristine Bi0.3Sb1.7Te3 zT_avg(300–350 K) | Sec. 5.4 | `1.230` | `1.230` | **PASS** |
+| 1 | Complete core p-BST paired records | Sec. 3.2, Fig. 4a | `66` | `66` | **PASS** |
+| 2 | Complete core p-BST paired DOIs | Sec. 3.2 | `58` | `58` | **PASS** |
+| 3 | Complete pairs with RT zT increased | Sec. 3.2 | `56` | `56` | **PASS** |
+| 4 | All paired core geom-mean RT gain | Sec. 3.2 | `23.5 %` | `23.5 %` | **PASS** |
+| 5 | All paired core geom-mean peak gain | Sec. 3.2 | `26.9 %` | `26.9 %` | **PASS** |
+| 6 | All paired core Wilcoxon p | Sec. 3.2 | `0.175` | `0.175` | **PASS** |
+| 7 | Pillar A: Right-shifted pairs (ΔT_max >= +10 K) | Abstract, Sec. 3.2 | `26` | `26` | **PASS** |
+| 8 | Pillar A: Right-shifted pairs with RT gain > 0 | Abstract, Sec. 3.2 | `19` | `19` | **PASS** |
+| 9 | Pillar A: Right-shifted pairs with RT gain < peak gain | Abstract, Sec. 3.2, Fig. 4a | `26` | `26` | **PASS** |
+| 10 | Pillar A: Right-shifted median RT gain | Abstract, Sec. 3.2 | `12.4 %` | `12.4 %` | **PASS** |
+| 11 | Pillar A: Right-shifted median peak gain | Abstract, Sec. 3.2 | `26.5 %` | `26.5 %` | **PASS** |
+| 12 | Pillar A: Right-shifted median paired deficit | Abstract, Sec. 3.2, Fig. 4a | `-12.5 pp` | `-12.5 pp` | **PASS** |
+| 13 | Pillar A (excl. RT-peaked controls): Right-shifted pairs | Abstract, Sec. 3.2 | `16` | `16` | **PASS** |
+| 14 | Pillar A (excl. RT-peaked controls): RT gain < peak gain | Abstract, Sec. 3.2, Fig. 4a | `16` | `16` | **PASS** |
+| 15 | Pillar A (excl. RT-peaked controls): median deficit | Abstract, Sec. 3.2, Fig. 4a | `-12.2 pp` | `-12.2 pp` | **PASS** |
+| 16 | Pillar A (strict co-dir & 295–305 K): RT gain < peak gain | Sec. 3.2 | `16` | `16` | **PASS** |
+| 17 | Pillar A (strict co-dir & 295–305 K): median deficit | Sec. 3.2 | `-15.5 pp` | `-15.5 pp` | **PASS** |
+| 18 | Near-zero shift pairs (|ΔT_max| < 10 K) | Sec. 3.2, Fig. 4a | `25` | `25` | **PASS** |
+| 19 | Near-zero median paired diff | Sec. 3.2 | `+0.6 pp` | `+0.6 pp` | **PASS** |
+| 20 | Left-shifted pairs (ΔT_max <= -10 K) | Sec. 3.2, Fig. 4a | `15` | `15` | **PASS** |
+| 21 | Left-shifted pairs with RT gain > peak gain | Sec. 3.2, Fig. 4a | `14` | `14` | **PASS** |
+| 22 | Left-shifted median paired advantage | Sec. 3.2, Fig. 4a | `+9.5 pp` | `+9.5 pp` | **PASS** |
+| 23 | Cross-study T_max vs zT_max n | Sec. 3.2, Fig. 4b | `129` | `129` | **PASS** |
+| 24 | Cross-study ρ (T_max vs zT_max) | Sec. 3.2, Fig. 4b | `+0.039` | `+0.039` | **PASS** |
+| 25 | Cross-study p (T_max vs zT_max) | Sec. 3.2, Fig. 4b | `0.659` | `0.659` | **PASS** |
+| 26 | Cross-study T_max vs R_RT n | Sec. 3.2 | `76` | `76` | **PASS** |
+| 27 | Cross-study ρ (T_max vs R_RT) | Sec. 3.2 | `-0.838` | `-0.838` | **PASS** |
+| 28 | Cross-study p (T_max vs R_RT) | Sec. 3.2 | `3.72e-21` | `3.72e-21` | **PASS** |
+| 29 | Cross-study T_max vs zT_300K (by record) n | Sec. 3.2, Fig. 4b | `76` | `76` | **PASS** |
+| 30 | Cross-study ρ (by record) | Sec. 3.2, Fig. 4b | `-0.219` | `-0.219` | **PASS** |
+| 31 | Cross-study p (by record) | Sec. 3.2, Fig. 4b | `0.058` | `0.058` | **PASS** |
+| 32 | Cross-study T_max vs zT_300K (DOI equal weight) DOIs | Abstract, Sec. 3.2, Fig. 4b | `67` | `67` | **PASS** |
+| 33 | Cross-study ρ (DOI equal weight) | Abstract, Sec. 3.2, Fig. 4b | `-0.107` | `-0.107` | **PASS** |
+| 34 | Cross-study p (DOI equal weight) | Abstract, Sec. 3.2, Fig. 4b | `0.388` | `0.388` | **PASS** |
+| 35 | Cross-study T_max vs zT_300K (strict co-dir) n | Abstract, Sec. 3.2, Fig. 4b | `46` | `46` | **PASS** |
+| 36 | Cross-study ρ (strict co-dir) | Abstract, Sec. 3.2, Fig. 4b | `-0.084` | `-0.085` | **PASS** |
+| 37 | Cross-study p (strict co-dir) | Abstract, Sec. 3.2, Fig. 4b | `0.577` | `0.577` | **PASS** |
+| 38 | Cross-study T_max vs zT_300K (strict co-dir + closure PASS) n | Sec. 3.2 | `37` | `37` | **PASS** |
+| 39 | Cross-study ρ (strict co-dir + closure PASS) | Sec. 3.2 | `+0.033` | `+0.033` | **PASS** |
+| 40 | Cross-study p (strict co-dir + closure PASS) | Sec. 3.2 | `0.845` | `0.845` | **PASS** |
+| 41 | Independent trapezoidal integral check (46 deduplicated curves) | Sec. 3.2, SI Table S4 | `max |Δ| = 5.00e-05` | `< 1.00e-04` | **PASS** |
+| 42 | Deduplicated modified curves spanning 300–450 K (zero plot-time hack) | Sec. 3.2, Fig. 4d | `23` | `23` | **PASS** |
+| 43 | Curve rank correlation (all 23 modified curves) | Sec. 3.2, Fig. 4d | `+0.929` | `+0.929` | **PASS** |
+| 44 | Curve rank correlation (excl. Lee 2022 Cu series) | Sec. 3.2, Fig. 4d | `+0.984` | `+0.984` | **PASS** |
+| 45 | Curve rank shift: Chul-hee Lee 2022 (Cu 0.07) | Sec. 3.2, Fig. 4d | `-6` | `-6` | **PASS** |
+| 46 | Curve rank shift: Chul-hee Lee 2022 (Cu 0.05) | Sec. 3.2, Fig. 4d | `-6` | `-6` | **PASS** |
+| 47 | Curve rank shift: Chul-hee Lee 2022 (Cu 0.03) | Sec. 3.2, Fig. 4d | `-3` | `-3` | **PASS** |
+| 48 | Curve rank shift: Qiu 2019 (SLM Annealed ||BD) | Sec. 3.2, Fig. 4d | `3` | `3` | **PASS** |
+| 49 | Curve rank shift: Zhao 2025 (MA+SPS pristine Bi0.3Sb1.7Te3) | Sec. 3.2, Fig. 4d | `3` | `3` | **PASS** |
+| 50 | Curve rank shift: Nozariasbmarz 2020 (Type (I)-p (RT-anchored)) | Sec. 3.2, Fig. 4d | `1` | `1` | **PASS** |
 
-## 4. Transport Physics & Lorenz
+## 4. Pillar B Transport & Lorenz Stress Test
 
 | # | Metric | Manuscript Location | Recomputed from CSV | Manuscript Cited | Status |
 | :-: | :--- | :--- | :---: | :---: | :---: |
 | 1 | Independent SPB physics recomputation vs CSV (L_SPB, μ_W, B_SPB, Eg_GS) | Sec. 4.1–4.2, SI Sec. S2 | `max |Δ| = (5.0e-05, 5.0e-03, 4.9e-05, 5.0e-05)` | `all < 1.0e-02` | **PASS** |
-| 2 | Spearman T_max vs S_300K sample size | Sec. 4.1, Fig. 5b | `75` | `75` | **PASS** |
-| 3 | Spearman ρ (T_max vs S_300K) | Abstract, Sec. 4.1 | `-0.6008` | `-0.6008` | **PASS** |
-| 4 | Spearman p (T_max vs S_300K) | Abstract, Sec. 4.1 | `1.21e-08` | `1.21e-08` | **PASS** |
-| 5 | Spearman T_max vs p_H sample size | Sec. 4.1, Fig. 5a | `58` | `58` | **PASS** |
-| 6 | Spearman ρ (T_max vs p_H) | Sec. 4.1, Fig. 5a | `0.3628` | `0.3628` | **PASS** |
-| 7 | Spearman p (T_max vs p_H) | Sec. 4.1, Fig. 5a | `0.0051` | `0.0051` | **PASS** |
-| 8 | Spearman T(S_max) vs T_max sample size | Sec. 4.1, Fig. 5b | `26` | `26` | **PASS** |
-| 9 | Spearman ρ (T(S_max) vs T_max) | Sec. 4.1, Fig. 5b | `0.7551` | `0.7551` | **PASS** |
-| 10 | Spearman p (T(S_max) vs T_max) | Sec. 4.1, Fig. 5b | `8.27e-06` | `8.27e-06` | **PASS** |
-| 11 | Pisarenko m_d* core sample size | Sec. 4.1, Fig. 5c | `49` | `49` | **PASS** |
-| 12 | Pisarenko median m_d* / m_e | Sec. 4.1, Fig. 5c | `1.26 m_e` | `1.26 m_e` | **PASS** |
-| 13 | Pisarenko m_d* Q25 | Sec. 4.1 | `1.09 m_e` | `1.09 m_e` | **PASS** |
-| 14 | Pisarenko m_d* Q75 | Sec. 4.1 | `1.38 m_e` | `1.38 m_e` | **PASS** |
-| 15 | Strict Goldsmid–Sharp Eg_GS core count | Sec. 4.1, Fig. 5d | `22` | `22` | **PASS** |
-| 16 | Strict Eg_GS median | Abstract, Sec. 4.1 | `0.175 eV` | `0.175 eV` | **PASS** |
-| 17 | Strict Eg_GS Q25 | Sec. 4.1 | `0.167 eV` | `0.167 eV` | **PASS** |
-| 18 | Strict Eg_GS Q75 | Sec. 4.1 | `0.185 eV` | `0.185 eV` | **PASS** |
-| 19 | Strict Eg_GS mean | Sec. 4.1 | `0.178 eV` | `0.178 eV` | **PASS** |
-| 20 | Strict Eg_GS SD | Sec. 4.1 | `0.027 eV` | `0.027 eV` | **PASS** |
-| 21 | Spearman ρ (Eg_GS vs T_max) | Sec. 4.1, Fig. 5d | `0.1475` | `0.1475` | **PASS** |
-| 22 | Spearman p (Eg_GS vs T_max) | Abstract, Sec. 4.1 | `0.512` | `0.512` | **PASS** |
-| 23 | Core elastic L_SPB sample size | Sec. 4.2 | `83` | `83` | **PASS** |
-| 24 | Core median L_SPB | Abstract, Sec. 4.2 | `1.623 ×10^-8 W·Ω·K^-2` | `1.623 ×10^-8 W·Ω·K^-2` | **PASS** |
-| 25 | Core L_SPB Q25 | Sec. 4.2 | `1.586` | `1.586` | **PASS** |
-| 26 | Core L_SPB Q75 | Sec. 4.2 | `1.655` | `1.655` | **PASS** |
-| 27 | Core mean L_SPB | Sec. 4.2 | `1.624` | `1.624` | **PASS** |
-| 28 | Core SD L_SPB | Sec. 4.2 | `0.053` | `0.053` | **PASS** |
-| 29 | Core L0 underestimation sample size | Sec. 4.2, Fig. 6a | `69` | `69` | **PASS** |
-| 30 | Constant-L0 median κ_res underestimation | Abstract, Sec. 4.2 | `37.2 %` | `37.2 %` | **PASS** |
-| 31 | Constant-L0 κ_res underestimation Q25 | Sec. 4.2 | `26.2 %` | `26.2 %` | **PASS** |
-| 32 | Constant-L0 κ_res underestimation Q75 | Sec. 4.2 | `52.3 %` | `52.3 %` | **PASS** |
-| 33 | Constant-L0 mean κ_res underestimation | Sec. 4.2 | `47.4 %` | `47.4 %` | **PASS** |
-| 34 | Unphysical κ_res,L0 <= 0 artifacts (core) | Sec. 4.2, Fig. 6a | `4` | `4` | **PASS** |
-| 35 | Paired core experiments in inelastic Lorenz sweep | Abstract, Sec. 4.2, Fig. 6b | `47` | `47` | **PASS** |
-| 36 | Paired κ_res drop at elastic f=1.00 | Sec. 4.2, Fig. 6b | `37` | `37` | **PASS** |
-| 37 | Paired κ_res drop rate at f=1.00 | Sec. 4.2, Fig. 6b | `78.7 %` | `78.7 %` | **PASS** |
-| 38 | Paired κ_res drop at common f=0.75 | Sec. 4.2, Fig. 6b | `35` | `35` | **PASS** |
-| 39 | Paired κ_res drop rate at f=0.75 | Sec. 4.2, Fig. 6b | `74.5 %` | `74.5 %` | **PASS** |
-| 40 | Paired κ_res drop across all common f∈[0.70,1.00] | Sec. 4.2, Fig. 6b | `34` | `34` | **PASS** |
-| 41 | Paired κ_res drop rate across all common f | Sec. 4.2, Fig. 6b | `72.3 %` | `72.3 %` | **PASS** |
-| 42 | Paired κ_res drop under asymmetric (f_mod,f_ctrl) bounds | Abstract, Sec. 4.2, Fig. 6b | `24` | `24` | **PASS** |
-| 43 | Paired κ_res survival rate under asymmetric bounds | Abstract, Sec. 4.2, Fig. 6b | `51.1 %` | `51.1 %` | **PASS** |
-| 44 | Core weighted mobility μ_W sample size | Sec. 5 | `75` | `75` | **PASS** |
-| 45 | Core median weighted mobility μ_W | Sec. 5, Table 4 | `432.0 cm^2 V^-1 s^-1` | `432.0 cm^2 V^-1 s^-1` | **PASS** |
-| 46 | Core B_SPB sample size | Sec. 5 | `69` | `69` | **PASS** |
-| 47 | Core median B_SPB | Sec. 5, Table 4 | `0.526` | `0.526` | **PASS** |
-| 48 | Spearman B_SPB vs zT_300K sample size (p-BST core) | Sec. 5, Fig. 9b | `65` | `65` | **PASS** |
-| 49 | Spearman ρ (B_SPB vs zT_300K) | Abstract, Sec. 5, Fig. 9b | `0.8400` | `0.8400` | **PASS** |
-| 50 | Spearman p (B_SPB vs zT_300K) | Abstract, Sec. 5, Fig. 9b | `2.22e-18` | `2.22e-18` | **PASS** |
-| 51 | Spearman p (T_max vs μ_W — null independence) | Sec. 5 | `0.124` | `0.124` | **PASS** |
-| 52 | Spearman p (T_max vs κ_res,SPB — null independence) | Sec. 5 | `0.222` | `0.222` | **PASS** |
-| 53 | Process median T_max: Hot Deformation / Extrusion / Forging | Sec. 5 | `324.0 K` | `324.0 K` | **PASS** |
-| 54 | Process median zT_300K: Hot Deformation / Extrusion / Forging | Sec. 5 | `1.31` | `1.31` | **PASS** |
-| 55 | Process median T_max: ZM / Bridgman | Sec. 5 | `350.0 K` | `350.0 K` | **PASS** |
-| 56 | Process median T_max: Liquid-Phase Sintering (LPS) | Sec. 5 | `355.0 K` | `355.0 K` | **PASS** |
-| 57 | Process median zT_300K: Liquid-Phase Sintering (LPS) | Sec. 5 | `1.30` | `1.30` | **PASS** |
-| 58 | Process median T_max: MA / BM + SPS / HP | Sec. 5 | `360.0 K` | `360.0 K` | **PASS** |
-| 59 | Process median T_max: MS + SPS / HP | Sec. 5 | `374.0 K` | `374.0 K` | **PASS** |
-| 60 | ZM / Bridgman paired median ΔT_max | Sec. 5 | `-25.0 K` | `-25.0 K` | **PASS** |
-| 61 | n-BTS companion cohort T_max n | Sec. 5.5 | `13` | `13` | **PASS** |
-| 62 | n-BTS median T_max | Sec. 5.5 | `350.0 K` | `350.0 K` | **PASS** |
-| 63 | n-BTS companion cohort zT_max n | Sec. 5.5 | `15` | `15` | **PASS** |
-| 64 | n-BTS median zT_max | Sec. 5.5 | `1.00` | `1.00` | **PASS** |
-| 65 | n-BTS companion cohort zT_300K n | Sec. 5.5 | `10` | `10` | **PASS** |
-| 66 | n-BTS median zT_300K | Sec. 5.5 | `0.93` | `0.93` | **PASS** |
+| 2 | Pillar B: Within-study Δln p_H vs ΔT_max (Core) n | Abstract, Sec. 4.1, Fig. 5b | `34` | `34` | **PASS** |
+| 3 | Pillar B: Within-study ρ (Core) | Abstract, Sec. 4.1, Fig. 5b | `+0.694` | `+0.694` | **PASS** |
+| 4 | Pillar B: Within-study p (Core) | Abstract, Sec. 4.1, Fig. 5b | `5.27e-06` | `5.27e-06` | **PASS** |
+| 5 | Pillar B: Within-study Δln p_H vs ΔT_max (Strict Co-Dir) n | Abstract, Sec. 4.1, Fig. 5b | `24` | `24` | **PASS** |
+| 6 | Pillar B: Within-study ρ (Strict Co-Dir) | Abstract, Sec. 4.1, Fig. 5b | `+0.829` | `+0.829` | **PASS** |
+| 7 | Pillar B: Within-study p (Strict Co-Dir) | Abstract, Sec. 4.1, Fig. 5b | `5.50e-07` | `5.50e-07` | **PASS** |
+| 8 | Cross-study T_max vs S_300K n | Sec. 4.1, Fig. 5b inset | `72` | `72` | **PASS** |
+| 9 | Cross-study ρ (T_max vs S_300K) | Sec. 4.1 | `-0.626` | `-0.626` | **PASS** |
+| 10 | Cross-study p (T_max vs S_300K) | Sec. 4.1 | `4.18e-09` | `4.18e-09` | **PASS** |
+| 11 | Cross-study T_max vs p_H n | Sec. 4.1, Fig. 5a | `55` | `55` | **PASS** |
+| 12 | Cross-study ρ (T_max vs p_H) | Sec. 4.1, Fig. 5a | `+0.401` | `+0.401` | **PASS** |
+| 13 | Cross-study p (T_max vs p_H) | Sec. 4.1, Fig. 5a | `0.0024` | `0.0024` | **PASS** |
+| 14 | Cross-study T(S_max) vs T_max n | Sec. 4.1 | `25` | `25` | **PASS** |
+| 15 | Cross-study ρ (T(S_max) vs T_max) | Sec. 4.1 | `+0.764` | `+0.764` | **PASS** |
+| 16 | Pisarenko m_d* core count | Sec. 4.1, Fig. 5c | `48` | `48` | **PASS** |
+| 17 | Pisarenko median m_d* / m_e | Sec. 4.1, Fig. 5c | `1.26 m_e` | `1.26 m_e` | **PASS** |
+| 18 | Strict Goldsmid–Sharp Eg_GS core count | Sec. 4.1, SI Sec. S2.3 | `22` | `22` | **PASS** |
+| 19 | Strict Eg_GS median (all 22 core) | Abstract, Sec. 4.1 | `0.176 eV` | `0.176 eV` | **PASS** |
+| 20 | Strict Eg_GS with verified T_max count | Sec. 4.1, Fig. 5d | `21` | `21` | **PASS** |
+| 21 | Spearman ρ (Eg_GS vs T_max) | Sec. 4.1, Fig. 5d | `+0.136` | `+0.136` | **PASS** |
+| 22 | Spearman p (Eg_GS vs T_max) | Abstract, Sec. 4.1 | `0.558` | `0.558` | **PASS** |
+| 23 | Same-subset S_300K vs T_max n | Sec. 4.1, Fig. 5d | `16` | `16` | **PASS** |
+| 24 | Same-subset ρ (S_300K vs T_max) | Sec. 4.1, Fig. 5d | `-0.767` | `-0.767` | **PASS** |
+| 25 | Same-subset p_H vs T_max n | Sec. 4.1 | `10` | `10` | **PASS** |
+| 26 | Same-subset ρ (p_H vs T_max) | Sec. 4.1 | `+0.669` | `+0.669` | **PASS** |
+| 27 | Core elastic L_SPB count | Sec. 4.2 | `84` | `84` | **PASS** |
+| 28 | Core median L_SPB | Abstract, Sec. 4.2 | `1.625 ×10^-8 W·Ω·K^-2` | `1.625 ×10^-8 W·Ω·K^-2` | **PASS** |
+| 29 | Core positive-SPB L0 underestimation count | Sec. 4.2, Fig. 6a | `71` | `71` | **PASS** |
+| 30 | Constant-L0 median κ_res underestimation | Abstract, Sec. 4.2, Fig. 6a | `41.2 %` | `41.2 %` | **PASS** |
+| 31 | Non-positive κ_res,L0 <= 0 flags (core) | Sec. 4.2, Fig. 6a | `4` | `4` | **PASS** |
+| 32 | Negative elastic SPB κ_res diagnostic flag (Bhatt 2025) | Sec. 4.2, Fig. 6a | `1` | `1` | **PASS** |
+| 33 | Paired core experiments in Lorenz stress test | Abstract, Sec. 4.2, Fig. 6b | `52` | `52` | **PASS** |
+| 34 | Elastic f=1.00 κ_res drops | Sec. 4.2, Fig. 6b | `40` | `40` | **PASS** |
+| 35 | Elastic f=1.00 κ_res drop share (all pairs) | Sec. 4.2, Fig. 6b | `76.9 %` | `76.9 %` | **PASS** |
+| 36 | All-common f∈[0.70,1.00] robust pairs | Sec. 4.2, Fig. 6b | `36` | `36` | **PASS** |
+| 37 | Asymmetric [0.70,1.00]^2 robust pairs | Abstract, Sec. 4.2, Fig. 6b | `25` | `25` | **PASS** |
+| 38 | Asymmetric survival share (all pairs) | Abstract, Sec. 4.2, Fig. 6b | `48.1 %` | `48.1 %` | **PASS** |
+| 39 | Elastic-drop pairs losing sign robustness | Abstract, Sec. 4.2, Fig. 6b | `15` | `15` | **PASS** |
+| 40 | Share of elastic drops losing robustness | Abstract, Sec. 4.2, Fig. 6b | `37.5 %` | `37.5 %` | **PASS** |
+| 41 | Strict co-dir + dual-side closed Lorenz pairs | Sec. 4.2, SI Sec. S2.2 | `34` | `34` | **PASS** |
+| 42 | Strict co-dir + dual-side closed asymmetric survivors | Sec. 4.2, SI Sec. S2.2 | `15` | `15` | **PASS** |
+| 43 | Core median μ_W (all core) | Sec. 5 | `425.8 cm^2 V^-1 s^-1` | `425.8 cm^2 V^-1 s^-1` | **PASS** |
+| 44 | p-BST core median μ_W | Sec. 5, Table 4 | `432.0 cm^2 V^-1 s^-1` | `432.0 cm^2 V^-1 s^-1` | **PASS** |
+| 45 | p-BST core median B_SPB | Sec. 5, Table 4 | `0.528` | `0.528` | **PASS** |
+| 46 | Transport decomposition B_SPB vs zT_300K n | Sec. 5, Fig. 9b | `66` | `66` | **PASS** |
+| 47 | Transport decomposition ρ (B_SPB vs zT_300K) | Sec. 5, Fig. 9b | `+0.837` | `+0.837` | **PASS** |
+| 48 | Transport decomposition p (B_SPB vs zT_300K) | Sec. 5, Fig. 9b | `2.00e-18` | `2.01e-18` | **PASS** |
+| 49 | Cleaned Hot Deformation core p-BST count (regex bug fixed) | Sec. 5 | `5` | `5` | **PASS** |
+| 50 | Cleaned Hot Deformation median T_max | Sec. 5 | `348.0 K` | `348.0 K` | **PASS** |
 
 ## 5. Metrological Credibility Audits
 
 | # | Metric | Manuscript Location | Recomputed from CSV | Manuscript Cited | Status |
 | :-: | :--- | :--- | :---: | :---: | :---: |
-| 1 | Anisotropy tier: Strictly co-directional (Full DB) | Sec. 4.3, Fig. 7a | `108` | `108` | **PASS** |
-| 2 | Anisotropy tier: Strictly co-directional share | Sec. 4.3 | `50.2 %` | `50.2 %` | **PASS** |
-| 3 | Anisotropy tier: Single/textured orientation | Sec. 4.3, Fig. 7a | `13` | `13` | **PASS** |
-| 4 | Anisotropy tier: Explicit cross-axis risk | Sec. 4.3, Fig. 7a | `4` | `4` | **PASS** |
-| 5 | Anisotropy tier: Unreported orientation | Sec. 4.3, Fig. 7a | `90` | `90` | **PASS** |
-| 6 | Anisotropy tier: Unreported orientation share | Sec. 4.3 | `41.9 %` | `41.9 %` | **PASS** |
-| 7 | Left-boundary censoring evaluated records | Sec. 4.3, Fig. 7b | `177` | `177` | **PASS** |
-| 8 | Left-boundary censored count | Sec. 4.3, Fig. 7b | `23` | `23` | **PASS** |
-| 9 | Left-boundary censored percentage | Sec. 4.3, Fig. 7b | `13.0 %` | `13.0 %` | **PASS** |
-| 10 | p-BST curves with T_max <= 310 K | Sec. 4.3, Fig. 7b | `20` | `20` | **PASS** |
-| 11 | p-BST T_max <= 310 K left-censored count | Sec. 4.3, Fig. 7b | `18` | `18` | **PASS** |
-| 12 | p-BST T_max <= 310 K left-censored share | Sec. 4.3, Table 4 | `90.0 %` | `90.0 %` | **PASS** |
-| 13 | Algebraic closure complete tuples audited | Sec. 4.3, SI Sec. S3 | `74` | `74` | **PASS** |
-| 14 | Algebraic closure PASS (|err| <= 5%) | Sec. 4.3, SI Sec. S3 | `72` | `72` | **PASS** |
-| 15 | Algebraic closure FLAG (|err| > 5%) | Sec. 4.3, SI Sec. S3 | `2` | `2` | **PASS** |
-| 16 | Closure flag 1: Hasezaki 1994 error | Sec. 4.3, SI Table S2 | `+6.67 %` | `+6.67 %` | **PASS** |
-| 17 | Closure flag 2: Qin 2022 error | Sec. 4.3, SI Table S2 | `-6.22 %` | `-6.22 %` | **PASS** |
-| 18 | Multi-dose studies count (p-BST core) | Sec. 4.3, Fig. 7c | `48` | `48` | **PASS** |
-| 19 | Mean modified doses m per study | Sec. 4.3, Fig. 7c | `4.12` | `4.13` | **PASS** |
-| 20 | Median modified doses m per study | Sec. 4.3, Fig. 7c | `4.0` | `4.0` | **PASS** |
-| 21 | Modified doses Q25 | Sec. 4.3 | `3.0` | `3.0` | **PASS** |
-| 22 | Modified doses Q75 | Sec. 4.3 | `5.0` | `5.0` | **PASS** |
-| 23 | Modified doses maximum | Sec. 4.3 | `15.0` | `15.0` | **PASS** |
-| 24 | Springer/Nature abstract-only blocked count | Sec. 4.3, SI Sec. S1.2 | `6` | `6` | **PASS** |
-| 25 | Springer/Nature abstract-only share of DB | Sec. 4.3, SI Sec. S1.2 | `2.8 %` | `2.8 %` | **PASS** |
+| 1 | Anisotropy: Strictly co-directional (Full DB) | Sec. 4.3 | `107` | `107` | **PASS** |
+| 2 | Anisotropy: Explicit cross-axis risk (incl. Shen 2010) | Sec. 4.3, Fig. 7a | `5` | `5` | **PASS** |
+| 3 | Anisotropy: Unreported orientation | Sec. 4.3 | `90` | `90` | **PASS** |
+| 4 | Peak topology (p-BST): verified interior | Sec. 4.3, Fig. 2a | `66` | `66` | **PASS** |
+| 5 | Peak topology (p-BST): verified left-boundary | Sec. 4.3, Fig. 2a | `12` | `12` | **PASS** |
+| 6 | Peak topology (p-BST): unknown_start (never guessed) | Sec. 4.3, Fig. 2a | `84` | `84` | **PASS** |
+| 7 | Peak topology (p-BST): single_point_RT (incl. Bai/Tanvir/Song) | Sec. 4.3 | `16` | `16` | **PASS** |
+| 8 | Verified-start p-BST records with T_max <= 310 K | Sec. 4.3, Fig. 7b | `10` | `10` | **PASS** |
+| 9 | Verified-start p-BST <= 310 K that are left-boundary | Sec. 4.3, Fig. 7b | `10` | `10` | **PASS** |
+| 10 | Mod-side closure PASS (<=5%) | Sec. 4.3, SI Sec. S3 | `75` | `75` | **PASS** |
+| 11 | Mod-side closure FLAG (>5%: Hasezaki 1994 only) | Sec. 4.3, SI Table S2 | `1` | `1` | **PASS** |
+| 12 | Control-side closure PASS (<=5%) | Sec. 4.3, SI Sec. S3 | `52` | `52` | **PASS** |
+| 13 | Control-side closure FLAG (>5%) | Sec. 4.3, SI Sec. S3 | `0` | `0` | **PASS** |
+| 14 | Multi-dose studies count (p-BST core) | Sec. 4.3, Fig. 7c | `49` | `49` | **PASS** |
+| 15 | Mean modified doses m | Sec. 4.3, Fig. 7c | `4.10` | `4.10` | **PASS** |
 
-## 6. Cooling Validation & Counterfactuals
+## 6. Exact Harmonic Cooling & 300 K Sensitivity
 
 | # | Metric | Manuscript Location | Recomputed from CSV | Manuscript Cited | Status |
 | :-: | :--- | :--- | :---: | :---: | :---: |
-| 1 | Independent self-consistent quadratic cooling solver cross-check (15 modules + 22 scenarios) | Sec. 6.1–6.3, SI Sec. S2.4 | `max |ΔT| = (0.005 K, 0.005 K)` | `both < 0.010 K` | **PASS** |
-| 2 | Near-ambient cooling modules (T_h = 298–303 K) | Sec. 6.2, Table 3 | `11` | `11` | **PASS** |
-| 3 | Elevated-T_h control tests (323–350 K) | Sec. 6.2 | `4` | `4` | **PASS** |
-| 4 | Near-ambient retention range lower bound | Abstract, Sec. 6.2 | `72.0 %` | `72.0 %` | **PASS** |
-| 5 | Near-ambient retention range upper bound | Abstract, Sec. 6.2 | `85.2 %` | `85.2 %` | **PASS** |
-| 6 | Macro 127-pair retention min | Sec. 6.2 | `77.3 %` | `77.3 %` | **PASS** |
-| 7 | Macro 127-pair retention max | Sec. 6.2 | `85.2 %` | `85.2 %` | **PASS** |
-| 8 | Compact/micro-cooler (6 listed modules) retention min | Sec. 6.2 | `72.0 %` | `72.0 %` | **PASS** |
-| 9 | Compact/micro-cooler (6 listed modules) retention max | Sec. 6.2 | `77.1 %` | `77.1 %` | **PASS** |
-| 10 | Kim 2015 Te-MS measured ΔT_max | Sec. 6.2, Table 3 | `81.0 K` | `81.0 K` | **PASS** |
-| 11 | Kim 2015 Te-MS midpoint zT_couple | Table 3 | `1.216` | `1.217` | **PASS** |
-| 12 | Kim 2015 Te-MS ideal ΔT_max (mid) | Sec. 6.2, Table 3 | `98.5 K` | `98.5 K` | **PASS** |
-| 13 | Kim 2015 Te-MS retention η_ΔT | Sec. 6.2, Table 3 | `82.2 %` | `82.2 %` | **PASS** |
-| 14 | Kim 2015 Commercial Ingot ΔT_max | Sec. 6.2, Table 3 | `70.0 K` | `70.0 K` | **PASS** |
-| 15 | Kim 2015 Commercial Ingot retention η_ΔT | Table 3 | `85.2 %` | `85.2 %` | **PASS** |
-| 16 | Elevated-T_h inflation: Yang 2022 (300→350 K) | Sec. 6.2 | `+17.0 K` | `+17.0 K` | **PASS** |
-| 17 | Elevated-T_h inflation: Jin 2024 (298→347 K) | Sec. 6.2 | `+17.0 K` | `+17.0 K` | **PASS** |
-| 18 | Elevated-T_h inflation: Zhuang 2024 (298→348 K) | Sec. 6.2 | `+19.7 K` | `+19.7 K` | **PASS** |
-| 19 | Counterfactual Qin 2022 practical ΔT_max (n=0.80) | Sec. 6.3 | `56.5 K` | `56.5 K` | **PASS** |
-| 20 | Counterfactual Qin 2022 practical ΔT_max (n=1.20) | Sec. 6.3 | `65.4 K` | `65.4 K` | **PASS** |
-| 21 | Counterfactual Bano 2021 practical ΔT_max (n=0.80) | Sec. 6.3 | `61.6 K` | `61.6 K` | **PASS** |
-| 22 | Counterfactual Bano 2021 practical ΔT_max (n=1.20) | Sec. 6.3 | `70.3 K` | `70.3 K` | **PASS** |
-| 23 | Counterfactual Xing 2021 practical ΔT_max (n=0.80) | Sec. 6.3 | `63.3 K` | `63.3 K` | **PASS** |
-| 24 | Counterfactual Xing 2021 practical ΔT_max (n=1.20) | Sec. 6.3 | `71.9 K` | `71.9 K` | **PASS** |
-| 25 | Counterfactual Nozariasbmarz 2020 Type(I)-p (n=0.80) | Sec. 6.3 | `71.4 K` | `71.4 K` | **PASS** |
-| 26 | Counterfactual Nozariasbmarz 2020 Type(I)-p (n=1.20) | Sec. 6.3 | `79.6 K` | `79.6 K` | **PASS** |
-| 27 | Counterfactual Shen 2010 Hot-forged (n=0.80) | Sec. 6.3 | `72.1 K` | `72.1 K` | **PASS** |
-| 28 | Counterfactual Shen 2010 Hot-forged (n=1.20) | Sec. 6.3 | `80.3 K` | `80.3 K` | **PASS** |
-| 29 | Counterfactual Kim 2015* ideal ceiling (n=1.20) | Sec. 6.3 | `108.3 K` | `108.3 K` | **PASS** |
-| 30 | Counterfactual Kim 2015* practical ΔT_max (n=1.20) | Sec. 6.3 | `86.6 K` | `86.6 K` | **PASS** |
-| 31 | Counterfactual Zhou 2025 practical ΔT_max (n=0.80) | Sec. 6.3 | `78.1 K` | `78.1 K` | **PASS** |
-| 32 | Counterfactual Zhou 2025 practical ΔT_max (n=1.20) | Sec. 6.3 | `85.9 K` | `85.9 K` | **PASS** |
-| 33 | RT-anchored (Nozariasbmarz/Shen) vs. Bano 2021 right-shifted advantage (n=0.80) | Abstract, Sec. 6.3, Fig. 10b | `+9.8 to +10.5 K` | `+10–11 K (overall +10–13 K)` | **PASS** |
-| 34 | Mean regime advantage: RT-Anchored vs. Right-Shifted (n=0.80) | Abstract, Fig. 10b | `+10.18 K` | `+10–13 K` | **PASS** |
-| 35 | Advanced n-leg lift (zT_n: 0.80 → 1.20) across 11 p-BST alloys | Sec. 6.4 | `+7.82 to +8.93 K` | `+8–10 K` | **PASS** |
-
-## Technical Audit Notes & Filter Clarifications
-
-To guarantee complete reproducibility for peer reviewers and downstream users, five subtle filter definitions verified against `scripts/12_step2_backfill_closure_and_curves.py`–`scripts/15_step4_cooling_device_validation.py` and `scripts/plot_stage3_figures.py` are documented explicitly below:
-
-1. **Deduplication & Stable Tie-Breaking of 27 Modified Curves for Cross-Window Rank Inversions (Section 3.2, Fig. 4d)**: `curve_window_integrals.csv` contains 28 rows with `sample_role == 'mod'` covering both `300–350 K` and `300–450 K`, because Zhou et al. (2025, `10.1038/s41467-025-62611-2`) appears both as an audited multi-sample series (`Min Zhou 2025 | BST-1`, `BST-10`, etc.) and as a milestone visual curve (`Zhou 2025 | SGF-RM BST-1 (||SG)`). Excluding that overlapping visual milestone curve and applying deterministic stable sorting (`kind='mergesort'`, matching Python's built-in Timsort `sorted()` in `scripts/14_step3_migration_statistics.py` and `scripts/plot_stage3_figures.py`, which preserves DOI-sorted CSV order on the `zT_max = 1.23` tie between `Chul-hee Lee 2022 | Cu 0.07` and `Duo Liu 2022 | PBM x=0`) yields the exact **27 unique modified curves** and exact rank inversions (`-9`, `-8`, `-5`, `+4`, `+3`, `+3`).
-2. **Pisarenko Effective Mass Scope (`n = 49`, Section 4.1, Fig. 5c)**: The headline count `n = 49` and median $m_d^* = 1.26\,m_e$ (IQR `1.09–1.38 m_e`) reflect all High-Confidence Core records (`in_high_conf_core == True`) with room-temperature $(S, p_H)$ pairs (`48` p-BST + `1` n-BTS record `RT-119`). Restricting strictly to p-BST core alone gives `n = 48`, median `1.262 m_e` (IQR `1.093–1.372 m_e`), unchanged to two decimal places.
-3. **Left-Boundary Censoring Denominator (`n = 177`, Section 4.3, Fig. 7b)**: Across the 215-row database, `177` records have an evaluated `left_boundary_censored` boolean (`23` True + `154` False = `177`, i.e., `13.0%`), while `38` single-point or unreported-curve entries are `NaN`. Among `p-BST 主表` records with `T_max_K <= 310 K`, `18` of `20` (`90.0%`) are left-boundary censored. Note that p-BST records with numeric `T_max_K` total `169` (`190` p-BST rows total; the Fig. 2 caption shorthand `177` reflects the `177` censoring-evaluated records).
-4. **Compact / Micro-Cooler Retention Sub-Range (`72.0%–77.1%`, Section 6.2)**: Across all 11 near-ambient modules (`T_h = 298–303 K`), retention spans `72.0%–85.2%` (`Macro` 127-pair modules: `77.3%–85.2%`). The cited `72.0%–77.1%` cluster corresponds specifically to the 6 compact/micro-coolers enumerated in Section 6.2 (`Qiu 2019 Micro-SLM`, `Yang 2022`, `Jin 2024`, `Zhuang 2024`, `Liu 2025`, `Li 2026`); the 7th compact module (`Zhao 2025`, 7-pair pristine $\mathrm{Bi}_{0.3}\mathrm{Sb}_{1.7}\mathrm{Te}_3$) achieves `81.1%` as listed in Table 3.
-5. **Minor Table-Summary Scope Clarifications (Tables 2 & 4)**:
-   - In **Table 2** (bottom row, `RT Left-Shift Quadrant`, `N = 25`), `T_max = 320.0 K`, `zT_max = 1.18`, `zT_300K = 1.18`, and `R_RT = 1.000` match `bst_physics_recalculated.csv` (`material_type == 'p-BST 主表'` & `migration_quadrant == '室温左移增效型'`) identically. For the sparse Hall sub-sample (`n = 9` reporting $p_H$ within those 25 rows), the exact CSV median is `2.80 × 10^19 cm^-3` (mean `2.35 × 10^19 cm^-3`; mean of all `p-BST` with `T_max <= 325 K` is `2.16 × 10^19 cm^-3`, vs. `2.15` printed in Table 2).
-   - In **Table 4** (`p-Type Quality Factor` baseline cell), `μ_W = 432 cm^2 V^-1 s^-1` and `B_SPB = 0.53` (`0.526`) are exact High-Confidence Core medians, while `κ_res,SPB ≈ 0.65 W m^-1 K^-1` corresponds to the RT left-shifted p-BST quadrant median (`0.654 W m^-1 K^-1`; all-core median is `0.553 W m^-1 K^-1`).
+| 1 | Independent exact harmonic quadratic solver check (19 tests + 24 scenarios) | Sec. 6.1–6.3, SI Sec. S2.4 | `max |ΔT| = (0.0049 K, 0.0049 K)` | `both < 0.010 K` | **PASS** |
+| 2 | Near-ambient cooling modules (T_h = 298–303 K) | Abstract, Sec. 6.2, Table 3 | `12` | `12` | **PASS** |
+| 3 | Elevated-T_h module tests (323–350 K) | Sec. 6.2 | `7` | `7` | **PASS** |
+| 4 | Midpoint retention lower bound (Li 2024) | Abstract, Sec. 6.2, Table 3 | `71.2 %` | `71.2 %` | **PASS** |
+| 5 | Midpoint retention upper bound (Kim 2015) | Abstract, Sec. 6.2, Table 3 | `85.7 %` | `85.7 %` | **PASS** |
+| 6 | Full zT_n-bracket retention lower bound | Abstract, Sec. 6.2 | `69.6 %` | `69.6 %` | **PASS** |
+| 7 | Full zT_n-bracket retention upper bound | Abstract, Sec. 6.2 | `89.9 %` | `89.9 %` | **PASS** |
+| 8 | Kim 2015 harmonic (zT)_pair | Table 3 | `1.131` | `1.131` | **PASS** |
+| 9 | Kim 2015 harmonic ideal ΔT_max | Sec. 6.2, Table 3 | `94.5 K` | `94.5 K` | **PASS** |
+| 10 | Kim 2015 harmonic retention | Sec. 6.2, Table 3 | `85.7 %` | `85.7 %` | **PASS** |
+| 11 | Zhao 2025 verbatim ΔT_max at 300 K | Sec. 6.2, Table 3 | `70.4 K` | `70.4 K` | **PASS** |
+| 12 | Li 2024 127-pair ΔT_max at 300 K | Sec. 6.2, Table 3 | `65.0 K` | `65.0 K` | **PASS** |
+| 13 | Jin 2024 p-leg T_max (0.50 mol% CsPbI3) | Sec. 6.2, Table 3 | `398.0 K` | `398.0 K` | **PASS** |
+| 14 | 300 K sensitivity: Qin 2022 (commercial_n0.80) | Sec. 6.3, Fig. 10b | `55.7 K` | `55.7 K` | **PASS** |
+| 15 | 300 K sensitivity: Bano 2021 (commercial_n0.80) | Sec. 6.3, Fig. 10b | `59.0 K` | `59.0 K` | **PASS** |
+| 16 | 300 K sensitivity: Jin 2024 (commercial_n0.80) | Sec. 6.3, Fig. 10b | `70.2 K` | `70.2 K` | **PASS** |
+| 17 | 300 K sensitivity: Shin 2018 (commercial_n0.80) | Sec. 6.3, Fig. 10b | `71.2 K` | `71.2 K` | **PASS** |
+| 18 | 300 K sensitivity: Zhou 2025 (commercial_n0.80) | Sec. 6.3, Fig. 10b | `75.1 K` | `75.1 K` | **PASS** |
+| 19 | 300 K sensitivity: Nozariasbmarz 2020 (commercial_n0.80) | Sec. 6.3, Fig. 10b | `70.8 K` | `70.8 K` | **PASS** |
+| 20 | 300 K sensitivity: Kim 2015 (commercial_n0.80) | Sec. 6.3, Fig. 10b | `75.6 K` | `75.6 K` | **PASS** |
+| 21 | 300 K sensitivity: Kim 2015 (advanced_n1.20) | Sec. 6.3, Fig. 10b | `85.9 K` | `85.9 K` | **PASS** |
+| 22 | Harmonic n-leg lift (0.80 → 1.20) across 12 p-BST scenarios | Sec. 6.4 | `+7.0 to +10.3 K` | `+7.0–10.3 K` | **PASS** |
