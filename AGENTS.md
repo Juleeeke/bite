@@ -17,13 +17,16 @@
 | 审稿反馈 | [nc_reviewer_feedback @ 5014b8a](https://github.com/Juleeeke/bite/tree/5014b8aae181e3a6585d3340e3acef103dd4b4f6)，`docs/nc_reviewer_feedback.md` |
 | 扩充文献库、检索资料、报告与入库脚本 | [supplement_literature_database @ 6ed8060](https://github.com/Juleeeke/bite/tree/6ed8060ead48180ade6ddf5fc5b00014c272524d)，`data/`、`docs/`、`scripts/` |
 | 早期证据 JSON、复核工作簿、读图和脚本 | [archive/research-artifacts @ c32bb99](https://github.com/Juleeeke/bite/tree/c32bb9965b55ea569483b97c51fccd02642a27c1)，`data/localization/research/`、`data/localization/read_all/` |
+| 本项目自撰旧稿、投稿稿及补充材料 PDF | [archive/manuscript-pdfs @ 5fbb89d](https://github.com/Juleeeke/bite/tree/5fbb89d44d8611788d86ac4f2e004d585ce963fb/manuscript-pdfs)，`manuscript-pdfs/README.md` 按原路径和旧提交索引 |
 
-- 只读取需要的路径。例：`git fetch origin feat/zt-peak-migration-rt` 后运行 `git show 764665c:docs/handoff.md`。也可以直接打开上表的固定快照。
-- 所有 PDF（论文、稿件、图件及内嵌附件）仅在本机保留，禁止上传 GitHub。公开归档中的 `deep_review_comments.html` 保留意见与文本，内嵌 PDF 见本机原件。
+- 只读取需要的路径。例如先运行 `git fetch origin feat/zt-peak-migration-rt` 后运行 `git show 764665c:docs/handoff.md`。也可以直接打开上表的固定快照。
+- 下载的引用论文原版 PDF 由 Zotero 管理，禁止上传到 GitHub。这也适用于藏在 HTML 或压缩包里的原版附件。
+- 项目自己撰写并导出的稿件 PDF 可以上传。旧稿存入 `archive/manuscript-pdfs` 的 `manuscript-pdfs/`。先在该目录的索引找到版本，再从 GitHub 打开或下载对应 PDF。
+- 公开归档中的 `deep_review_comments.html` 保留审稿意见。内嵌的自撰稿与归档中的 `NC_Submission_English_Complete.pdf` 字节相同。
 - 本机原件归档为项目旁的 `../综述-归档/2026-12-27/`，含 `primary/`、`worktrees/` 及 SHA-256 清单 `manifest.json`。原始 PDF、完整阅读文本缓存和本机 Zotero 映射及导出可在该归档中按原相对路径恢复。
 
 ## 工具与交付
 
-- Python ≥ 3.11。使用项目的 `.venv/bin/python`。单文件测试例：`.venv/bin/python -m pytest -q tests/test_local_review.py`。
+- Python ≥ 3.11。使用项目的 `.venv/bin/python`。单文件测试可运行 `.venv/bin/python -m pytest -q tests/test_local_review.py`。
 - AI 协作提交在提交信息中使用实际代理署名的 `Co-authored-by`。
-- Word/DOCX 禁用段首项目符号。用普通段落或文字序号分层。检查正文、表格、页眉页脚及所用样式的 `w:keepNext`、`w:keepLines`、`w:pageBreakBefore` 均无启用值；分页使用手动分页符或分节符。交付前实际渲染并逐页复核。
+- Word/DOCX 禁用段首项目符号。用普通段落或文字序号分层。检查正文、表格、页眉页脚及所用样式的 `w:keepNext`、`w:keepLines`、`w:pageBreakBefore` 均无启用值。分页使用手动分页符或分节符。交付前实际渲染并逐页复核。
