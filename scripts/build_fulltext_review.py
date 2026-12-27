@@ -82,9 +82,9 @@ with (out/'全库索引.csv').open('w',encoding='utf-8-sig',newline='') as f:
     writer=csv.writer(f)
     writer.writerow(fields)
     writer.writerows(rows)
-md=['# 本地全文精读目录',f'已有 **{sum(done.values())} / {len(info)}** 篇精读记录。统计以本地唯一 PDF 文件为准，关联研究可能共用样本。','[筛选与复算工作簿](../data/processed/fulltext/全库精读.xlsx)　[索引 CSV](../data/processed/fulltext/全库索引.csv)　[核心数据](核心14篇复核.md)　[文章结构](综述结构与推进.md)',
+md=['# 本地全文精读目录',f'已有 **{sum(done.values())} / {len(info)}** 篇精读记录。统计以本地唯一 PDF 文件为准，关联研究可能共用样本。','[筛选与复算工作簿](../data/processed/fulltext/全库精读.xlsx)　[索引 CSV](../data/processed/fulltext/全库索引.csv)　[核心数据](核心14篇复核.md)　[文章结构](https://github.com/Juleeeke/bite/blob/764665c6d77634b35fa11d606ab73c808f8f789a/docs/综述结构与推进.md)',
     '点击主题读笔记，点击编号看原文。页码为 PDF 文件顺序。按综述问题提取方法、主要证据和适用边界，选取关键表格与曲线复算。图估用于检查量级，坐标标定与同温插值另注。in_review 为 AI 对照原文后的候选，尚未人工签字。索引保留项目题录和文件指纹。']
-md.insert(1,'[阅读结论与证据取舍](全库证据与写作决策.md)　[方向与参照图](../data/processed/fulltext/方向与参照.pdf)')
+md.insert(1,'[阅读结论与证据取舍](https://github.com/Juleeeke/bite/blob/764665c6d77634b35fa11d606ab73c808f8f789a/docs/全库证据与写作决策.md)　[方向与参照图](../data/processed/fulltext/方向与参照.pdf)')
 md=['\n\n'.join(md),'']
 for g,tag in groups.items():
     md.extend([f'## {g}　{tag}　{done[g]}/{total[g]}','','| 原文 | 作者与年 | 精读主题 | 证据 | 条目 |','|---|---|---|---|---|'])

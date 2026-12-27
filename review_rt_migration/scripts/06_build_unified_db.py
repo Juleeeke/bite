@@ -314,7 +314,7 @@ for idx_i, r in v4.iterrows():
 
 # --- PART B: Additional exact tables from codex_track/08_pn_scope/双型复算.csv & 243_室温与峰值.csv ---
 # 1) 10.1080/27660400.2025.2586299 (already has p-BST A-axis in v4; add p-BST C-axis + n-BTS A & C axes!)
-pn = pd.read_csv("codex_track/08_pn_scope/双型复算.csv")
+pn = pd.read_csv("review_rt_migration/data/inputs/双型复算.csv")
 # p-BST C-axis: HP (ctrl) vs SPS (mod)
 make_record(
     doi="10.1080/27660400.2025.2586299", material_type="p-BST 主表",

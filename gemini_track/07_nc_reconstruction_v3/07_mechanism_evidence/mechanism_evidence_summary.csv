@@ -1,8 +1,0 @@
-primary_mechanism_family,n_papers_total,n_strict_codir_singlefactor,n_direct_micro_AND_model_pass,n_te_stability_repro,n_joint_C1_C8_all_RT15,n_joint_C1_C8_conflictfree_RT15,n_joint_all9_RT_gt15,max_criteria_of_9,v3_evidence_grade,qualifying_C1_C8_clean_ids,qualifying_C1_C8_all_ids,all_paper_ids
-Interface_and_Nanoprecipitate_Phonon_Scattering,16,9,7,7,2,2,0,8,Grade_B_Provisional_C1_C8_NotDecoupled,P001;P051,P001;P051,P001;P007;P051;P097;P129;P134;P179;P183;P218;P222;P231;P250;P253;P287;P291;P295
-Dislocation_Strain_Phonon_Scattering,11,5,6,6,1,0,0,8,Grade_C_Suggestive_Incomplete,,P214,P008;P011;P014;P020;P102;P159;P196;P202;P205;P214;P252
-Grain_Boundary_and_Nanostructure_Scattering,9,2,5,2,0,0,0,7,Grade_C_Suggestive_Incomplete,,,P024;P025;P096;P099;P167;P185;P245;P259;P286
-Point_Defect_and_Carrier_Optimization,8,0,6,3,0,0,0,6,Grade_D_Unverified_or_Confounded,,,P004;P038;P040;P135;P168;P176;P180;P204
-Band_Engineering_and_Electronic_Scattering,4,0,2,2,0,0,0,7,Grade_D_Unverified_or_Confounded,,,P009;P161;P187;P251
-Bipolar_Suppression_and_Carrier_Tuning,4,3,0,1,0,0,0,7,Grade_C_Suggestive_Incomplete,,,P211;P225;P248;P278
-Process_and_Texture_Control,1,0,0,0,0,0,0,3,Grade_D_Unverified_or_Confounded,,,P147

@@ -1,5 +1,0 @@
-panel,series,start_K,end_K,points,anchor,mean_zT,mean_Z_times_mean_T
-Qin_Fig4f_zT,delta=0.00 (black),303.15,523.15,10,,0.8724090909090909,0.952790761251463
-Qin_Fig4f_zT,delta=-0.03 (blue),303.15,523.15,10,,0.8950659090909091,0.8996298691385073
-Lee_Fig7a_ZT,BST (black),300.0,500.0,5,300 K from audit_batch0 ctrl_vals.zT_RT=1.02 (missing pixel),0.7121999999999999,0.7715692857142856
-Lee_Fig7a_ZT,BSTCu0.05 (blue),300.0,500.0,6,,1.16800625,1.186577349439776
