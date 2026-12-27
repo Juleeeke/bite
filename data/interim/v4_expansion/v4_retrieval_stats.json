@@ -1,0 +1,110 @@
+{
+  "retrieved_at": "2026-12-25T20:17:43Z",
+  "openalex_total_raw": 4103,
+  "openalex_unique_dois": 2812,
+  "crossref_priority_lookups": 35,
+  "crossref_classic_searches": 125,
+  "crossref_supplement": 280,
+  "combined_raw_records": 4543,
+  "openalex_queries": {
+    "S1_core_ta": {
+      "stage": "core",
+      "description": "Core Bi_xSb_{2-x}Te_3 / BiSbTe / bismuth antimony telluride thermoelectrics (all years)",
+      "filter": "title_and_abstract.search:(\"Bi0.5Sb1.5Te3\" OR \"Bi0.4Sb1.6Te3\" OR \"Bi0.3Sb1.7Te3\" OR \"Bi0.48Sb1.52Te3\" OR \"BixSb2-xTe3\" OR \"BiSbTe\" OR \"Bi-Sb-Te\" OR \"bismuth antimony telluride\") AND thermoelectric",
+      "total_available": 1488,
+      "fetched_count": 1488,
+      "remaining_credits": "750",
+      "from_cache": false
+    },
+    "S2_core_parens": {
+      "stage": "core",
+      "description": "Parentheses solid-solution formulas (Bi,Sb)2Te3 / Bi2Te3-Sb2Te3 (all years)",
+      "filter": "title_and_abstract.search:(\"(Bi,Sb)2Te3\" OR \"Bi2Te3-Sb2Te3\" OR \"Sb2Te3-Bi2Te3\") AND thermoelectric",
+      "total_available": 405,
+      "fetched_count": 405,
+      "remaining_credits": "720",
+      "from_cache": false
+    },
+    "S3_device_module": {
+      "stage": "device_g4",
+      "description": "Device/module efficiency, cooling dTmax, unicouple, barrier layer (G4/G5)",
+      "filter": "title_and_abstract.search:(\"Bi0.5Sb1.5Te3\" OR \"Bi0.4Sb1.6Te3\" OR \"BiSbTe\" OR \"Bi-Sb-Te\" OR \"bismuth antimony telluride\" OR \"Bi2Te3\") AND thermoelectric AND (\"conversion efficiency\" OR \"module efficiency\" OR \"cooling performance\" OR \"maximum temperature difference\" OR \"unicouple\" OR \"barrier layer\")",
+      "total_available": 655,
+      "fetched_count": 655,
+      "remaining_credits": "680",
+      "from_cache": false
+    },
+    "S4_reviews_2018_2026": {
+      "stage": "reviews",
+      "description": "Competing reviews, roadmaps, perspectives on Bi2Te3/BiSbTe (2018-2026)",
+      "filter": "title_and_abstract.search:(\"Bi2Te3\" OR \"bismuth telluride\" OR \"bismuth antimony telluride\" OR \"BiSbTe\") AND thermoelectric AND (review OR roadmap OR perspective),publication_year:2018-2026",
+      "total_available": 218,
+      "fetched_count": 218,
+      "remaining_credits": "660",
+      "from_cache": false
+    },
+    "S5_gap_dft_ml": {
+      "stage": "gap_dft_ml",
+      "description": "DFT, first-principles, Boltzmann transport, machine learning on BST",
+      "filter": "title_and_abstract.search:(\"Bi0.5Sb1.5Te3\" OR \"BiSbTe\" OR \"Bi-Sb-Te\" OR \"bismuth antimony telluride\" OR \"(Bi,Sb)2Te3\") AND thermoelectric AND (\"first-principles\" OR \"DFT\" OR \"density functional\" OR \"machine learning\" OR \"formation energy\" OR \"Boltzmann\")",
+      "total_available": 58,
+      "fetched_count": 58,
+      "remaining_credits": "650",
+      "from_cache": false
+    },
+    "S6_gap_ntype_pair": {
+      "stage": "gap_ntype",
+      "description": "n-type Bi2Te2.7Se0.3 / Bi2Te3-xSex counterpart pairing for BST modules",
+      "filter": "title_and_abstract.search:(\"Bi2Te2.7Se0.3\" OR \"Bi2Te2.8Se0.2\" OR \"Bi2Te3-xSex\") AND (\"Bi0.5Sb1.5Te3\" OR \"Bi0.4Sb1.6Te3\" OR \"BiSbTe\" OR \"p-type\" OR module OR unicouple) AND thermoelectric",
+      "total_available": 184,
+      "fetched_count": 184,
+      "remaining_credits": "640",
+      "from_cache": false
+    },
+    "S7_gap_aging_mech": {
+      "stage": "gap_g3_g5",
+      "description": "Thermal cycling, aging, stability, reliability, flexural/compressive strength",
+      "filter": "title_and_abstract.search:(\"Bi0.5Sb1.5Te3\" OR \"Bi0.4Sb1.6Te3\" OR \"BiSbTe\" OR \"Bi2Te3\") AND thermoelectric AND (\"thermal cycling\" OR \"long-term stability\" OR aging OR ageing OR \"service life\" OR reliability OR \"flexural strength\" OR \"compressive strength\")",
+      "total_available": 295,
+      "fetched_count": 295,
+      "remaining_credits": "620",
+      "from_cache": false
+    },
+    "S8a_gap_cost_recycle_top": {
+      "stage": "gap_cost_recycle",
+      "description": "Recycling, sustainability, LCA, cost, Te scarcity (top-cited 200)",
+      "filter": "title_and_abstract.search:(\"bismuth telluride\" OR \"Bi2Te3\" OR \"BiSbTe\" OR \"tellurium\") AND thermoelectric AND (recycling OR recycled OR sustainability OR \"life cycle\" OR scarcity OR circular OR recovery)",
+      "total_available": 727,
+      "fetched_count": 200,
+      "remaining_credits": "610",
+      "from_cache": false
+    },
+    "S8b_gap_cost_recycle_recent": {
+      "stage": "gap_cost_recycle",
+      "description": "Recycling, sustainability, LCA, cost, Te scarcity (2021-2026 top-cited 200)",
+      "filter": "title_and_abstract.search:(\"bismuth telluride\" OR \"Bi2Te3\" OR \"BiSbTe\" OR \"tellurium\") AND thermoelectric AND (recycling OR recycled OR sustainability OR \"life cycle\" OR scarcity OR circular OR recovery),publication_year:2021-2026",
+      "total_available": 461,
+      "fetched_count": 200,
+      "remaining_credits": "600",
+      "from_cache": false
+    },
+    "S9a_gap_scale_mfg_top": {
+      "stage": "gap_scale_mfg",
+      "description": "Scalable manufacturing, batch, reproducibility, AM/3D printing (top-cited 200)",
+      "filter": "title_and_abstract.search:(\"Bi0.5Sb1.5Te3\" OR \"Bi0.4Sb1.6Te3\" OR \"BiSbTe\" OR \"Bi2Te3\") AND thermoelectric AND (\"scalable\" OR \"batch\" OR \"reproducibility\" OR \"industrial\" OR \"mass production\" OR \"large-scale\" OR \"additive manufacturing\" OR \"3D printing\")",
+      "total_available": 857,
+      "fetched_count": 200,
+      "remaining_credits": "590",
+      "from_cache": false
+    },
+    "S9b_gap_scale_mfg_2023_2026": {
+      "stage": "gap_scale_mfg",
+      "description": "Scalable manufacturing, batch, reproducibility, AM/3D printing (2023-2026)",
+      "filter": "title_and_abstract.search:(\"Bi0.5Sb1.5Te3\" OR \"Bi0.4Sb1.6Te3\" OR \"BiSbTe\" OR \"Bi2Te3\") AND thermoelectric AND (\"scalable\" OR \"batch\" OR \"reproducibility\" OR \"industrial\" OR \"mass production\" OR \"large-scale\" OR \"additive manufacturing\" OR \"3D printing\"),publication_year:2023-2026",
+      "total_available": 353,
+      "fetched_count": 200,
+      "remaining_credits": "580",
+      "from_cache": false
+    }
+  }
+}

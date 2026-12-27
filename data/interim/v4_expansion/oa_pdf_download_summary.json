@@ -1,0 +1,38 @@
+{
+  "fetched_at": "2026-12-25T20:26:39Z",
+  "total_targets": 53,
+  "downloaded_verified_pdf": 12,
+  "manual_oa_or_blocked": 41,
+  "by_group": {
+    "curated_v4": {
+      "downloaded": 10,
+      "manual_oa_or_blocked": 37
+    },
+    "extra_g4_device": {
+      "downloaded": 2,
+      "manual_oa_or_blocked": 4
+    }
+  },
+  "by_publisher_downloaded": {
+    "MDPI": 4,
+    "Wiley": 2,
+    "Elsevier": 2,
+    "AAAS": 1,
+    "ACS": 1,
+    "RSC": 1,
+    "Institute for Environmental Nanotechnology": 1
+  },
+  "by_publisher_missed": {
+    "Wiley": 16,
+    "Elsevier": 15,
+    "Springer Nature": 3,
+    "ACS": 2,
+    "RSC": 1,
+    "AIP": 1,
+    "Hindawi Publishing Corporation": 1,
+    "Unknown": 1,
+    "Oxford University Press": 1
+  },
+  "total_size_mb": 61.07,
+  "db_pdf_paths_synced": 12
+}
