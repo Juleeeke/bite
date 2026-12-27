@@ -1,0 +1,136 @@
+{
+  "pdf_filename": "BST_2025_10.64589_juri_207994_机构存档稿.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.64589_juri_207994_机构存档稿.pdf",
+  "doi": "10.64589/juri/207994",
+  "num_pages": 8,
+  "figures": [
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 1",
+      "caption": "Figure 1) was used to capture differ-"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Schematic of hybrid solar energy converter attached with"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 2",
+      "caption": "Figure 2 shows a schematic of the"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 2",
+      "caption": "Figure 2. Schematic of designed unit CSTEG module"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 2",
+      "caption": "Fig. 3, are critical for"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 2",
+      "caption": "Figure 3(a) illustrates the ZT profiles of p-type Bi0.5Sb1.5Te3"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 3",
+      "caption": "Figure 3. (a) ZT, (b) Electrical conductivity, (c) Thermal conductivity, (d) Seebeck coefficient graph against temperature for Bi0.4Te1.6Te3 15,"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 4",
+      "caption": "Fig. 4(b), in the TEG."
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 5",
+      "caption": "Figure 4. (a) Thermal distribution and (b) voltage distribution of the designed TEG"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 5",
+      "caption": "Figure 5(a) shows the variation in the terminal voltage with"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 5",
+      "caption": "Figure 5(b) and 5(c). These results show a"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 5",
+      "caption": "Fig. 6 shows the power"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 5",
+      "caption": "Fig. 6(b) and Fig. 6(c), respectively."
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 5",
+      "caption": "Figure 5. Graphs of (a) load terminal voltage vs. load resistance, (b) load current vs. resistance (c) load Current vs. terminal voltage"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 6",
+      "caption": "Figure 6. Graphs of (a) power vs. load resistance, (b) power vs. terminal voltage, and (c) power vs. load current"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 6",
+      "caption": "Figure 7. Graphs of (a) efficiency vs. load resistance, (b) efficiency vs. terminal voltage, and (c) efficiency vs. load current"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 6",
+      "caption": "Figure 7 shows the efficiency"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 6",
+      "caption": "Figure 7(a)], ter-"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 6",
+      "caption": "Figure 7(b)], and load current [Figure 7(c)], each"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 6",
+      "caption": "Fig. 7(b) and Fig. 7(c)."
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 2",
+      "caption": "Table 1 presents the"
+    },
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 2",
+      "caption": "Table 1. Geometrical measurement of designed CSTEG"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.64589/juri/207994",
+      "source_page": "p. 1",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "ABSTRACT\nAconcentratedsolarthermoelectricgenerator(CSTEG)isalow-maintenance,silentsystemthatconvertsfocusedsolarheatenergy\nintoelectricity.However,itsapplicationsareconstrainedbylowefficiency,highmaterialcosts,andcomplexthermalmanagement.\nInthisstudy,aCSTEGwasdesignedandsimulatedinCOMSOLtooperatebetween473Kand353K.EachlegoftheCSTEG\nwassegmentedintotwoparts,andmaterialswithahighdimensionlessfigureofmerit(ZT)valuewereusedtoenhanceefficiency.\nCompounds melt-spun with excess Te (Te-MS) (Bi Sb Te ) and zone-melted Bi Sb Te after hot deformation (HD-A-\n0.5 1.5 3 0.4 1.6 3\nSb1.6)wereusedasthep-typematerials.Bi Te -10wt%nanocompositesandpolycrystallineBi Te Se alloywereusedasthe\n2 3 2 2.3 0.7\nn-typematerials.Thesimulationyieldedanopen-circuitvoltageof46.2mV,amaximumpowerof28.32mW,andaconversioneffi-\nciencyof5.69%.TheseresultshighlightthepotentialofmaterialsegmentationandselectioninenhancingCSTEGperformancefor\nconcentratedsolarapplications."
+        ],
+        [
+          "Keywords: solarTEG,COMSOL,thermoelectric,CSTEG"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": []
+}

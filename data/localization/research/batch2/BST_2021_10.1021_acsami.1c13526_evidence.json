@@ -1,0 +1,205 @@
+{
+  "pdf_filename": "BST_2021_10.1021_acsami.1c13526.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.1021_acsami.1c13526.pdf",
+  "doi": "10.1021/acsami.1c13526",
+  "num_pages": 10,
+  "figures": [
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 2",
+      "caption": "Figure 1."
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Routine of the synthesis processes of the BST−IB printed"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 3",
+      "caption": "Figure 2)."
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 3",
+      "caption": "Figure S1). The ﬁlm is found to be a"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 3",
+      "caption": "Figure 2a indicates that the printed"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 3",
+      "caption": "Figure 2b."
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 3",
+      "caption": "Figure 2c. It can be seen that the electron density"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 3",
+      "caption": "Figure 3a. To understand the microstructures and"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 3",
+      "caption": "Figure 3d)."
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 3",
+      "caption": "Figure 2. RT XRD patterns of the ﬁlms (1 −x)BST−(x)IB for x = 0, x = 0.10, and x = 1 (a). The XRD pattern with Rietveld reﬁnement results of"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 4",
+      "caption": "Figure S4d), there is a clear contrast between the Bi-Sb-"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 4",
+      "caption": "Figure\n4a. It is found that the ﬁlms with 0.05 ≤x < 0.2 exhibit S"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 4",
+      "caption": "Figure 4b−d. The RT transport parameters of the"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 4",
+      "caption": "Figure 3. Morphology of the printed ﬁlm for x = 0.10 using WLI (a). Electron microscopy investigation of the Bi0.5Sb1.5Te-Cu2‑δSe ink composite."
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 5",
+      "caption": "Figure 5."
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 5",
+      "caption": "Figure 5a). The pristine with x = 0"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 5",
+      "caption": "Figure 5b)."
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 5",
+      "caption": "Figure 4. Composition-dependent Seebeck coeﬃcients of the printed ﬁlms sintered at 623 and 703 K (a). The Seebeck coeﬃcient value is"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 6",
+      "caption": "Figure 5c). The"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 6",
+      "caption": "Figure 5d. The highest power factor value of ∼18 μW cm−1"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 6",
+      "caption": "Figure 6. The ZT is found to"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 6",
+      "caption": "Figure 5. Variation of TE parameters S (a), σ (b), and the estimated κ of the printed materials (c) with temperatures from 300 to 400 K of the"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 6",
+      "caption": "Figure 6. Estimated temperature-dependent ﬁgure-of-merit for all the ﬁlms for x = to 1.0. The highest ZT of >1.5 is estimated by the ﬁlms with x ="
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 7",
+      "caption": "Figure S5). The working principle"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 7",
+      "caption": "Figure 7. An open-circuit voltage of 14 mV"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 7",
+      "caption": "Figure 7. Printed BST-based ﬁlm and print-TEG (a). The variation of output voltage (b) and output power (c) of the print-TEG with the current"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 8",
+      "caption": "Figure S6). The"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 8",
+      "caption": "Figure S1), morphological and"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 8",
+      "caption": "Figure S5), and Seebeck coeﬃcient per thermocouple"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 8",
+      "caption": "Figure S6) (PDF)"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 4",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 5",
+      "caption": "Table 1. RT Transport Parameters, Hall Carrier Mobility"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 8",
+      "caption": "Table 2. However, the"
+    },
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 8",
+      "caption": "Table 2. Maximum Power Output per Thermocouple for Currently Reported Printed TEGs"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 1",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "a\ndehsilbup\nABSTRACT: It has been a substantial challenge to develop a printed\nthermoelectric (TE) material with a figure-of-merit ZT > 1. In this work, high\nZT p-type Bi Sb Te -based printable TE materials have been advanced by\n0.5 1.5 3 interface modification of the TE grains with a nonstoichiometric β-Cu 2‑δSe-based erahs\ninorganic binder (IB) through a facile printing−sintering process. As a result, a yletamitigel\nveryhighTEpowerfactorof∼17.5μWcm −1K −2forap-typeprintedmaterialis\nattained in the optimized compounds at room temperature (RT). In addition, a\nhigh ZT of ∼1.2 at RT and of ∼1.55 at 360 K is realized using thermal\nconductivity(κ)ofapelletmadeofthepreparedprintablematerialcontaining10 ot\nwoh\nwt%ofIB.Usingthesamematerialforp-typeTElegsandsilverpasteforn-type\nTElegs,aprintedTEgenerator(print-TEG)offourthermocoupleshasbeenfabricatedfordemonstration.Anopen-circuitvoltage no\n(V ) of 14 mV and a maximum power output (P ) of 1.7 μW are achieved for ΔT = 40 K for the print-TEG. snoitpo\nOC max\nKEYWORDS: printed thermoelectrics, high ZT, Bi-Sb-Te alloy, Cu Se, printed TEGs\n2\nro"
+        ],
+        [
+          "f\nse"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1021/acsami.1c13526",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal conductivities of the printed",
+      "context_snippet": "ﬂash method. It should be noted that because of the diﬃculties in measuring the in-plane thermal conductivities of the printed ﬁlms using a thin-ﬁlm analyzer setup, we adopted the above- mentioned procedure to estimate the κ v",
+      "verification_status": "unverified"
+    }
+  ]
+}

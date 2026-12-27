@@ -1,0 +1,182 @@
+{
+  "pdf_filename": "BST_2024_10.1039_d4ta03062a_arXiv预印本.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2024_10.1039_d4ta03062a_arXiv预印本.pdf",
+  "doi": "10.1039/d4ta03062a",
+  "num_pages": 10,
+  "figures": [
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 2",
+      "caption": "Fig. 1C). In addition,"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 2",
+      "caption": "Fig. 1 A) Workflow of the machine learning-assisted extrusion printing of thermoelectric inks, including the four input variables listed in box 1 and three out"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 3",
+      "caption": "Fig. 1A, the manufacturing process contains four"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 4",
+      "caption": "Fig. 1A"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 4",
+      "caption": "Fig. 2 Room-temperature thermoelectric properties vs. experimental number (details of each experimental variable are summarized in Table S1). A) Electrical"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 5",
+      "caption": "Fig. 1B, the incorporation"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 5",
+      "caption": "Fig. S13), influencing"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 5",
+      "caption": "Fig. 2A. The thermoelectric power factor shows"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 5",
+      "caption": "Fig. 2B). The parity plot depicted in Fig."
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 5",
+      "caption": "Fig. 2D). Figs. S6"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 5",
+      "caption": "Fig. 3B). The room-temperature thermal"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 6",
+      "caption": "Fig. 3E). XRD"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 6",
+      "caption": "Fig. 3F indicate negligible variations among"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 6",
+      "caption": "Fig. 4A. The optimized ink with the rheological"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 6",
+      "caption": "Fig. 3 A-B) Temperature-dependent electrical conductivity, Seebeck coefficient, and power factor. C-D) Scanning electron microscope (SEM) images of the"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 7",
+      "caption": "Fig. 4B). The successful printing of the inclined tubes"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 7",
+      "caption": "Fig. S10 in the supporting"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 7",
+      "caption": "Fig. 4 Printed 3D complex structures. A) Before and after optimization. (scale bar 4 mm) B) Complex 3D structures. (scale bar 4 mm) Comparison of samples"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 4",
+      "caption": "Table S1). A) Electrical"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 5",
+      "caption": "Table S1 in the supporting information."
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 5",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "The initial 15 data points were strategically chosen across a"
+        ],
+        [
+          "diverse range of input parameters related to ink formulation"
+        ],
+        [
+          "and printing parameters to effectively train the GPR model,"
+        ],
+        [
+          "enhancing its ability to detect key trends and interactions. An"
+        ],
+        [
+          "additional 9 data points were selected sequentially using BO to"
+        ],
+        [
+          "develop a probabilistic model that predicts performance and"
+        ],
+        [
+          "identifies optimal areas for improvement."
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "zT of 1.3",
+      "context_snippet": "materials under the optimized conditions exhibit an ultrahigh room temperature zT of 1.3, which is by far the highest in the printed thermoelectric materials. The machine learning-guided",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 2",
+      "property_category": "zt",
+      "matched_text": "zT of 1.3",
+      "context_snippet": "printing. An ultrahigh thermoelectric power factor of about 3000 µWm-1K-2 and zT of 1.3 at room temperature is demonstrated by extrusion printing with these optimized inks, which is amon",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 6",
+      "property_category": "zt",
+      "matched_text": "zT of 1.3",
+      "context_snippet": "do not adjust margins Please do not adjust margins method. A room-temperature zT of 1.3 is obtained for the printed samples under the optimized conditions, which is among the highest in",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 7",
+      "property_category": "zt",
+      "matched_text": "zT of 1.3",
+      "context_snippet": "performances. An ultrahigh thermoelectric power factor of 3000 µWm-1K-² and zT of 1.3 at room temperature were achieved, which is significantly higher than the performance of previous",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/d4ta03062a",
+      "source_page": "p. 7",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 3000 µW",
+      "context_snippet": "ls with enhanced thermoelectric performances. An ultrahigh thermoelectric power factor of 3000 µWm-1K-² and zT of 1.3 at room temperature were achieved, which is significantly higher than the per",
+      "verification_status": "unverified"
+    }
+  ]
+}

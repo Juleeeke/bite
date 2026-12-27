@@ -1,0 +1,354 @@
+{
+  "pdf_filename": "BST_2008_10.1016_j.tsf.2008.06.001.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2008_10.1016_j.tsf.2008.06.001.pdf",
+  "doi": "10.1016/j.tsf.2008.06.001",
+  "num_pages": 7,
+  "figures": [
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 4",
+      "caption": "Fig. 1) to measure the Seebeck coefﬁ-"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 4",
+      "caption": "Fig. 1. Schematic of experimental set-up for Seebeck coefﬁcient measurement."
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 2 shows typical XRD patterns of thin ﬁlms sputtered on glass"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 3"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 4. The Bi2Te2.7Se0.3 pattern"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 5 shows the corresponding power factor variations for the ﬁlm"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 5"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 5 also shows two populations of thermoelectric performances"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 2. XRD pattern of n-type BiTeSe thin ﬁlms with Bi2Te2.7Se0.3 nominal composition"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 3. XRD patterns of n-type BiTeSe thin ﬁlms with Bi2Te2.7Se0.3 nominal composition"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 2."
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 4. Power factor versus annealing temperature for an n-type BiTeSe thin ﬁlm with"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 2; annealing time: 120 min."
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 5. Power factors versus annealing time for n-type BiTeSe thin ﬁlms Bi2Te2.7Se0.3"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 6",
+      "caption": "Fig. 6 also shows power factor enhancement with annealing"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 6",
+      "caption": "Fig. 6. Power factors versus annealing time for n-type BiTeSe thin ﬁlms Bi2Te2.7Se0.3"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 3",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 4",
+      "caption": "Table 2. Power"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 4",
+      "caption": "Table 1"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 4",
+      "caption": "Table 2"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "caption": "Table 1 for different durations."
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 6",
+      "caption": "Table 3 summarizes the thermoelectric properties obtained before"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 6",
+      "caption": "Table 3"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 4",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Table1\nSputteringparametersandthicknessesofn-typeBiTeSethinfilmswithBi2Te2.7Se0.3nominalcompositiondepositedonglassandAl2O3substrates",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Sample Substrate Target/substratedistance Plasmapower(W) Argonpressure(Pa) Depositiontime Filmthickness Remarks\nname type (cm) (mn) (nm)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Th23",
+          "Glass",
+          "6",
+          "4",
+          "4·10−2 60 730",
+          ""
+        ],
+        [
+          "Th27",
+          "",
+          "",
+          "",
+          "7 30 100",
+          "Notanalyzedincomposition"
+        ],
+        [
+          "Th31",
+          "",
+          "",
+          "15",
+          "4·10−2 30 1450",
+          ""
+        ],
+        [
+          "Th33",
+          "",
+          "",
+          "",
+          "7 60 1100",
+          ""
+        ],
+        [
+          "Th35",
+          "",
+          "3",
+          "4",
+          "4·10−2 30 910",
+          ""
+        ],
+        [
+          "Th39",
+          "",
+          "",
+          "",
+          "7 60 590",
+          ""
+        ],
+        [
+          "Th41",
+          "",
+          "",
+          "15",
+          "4·10−2 60 8700",
+          "Notmeasurableafterannealing"
+        ],
+        [
+          "Th43",
+          "",
+          "",
+          "",
+          "7 30 2200",
+          ""
+        ],
+        [
+          "Th24",
+          "Al2O3",
+          "6",
+          "4",
+          "4·10−2 60 750",
+          ""
+        ],
+        [
+          "Th28",
+          "",
+          "",
+          "",
+          "7 30 100",
+          "Notanalyzedincomposition"
+        ],
+        [
+          "Th32",
+          "",
+          "",
+          "15",
+          "4·10−2 30 1600",
+          ""
+        ],
+        [
+          "Th34",
+          "",
+          "",
+          "",
+          "7 60 1150",
+          ""
+        ],
+        [
+          "Th36",
+          "",
+          "3",
+          "4",
+          "4·10−2 30 980",
+          ""
+        ],
+        [
+          "Th40",
+          "",
+          "",
+          "",
+          "F\n7 60 620",
+          ""
+        ],
+        [
+          "Th42",
+          "",
+          "",
+          "15",
+          "4·10−2 60 7500",
+          "Notmeasurableafterannealing"
+        ],
+        [
+          "Th44",
+          "",
+          "",
+          "",
+          "7 30 1500",
+          ""
+        ]
+      ]
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 4",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "Table2\nSeebeckcoefficient(S),resistivity(ρ)andpowerfactor(P)ofn-typeBiTeSethinfilms\nwithBi2Te2.7Se0.3nominalcompositiondepositedonglasssubstrates"
+        ],
+        [
+          "Sample Argon Composition S(μV/K) ρ(mΩcm) P(mW/K2m)\nname pressure(Pa) (at.%)±3% ±5% ±5% ±15%"
+        ],
+        [
+          "Th33 7 Bi37.2Te60.0 2.8 −110 23.4 0.052\nTh43 7 Bi35.2Te58.1Se6.7 −196 68.7 0.056\nTh27 7 Notanalysed −133 20.8 0.085\nTh39 7 Bi35.9Te60.1Se4.0 −157 23.3 0.11\nTh23 4·10−2 Bi35.0Te58.0Se7.0 −201 34.0 0.12\nTh35 4·10−2 Bi38.8Te54.7Se6.5 −108 5.3 0.22\nTh31 4·10−2 Bi35.7Te57.0Se7.3 −108 5.1 0.23\nTh41 4·10−2 Bi42.1Te51.1Se6.8 −77 2.4 0.24"
+        ],
+        [
+          "ArdepositionpressureandcompositiondeterminedbyEDSanalysisarealsoreported."
+        ]
+      ]
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 6",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Table3\nEffectofannealingat300°ConSeebeckcoefficient(S),resistivity(ρ)andpowerfactor\n(P)forp-typeBiSbTethinfilmswithBi0.5Sb1.5Te3nominalcomposition",
+          ""
+        ],
+        [
+          "Sample Substrate Thickness Annealing S(μV/K) ρ(mΩcm) P(mW/K2m)\n(nm) conditions ±5% ±5% ±15%",
+          ""
+        ],
+        [
+          "Th54 Glass 700",
+          "None +304 450 2.6·10−2\n16hat +191 2.2 1.6\n300°C"
+        ],
+        [
+          "Th59 Al2O3 850 None +154 370 6.4·10−3\n16hat +218 2.4 2.0\n300°C",
+          ""
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 5",
+      "property_category": "power_factor",
+      "matched_text": "power factor reaches 0.4 mW",
+      "context_snippet": "rease for an annealing temperature ranging 154 from 20 °C up to 250 °C. 155 The power factor reaches 0.4 mW/K2 m (S=150 μV/K and 156 ρ=5.3 mΩ cm) for annealing conditions of 2 h at 250 °C. This value is 157",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "growth direction",
+      "context_snippet": "or- 208 mance of the thin ﬁlms is not directly correlated to a preferential 209 growth direction. 210 The same type of study was realized on Al2O3 sputtered thin ﬁlms: 211 the behavior is very sim",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "growth direction",
+      "context_snippet": "ectrical performances could not be correlated to any prefer- 258 ential crystal growth direction. 259 4. Conclusion 260 We showed that dc magnetron sputtering process leads to bismuth 261 tellurid",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.tsf.2008.06.001",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the substrate are under investigation",
+      "context_snippet": "278 pairs in various geometrical conﬁgurations. Conﬁgurations parallel 279 and perpendicular to the substrate are under investigation. Fig. 6. Power factors versus annealing time for n-type BiTeSe thin ﬁlms Bi2Te2.7Se0.3 deposited on",
+      "verification_status": "unverified"
+    }
+  ]
+}

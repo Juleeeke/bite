@@ -1,0 +1,357 @@
+{
+  "pdf_filename": "BST_2022_10.1021_acsami.1c23736.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2022_10.1021_acsami.1c23736.pdf",
+  "doi": "10.1021/acsami.1c23736",
+  "num_pages": 13,
+  "figures": [
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 3",
+      "caption": "Figure 1a. The log-normal particle size distribution of"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 3",
+      "caption": "Figure 1b. The powder particles exhibited a wide"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 3",
+      "caption": "Figure 2a."
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 3",
+      "caption": "Figure 2b. All of"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 3",
+      "caption": "Figure 1. SEM powder morphology of BSTCu0.05 alloy synthesized by water atomization. (a) Low-magniﬁcation image and high-magniﬁcation"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 3",
+      "caption": "Figure 2. Photograph of large-size bulk sample (500 g) fabricated by combining water atomization and SPS. (b) X-ray diﬀraction pattern of"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 2d. The experimental XRD pattern well coincided with"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 2c. The lattice"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 3a−c shows the EBSD analysis including"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 3a that the microstructure of the BSTCu0.05 bulk sample"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 3b. During"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 3c shows the"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 4a,b shows the mass-to-charge ratio spectrum and the"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 4c displays the 3D-reconstructed APT data"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 4d shows a high resolution of"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 4e. It is observed in binomial distribution"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 4d)."
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 5. Figure 5a indicates that the σ"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 4",
+      "caption": "Figure 3. (a) Inverse pole ﬁgure (IPF) and subsequent (0001) pole ﬁgures along the normal direction for the BSTCu0.05 sample; (b) statistics of"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 5",
+      "caption": "Figure 5b,c. The carrier"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 5",
+      "caption": "Figure 4. (a) Atom probe mass-to-charge ratio spectrum of Cu-doped BST bulk sample, (b) high-resolution mass-to-charge ratio spectrum"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 6",
+      "caption": "Figure 5d displays the variation in Seebeck coeﬃcient (S) as"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 6",
+      "caption": "Figure 5e shows the Pisarenko plots (S vs nc) of"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 6",
+      "caption": "Figure 5. Temperature-dependent electronic transport coeﬃcients of BSTCux (x = 0, 0.03, 0.05, and 0.07) samples: (a) σ, (b) nc, (c) μc, (d) S, (e)"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Figure 5e)."
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Figure 5f shows the temperature-dependent power factor"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Figure S1. The ﬁndings imply that S and σ are similar at A, B,"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Figure S1a,b). However, the ultimate power factor"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Figure 6a displays the total thermal conductivity (κtot) as a"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Figure S2. The κel"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Figure 6b)."
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Figure 6. Temperature-dependent thermal transport parameters of BSTCux (x = 0, 0.03, 0.05, and 0.07 wt %) samples: (a) κtot, (b) κel, (c) κL, and"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 8",
+      "caption": "Figure 6c, the inclusion of Cu into BST leads"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 8",
+      "caption": "Figure 6d displays the temperature-dependent κbi of BSTCux"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 8",
+      "caption": "Figure 7a displays the ﬁgure of merit (ZT) of the BSTCux"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 8",
+      "caption": "Figure 7b, the ZTave value of Cu-doped"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 8",
+      "caption": "Figure 7. Temperature-dependent (a) dimensionless ﬁgure of merit (ZT), (b) ZTave obtained in the range of 300−500 K, and (c) typical stress−"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 9",
+      "caption": "Figure 7c displays the stress−strain curves of"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 9",
+      "caption": "Figure 7d"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 9",
+      "caption": "Figure 8. (a) Manufacturing process of thermoelectric modules. (b, c) Current−voltage and output power curves obtained with various"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 10",
+      "caption": "Figure 8a. The"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 10",
+      "caption": "Figure 8b,c."
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 10",
+      "caption": "Figure 8d, which is collected at the cold side of the module at"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 10",
+      "caption": "Figure 8e shows the power output generated by the two"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 10",
+      "caption": "Figure 9. Diﬀerence of temperature on the thermoelectric module with diﬀerent applied voltages: (a) 0 V, (b) 15 V, (c) −15 V, and (d) 15 V; (e)"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Figure 9a−d"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Figure\n9a that the temperature at three diﬀerent positions is similar by"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Figure 9e). This is repeated ﬁve"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Figure 9f shows the"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Figure S1);"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Figure S2); and module reliability evaluation tests"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Table 1. The actual"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 7",
+      "caption": "Table 1. Room-Temperature Relative Density, Carrier"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 9",
+      "caption": "Table 2. Room-Temperature Transport Coeﬃcients and Leg Sizes of n-Type and p-Type Materials for the Manufacture of"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 10",
+      "caption": "Table 2."
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Table S1). For the"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Table S1). It is conﬁrmed that the resistance and"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 11",
+      "caption": "Table S1) (PDF)"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 1",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "from\nABSTRACT: Manufacturing an economically viable, efficient commercial\npubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf\nthermoelectric (TE) module is essential for power generation and\nrefrigeration. However, mediocre TE properties, lack of good mechanical\nstability of the material, and significant difficulties involved in the\nmanufacturing of large-scale powder as well as bulk samples hinder the\npotential applications of the modules. Herein, an economically feasible\nsingle-stepwateratomization(WA)isemployedtosynthesizeBSTpowder\n(2 kg) by Cu doping within a short time and consolidated into large-scale\nbulk samples (500 g) for the first time with a diameter of 50 mm and a\nthickness of about 40 mm using spark plasma sintering (SPS). The\nincorporation of Cu into BST greatly boosts the carrier concentration,\nleading to a significant increase in electrical conductivity, and inhibits the\nbipolar thermal conductivity by 73%. Synchronously, the lattice\ncontribution (κ ) is greatly reduced by the effective scattering of phonons by comprising fine-grain boundaries and point defects.\nL\nTherefore,thepeakZTisshiftedtothemid-temperaturerangeandobtainedamaximumof∼1.31at425KandaZT of1.24from\nave\n300to500KfortheBSTCu sample,whichareconsiderablygreaterthanthoseofthebareBSTsample.Moreover,themaximum\n0.05\ncompressive mechanical strength of large-size samples manufactured by the WA-SPS process is measured as 102 MPa, which is\nsignificantly higher than commercial zone melting samples. The thermoelectric module assembled with WA-SPS-synthesized by\nBSTCu andcommercialn-typeBTSmaterialmanifestsanoutstandingcoolingperformance(−19.4°C),andamaximumoutput BEIHANG\n0.05\npowerof6.91WisgeneratedatΔT∼200K.TheseresultsprovethattheBSTCu samplesareeminentlysuitableforthefabrication\nx\nof industrial thermoelectric modules.\nUNIV\nKEYWORDS: bismuth−antimony−telluride, thermoelectric materials, segmented module, bipolar effect, water atomization\nuser"
+        ],
+        [
+          "on\n2"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direction with dimensions of",
+      "context_snippet": "20−70°. 2.3. Measurement of Transport Coeﬃcients. The sintered samples were cut parallel to the pressing direction with dimensions of 4 × 4 × 12 mm3 and used to measure S and σ simultaneously in the TEPF-800 system. The experimental",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direction",
+      "context_snippet": "e electronic and thermal transport properties of the bulk samples were measured parallel to the pressing direction. 2.4. Measurement of Mechanical Properties. The compressive strength of the bulk specimens was perf",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direction are shown in Figure 2b",
+      "context_snippet": "ted in Figure 2a. The X-ray diﬀraction spectra of the sintered samples measured parallel to the pressing direction are shown in Figure 2b. All of Figure 1. SEM powder morphology of BSTCu0.05 alloy synthesized by water atomization. (a) Lo",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing direction",
+      "context_snippet": "er atomization and SPS. (b) X-ray diﬀraction pattern of BSTCux samples measured parallel to the pressing direction. (c) Reﬁned lattice parameters of BSTCux (x = 0, 0.03, 0.05, and 0.07) samples and (d) Rietveld reﬁ",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.1c23736",
+      "source_page": "p. 8",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.02",
+      "context_snippet": "amples as a function of temperature. The undoped BST sample demonstrated a peak ZT of 1.02 at 300 K and then quickly decreased with increasing temperature. However, Cu-doped samples showed h",
+      "verification_status": "unverified"
+    }
+  ]
+}

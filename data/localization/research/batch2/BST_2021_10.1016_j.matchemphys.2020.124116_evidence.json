@@ -1,0 +1,310 @@
+{
+  "pdf_filename": "BST_2021_10.1016_j.matchemphys.2020.124116.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.1016_j.matchemphys.2020.124116.pdf",
+  "doi": "10.1016/j.matchemphys.2020.124116",
+  "num_pages": 11,
+  "figures": [
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 3",
+      "caption": "Fig. S1(Supporting information) shows two pseudo-binary section"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 3",
+      "caption": "Fig. 1. A standard pattern of BiSbTe3 is also in-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 3",
+      "caption": "Fig. 1. Powder diffraction pattern for BiSbTe3 subjected to low-temperature milling for 30 min(blue) and 5 h (Red). The disappearance or reduction in peak intensities of the (0 0 6), (0 0"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. S2 (Supporting information). The"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 2a present a high-resolution transmission electron microscopy"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 2b reveals the rhombohedral"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 2c). Fig. 2d and e shows similar high-resolution in-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 2f. Com-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 3a–c. The"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 3a. Subjecting the sample to 5 h of low-temperature milling (BiS-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 3b. The BiSbTe3-5hrs exhibited a negative See-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 3b, two trends in the α for both samples can be clearly"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 3c of the BiSbTe3 milled for 30 min"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 3a and b, both the See-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 4 along with standard pattern of"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Fig. 5a reveals the microstructure of the as-melted sample of"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 5",
+      "caption": "Fig. 2. High resolution transmission electron microscopy(HRTEM) images of the milled BiSbTe3 samples (a) HRTEM image of the sample milled for 30 min. (b) Corresponding Full Fourier"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 6",
+      "caption": "Fig. 3. Temperature-dependent thermoelectric properties of the BiSbTe3 sample subjected to low-temperature milling and spark plasma sintering (SPS): a) Electrical conductivity. The"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 6",
+      "caption": "Fig. 4. Powder X-ray diffraction pattern(XRD) for (Bi0.33Sb0.66)2Te3 sample. The peaks show a single phase of BiSbTe3 corresponding to ICSD reference 01-072-1835. The matching of the"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Fig. 5. Backscattered secondary electron macrographs of the (a) Bulk as-melted sample"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Fig. 5b. The microstructure contains a single phase with"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Fig. 6a). The eutectic like nature of this dark"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Fig. 6b. The figure shows a composite"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Fig. 6. Backscattered secondary electron macrographs of the (a) Bulk as-melted sample"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Fig. 7. A decreasing electrical conductivity with increase"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Fig.\n7b). This is because BiSbTe3 system with excess Sb atoms as in this case"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Fig. 7c with the chill-cast sample"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 8",
+      "caption": "Fig. 7. Temperature-dependent thermoelectric properties of the (Bi0.33Sb0.66)2Te3 a) Electrical conductivity. All sample shows a metal-like property. b) Seebeck coefficient. The positive"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 8",
+      "caption": "Fig. 8. Lower thermal conductivity is seen in"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 8",
+      "caption": "Fig. 8a re-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 8",
+      "caption": "Fig. 9. The electrical conductivity of the Cryomilled (5 h) samples is"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 8",
+      "caption": "Fig. 3b) subjected to"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 8",
+      "caption": "Fig. 9b establishes that holes are"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 8",
+      "caption": "Fig. 8. Temperature-dependent thermal conductivity and ZT of the (Bi0.33Sb0.66)2Te3. a) Thermal conductivity. The flame-melted sample shows a lower thermal conductivity compared to"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 9",
+      "caption": "Fig. 9. Temperature-dependent thermoelectric properties of flame melted and 5 h cryo-milled plus hot-pressed (Bi0.29Sb0.58)2Te3.25 sample a) Electrical conductivity. All sample shows a"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 9",
+      "caption": "Fig. 9c) due to its higher electrical conductivity."
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 9",
+      "caption": "Fig. 10a. In both samples, the total thermal conductivity"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 9",
+      "caption": "Fig. 10b. The improvement of ZT value is solely due to the reduction"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 9",
+      "caption": "Fig. 10. Temperature-dependent thermal conductivity and ZT of flame melted and 5 h cryo-milled plus hot-press (Bi0.29Sb0.58)2Te3.25. sample a) Thermal conductivity. The flame-melted"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 10",
+      "caption": "Fig. 9a with lower electrical con-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 10",
+      "caption": "Fig.\n7a. Since the Seebeck coefficient is inversely linked to the carrier con-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 10",
+      "caption": "Fig. 9b in compari-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 10",
+      "caption": "Fig. 7b."
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 2",
+      "caption": "Table 1 )."
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 2",
+      "caption": "Table 1"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 3",
+      "caption": "Table 2"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 4",
+      "caption": "Table 2. The most of the published work on BiSbTe3 reports"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Table 1. As Te concentration increases from"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Table 1, the phase with the dark contrast (the eutectic"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 7",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 10",
+      "caption": "Table 3. For com-"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 10",
+      "caption": "Table 3"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT\nof 1.4",
+      "context_snippet": "igh thermo- electric performance. For example, Poudel et al. [5] reports a peak ZT of 1.4 at 373K in p-type BiSbTe alloy synthesized through ball-milling of crystalline ingot and subsequent",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.47",
+      "context_snippet": "sized via hydrothermal route and hot pressing were reported to give a maxi- mum ZT of 1.47 due to the presence of nanoscale laminated structure [6]. Likewise, Bulat et al. reported an increa",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 10",
+      "property_category": "zt",
+      "matched_text": "ZT of 0.7",
+      "context_snippet": "0.66)2 Te3 samples subjected to chill casting yield a higher power factor and a ZT of 0.7 at 400 K due to a lower thermal conductiv- ity. The sample (Bi0.29Sb0.58)2Te3.25 with excess Te mil",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.matchemphys.2020.124116",
+      "source_page": "p. 10",
+      "property_category": "zt",
+      "matched_text": "ZT of 0.73",
+      "context_snippet": "iv- ity. The sample (Bi0.29Sb0.58)2Te3.25 with excess Te milled for 5 h shows a ZT of 0.73 at 304 K due to a low thermal conductivity and high power factor. These results when compared with",
+      "verification_status": "unverified"
+    }
+  ]
+}

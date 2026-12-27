@@ -1,0 +1,156 @@
+{
+  "pdf_filename": "BST_2018_10.1016_j.mee.2018.05.001_机构存档稿.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2018_10.1016_j.mee.2018.05.001_机构存档稿.pdf",
+  "doi": "10.1016/j.mee.2018.05.001",
+  "num_pages": 23,
+  "figures": [
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 1a). The TE elements were arranged as 128 (row) × 256 (column)"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 1b), wherein the end of the TE elemental chain was connected to two"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 5",
+      "caption": "Fig. 2a). The substrate holder was rotated at the"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 7",
+      "caption": "Fig. 3a"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 7",
+      "caption": "Fig. 3b). The bottom one is biased to cool"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 8",
+      "caption": "Fig. 2b shows the film as grown without annealing,"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 8",
+      "caption": "Fig. 2c shows the film after being annealed at 100 oC for one hour. Fig. 2d is an enlarged"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 8",
+      "caption": "Fig. 4),"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 9",
+      "caption": "Fig. 5a is a SEM image"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 9",
+      "caption": "Fig. 5d shows the SEM image of TE elements connected to the metal pads, which"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 9",
+      "caption": "Fig. 6 shows the variation of output voltage and power produced from the TE device versus the"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 9",
+      "caption": "Fig. 7 shows the dependence of the open-circuit voltage on the annealing"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 10",
+      "caption": "Fig. 8 plots the variation in the resistivity of ML versus the"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 15",
+      "caption": "Fig. 1. (a) Working principle for an integrated TE device, wherein the Sb2Te3/Sb2Te3 multilayer"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 15",
+      "caption": "Fig. 2. (a) Schematic of the cross-section of Sb2Te3/Sb2Te3 multilayer (ML); (b) HRTEM image"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 15",
+      "caption": "Fig. 3. (a) Setup for characterizing the fabricated TE device on a probe station; (b) enlarged view"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 15",
+      "caption": "Fig. 4. X-ray reflectivity data shows that annealing the Bi2Te3/Sb2Te3 (BT/ST) films at 200 oC"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 15",
+      "caption": "Fig. 5. (a) SEM image of some elements in the fabricated TE device; (b) SEM image of an"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 15",
+      "caption": "Fig. 6. Variation of output voltage and power produced from the TE device versus the load"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 15",
+      "caption": "Fig. 7. Variation of the open-circuit voltage versus the annealing temperatures."
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 15",
+      "caption": "Fig. 8. Variation of the resistivity of ML versus the annealing temperatures."
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 16",
+      "caption": "Fig. 1"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 17",
+      "caption": "Fig. 2"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 18",
+      "caption": "Fig. 3"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 19",
+      "caption": "Fig. 4"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 20",
+      "caption": "Fig. 5"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 21",
+      "caption": "Fig. 6"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 22",
+      "caption": "Fig. 7"
+    },
+    {
+      "doi": "10.1016/j.mee.2018.05.001",
+      "source_page": "p. 23",
+      "caption": "Fig. 8"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": []
+}

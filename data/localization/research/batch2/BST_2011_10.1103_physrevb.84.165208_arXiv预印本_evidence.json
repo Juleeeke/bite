@@ -1,0 +1,149 @@
+{
+  "pdf_filename": "BST_2011_10.1103_physrevb.84.165208_arXiv预印本.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2011_10.1103_physrevb.84.165208_arXiv预印本.pdf",
+  "doi": "10.1103/physrevb.84.165208",
+  "num_pages": 13,
+  "figures": [
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 3",
+      "caption": "Fig.1. The hexag-"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 4",
+      "caption": "FIG. 1: The rhombohedral unit cell superimposed with the hexagonal one to emphasize the layered"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 5",
+      "caption": "Fig.2. The positions of the high-symmetry points in the BZ of the"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 5",
+      "caption": "Fig.3. Our results at the experimental lattice pa-"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 6",
+      "caption": "FIG. 2: Band structures of Bi2Te3 and Sb2Te3 along symmetry lines for both experimental (solid)"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 6",
+      "caption": "FIG. 3: Brillouin zone of the rhombohedral lattice."
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 8",
+      "caption": "FIG. 4: Transport distribution σxx(E) and σzz(E) and the transport anisotropy σxx/σzz for Bi2Te3"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 8",
+      "caption": "Fig.4 together with the anisotropy"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 8",
+      "caption": "Fig.5(a) shows the"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 9",
+      "caption": "FIG. 5: Contour plots of ε(k) at the experimental lattice constants in the plane (ΓZU)"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 10",
+      "caption": "FIG. 6: Transport distribution and the transport anisotropy for Sb2Te3 at the experimental and"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 10",
+      "caption": "Fig.6"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 10",
+      "caption": "Fig.5(b), which shows the contour plot of ε(k) in the valence band of the antimony telluride"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane lattice constant leads to an enhance-",
+      "context_snippet": "ndings for Bi2Te3, imply- ing anisotropic scattering eﬀects. An increase of the in-plane lattice constant leads to an enhance- ment of the transport anisotropy for p-doping, whereas the opposite occurs for n-doping. The recent",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the epitaxial growth direction, i",
+      "context_snippet": "e thickness of the constituents. The enhancement of the electrical conductivity parallel to the epitaxial growth direction, i.e. the trigonal axis of the rhombohedral lattice of bismuth and antimony tellurides, together with",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane lattice constant both six-valley VBM and CBM lie in the symmetry plane (ΓZU)",
+      "context_snippet": "we found a direct band gap located at the center of the BZ, while at the larger in-plane lattice constant both six-valley VBM and CBM lie in the symmetry plane (ΓZU). 5",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane and",
+      "context_snippet": "negative hydrostatic pressure discussed in Ref.[15] implies an increase of both in-plane and out-of-plane lattice parameters in comparable degree, while in our study essentially the ﬁrst one i",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "out-of-plane lattice parameters in comparable degree, while in our study essentially the ﬁrst",
+      "context_snippet": "ostatic pressure discussed in Ref.[15] implies an increase of both in-plane and out-of-plane lattice parameters in comparable degree, while in our study essentially the ﬁrst one is included. Additionally, calculations in Ref.[15] were performed for optimized atomic positio",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane compression of the lattice parameters from a = aBiTe to a = aSbTe",
+      "context_snippet": "the band structures with a two- and six-valley CBM, respectively. In Bi2Te3 the in-plane compression of the lattice parameters from a = aBiTe to a = aSbTe increases the transport anisotropy ratio at the conduction band edge remarkably. Within the eﬀectiv",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane expansion of the lattice parameter",
+      "context_snippet": "and of the antimony telluride for energies -0.24 eV to 0 relative to EV BM. The in-plane expansion of the lattice parameter increases the density of the occupied states near the valence band edge and suppresses the kink. Th",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane compression of the BZ at",
+      "context_snippet": "edge and suppresses the kink. The transport anisotropy ratio increases with the in-plane compression of the BZ at the valence band edge, and, at the same time, decreases at the conduction band edge due to the larg",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1103/physrevb.84.165208",
+      "source_page": "p. 11",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane lattice parameters increases the transport anisotropy for the n-doping and, at the",
+      "context_snippet": "e within the lattice of Sb2Te3, and vice versa. We found that a decrease of the in-plane lattice parameters increases the transport anisotropy for the n-doping and, at the same time, decreases the anisotropy for the p-doped case. This eﬀect can be understood within the e",
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "pdf_filename": "BST_2010_10.1039_c0ee00012d.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2010_10.1039_c0ee00012d.pdf",
+  "doi": "10.1039/c0ee00012d",
+  "num_pages": 5,
+  "figures": [
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 2",
+      "caption": "Fig. 1 shows the XRD patterns of the BST-O, BST-A and BST-R"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 2",
+      "caption": "Fig. 1"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 2",
+      "caption": "Fig. 2"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 2(a). No"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 2(b). Consistent with the"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 3 shows the typical HRTEM images for a hot forged"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 3(a)–(d), the 10 nm-sized"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 3b"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 3c have been measured and the results are 0.20 nm for"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 3b and 0.34 nm for Fig. 3c, which is very close to the"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Figure S1†). The formation of these in situ nanostructures"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 3(e) shows a typical zone with obvious contrast between the"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 3(e) are taken and presented in Fig. 3(f). Dislocations and"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig.3(e).The density of defects is estimated to be"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 3"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 3",
+      "caption": "Fig. 4"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 4. As shown in Fig. 4(a), all the samples exhibit a typical"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 4(b), exhibits a metal-like conduction behavior."
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 4(c). Note that the k value obvi-"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 2, the hot forging process makes the samples"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 4(d) were estimated by sub-"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 3 should"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 4(e) shows the calculated power factors of the three"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 4(f), the"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Fig. 3(f). We also applied the same hot forging process to the"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Table 1 are"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Table S1†). One of main concerns with thermoelectric prop-"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "caption": "Table 1"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the c axis is much better than that parallel to the c",
+      "context_snippet": "rred crystalline orientation and the thermoelectric performance along the plane perpendicular to the c axis is much better than that parallel to the c axis. However, their poor mechanical properties caused by weak van der Waals bonding between Te(1)–",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "property_category": "zt",
+      "matched_text": "ZT reaches 1.32",
+      "context_snippet": "microstruture. As shown in Fig. 4(f), the highest dimensionless ﬁgure of merit ZT reaches 1.32 at room temperature for the sample BST-A, almost 50% increased compared with ZT ¼ 0.9 of the BST-O",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "property_category": "thermal_conductivity",
+      "matched_text": "thermal conductivity of 0.78 W m",
+      "context_snippet": "ly decreased after the hot forging process. In particular, the room temperature thermal conductivity of 0.78 W m\u00031 K\u00031 for the BST-R sample is only about 80% of that for the BST-O sample (more details, such as th",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c0ee00012d",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "out-of-plane and in-plane directions of",
+      "context_snippet": "if the thermal conductivity and electrical conductivity are measured along the out-of-plane and in-plane directions of textured samples, respectively, which generally results in higher calculated ZT values. However, as",
+      "verification_status": "unverified"
+    }
+  ]
+}

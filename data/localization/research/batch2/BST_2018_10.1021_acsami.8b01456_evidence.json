@@ -1,0 +1,158 @@
+{
+  "pdf_filename": "BST_2018_10.1021_acsami.8b01456.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2018_10.1021_acsami.8b01456.pdf",
+  "doi": "10.1021/acsami.8b01456",
+  "num_pages": 8,
+  "figures": [
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 2",
+      "caption": "Figure 1a,b revealed a spherical nanoparticle form of the as-"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 2",
+      "caption": "Figure 1. SEM images of solvothermal-synthesized (a) Bi2Te3"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 1c,d. By controlling the Bi/Te and Sb/Te"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 2a,b"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 2c−f. The polycrystalline"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 2c) was revealed by the"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 2e. The d-spacing of 0.33 nm was in good agreement"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 2d) showed more continuous"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 2f)."
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 3a. The ﬂexibility and robustness of the printed"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure S1, while the"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 2. XRD results of solvothermal-synthesized (a) Bi2Te3"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 3",
+      "caption": "Figure 3. (a) Schematic of the novel in situ mixing method for"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 4",
+      "caption": "Figure S3). Hence,"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 4",
+      "caption": "Figure 3b,c, showing uniformly"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 4",
+      "caption": "Figure S6)."
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 4",
+      "caption": "Figure 4a−c compares the thermoelectric properties of"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 4",
+      "caption": "Figure 1c. It"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 4",
+      "caption": "Figure 4. (a) Seebeck coeﬃcient, (b) electrical conductivity, and (c)"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 5",
+      "caption": "Figure S8."
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 5",
+      "caption": "Figure 5a−c. An excellent conformability of the"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 5",
+      "caption": "Figure 5d. Electrical resistance was selected here as the"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 5",
+      "caption": "Figure S9, that could be used as a ﬂexible “thermoelectric"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 5",
+      "caption": "Figure 5. Photograph of the thermoelectric nanocomposite printed"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 6",
+      "caption": "Figure S7a−c, was developed"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 6",
+      "caption": "Figure S7d."
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 5",
+      "property_category": "power_factor",
+      "matched_text": "PF ≈28.3 μW",
+      "context_snippet": "exhibited the best thermoelectric performance (S ≈ 33.8 μV/K, σ ≈247.3 S/cm and PF ≈28.3 μW/mK2) as well as excellent mechanical properties. The ﬂexibility of the as- printed nanocomposite st",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.8b01456",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcient",
+      "context_snippet": "tion S5 and Figure S7a−c, was developed for the simultaneous measurement of the in-plane Seebeck coeﬃcient and electrical conductivity by a dynamic method. Brieﬂy, silver electrodes were hand-deposited onto",
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "pdf_filename": "BST_2019_10.1039_c9ee02044f.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2019_10.1039_c9ee02044f.pdf",
+  "doi": "10.1039/c9ee02044f",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 3",
+      "caption": "Fig. S1 (ESI†), was"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 3",
+      "caption": "Fig. 1"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 4",
+      "caption": "Fig. 2(b) presents a 3D microstructure image of the grains in"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 4",
+      "caption": "Fig. 2(b)."
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 4",
+      "caption": "Fig. 2(b) shows, the slender columnar-like grains are"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 4",
+      "caption": "Fig. 2(d). The powder diﬀraction peaks are consistent"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 4",
+      "caption": "Fig. 1"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "caption": "Fig. 2(b),"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "caption": "Fig. S8(a) and (b) (ESI†). However,"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "caption": "Fig. 2(e), for our as-printed p-type BiSbTe bulk material this"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "caption": "Fig. 2(c). As a closed-packed"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "caption": "Fig. 3."
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "caption": "Fig. 2(b). The huge"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "caption": "Fig. 4(a)–(d) give the Seebeck coefficients and their distributions"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "caption": "Fig. 2"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "caption": "Fig. 4(e)–(h). Clearly, the TE properties exhibit strong anisotropy"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "caption": "Fig. 4(f). From Fig. 4(g), the thermal conductivity"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "caption": "Fig. S9(a)"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "caption": "Fig. S9(b) (ESI†)."
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "caption": "Fig. 5(a) and Fig. S10(a)–(c) (ESI†), respectively."
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "caption": "Fig. 3"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "caption": "Fig. 4"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 5(b) and Fig. S10(d) (ESI†), and the"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 5(c) and"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. S10(e) (ESI†). The spacing of the (015) planes and the"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 5(d) and Fig. S10(f) (ESI†), respectively."
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 5(a) are presented"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 5(e)–(h), and show quite uniform distributions of the"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 6(a)–(d) show the Seebeck coefficients and their distribu-"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 6(e)–(h). The electrical conductivities and the"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 6(a)–(d)."
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Fig. 5"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "caption": "Fig. 7 provides a compar-"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "caption": "Fig. 8(a) and (b)."
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "caption": "Fig. 8(b) indicates that the compressive strength of the printed"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "caption": "Fig. 8(c) and (d), respectively. One"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "caption": "Fig. 6"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "caption": "Fig. 7"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 9(a)–(i)"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 9(a)"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 9(g)) of single crystalline specimens. In contrast, the legs"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 9(e) and (f). Fig. 9(h) and (i) illustrate the"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 10(a). The size"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 10(b) compares the"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 10(c) and (d). Unfortunately,"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 8"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Fig. 9"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 10",
+      "caption": "Fig. 10"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "caption": "Table 1. They show that the carrier concentration of samples in"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Table 1. The hole carrier"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "caption": "Table 1"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Table 2."
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "caption": "Table 2 indicate, the maximum cooling tempera-"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 10",
+      "caption": "Table 2"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 1",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "",
+          "Published on 23 August 201",
+          "9"
+        ],
+        [
+          "P",
+          "APER",
+          ""
+        ],
+        [
+          "",
+          "Licence and permission",
+          "s"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 1",
+      "property_category": "mechanical",
+      "matched_text": "compressive\nstrength of the structure reached up to 91 MPa",
+      "context_snippet": "parallel to the BD was 1.1, similar to that of the single crystal. However, the compressive strength of the structure reached up to 91 MPa, some 2.5 times the strength of a typical single crystal (37 MPa), and even higher than that of Spa",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD was 1",
+      "context_snippet": "rties exhibit a highly anisotropic behavior. The maximum ZT of annealed samples parallel to the BD was 1.1, similar to that of the single crystal. However, the compressive strength of the structure reache",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the c axis due to the van der Waals bonding of the neighboring quintuple",
+      "context_snippet": "(ZM) and Bridgeman methods, are quite vulnerable to cleavage along the ab plane perpendicular to the c axis due to the van der Waals bonding of the neighboring quintuple layer blocks, bringing about the inferior mechanical proprieties and huge waste of raw materials. H",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to",
+      "context_snippet": "ingle crystal structures prone to an easy cleavage along the (00l) plane, i.e., perpendicular to the crystallographic c-axis.27,28 This feature leads to the extra- ordinarily poor mechanical prope",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the c-axis,",
+      "context_snippet": "own, the resistance of Bi2Te3-based materials is minimal when the current flows perpendicular to the c-axis, i.e., along the cleavage plane. Provided that the orientation of grains is totally consistent with",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD, the",
+      "context_snippet": "nged along the BD and reveal strong orientation. Looking at the XY plane, i.e., perpendicular to the BD, the grains appear randomly oriented. XRD patterns collected on the planes perpendicular and parallel to",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD, and XRD",
+      "context_snippet": "ppear randomly oriented. XRD patterns collected on the planes perpendicular and parallel to the BD, and XRD patterns of powders of the SLM-prepared bulk structure are shown in Fig. 2(d). The powder diﬀractio",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD show a strong texture",
+      "context_snippet": "ndary phases are present. However, XRD patterns of the planes perpendicular and parallel to the BD show a strong texture. This is revealed by the diﬀraction peak (110) in the XRD pattern of the XY plane, which is by far",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to each",
+      "context_snippet": "grains that form in the direction of the temperature gradient and are arranged parallel to each other, which are presented in Fig. S8(a) and (b) (ESI†). However, we have to use the (hk0) orientat",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD show the typical disordered",
+      "context_snippet": "er column- like grains along this direction. Meanwhile, the grains in the plane perpendicular to the BD show the typical disordered microstructure characteristic of a polycrystalline material. As a moving point heat source, the las",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD",
+      "context_snippet": "ions of the powder bed. Hence, the grains are arranged irregularly in the plane perpendicular to the BD. TE properties of the as-printed bulk material Fig. 4(a)–(d) give the Seebeck coefficients and thei",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD",
+      "context_snippet": "Clearly, the TE properties exhibit strong anisotropy in directions parallel and perpendicular to the BD. The electrical conductivity parallel to the BD is more than three times higher than in the other d",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD is more than three times higher",
+      "context_snippet": "in directions parallel and perpendicular to the BD. The electrical conductivity parallel to the BD is more than three times higher than in the other directions, the consequence of the anisotropic grain microstructure. The charge c",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD because of the directional",
+      "context_snippet": "the number of grain boundaries along the BD is much lower than in the direction perpendicular to the BD because of the directional alignment of the column-like grains in this direction, leading to weaker boundary scattering of the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD are given in",
+      "context_snippet": "electronic transport properties of the as-printed sample measured parallel and perpendicular to the BD are given in Table 1. They show that the carrier concentration of samples in the two directions is identical, bu",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to",
+      "context_snippet": "l, but the carrier mobility in the BD is more than three times higher than that perpendicular to the BD. There is some difference for the Seebeck coefficients measured in the two directions, and t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to each other, consistent",
+      "context_snippet": "racteristics can be extracted from these images: (i) strip-like grains arranged parallel to each other, consistent with the FESEM images observed in the BD; (ii) a number of Fig. 3 Temperature distributions of (a)",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD have decreased compared to a situation prior",
+      "context_snippet": "ctivities and the degree of their anisotropy in the direction perpendicular and parallel to the BD have decreased compared to a situation prior to annealing. This is mainly due to the reduced carrier concen- tration and variations in the micro",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD, showing large density of dislocation networks within the grain",
+      "context_snippet": "6.4 189 AN – 8 19.77 3.2 11.80 233.5 192 Fig. 5 (a) TEM bright image of a plane parallel to the BD, showing large density of dislocation networks within the grain; (b) HRTEM image of an enlarged view of a white-box region in (a); (c) FFT image of the boxed area",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "property_category": "mechanical",
+      "matched_text": "compressive strength in the two directions of 91 MPa and 50 MPa",
+      "context_snippet": "only 37 MPa and 17 MPa, respectively, the SLM-printed sample has a much larger compressive strength in the two directions of 91 MPa and 50 MPa, respectively. It is interesting to note that the maximum compres- sive strength (91 MPa) of the SL",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD, the compressive stress",
+      "context_snippet": "les in the two different directions, it can be clearly seen that for the sample parallel to the BD, the compressive stress increases linearly with the increasing strain and then suddenly decreases, which is symptomatic of",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD, however, the",
+      "context_snippet": "eases, which is symptomatic of direct brittle fracture. For the sample oriented perpendicular to the BD, however, the stress–strain curve shows a fluctuation region and has a rela- tively large strain, exhibiting feat",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the",
+      "context_snippet": "note that the maximum compres- sive strength (91 MPa) of the SLM-printed sample parallel to the BD is even higher than that of a sample prepared by the traditional SPS method (about 80 MPa).42 Ex",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to",
+      "context_snippet": "g. 8(c) and (d), respectively. One observes a crack line in the sample oriented perpendicular to the BD at about 45 degrees with respect to the BD, while the crack line in the sample oriented para",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD is almost",
+      "context_snippet": "45 degrees with respect to the BD, while the crack line in the sample oriented parallel to the BD is almost parallel to the BD. Indeed, it was the different orientations of grains that led to the difference",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the BD",
+      "context_snippet": "he BD, while the crack line in the sample oriented parallel to the BD is almost parallel to the BD. Indeed, it was the different orientations of grains that led to the difference of mechanical prope",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD, the force would be dispersed",
+      "context_snippet": "endicular directions. More specifically, when the load is applied on the planes perpendicular to the BD, the force would be dispersed on a large number of fine columnar-like grains. Meanwhile, the deformation of grains is limited in",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "property_category": "zt",
+      "matched_text": "ZT = 0.65",
+      "context_snippet": "eing superior to the counterpart of ZM (Macro-1#, DTmax = 63.12 1C, R = 2.94 O, ZT = 0.65). In addition, the cooling performance of our micro-TE module with the SLM-printed p-type BiSbTe as",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the direction of loading force, the grain",
+      "context_snippet": "ry 2019 applied on the planes along the BD, the orientation of grains is nearly perpendicular to the direction of loading force, the grain boundary is more likely to slip due to no restriction for the columnar grains, leading to a typical",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD",
+      "context_snippet": "tive compressive stress–strain curves of the samples in directions parallel and perpendicular to the BD; (b) comparison of compressive strengths of the printed and annealed sample and the ZM sample; (c)",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 10",
+      "property_category": "mechanical",
+      "matched_text": "compressive strength (91 MPa",
+      "context_snippet": "ared to the compressive strength of the ZM material. Interestingly, the maximum compressive strength (91 MPa) of the SLM-prepared material was even higher than that of the traditionally prepared material usin",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD of the structure",
+      "context_snippet": "icant diﬀerences in TE and mechanical properties in the directions parallel and perpendicular to the BD of the structure. The SLM-prepared p-type BiSbTe material attained the peak ZT value of 1.1 at 316 K in the BD, whic",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD, and even slightly larger than the",
+      "context_snippet": "k ZT value of 1.1 at 316 K in the BD, which is a 65% higher value than measured perpendicular to the BD, and even slightly larger than the maximum figure of merit ZT of the ZM material. The compres- sive strength measured parallel and per",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c9ee02044f",
+      "source_page": "p. 10",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the BD for",
+      "context_snippet": "f merit ZT of the ZM material. The compres- sive strength measured parallel and perpendicular to the BD for the SLM-printed sample was 91 MPa and 50 MPa, respectively, both representing increases of 146% and",
+      "verification_status": "unverified"
+    }
+  ]
+}

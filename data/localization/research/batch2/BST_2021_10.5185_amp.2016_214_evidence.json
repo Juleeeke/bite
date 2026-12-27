@@ -1,0 +1,113 @@
+{
+  "pdf_filename": "BST_2021_10.5185_amp.2016_214.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.5185_amp.2016_214.pdf",
+  "doi": "10.5185/amp.2016/214",
+  "num_pages": 4,
+  "figures": [
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 2",
+      "caption": "Fig. 1. Shows multilayer arrangement in BT-ST-5BL, BT-ST-"
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 3",
+      "caption": "Fig. 2. Comparative room Temperature X-Ray Diffraction pattern"
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 3",
+      "caption": "Fig. 3 it is clear that the room temperature"
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 3",
+      "caption": "Fig. 3. Comparative Seebeck coefficient, Electric Resistivity,"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 2",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 2",
+      "caption": "Table 1. Thickness of Bi2Te3 (BT), Sb2Te (ST), BT-ST-5BL, BT-"
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 3",
+      "caption": "Table 2."
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 3",
+      "caption": "Table 2 shows important results by which one can"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 2",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "",
+          "",
+          "μm"
+        ],
+        [
+          "",
+          "μm",
+          ""
+        ],
+        [
+          "3.18 μm",
+          "",
+          ""
+        ],
+        [
+          "3.22 μm",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to",
+      "context_snippet": "mples. Electrical and thermoelectric properties were measured in the direction parallel to the layers using seebeck coefficient measurement setup (ZEM-3, ULVAC-RIKO Japan) in low- pressure",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 3",
+      "property_category": "thermal_conductivity",
+      "matched_text": "thermal conductivity of 1.5 Wm",
+      "context_snippet": "ctor. The respective figures of merit at 300 K were also shown in the table. (thermal conductivity of 1.5 Wm-1K-1 was assumed for calculations). Table. 2. Seebeck coefficient, Electric Resistivity, Power fa",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane) and",
+      "context_snippet": "echanisms play role in improving ZT along different directions, both parallel (in-plane) and perpendicular (cross-plane) to the film plane. The mechanism that dominates in-plane direction for",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.5185/amp.2016/214",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction for",
+      "context_snippet": "d perpendicular (cross-plane) to the film plane. The mechanism that dominates in-plane direction for improving PF is quantum size effect that improves its electronic performance by taking advantage o",
+      "verification_status": "unverified"
+    }
+  ]
+}

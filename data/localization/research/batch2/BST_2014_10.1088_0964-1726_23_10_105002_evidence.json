@@ -1,0 +1,92 @@
+{
+  "pdf_filename": "BST_2014_10.1088_0964-1726_23_10_105002.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2014_10.1088_0964-1726_23_10_105002.pdf",
+  "doi": "10.1088/0964-1726/23/10/105002",
+  "num_pages": 8,
+  "figures": [
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 3",
+      "caption": "Figure 2 shows the concept views of the proposed wearable"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 3",
+      "caption": "Figure 1. The equivalent thermal circuit model of a TEG on the human body."
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 4",
+      "caption": "Figure 2. Concept views of the proposed wearable TEG device. (a) A shirt with the wearable TEG. (b) A schematic of the design of the"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 4",
+      "caption": "Figure 3. Schematic showing a pair of p-n thermocouples and the"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 5",
+      "caption": "Figure 6 shows the 12-couple TEG characteristic curves"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 5",
+      "caption": "Figure 7 shows the maximum voltage and"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 5",
+      "caption": "Figure 4. Process for sewing the conductive thread into the fabric."
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 6",
+      "caption": "Figure 5. (a) Image of the printed 12-couple TEG, (b) a close-up view of the dispenser-printed thermocouples and (c) a demonstration of"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 6",
+      "caption": "Figure 6. Characteristic curve for the 12-couple TEG at ΔT = 20 K."
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 6",
+      "caption": "Figure 7. Voltage and power output for the 12-couple TEG at"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 7",
+      "caption": "Figure 8. Photographs of the shirt with the TEG embedded for"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 7",
+      "caption": "Figure 9. Voltage output on the human body when moving at an"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 4",
+      "caption": "Table 1. The Seebeck coefﬁcient for composite thermoelectric"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 5",
+      "caption": "Table 1 shows the Seebeck coefﬁcient of the fabricated"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 6",
+      "caption": "Table 2"
+    },
+    {
+      "doi": "10.1088/0964-1726/23/10/105002",
+      "source_page": "p. 7",
+      "caption": "Table 2. The energy harvesting results for the wearable TEG being"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": []
+}

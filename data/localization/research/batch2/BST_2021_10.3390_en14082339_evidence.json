@@ -1,0 +1,177 @@
+{
+  "pdf_filename": "BST_2021_10.3390_en14082339.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.3390_en14082339.pdf",
+  "doi": "10.3390/en14082339",
+  "num_pages": 13,
+  "figures": [
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 4",
+      "caption": "Figure 1."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 4",
+      "caption": "Figure 1. Schematic of single-leg pair TEG."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 4",
+      "caption": "Figure 2a."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 4",
+      "caption": "Figure 2b. However,"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 4",
+      "caption": "Figure 2c. The maximum output power"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 4",
+      "caption": "Figure 2c shows that the maximum output power achieved by the"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 4",
+      "caption": "Figure 3."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 5",
+      "caption": "Figure 2. (a) Single-leg pair TEGs with different shapes of the pillars; (b) output power when the"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 5",
+      "caption": "Figure 3. (a) Temperature distribution of square-shaped leg pair TEG; (b) potential distribution"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 5",
+      "caption": "Figure\n4a. The output voltage developed across the leg pair is also plotted in Figure 4a as a"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 6",
+      "caption": "Figure 4b."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 6",
+      "caption": "Figure 4. (a) Electrical resistance, output voltage and thermal conductance vs. pillars’ height at 5 K"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 6",
+      "caption": "Figure 5 show the inﬂuence of the Au thickness"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 6",
+      "caption": "Figure 5. Electrical resistance and output power as a function of interconnect material thickness at"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 7",
+      "caption": "Figure 6a shows the schematic of thermoelectric leg pair with the ﬁller"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 7",
+      "caption": "Figure 6b)."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 7",
+      "caption": "Figure 6. (a) Schematic of a single-leg pair TEG with SiO2 as ﬁller material; (b) power output of"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 7",
+      "caption": "Figure 6c and d. It can be observed that keeping the thermal"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 8",
+      "caption": "Figure 7a. Eight different combinations of Ap/An ratios ranging from 0.5 to 4 were"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 8",
+      "caption": "Figure 7b,c. With the increase in the cross-sectional"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 8",
+      "caption": "Figure 7b). When the cross-sectional area of the p-type leg"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 8",
+      "caption": "Figure 7. (a) Schematic of single-leg pair TEG with a different cross-sectional area of p- and n-type legs; (b) electrical"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 8",
+      "caption": "Figure 7c); however, the efﬁciency increased up to 0.131% and then decreased drastically"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 9",
+      "caption": "Figure 8."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 9",
+      "caption": "Figure 8. Schematic diagram of optimized devices."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 9",
+      "caption": "Figure 9 showcases the number"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 9",
+      "caption": "Figure 9. Numbers of leg pairs for each Ap/An ratio devices."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 10",
+      "caption": "Figure 10a. The maximum output power was obtained at RL= RTEG"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 10",
+      "caption": "Figure 10. (a) Output power vs. load resistance for Ap/An = 1 and Ap/An = 2 devices at 5 K temperature gradient. (b) Power"
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 10",
+      "caption": "Figure 10b. At low-"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 3",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 3",
+      "caption": "Table 1. Thermoelectric material properties measured at 300 K used for the simulations."
+    },
+    {
+      "doi": "10.3390/en14082339",
+      "source_page": "p. 7",
+      "caption": "Table 1). So, the ratio of the cross-sectional area of the p- and n-type"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": []
+}

@@ -1,0 +1,260 @@
+{
+  "pdf_filename": "BST_2023_10.5281_zenodo.8360454_机构存档稿.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2023_10.5281_zenodo.8360454_机构存档稿.pdf",
+  "doi": "10.5281/zenodo.8360455",
+  "num_pages": 6,
+  "figures": [
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 3",
+      "caption": "Figure 1 shows the temperature characteristics of the thermoelectric figure of the merit"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 3",
+      "caption": "Figure 1 also shows the dependence of the quality factor from the"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 3",
+      "caption": "Fig.1. Thermoelectric figure of the merit solid"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 4",
+      "caption": "Fig. 2."
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 4",
+      "caption": "Fig. 2, we can see that with the increasing in"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 4",
+      "caption": "Fig.2 Study of the effect of concentration alloy"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 5",
+      "caption": "fig. 3 and 4 such dependencies are shown. Analyzing these dependences, we can conclude that"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 5",
+      "caption": "Fig.3."
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 5",
+      "caption": "Fig. 4, from"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 5",
+      "caption": "Fig.4."
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 2",
+      "caption": "table 1. For comparison, the results of the study of the effect"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 2",
+      "caption": "table 1. Te and Se have an affect on the thermoelectric properties"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 4",
+      "caption": "Table 2"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 4",
+      "caption": "table 2,"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 5",
+      "caption": "table 3."
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 6",
+      "caption": "Table 3"
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 6",
+      "caption": "Table 3 shows that the parameters of the samples are rather weakly"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 3",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "The composi-\ntion of the initial\ncomponents,\nweight. %",
+          "Fusing\ntemperature\nТ, С",
+          "The overme-\nasure of the\ncomponent,\nweight.%",
+          ",Ом-1sm-\n1",
+          ", mкV/К",
+          "2,\nmкV/sm*C2"
+        ],
+        [
+          "Bi – 16,179\nSb – 26,826\nTe – 56,993",
+          "850",
+          "-\n1,75 Te\n1,85 Te\n2,0 Te",
+          "2590\n1130\n1045\n760",
+          "104\n185\n191\n217",
+          "28,0\n38,7\n38,1\n35,8"
+        ],
+        [
+          "",
+          "",
+          "0,75Se\n0,85 Se\n0,95 Se\n1,10 Se",
+          "1490\n1235\n950\n807",
+          "164\n169\n206\n216",
+          "40,1\n35,3\n40,3\n37,3"
+        ],
+        [
+          "",
+          "750",
+          "0,25 Te\n0,35 Te\n0,50 Te",
+          "1200\n1080\n667",
+          "185\n205\n220",
+          "41,0\n45,4\n32,3"
+        ],
+        [
+          "",
+          "",
+          "0,10 Se\n0,20 Se\n0,25 Se",
+          "1350\n1030\n770",
+          "184\n196\n210",
+          "45,7\n39,6\n34,0"
+        ]
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 4",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "alloy\naddition\nPb,weight.\n%",
+          "Properties before annealing",
+          "",
+          "",
+          "",
+          "Properties after annealing",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          ",\nOm-1sm-1",
+          ",\nmkV/К",
+          "р1019,\nsм-3",
+          "2,\nmkVt/\nsmК2",
+          ", Om-\n1sm-1",
+          ",\nMkV/К",
+          "р1019,\nsm-3",
+          "2,\nmkVt/\nsmК2"
+        ],
+        [
+          "0,10",
+          "1800",
+          "160",
+          "2,0",
+          "44",
+          "1100",
+          "190",
+          "1,2",
+          "40"
+        ],
+        [
+          "0,20",
+          "2250",
+          "150",
+          "2,4",
+          "52",
+          "1250",
+          "185",
+          "1,3",
+          "43"
+        ],
+        [
+          "0.25",
+          "2600",
+          "130",
+          "3,5",
+          "45",
+          "1600",
+          "160",
+          "2,0",
+          "41"
+        ],
+        [
+          "0,30",
+          "2820",
+          "125",
+          "3,8",
+          "46",
+          "1700",
+          "155",
+          "2,2",
+          "41"
+        ],
+        [
+          "0,40",
+          "3000",
+          "105",
+          "4,8",
+          "33",
+          "2000",
+          "135",
+          "3,6",
+          "36"
+        ]
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.8360455",
+      "source_page": "p. 6",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Technological operation",
+          ", Om-1sm-1",
+          ", mkV/К",
+          "2,\nmkVt/smК2"
+        ],
+        [
+          "Cool pressing Hot pressing under 300\nWith annealing under 390°С, 17 hours",
+          "1300\n2600\n1450",
+          "120\n110\n160",
+          "19\n32\n37"
+        ],
+        [
+          "Cool pressing Hot pressing under 360\nWith annealing under 390°С, 17 hours",
+          "1300\n2700\n1550",
+          "120\n120\n160",
+          "19\n39\n40"
+        ],
+        [
+          "Cool pressing Hot pressing under 400\nWith annealing under 390°С, 17 hours",
+          "1300\n2650\n1550",
+          "120\n120\n160",
+          "19\n38\n40"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": []
+}

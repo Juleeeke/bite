@@ -1,0 +1,113 @@
+{
+  "pdf_filename": "BST_2012_10.4236_msa.2012.312121.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2012_10.4236_msa.2012.312121.pdf",
+  "doi": "10.4236/msa.2012.312121",
+  "num_pages": 5,
+  "figures": [
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 2",
+      "caption": "Figure 2."
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Press cell for making the sample in a pressed con-"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 2",
+      "caption": "Figure 2. The disk-shaped sample obtained after annealing"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 2",
+      "caption": "Figure 4 shows the DSC results of the"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 2",
+      "caption": "Figure 3. XRD results of ball milling powders (a) and an-"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 2",
+      "caption": "Figure 4. DSC results of the powders."
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 3",
+      "caption": "Figure 5(A)) and the"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 3",
+      "caption": "Figure 5(B)) show that"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 3",
+      "caption": "Figure 5(B) showed that through the heat treat-"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 3",
+      "caption": "Figure 6 presents the meas-"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 3",
+      "caption": "Figure 5. SEM images of ball milling powders (A) and an-"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 3",
+      "caption": "Figure 6. Temperature dependence of thermoelectric properties of bulk Bi0.5Sb1.5Te3 alloy sample. (a) Seebeck coefficient; (b)"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 4",
+      "caption": "Figure 6(a). When"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 4",
+      "caption": "Figure 6(b). Therefore, this relatively"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 4",
+      "caption": "Figure 6(d). It does not"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 4",
+      "caption": "Figure 6(c)"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 4",
+      "caption": "Figure \n6(e) shows the temperature dependence of the figure-of-"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane SEM",
+      "context_snippet": "are distributed more chaotically than those in the sintered alloyed bulk. The in-plane SEM image of Figure 5(B) showed that through the heat treat- ment in the pressed condition, the mechan",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.4236/msa.2012.312121",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular \nto the compression direction",
+      "context_snippet": "energy can make alloy clusters to align more preferably along the orientation perpendicular to the compression direction. Heremans et al. [13] and Kim et al. [14] discussed that the embedded nanoparti- cles can play as",
+      "verification_status": "unverified"
+    }
+  ]
+}

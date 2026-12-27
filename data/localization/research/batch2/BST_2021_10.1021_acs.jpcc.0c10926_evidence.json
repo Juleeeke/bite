@@ -1,0 +1,500 @@
+{
+  "pdf_filename": "BST_2021_10.1021_acs.jpcc.0c10926.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.1021_acs.jpcc.0c10926.pdf",
+  "doi": "10.1021/acs.jpcc.0c10926",
+  "num_pages": 9,
+  "figures": [
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "caption": "Figure 1. In-plane Seebeck coeﬃcient measurements of the p-BST thin ﬁlms. (a) Schematic image for measuring the in-plane Seebeck coeﬃcient of"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "caption": "Figure 1a shows a"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "caption": "Figure 1a. To control and measure the"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "caption": "Figure 1a) of the samples, a strain"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "caption": "Figure 1a), a temperature diﬀerence (ΔT) was generated"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "caption": "Figure 1a). Further"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "caption": "Figure 1b shows the distribution"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "caption": "Figure 2a,b shows the cross-sectional"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "caption": "Figure 2. Structural properties and elemental composition of the BST ﬁlms and p-BT/BST multilayer ﬁlms. Cross-sectional TEM images of (a)"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 4",
+      "caption": "Figure 2c shows the high-"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 4",
+      "caption": "Figure 3. Thermoelectric and theoretical characterization of the BST ﬁlms and BT/BST multilayer ﬁlms. (a) Thermal stability of the Seebeck"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 4",
+      "caption": "Figure S4 in the Supporting"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 2d,e respectively shows cross-sectional bright-ﬁeld (BF)"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 2f)"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 2g. The atomic ratio of these elements is determined"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 2g, the atomic ratios of"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3a), we conducted"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 1a) as a function of measurement time, as shown in"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3a. We conﬁrmed that the temperature diﬀerence in the"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3b shows the TE Seebeck potential diﬀerence of"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure S1. These values are similar to those of the previously"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 1a)."
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3c shows the in-plane Seebeck coeﬃcients (S∥="
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3c, the S∥values of the 100 and 200"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3d)."
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3d). The σ∥of the 100 nm p-BST"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3d. The Fuchs−Sondheimer model41"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3d, our result"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure S2 in the Supporting Informa-"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure S2, we found"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3d), which is in good agreement with"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "caption": "Figure 3d),"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "caption": "Figure S3. The"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "caption": "Figure 3d, we"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "caption": "Figure 3e (see also Figure S4a in the Supporting"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "caption": "Figure 4. Gate-controlled Seebeck coeﬃcient of the p-BST TF-FET. (a) Schematic images of a ﬁeld-modulated p-BST TF-FET structure with a"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "caption": "Figure 3f (see also Figure S4b), the calculated"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "caption": "Figure 3d. We believe that the"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "caption": "Figure 3d)."
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "caption": "Figure 4a. In this structure, the doped Si"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "caption": "Figure 4a). Cu of a"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "caption": "Figure 4b,c shows the measured source−drain voltages (Vds)"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "caption": "Figure 4b,c. Although there is a change in thermal"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "caption": "Table S1, we can conﬁrm that the higher hole"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "caption": "Table S1. In addition, further research is"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 1",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "bs.​acs.​org/​jpccck/​article-pdf/​125/​4/​2373/​12041733/​jp0c10926.​pdf?d\nABSTRACT: Bismuth antimony telluride (Bi x Sb 2−x Te 3 , BST) is an alloy that has widely\nbeenusedoverthepast5decadesforexcellentp-typethermoelectric(TE)materialsthat\noperate around 300 K, for example, for electronic refrigeration and generators with other\nn-typeTEmaterials,includingBi Te alloymaterials.However,despitesignificantprogress\n2 3\ninbulkmaterials,therehasbeenlessprogressandlessdetailedTEinformationonSeebeck\ncoefficientsinthethin-filmform.Here,wereportreliablein-planeSeebeckcoefficientsof\np-type Bi Sb Te (BST) films and Bi Te /Bi Sb Te (BT/BST) multilayer films at\n0.5 1.5 3 2 3 0.5 1.5 3\n300 K using a promising measurement technique with a precisely controlled temperature\ndifference and excellent linearity. Due to the growth texture of the films, a high in-plane\nSeebeck coefficient of ∼298 μV/K was achieved in 100 nm thick BST films at 300 K,\nwhichisanincreaseof∼224%comparedtothatin200nmthickBT/BSTmultilayerfilms.\nMoreover, we demonstrate field-controlled Seebeck coefficients of p-BST films by a\nbackside gate configuration in a field-effect transistor. Our results demonstrate the importance of providing a promising\nmeasurement technique and reliable information on the in-plane Seebeck coefficients of Bi−Sb−Te alloy thin films for further TE\ndevice applications."
+        ],
+        [
+          "ownlo"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-Plane Seebeck Coeﬃcients of Bi−Sb−Te Alloy Thin Films",
+      "context_snippet": "High In-Plane Seebeck Coeﬃcients of Bi−Sb−Te Alloy Thin Films with Growth Texture and Their Field-Controlled Seebeck Coeﬃcients No-Won Park,⊥Won-Yong Lee,⊥Gil-Su",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcients of",
+      "context_snippet": "nformation on Seebeck coeﬃcients in the thin-ﬁlm form. Here, we report reliable in-plane Seebeck coeﬃcients of p-type Bi0.5Sb1.5Te3 (BST) ﬁlms and Bi2Te3/Bi0.5Sb1.5Te3 (BT/BST) multilayer ﬁlms at 300 K using a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane",
+      "context_snippet": "iﬀerence and excellent linearity. Due to the growth texture of the ﬁlms, a high in-plane Seebeck coeﬃcient of ∼298 μV/K was achieved in 100 nm thick BST ﬁlms at 300 K, which is an increase",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcients of Bi−Sb−Te alloy thin ﬁlms for further TE",
+      "context_snippet": "of providing a promising measurement technique and reliable information on the in-plane Seebeck coeﬃcients of Bi−Sb−Te alloy thin ﬁlms for further TE device applications. 1. INTRODUCTION High performance of thermoelectric (TE) materials requires hig",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcients in Al2O3/",
+      "context_snippet": "erlattice ﬁlms. Recently, we reported a promising method for the measurement of in-plane Seebeck coeﬃcients in Al2O3/ ZnO superlattice thin ﬁlms, which were prepared by periodically alternating layers of the two diﬀer",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane conﬁguration, which is parallel to the ﬁlm growth",
+      "context_snippet": "Few studies are available on reliable Seebeck coeﬃcients in the in-plane conﬁguration, which is parallel to the ﬁlm growth direction of thin ﬁlms with the reliable measurement of temperature diﬀerence and electric Seebeck",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcients of Bi−",
+      "context_snippet": "ghly important to understanding the TE properties of ﬁlms. Here, we present the in-plane Seebeck coeﬃcients of Bi− Sb−Te alloy thin ﬁlms, including BT/BST multilayer ﬁlms, in a vacuum chamber at a temperature diﬀer",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane",
+      "context_snippet": "emperature diﬀerence of 1−12 K. Furthermore, we ﬁnd that the enhancement of the in-plane Seebeck coeﬃcient in 100 nm thick BST thin ﬁlms is mainly caused by the growth texture of the sampl",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TE transport properties,",
+      "context_snippet": "and p- BT/BST Multilayer Films. Three types of samples were prepared to measure in-plane TE transport properties, including electrical conductivity and Seebeck coeﬃcient measurements. First, p-BST thin ﬁlms with t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-plane Seebeck coeﬃcient measurements of the p-BST thin ﬁlms",
+      "context_snippet": ". The base pressure and working pressure were maintained at below 9 × Figure 1. In-plane Seebeck coeﬃcient measurements of the p-BST thin ﬁlms. (a) Schematic image for measuring the in-plane Seebeck coeﬃcient of the p-BST thin ﬁlms. The photo",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcient of",
+      "context_snippet": "ient measurements of the p-BST thin ﬁlms. (a) Schematic image for measuring the in-plane Seebeck coeﬃcient of the p-BST thin ﬁlms. The photograph (top-left image) shows the measurement module for both the Seeb",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcient of the samples (top-right image)",
+      "context_snippet": "he ends of the samples under the temperature gradient is measured to obtain the in-plane Seebeck coeﬃcient of the samples (top-right image). (b) Electrical potential and heat ﬂow distribution in the p-BST ﬁlm on the Si substrate during the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcient measurement at ΔT = 10 K",
+      "context_snippet": "ntial and heat ﬂow distribution in the p-BST ﬁlm on the Si substrate during the in-plane Seebeck coeﬃcient measurement at ΔT = 10 K. The modeling is performed by a commercial COMSOL ﬁnite- element method simulator. The Journal of P",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-Plane Electrical Conductivity and Seebeck",
+      "context_snippet": "mission electron microscopy (TEM) using the scanning TEM (STEM) technique. 2.2. In-Plane Electrical Conductivity and Seebeck Coeﬃcient Measurements of the Films. Figure 1a shows a photograph (top-left image) and a schematic",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane, where a temperature gradient was",
+      "context_snippet": "coeﬃcient and electrical conductivity of the thin ﬁlms in the direction of the in-plane, where a temperature gradient was applied from left to right (bottom-left image), with an atomic structure of the p-BST material. The",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcients, S, of the ﬁlms by",
+      "context_snippet": "using the strain gauge in the microprobe system. Consequently, we evaluated the in-plane Seebeck coeﬃcients, S, of the ﬁlms by dividing the measured ΔV by ΔT. In addition, we measured the in-plane electrical conductivity (σ) a",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical conductivity",
+      "context_snippet": "S, of the ﬁlms by dividing the measured ΔV by ΔT. In addition, we measured the in-plane electrical conductivity (σ) across the ﬁlms using a two-probe technique that was performed using the same measurement setup",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-plane Seebeck coeﬃcients and (d) electrical",
+      "context_snippet": "multilayer ﬁlm as a function of temperature diﬀerence (ΔT) from 1 to 12 K. (c) In-plane Seebeck coeﬃcients and (d) electrical conductivities of 100 nm and 200 nm p-BST ﬁlms and the 200 nm BT/BST multilayer ﬁlm. All measuremen",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane conductivity as a function of chemical potential for the (e) BT",
+      "context_snippet": "00 K in the microprobe system in a vacuum chamber of ∼2 × 10−5 Torr. Calculated in-plane conductivity as a function of chemical potential for the (e) BT and (f) BST structures when the lattice parameter changed from aBT to aBST or vice versa (see full",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-Plane Electrical Conductivity and Seebeck",
+      "context_snippet": "k p-BT/BST multilayer ﬁlm with periodically alternating BT and BST layers. 3.2. In-Plane Electrical Conductivity and Seebeck Coeﬃcient Measurements for BST and BT/BST Films. To verify the thermal stability of the Seebeck coe",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcients (S∥=",
+      "context_snippet": "nts of the samples under our measurement setup (Figure 1a). Figure 3c shows the in-plane Seebeck coeﬃcients (S∥= −ΔV/ΔT) for the p-BST thin ﬁlms and p-BT/BST multilayer ﬁlms at 300 K. In Figure 3c, the S∥values o",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane σ (σ∥) values of the 100 and 200 nm p-BST",
+      "context_snippet": "om eq 1, a lower σ in the samples leads to a higher S of the ﬁlms. The measured in-plane σ (σ∥) values of the 100 and 200 nm p-BST and 200 nm p-BT/BST ﬁlms at 300 K were determined to be ∼122.8 ± 16.0, ∼63 ± 26.6, and ∼453 (Ω cm)−",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane power factors (PF∥) of",
+      "context_snippet": "the those of the 100 nm p-BST ﬁlms (∼2.8 × 1019 cm−3). As a result, the maximum in-plane power factors (PF∥) of the 100 nm and 200 nm BST ﬁlms and the 200 nm BT/BST multilayer are determined to be ∼10.9 ± 1.2, ∼",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane σ∥of BT/BST multilayer ﬁlms is",
+      "context_snippet": "operties of BST Films and BT/BST Multilayer Films. To conﬁrm the reason why the in-plane σ∥of BT/BST multilayer ﬁlms is greater than that of BST ﬁlms, as shown in Figure 3d, we conducted theoretical studies on the trans",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane direction of BT is larger than",
+      "context_snippet": "ted theoretical studies on the transport of the ﬁlms. In any case, the σ in the in-plane direction of BT is larger than that of BST. Therefore, the formation of the BT/BST multilayer structure leads to higher σ∥of BT/BS",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane strain",
+      "context_snippet": "ubramanian et al.24 This enhancement can be explained by the multilayer-induced in-plane strain eﬀect.24,51−53 To compare the electronic energy band structures, we adopted rectangular unit cells",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane (i",
+      "context_snippet": "ge-area Si backside gate, with the temperature gradient in the direction of the in-plane (i.e., left to right). Right images show electrical connection (top- and side-view images) of the gate",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck",
+      "context_snippet": "al doping in the thin ﬁlms. 4. CONCLUSIONS In summary, we investigated reliable in-plane Seebeck coeﬃcients of BST thin ﬁlms and BT/BST multilayer ﬁlms at ΔT = 1−12 K, with an excellent linearity",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical",
+      "context_snippet": "surement data; Hall-eﬀect measurement data; in- plane power factor calculation; in-plane electrical conductivity calculation by Boltztrap; and comparison of in-plane TE properties with previous liter",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TE properties with previous literature data",
+      "context_snippet": "n; in-plane electrical conductivity calculation by Boltztrap; and comparison of in-plane TE properties with previous literature data (PDF) ■AUTHOR INFORMATION Corresponding Author Sang-Kwon Lee −Department of Physics, Chung-Ang Univ",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.jpcc.0c10926",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-Plane Thermo-",
+      "context_snippet": "ormation of The Al2O3 Interlayer in Al2O3−ZnO Superlattice Thin Films and Their In-Plane Thermo- electric Energy Generator Performance. Nanoscale 2017, 9, 7027− 7036. (31) Uchida, K.; Ota, T.; Ada",
+      "verification_status": "unverified"
+    }
+  ]
+}

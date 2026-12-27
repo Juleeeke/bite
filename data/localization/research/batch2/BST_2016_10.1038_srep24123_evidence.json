@@ -1,0 +1,557 @@
+{
+  "pdf_filename": "BST_2016_10.1038_srep24123.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2016_10.1038_srep24123.pdf",
+  "doi": "10.1038/srep24123",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 4",
+      "caption": "Figure 1 illustrates the segmented TEG unicouple with three p-type materials and two n-type materials,"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 4",
+      "caption": "Figure S1. All the symmetrical models are built with an overall active cross-section area of 1474.56 mm2 (the"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 4",
+      "caption": "Figure 1.  A schematic TEG model with segmented legs."
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 5",
+      "caption": "Figure 2a,b show simulation results of thermoelectric energy-conversion efficiency as the total number of"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 5",
+      "caption": "Figure 2c shows heat absorption rates at the TEG hot side as a function of leg thickness for various"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 5",
+      "caption": "Figure 2.  (a) Efficiency of thermoelectric modules versus total number of TEG legs. The leg thickness is set"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 6",
+      "caption": "Fig. 2c, for TEGs with leg thickness of ~6 mm,"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 6",
+      "caption": "Figure 2d shows that the output power barely experiences any change as the total number of TEG legs varies."
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 6",
+      "caption": "Fig. 3a–c), given that p-type and n-type materials are not the same."
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 6",
+      "caption": "Fig. 3d. Even with ΔT =  500 K, the"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 6",
+      "caption": "Fig. 3, the maximum efficiency and peak output"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 6",
+      "caption": "Figure 3.  TEG efficiency (a–c) and output power per unit area (d–f) at different geometrical ratios. For all three"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Fig. 4a. These efficiencies are close to"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Fig. 4a (deduced from"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Fig. 4b,c, respectively. Although p-type SnSe"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Fig. 4c. This suave evolution"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Figure S2, only high ZT will not ensure high efficiency."
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Figure S2a shows that the addition of a layer BaLaYbCo4Sb12, which has the highest ZT value of 1.66 around"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Figure S2b clearly illustrated that s values of"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 8",
+      "caption": "Figure 5 shows the temperature distribution in a non-symmetrical TEG module with cold side"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 8",
+      "caption": "Figure 4.  (a) TEG Efficiency vs. temperature differences for TEGs with the combination of the current best"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 9",
+      "caption": "Figure 6 shows that TEG efficiency"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 9",
+      "caption": "Fig. 6 but will not exceed the point at zero emissivity. According to Stefan-Boltzmann Law and Second"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 9",
+      "caption": "Figure 7a,b shows the influence of such electrical contact"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 9",
+      "caption": "Figure 5.  Temperature distribution in a 3D non-symmetrical TEG module, An/Ap = 0.141, with the best"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 9",
+      "caption": "Figure 6.  TEG efficiency, output power density and input heat density vs. emissivity/thermal radiation."
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 10",
+      "caption": "Figure 7c,d shows the thermal contact resistance does not have significant effect on the effi-"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 10",
+      "caption": "Figure 7.  (a) TEG efficiency and (b) output power density vs. electrical contact resistance. (c) TEG efficiency"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 3",
+      "caption": "Table 1 shows a detailed"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 4",
+      "caption": "Table S1. Under the p-type and n-type 1 categories are the TE materials with the best performance"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 4",
+      "caption": "Table S2). Through all the simulations, the cold side temperature"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 4",
+      "caption": "Table 1.  Temperature dependence of ZTs and Seebeck coefficients for used TE materials."
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 5",
+      "caption": "Table \nS3. The symmetrical dimensions with Ap =  An =  9.6 mm ×  9.6 mm are also included in the table for comparison."
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 6",
+      "caption": "Table 1. Three temperature differences, ΔT =  200 K,"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Table 2"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Table 1, the compatibility factors of the best p-type and n-type TE"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "caption": "Table 2.  Comparison of optimal An/Ap ratios between 3D simulation and estimation from Equation (14)."
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 4",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "",
+          "p-type",
+          "",
+          "n-type 1",
+          "",
+          "n-type 2",
+          "",
+          "n-type 3",
+          ""
+        ],
+        [
+          "",
+          "300–400 K BiSbTe10 450–500 K MgAgSb11\n550–800 K KPbTeS12 850–1000 K SnSe13",
+          "",
+          "300–400 K CuBiTeSe25 450–800 K\nAgPbSbTe26 850–1000 K SiGe28",
+          "",
+          "YbCoSb44",
+          "",
+          "Pb(S,Se,Te)45",
+          ""
+        ],
+        [
+          "T (K)",
+          "ZT",
+          "α(μV)",
+          "ZT",
+          "α(μV)",
+          "ZT",
+          "α(μV)",
+          "ZT",
+          "α(μV)"
+        ],
+        [
+          "300",
+          "1.38",
+          "210",
+          "1.04",
+          "− 186",
+          "0.38",
+          "− 122",
+          "0.07",
+          "− 50"
+        ],
+        [
+          "350",
+          "1.47",
+          "220",
+          "1.06",
+          "− 192",
+          "0.45",
+          "− 128",
+          "0.12",
+          "− 60"
+        ],
+        [
+          "400",
+          "1.49",
+          "230",
+          "1.09",
+          "− 194",
+          "0.55",
+          "− 138",
+          "0.20",
+          "− 75"
+        ],
+        [
+          "450",
+          "1.36",
+          "233",
+          "1.06",
+          "− 220",
+          "0.65",
+          "− 143",
+          "0.29",
+          "− 90"
+        ],
+        [
+          "500",
+          "1.38",
+          "220",
+          "1.18",
+          "− 245",
+          "0.75",
+          "− 151",
+          "0.40",
+          "− 108"
+        ],
+        [
+          "550",
+          "1.56",
+          "235",
+          "1.34",
+          "− 270",
+          "0.88",
+          "− 158",
+          "0.53",
+          "− 123"
+        ],
+        [
+          "600",
+          "1.80",
+          "263",
+          "1.43",
+          "− 305",
+          "1.00",
+          "− 166",
+          "0.66",
+          "− 140"
+        ],
+        [
+          "650",
+          "1.95",
+          "283",
+          "1.64",
+          "− 330",
+          "1.09",
+          "− 173",
+          "0.79",
+          "− 158"
+        ],
+        [
+          "700",
+          "2.05",
+          "303",
+          "1.73",
+          "− 350",
+          "1.18",
+          "− 179",
+          "0.90",
+          "− 175"
+        ],
+        [
+          "750",
+          "2.18",
+          "308",
+          "1.94",
+          "− 360",
+          "1.25",
+          "− 183",
+          "0.95",
+          "− 192"
+        ],
+        [
+          "800",
+          "2.20",
+          "308",
+          "2.10",
+          "− 375",
+          "1.33",
+          "− 187",
+          "1.01",
+          "− 205"
+        ],
+        [
+          "850",
+          "2.39",
+          "340",
+          "1.40",
+          "− 288",
+          "N/A",
+          "",
+          "",
+          ""
+        ],
+        [
+          "900",
+          "2.53",
+          "340",
+          "1.50",
+          "− 290",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "950",
+          "2.48",
+          "335",
+          "1.58",
+          "− 290",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1000",
+          "2.31",
+          "330",
+          "1.66",
+          "− 290",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Temperature range",
+          "300 K–500 K",
+          "",
+          "",
+          "300 K–800 K",
+          "",
+          "",
+          "300 K–1000 K"
+        ],
+        [
+          "N-type",
+          "1",
+          "2",
+          "3",
+          "1",
+          "2",
+          "3",
+          "1"
+        ],
+        [
+          "Optimal ratio from simulation",
+          "0.90",
+          "0.36",
+          "0.56",
+          "0.77",
+          "0.25",
+          "0.56",
+          "0.66"
+        ],
+        [
+          "Optimal ratio from Eq. (14)",
+          "0.89",
+          "0.35",
+          "0.52",
+          "0.76",
+          "0.25",
+          "0.52",
+          "0.68"
+        ],
+        [
+          "Difference",
+          "− 1.1%",
+          "− 2.8%",
+          "− 7.1%",
+          "− 1.3%",
+          "0.0%",
+          "− 7.1%",
+          "3.0%"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ~ 1",
+      "context_snippet": "e low figure of merit (ZT) of thermoelectric materials8. Generally speaking, a ZT ~ 1 is needed for a TE material to be practical9. ZT is a temperature-dependent value and might vary d",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ~ 1.4",
+      "context_snippet": "al. developed p-type nanostructured (Bi,Sb)2Te3 bulk materials with an average ZT ~ 1.4 between 300 and 450 K10. Zhao et al. synthesized a p-type MgAgSb-based bulk material with a maximu",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ~ 1.56",
+      "context_snippet": ". created p-type K-doped PbTe0.7S0.3 bulk materials with a minimum and maximum ZT ~ 1.56 at 550 K and 2.2 at 800 K, respectively12. Also in 2014, Zhao et al. manufactured p-type SnSe sing",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 2.6",
+      "context_snippet": "n 2014, Zhao et al. manufactured p-type SnSe single crystals with an impressive ZT of 2.6 ± 0.3 at 923 K, along with an average ZT well above 2 from 800 K to 975 K13. The development of n",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 2.2",
+      "context_snippet": "ange, Hsu et al. exhibited a material system AgPbmSbTe2+m possessing a maximum ZT of 2.2 at 800 K26. Beyond 800 K, Shi et al. and Basu et al. introduced multiple-filled skutterudites with",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT =  1.7",
+      "context_snippet": "00 K, Shi et al. and Basu et al. introduced multiple-filled skutterudites with ZT = 1.7 at 850 K27 and silicon germanium alloys (Si80Ge20) with ZT ~ 1.84 at Department of Electrical and",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ~ 1.84",
+      "context_snippet": "erudites with ZT = 1.7 at 850 K27 and silicon germanium alloys (Si80Ge20) with ZT ~ 1.84 at Department of Electrical and Computer Engineering, Center for Materials for Information Technol",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 3",
+      "property_category": "zt",
+      "matched_text": "ZT\n1",
+      "context_snippet": "c T T T h c h . It can be shown that the maximum efficiency occurs at β = = + ZT 1 R R L , where T is the average of Th and Tc. η = −    + − + +    T T T ZT ZT 1 1",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 3",
+      "property_category": "zt",
+      "matched_text": "ZT\n1",
+      "context_snippet": "T is the average of Th and Tc. η = −    + − + +    T T T ZT ZT 1 1 1 (9) max h c h T T c h Equation (9) indicates that ηmax increases monotonically with ZT. Once Th",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 6",
+      "property_category": "zt",
+      "matched_text": "ZT\n1",
+      "context_snippet": "tance, since the maximum efficiency and the maximal output power occur at = + ZT 1 R R L and = 1 R R L , respectively. In other words, a larger load resistance requires a greater",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "property_category": "zt",
+      "matched_text": "ZT\n1",
+      "context_snippet": "g conditions are different: = 1 R R L for the maximum output power, and = + ZT 1 R R L for the peak efficiency. In addition, since less cross- section area of n-type legs is requ",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/srep24123",
+      "source_page": "p. 7",
+      "property_category": "zt",
+      "matched_text": "ZT =  2",
+      "context_snippet": "se efficiencies are close to the theoretical upper limits of TE materials with ZT = 2 as exhibited in the inset of Fig. 4a (deduced from Equation (9)), indicating that these TE materia",
+      "verification_status": "unverified"
+    }
+  ]
+}

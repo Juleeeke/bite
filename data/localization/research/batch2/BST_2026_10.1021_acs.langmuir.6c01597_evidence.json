@@ -1,0 +1,191 @@
+{
+  "pdf_filename": "BST_2026_10.1021_acs.langmuir.6c01597.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2026_10.1021_acs.langmuir.6c01597.pdf",
+  "doi": "10.1021/acs.langmuir.6c01597",
+  "num_pages": 9,
+  "figures": [
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 2",
+      "caption": "Figure 1, solidification of the p-type Bi0.5Sb1.5Te3 alloy on a"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 2",
+      "caption": "Figure 2) shows that the thermal gradient, which encourages"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 2",
+      "caption": "Figure 2c), where the heat conditions"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Schematic illustration of the melt-spinning fabrication of p-type Bi0.5Sb1.5Te3 ribbons. (a) Schematic depicting the nucleation and"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 3",
+      "caption": "Figure 2d) shows a broader distribution"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 3",
+      "caption": "Figure 2. Microstructural evolution of as-spun ribbons with varying solidification rates. Cross-sectional SEM micrographs and EBSD orientation"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 3",
+      "caption": "Figure 3. Local stress distribution and dislocation analysis. Local Average Misorientation (LAM) and Strain Contouring maps for ribbons prepared"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure 3) to look at the internal defect"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure 4b)"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure 4c"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure 4d,e)."
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure 4f−h. The strain component"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure S3). These observations reveal that the"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure 3b)."
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure 4h delineates topological"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "caption": "Figure 4. Atomic-scale characterization of the 4000 rpm Bi0.5Sb1.5Te3 ribbon. (a) Schematic of the FIB lift-out position perpendicular to the free"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 5",
+      "caption": "Figure 5a). This"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 5",
+      "caption": "Figure 5b). The"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 5",
+      "caption": "Figure S1 in"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 5",
+      "caption": "Figure 6)"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 5",
+      "caption": "Figure 5. Mechanism of functional interface formation. (a) HAADF image and corresponding EDS elemental maps of the grain boundary region,"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 6",
+      "caption": "Figure 2c), which aligns the high-mobility ab-planes parallel"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 6",
+      "caption": "Figure 6. Thermoelectric properties of bulk materials prepared by Layered Directional Sintering (LDS). Temperature dependence of (a) Seebeck"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.54",
+      "context_snippet": "rally complex interfaces suppress lattice thermal conductivity, yielding a peak ZT of 1.54 at 400 K. This work links solidification kinetics to interfacial defect chemistry and thermoelectri",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular\nto the substrate",
+      "context_snippet": "cation front moves forward, heat extraction only happens in a direction that is perpendicular to the substrate. This creates a “Columnar Grain Zone” that makes up most of the ribbon (about 90%). In this regime,",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the",
+      "context_snippet": "ection, which proves that the grains are perfectly aligned with their direction parallel to the ribbon thickness. This means that the high-mobility a/b planes Figure 1. Schematic illustration of",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the ribbon plane",
+      "context_snippet": "b) confirms that a dense array of columnar nanograins has formed and is aligned perpendicular to the ribbon plane. This finding is in line with the strong fiber texture that EBSD showed. But the high resolution of",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the free",
+      "context_snippet": "f the 4000 rpm Bi0.5Sb1.5Te3 ribbon. (a) Schematic of the FIB lift-out position perpendicular to the free surface; (b) Low-magnification bright-field TEM image showing the dense columnar grain structure; (",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel\nto the transport direction",
+      "context_snippet": "r texture (as evidenced in Figure 2c), which aligns the high-mobility ab-planes parallel to the transport direction. In contrast, the LDS-6000 sample, despite having finer grains, suffers from degraded conductivity",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 7",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.54",
+      "context_snippet": "er phonons. Bulk materials sintered from these optimized ribbons achieve a peak ZT of 1.54. This work transforms the view of the as-spun ribbon from a simple precursor to a rationally design",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acs.langmuir.6c01597",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the",
+      "context_snippet": "layer in a φ12.7 mm graphite die, then condensed by SPS with an axial pressure (parallel to the stack direction) of 60 MPa at 673 K for 5 min. Here we marked the bulk with “LDS” to represent the",
+      "verification_status": "unverified"
+    }
+  ]
+}

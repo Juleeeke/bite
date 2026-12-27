@@ -1,0 +1,106 @@
+{
+  "pdf_filename": "BST_2022_10.21883_sc.2022.01.53112.05.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2022_10.21883_sc.2022.01.53112.05.pdf",
+  "doi": "10.21883/sc.2022.01.53112.05",
+  "num_pages": 6,
+  "figures": [
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Crystal structure of Bi0.5Sb1.5Te3 (a) and X-ray images of films of Bi0.5Sb1.5Te3 on polyimide substrate (b)."
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 2",
+      "caption": "Fig. 1, a."
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 2",
+      "caption": "Figure 1, b shows X-ray images for films based"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Figure 2. Images in secondary electrons of Bi0.5Sb1.5Te3 film surface on polyimide substrate."
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Figure 2 shows emission images in secondary electrons"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Fig. 2, a, there"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Fig. 2, b."
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Figure 3 shows dependencies of Hall coefficient RH (a),"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Figure 3, b shows Seebeck coefficient S for films of"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Fig. 3, c)."
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Figure 3, d shows temperature dependence of Nernst–"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "caption": "Figure 4 shows power factor PF (S2σ ) for films of"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 4",
+      "caption": "Figure 3."
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 4",
+      "caption": "Figure 4. Temperature dependencies of power factor PF (S2σ ) for films of p-Bi0.5Sb1.5Te3 of various composition (a) and comparison"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ≈0.9",
+      "context_snippet": "Te3, alloyed to level of 0.5% by weight of tellur surplus, has maximum value of ZT ≈0.9 for bulk samples [8]. Tellur surplus is used for compensation of the acceptor effect of stibium, ap",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to z axis in hexagonal",
+      "context_snippet": "lid solutions [8]. Structure of Bi0.5Sb1.5Te3 consists of five layers, that are perpendicular to z axis in hexagonal lattice, as shown in Fig. 1, a. Quality of studied samples after synthesis and film deposition was",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.21883/sc.2022.01.53112.05",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to crystallographic axis of c",
+      "context_snippet": "xture, i.e. all studied films were oriented along substrate plane in direction, perpendicular to crystallographic axis of c of Bi0.5Sb1.5Te3 lattice. Diffractogram of films corresponds to the structure type of Bi0.5Sb1.5Te3",
+      "verification_status": "unverified"
+    }
+  ]
+}

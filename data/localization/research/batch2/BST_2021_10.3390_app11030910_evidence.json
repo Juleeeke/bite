@@ -1,0 +1,229 @@
+{
+  "pdf_filename": "BST_2021_10.3390_app11030910.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2021_10.3390_app11030910.pdf",
+  "doi": "10.3390/app11030910",
+  "num_pages": 8,
+  "figures": [
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 1a,b shows XRD patterns of the melt-spun ribbons of Bi0.5Sb1.5Te3(NiTe2)x"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 1c,d shows XRD patterns of the SPS-"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 1e,f shows the lattice parameters calculated from the XRD"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 2 represents a schematic of energy band diagrams at heterointerfaces formed"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 2. Carrier transfer induces band bending away from the heteroint-"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 2."
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 2b)."
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 3 shows the σ and S as a function of temperature of the samples after melt"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 3a, no change in σ was observed for x = 0.003; however,"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 3b, the S"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 3b, the power factor (σS2) was increased"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 3c, after"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 3d, the S shows no distinct change in error range by NbTe2 addition. Therefore,"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Figure 3d)."
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 4",
+      "caption": "Figure 1. X-ray diffraction patterns for (a,b) melt-spun ribbons of (a) Bi0.5Sb1.5Te3(NiTe2)x (x = 0.1)"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 4",
+      "caption": "Figure 2. Schematic of energy band diagrams of the samples at the heterointerfaces between"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 5",
+      "caption": "Figure 3. Temperature dependence of (a,c) the electrical conductivity and (b,d) the Seebeck coefﬁcient"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 5",
+      "caption": "Figure 4 shows the results from the Hall measurement (Hall carrier concentration,"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 5",
+      "caption": "Figure 4a, no clear relationship between nH and µH is seen, while the nH does not change"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 5",
+      "caption": "Figure 4b shows a"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 5",
+      "caption": "Figure 4b), although the noticeable decrease in nH is"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 5",
+      "caption": "Figure 4a). As nH could vary for various reasons, the systematic increase in the"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 5",
+      "caption": "Figure 2a) as the density of interfaces between NiTe2 and the matrix increases; for"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 6",
+      "caption": "Figure 4. Carrier concentration and mobility for (a) Bi0.5Sb1.5Te3(NiTe2)x (x = 0, 0.003, 0.01) and (c)"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 6",
+      "caption": "Figure 4c shows that the nH of Bi0.5Sb1.5Te3(NbTe2)x (x = 0, 0.005, 0.01) gradually"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 6",
+      "caption": "Figure 2b)."
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 6",
+      "caption": "Figure 5 shows the temperature dependent κ of all samples (the uncertainty of κ would"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 6",
+      "caption": "Figure 5. Thermal conductivity for (a) Bi0.5Sb1.5Te3(NiTe2)x (x = 0, 0.003, 0.01) and (b) Bi0.5Sb1.5Te3"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 5a), while there"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 5a. At high temperatures, the different inﬂu-"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 6. For Bi0.5Sb1.5Te3(NiTe2)x"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 6a, the uncertainty of zT would be around ±17%), the zT was enhanced"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 2a) induced the"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 5a). For Bi0.5Sb1.5Te3(NbTe2)x samples (Figure 6b), with the much smaller barrier"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 2b), no increases in S, power"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 5b) was achieved for x = 0.01. Therefore, the zT was"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 5b). For Bi0.5Sb1.5Te3(NiTe2)x"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 7",
+      "caption": "Figure 6. The zT values for (a) Bi0.5Sb1.5Te3(NiTe2)x (x = 0, 0.003, 0.01) and (b) Bi0.5Sb1.5Te3(NbTe2)x"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 3",
+      "caption": "Table 1. The electron"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 5",
+      "caption": "Table 1. Work function (Φ) for NbTe2 and NiTe2, and electron afﬁnity (χ) and band gap (Eg) for"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the",
+      "context_snippet": "sured within a temperature range from room temperature to 480 K on the samples, perpendicular to the direction of the applied pressure (ZEM-3 Advanced-RIKO, Yokohama, Japan). The nominal temperature g",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/app11030910",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing",
+      "context_snippet": "capacity (Cp), and thermal diffusivity (λ) measured across the same direction (perpendicular to the pressing direction), so the zT can be determined. The Cp values from 300 K to 400 K were measured by using a",
+      "verification_status": "unverified"
+    }
+  ]
+}

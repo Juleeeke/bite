@@ -1,0 +1,121 @@
+{
+  "pdf_filename": "BST_2025_10.1088_1742-6596_3034_1_012001.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.1088_1742-6596_3034_1_012001.pdf",
+  "doi": "10.1088/1742-6596/3034/1/012001",
+  "num_pages": 11,
+  "figures": [
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 3",
+      "caption": "Fig. 1."
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 3",
+      "caption": "Figure 1. Schematic diagram of a SPS process"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 4",
+      "caption": "Figure 3 presents XRD patterns of Bi0.5Sb1.5Te3 bulk after SPS at 673 K for 5 and 10 min. The"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 5",
+      "caption": "Figure 2. XRD pattern of BST bulk samples."
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 5",
+      "caption": "Fig.3. The closely spaced grains and relative density value as"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 5",
+      "caption": "Fig.3 (c-d). Grains were dispersed randomly throughout"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 5",
+      "caption": "Fig.3 (a). The"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 6",
+      "caption": "Fig.3 (b), suggesting that this small particle belongs"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 6",
+      "caption": "Fig. 3(e) shows Sb/Te, showing that these particles are distributed Bi0.5Sb1.6Te3"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 6",
+      "caption": "Figure 3. FE-SEM images of (a) the fraction surface of BST bulk sample after SPS for 5 min. (b)"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 7",
+      "caption": "Fig.4 (a,b). The bulk Bi:Sb:Te atomic ratios were 15:28:56 and 16:28:55, as shown in Table. 2."
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 7",
+      "caption": "Figure 4. EDS spectra of (a) BST – 5 min, and BST – 10 min bulk samples."
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 7",
+      "caption": "Fig. 5. All of the samples show a decrease with increasing temperature, as seen in Fig. 5(a),"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 7",
+      "caption": "Figure 5(b). at a"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 7",
+      "caption": "Figure 5(b) shows the S value for the samples was positive. The S"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 8",
+      "caption": "Fig. 5(c). It can be seen that the BST – 5 min has the"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 9",
+      "caption": "Figure 5. Temperature dependences of (a), , S, and PF for the BST – 5- and 10-min bulk"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 4",
+      "caption": "Table 1, the relative densities of every sample were greater than 90%"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 5",
+      "caption": "Table 1 Lattice parameter, bulk density, relative density, and micro-Vickers hardness of BST bulk"
+    },
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 7",
+      "caption": "Table 2 Atomic ratio of BST bulk for 5 min and 10 min measured by EDS"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1088/1742-6596/3034/1/012001",
+      "source_page": "p. 8",
+      "property_category": "power_factor",
+      "matched_text": "PF of 3.58 mW",
+      "context_snippet": "K, as shown in Fig. 5(c). It can be seen that the BST – 5 min has the highest PF of 3.58 mW m–1 K–2 at 317 K, which slowly decreased to 1.39 mW m–1 K–2 at 522 K. A high PF in BST bulk sample",
+      "verification_status": "unverified"
+    }
+  ]
+}

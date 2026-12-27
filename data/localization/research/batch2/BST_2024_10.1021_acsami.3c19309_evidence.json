@@ -1,0 +1,258 @@
+{
+  "pdf_filename": "BST_2024_10.1021_acsami.3c19309.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2024_10.1021_acsami.3c19309.pdf",
+  "doi": "10.1021/acsami.3c19309",
+  "num_pages": 11,
+  "figures": [
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 2",
+      "caption": "Figure 1. Paint-based TEG: (a) paint-based TE material, (b) brush painting the TE legs, (c) painted TE legs on a paper substrate, (d)"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 3",
+      "caption": "Figure 1a−e, while Figure 1f shows a typical measurement"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 3",
+      "caption": "Figure 2a−c, while"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 3",
+      "caption": "Figure 2d presents the measurement of an open-circuit voltage."
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 3",
+      "caption": "Figure 2. Paint-based TEG: (a) front view, (b) lateral view, (c) back view, and (d) measurement of open-circuit voltage."
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Figure 3a presents the variation of the Seebeck"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Figure 3b, the electrical conductivity also increases with an"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Figure 3c presents the power factor of the n-type TE paint and"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Figure 4a shows the variation of the Seebeck coefficient of"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Figure 4b. At the maximum"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Figure\n4c. The highest power factor of 1.43 μW/(cm K2) is obtained"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 5",
+      "caption": "Figure 5a,b shows the PXRD pattern obtained"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 5",
+      "caption": "Figure 5a"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 5",
+      "caption": "Figure 5b reflects the natural crystal structures of"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 5",
+      "caption": "Figure 6a,b presents the scanning electron microscopy−"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 5",
+      "caption": "Figure 6, SEM images and the color map demonstrate that the"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 5",
+      "caption": "Figure 3. Transport properties of the n-type paint-based TE material: (a) Seebeck coefficient, (b) electrical conductivity, and (c) power factor."
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 6",
+      "caption": "Figure 7a,b where the hot side of the TEG is"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 6",
+      "caption": "Figure 4. Transport properties of the p-type paint-based TE material: (a) Seebeck coefficient, (b) electrical conductivity, and (c) power factor."
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 6",
+      "caption": "Figure 5. PXRD graphs: (a) p-type Sb1.5Bi0.5Te3 and (b) n-type 2% Cu−Bi2Te2.7Se0.3."
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 7",
+      "caption": "Figure 7c shows the variation of the"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 7",
+      "caption": "Figure 8: (a) hand, (b) neck, (c) leg, and (d)"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 7",
+      "caption": "Figure 8e; it can be seen that"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 7",
+      "caption": "Figure 8e were carried out in a laboratory at a"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 7",
+      "caption": "Figure 6. SEM analysis: (a) p-type Sb1.5Bi0.5Te3 and (b) n-type 2% Cu−Bi2Te2.7Se0.3."
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 7",
+      "caption": "Figure 7. (a) Thermal image of the paint-based TEG at a low temperature, (b) thermal image of the paint-based TEG at a high temperature, and"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 8",
+      "caption": "Figure 9a. As expected, the output performance increases with"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 8",
+      "caption": "Figure 9b. This is to determine the suitability of"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 8",
+      "caption": "Figure 8. Application of the paint-based TEG: (a) wrist, (b) neck, (c) leg, and (d) palm and (e) open-circuit voltage."
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 9",
+      "caption": "Figure 9b where the"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 9",
+      "caption": "Figure 9. (a) Output performance of the paint-based TEG. (b) Variation of the internal resistance with bending cycle."
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Table 1."
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Table 1, both carrier mobility and"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Table 2. As seen in Table 2, the optimum concentration of"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Table 1, which illustrates the impact of sodium"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Table 1. Hall Measurements of Different Concentrations of Graphite and Sodium Silicate"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "caption": "Table 2. Optimization of the Concentration of Sodium"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 5",
+      "caption": "Table 2). The SEM images along"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 9",
+      "caption": "Table 3 displays the performance comparison of paper-based"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 9",
+      "caption": "Table 3 shows that TEGs"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 9",
+      "caption": "Table 3. Performance Comparison of Paper-Based TEGs"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular\nto the substrate, or in an in-plane configuration, where the TE",
+      "context_snippet": "exible TEGs can be either in a cross-plane configuration, where the TE legs are perpendicular to the substrate, or in an in-plane configuration, where the TE legs lie in the same plane with the substrate. Usually, cross- plane TEGs consist of bulk TE materi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane",
+      "context_snippet": "well as using stretchable liquid-metal interconnects.15 On the other hand, the in-plane TEGs are characterized by high flexibility and mechanical stability,16,17 and the production proces",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane TEG fabricated using state-of-the-",
+      "context_snippet": "bility,16,17 and the production process is both reproducible and scalable.18 An in-plane TEG fabricated using state-of-the- Received: December 28, 2023 Revised: February 23, 2024 Accepted: February 23, 2024 Published: March",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 2",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 223 μW",
+      "context_snippet": "applied to a print paper to form a flexible TEG; the module generated a maximum power factor of 223 μW m−1 K−2.31 Other studies explored the use of inorganic TE materials as TE paints;32−35 this is beca",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.3c19309",
+      "source_page": "p. 4",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 1.43 μW",
+      "context_snippet": "he increase of the two transport properties, as shown in Figure 4c. The highest power factor of 1.43 μW/(cm K2) is obtained at the highest temperature of 57 °C. The power factor is higher than that of th",
+      "verification_status": "unverified"
+    }
+  ]
+}

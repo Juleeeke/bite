@@ -1,0 +1,165 @@
+{
+  "pdf_filename": "BST_2009_10.1021_nl803235n.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2009_10.1021_nl803235n.pdf",
+  "doi": "10.1021/nl803235n",
+  "num_pages": 4,
+  "figures": [
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 1",
+      "caption": "Figure 1a is a typical bright-ﬁeld"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 1",
+      "caption": "Figure 1b shows a high-resolution"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 1c shows"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 1a."
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 1d shows the grain size distribution. Clearly, the"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 1d shows that 12% of the grains have a"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 1d is responsible for scattering"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 1a-c, about 50% of the grains in the"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 2 shows images of such an interface"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 2a) and in the"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 2b), respectively. The energy"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 3a-d, respectively. One kind is a nanoprecipitate"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 3a). No obvious lattice distortion"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure\n3e) shows that the nanoprecipitate is antimony-rich and"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 3b, is a nanodot with twisted boundaries relative"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 3c, also"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 3e. Because Sb has similar chemical characteristics"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 3d. The EDS of such a precipitate"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 3e. The pure tellurium"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 1. (a) BF-TEM image of multigrains, (b) HRTEM of grain"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 2",
+      "caption": "Figure 2. (a) TEM and (b) HRTEM image of a bismuth-rich"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 3",
+      "caption": "Figure 3f is a diameter distribution histogram for all of"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 3",
+      "caption": "Figure 4a is an HRTEM"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 3",
+      "caption": "Figure 4b"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 3",
+      "caption": "Figure 4c shows threading dislocations in the precipitate-"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 3",
+      "caption": "Figure 4d. The point defect concentration is 2-3"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 3",
+      "caption": "Figure 4e"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 3",
+      "caption": "Figure 3. HRTEM images of nanoprecipitates embedded in the"
+    },
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 3",
+      "caption": "Figure 4. HRTEM images of precipitate-free regions in grains (a)"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1021/nl803235n",
+      "source_page": "p. 4",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.4",
+      "context_snippet": "crostructures of p-type nanograined bulk bismuth antimony telluride with a peak ZT of 1.4 at 100 °C. The microstructural analysis suggests that the nan- ograined bulk material consists of g",
+      "verification_status": "unverified"
+    }
+  ]
+}

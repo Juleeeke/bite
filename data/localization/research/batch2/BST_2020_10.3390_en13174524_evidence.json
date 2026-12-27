@@ -1,0 +1,184 @@
+{
+  "pdf_filename": "BST_2020_10.3390_en13174524.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2020_10.3390_en13174524.pdf",
+  "doi": "10.3390/en13174524",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 2",
+      "caption": "Figure 1a,b). In order"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 2",
+      "caption": "Figure 1c). Bi2Te3 and Sb2Te3 powders"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 2",
+      "caption": "Figure 1. (a) Induction melting process, (b) a synthesized Bi2Te3 ingot made from induction melting,"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 3",
+      "caption": "Figure 2 compares the eﬀect of the addition of 5 wt% EG3021,"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 4",
+      "caption": "Figure 2. Comparison of (a) electrical conductivity, (b) Seebeck coeﬃcient, (c) thermoelectric (TE)"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 4",
+      "caption": "Figure 3 compares"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 5",
+      "caption": "Figure 3. Eﬀect of 0, 2.5, 5 and 7.5 wt% of EG2964 glass on (a) electrical conductivity, (b) Seebeck"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 6",
+      "caption": "Figure 4a. Then, the disks"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 6",
+      "caption": "Figure 4b). The thermal conductivity"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 6",
+      "caption": "Figure 4a,b). The lowest"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 6",
+      "caption": "Figure 5 demonstrates the comparison of the XRD patterns of annealed samples"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 6",
+      "caption": "Figure 4. Eﬀect of annealing at 230 ◦C versus time on thermal conductivity of (BixSb1−x)2Te3-5%"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 7",
+      "caption": "Figure 5. XRD patterns of the annealed (BixSb1−x)2Te3-5% glass samples at 230 ◦C after 0, 40, and 72 h."
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 7",
+      "caption": "Figure 6a shows that the electrical conductivity of MW-processed samples reduces by annealing"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 7",
+      "caption": "Figure 6b shows that the Seebeck"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 7",
+      "caption": "Figure 6c). The PF of SPS-MW-A40 is ~32 µW/cmK2"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 7",
+      "caption": "Figure 6d),"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 7",
+      "caption": "Figure 6e demonstrates temperature-dependent zT of the nanocomposite (Bi0.17Sb0.83)2Te3-5% glass"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 8",
+      "caption": "Figure 6."
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 8",
+      "caption": "Figure 7 represents backscattered SEM images of a cleaved surface of SPS-MW-A40 in two"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 8",
+      "caption": "Figure 7a, brighter regions are the Bi-rich phase. A higher magniﬁcation image"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 8",
+      "caption": "Figure 7b) of SPS-MW-A40 shows a layered (BixSb1−x)2Te3 structure with uniformly dispersed glass"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 8",
+      "caption": "Figure 7. (a,b) SEM images of SPS-MW-A40 at diﬀerent magniﬁcations showing the dispersion of"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 9",
+      "caption": "Figure 8a). The details of a similar device fabrication process are explained elsewhere [39]. Figure 8b"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 9",
+      "caption": "Figure 8c,d compares the commercial TEG (from Marlow Industries) with the developed TEG in"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 9",
+      "caption": "Figure 8. (a) Thermoelectric generator (TEG) module made from developed p-type (BixSb1−x)2Te3"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 3",
+      "caption": "Table 1 summarizes compositions, glass transition temperature (Tg), softening temperature, and density"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 4",
+      "caption": "Table 1. Properties of diﬀerent Ferro glasses."
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 7",
+      "caption": "Table 2 lists the SPS, MW,"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 7",
+      "caption": "Table 2. Sintering parameters of microwave (MW) processed samples."
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 8",
+      "caption": "Table 2."
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "zT = 1.4",
+      "context_snippet": "structured BiSbTe bulk alloy was synthesized via mechanical alloying and showed zT = 1.4 at 100 ◦C [2]. Afterward, various studies showed enhanced TE properties in BiSbTe alloys through di",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.3390/en13174524",
+      "source_page": "p. 9",
+      "property_category": "zt",
+      "matched_text": "zT of 1.2",
+      "context_snippet": "rier concentration levels. Annealing helped to minimize thermal conductivity. A zT of 1.2 along with lower thermal conductivity and higher Seebeck coeﬃcient at room temperature was achieved",
+      "verification_status": "unverified"
+    }
+  ]
+}

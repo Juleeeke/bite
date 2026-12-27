@@ -1,0 +1,236 @@
+{
+  "pdf_filename": "BST_2019_10.1039_c8nr09101c.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2019_10.1039_c8nr09101c.pdf",
+  "doi": "10.1039/c8nr09101c",
+  "num_pages": 10,
+  "figures": [
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "caption": "Fig. 1a).33,35"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "caption": "Fig. 1b"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "caption": "Fig. 1d–f). The average thickness of the BT50,"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "caption": "Fig. S1 in ESI,† ±1 std."
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "caption": "Fig. 1g) to improve their thermoelectric properties"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "caption": "Fig. 1h)."
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "caption": "Fig. 1f), the thermoelectric NWs are ther-"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "caption": "Fig. 1g) according to our previous"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 4",
+      "caption": "Fig. 2a). This"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 4",
+      "caption": "Fig. 2b). It should be noted that the"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 4",
+      "caption": "Fig. S2 & S3†). Similarly,"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 4",
+      "caption": "Fig. 2c & d)"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 4",
+      "caption": "Fig. 3a"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 4",
+      "caption": "Fig. 1"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 5",
+      "caption": "Fig. 4). First,"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 5",
+      "caption": "Fig. 4a–c). All BST samples display positive"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 5",
+      "caption": "Fig. 4b)."
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 5",
+      "caption": "Fig. 2"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 5",
+      "caption": "Fig. 3"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 6",
+      "caption": "Fig. 4c). The printed BST50 NWs"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 6",
+      "caption": "Fig. 4d–f). The negative S values of BT samples"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 6",
+      "caption": "Fig. 5 & 1). It should be noted that the TEG prototypes"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 6",
+      "caption": "Fig. S4†). Consequently, all following experiments are carried"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 6",
+      "caption": "Fig. 5b). In this scenario, the measured voltage"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 6",
+      "caption": "Fig. 4"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 7",
+      "caption": "Fig. 5f). This temperature diﬀerence is similar to the"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 7",
+      "caption": "Fig. 5f. This power output is currently the highest"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 7",
+      "caption": "Fig. 5c) in a cyclic fashion. A negligible"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 7",
+      "caption": "Fig. 5d insert). The durability of the"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 7",
+      "caption": "Fig. 5d). Once again, no significant change in resis-"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 7",
+      "caption": "Fig. 5"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 8",
+      "caption": "Fig. 5e). This measurement was"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 8",
+      "caption": "Fig. 4a & c)."
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 8",
+      "caption": "Fig. S5†). This contact"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 1",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Volume 11 Number 12 28 March 2019 Pages 5119–5774\nNanoscale\nrsc.li/nanoscale"
+        ],
+        [
+          "ISSN 2040-3372\nP Z Ion Ah pfl u t P uic bE ea iR nn l cg pe r H o oe pf, e mR rt u iiexi es C do h foe lrn eg aae dnt ia tcr l i . - c ioadtioidnes poenro thvsek sitterus ctural and"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 3",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 30 μW",
+      "context_snippet": "poly(3,4-ethylenedioxythiophene) polystyrene sulfo- nate matrix could achieve a power factor of 30 μW m−1 K−2.47 These solution-phase printing processes contain distinct advantages and disadvantages. S",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcient (S), electrical conductivity (σ)",
+      "context_snippet": "herein. Thermoelectric characterization of printed thermoelectric nanowires The in-plane Seebeck coeﬃcient (S), electrical conductivity (σ) and calculated power factor (P.F.) of the printed and thermally annealed BST25, BST50, and BST100 s",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane thermal",
+      "context_snippet": "f the nanowire network films to increase phonon scattering.51 On that note, the in-plane thermal conductivities of the prepared BT NWs and BST NWs were 1.19 W m−1 K−1 and 0.55 W m−1 K−1 respective",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "In-plane",
+      "context_snippet": "rator (TEG) was character- ized via electrical and thermoelectric measurements. In-plane electrical conductivity was measured by a H5000 probe station in conjunction with a K2000 temperatu",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1039/c8nr09101c",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane Seebeck coeﬃcient was measured by",
+      "context_snippet": "measurements. The chamber held in vacuum (<10 mTorr) during measure- ments. The in-plane Seebeck coeﬃcient was measured by MMR SB1000 with a temperature controller K2000, varying temperature from 295–400 K. Seebeck measure",
+      "verification_status": "unverified"
+    }
+  ]
+}

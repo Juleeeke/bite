@@ -1,0 +1,807 @@
+{
+  "pdf_filename": "BST_2026_10.1021_acsami.6c14017.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2026_10.1021_acsami.6c14017.pdf",
+  "doi": "10.1021/acsami.6c14017",
+  "num_pages": 14,
+  "figures": [
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "caption": "Figure 1 presents the"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "caption": "Figure 1. The powder sample exhibits"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "caption": "Figure 1a−c). In the powder and additively manufactured sam-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "caption": "Figure 1b). Since the"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "caption": "Figure 1d), which facilitates grain reorientation under uniaxial"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "caption": "Figure 1. X-ray diﬀraction patterns of Bi0.5Sb1.5Te3. (a) Powder after"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "caption": "Figure 2)."
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "caption": "Figure 2a−c), whereas increasing"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "caption": "Figure 2e−h),"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "caption": "Figure 2a−c),"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 5",
+      "caption": "Figure 3). The PECS-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 5",
+      "caption": "Figure 2. Cross-sectional optical micrographs of samples fabricated under diﬀerent processing conditions, together with the corresponding"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure 3c). Additionally,"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure 3c)."
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure 3c),"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure 3a,b and Figure S2). SEM, EBSD, and EDS analyses"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure 3). The 3D-2 variant, processed with"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure S2). Higher laser power likely promotes a larger melt"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure S1). Morphological analysis"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure S1),"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure S2)."
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Figure 3. SEM images of LPBF samples (a, b) and of the PECS sam-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 4. Associated histograms were ﬁtted using a Gaussian"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 4). To quantify spatial uniformity,"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 4b). This sample was fabricated using a higher laser"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 4a) exhibits SD values compara-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 4c,d), suggesting a similar level of spatial uniformity."
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 5). For the LPBF sam-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 5a). A slightly higher value is observed for the PECS"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 5b). This"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "caption": "Figure 4. Spatial distribution of the Seebeck coeﬃcient on polished surfaces of LPBF- and PECS-prepared Bi0.5Sb1.5Te3 samples: (a) 3D-1, (b) 3D-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Figure 5c) exhibits a diﬀerent trend, reﬂecting the complex"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Figure\n5. Temperature-dependent"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Figure 5d), modeling was carried out for the Bi0.5Sb1.5Te3"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Figure 5a), electrical conductivity (Figure 5b), and thermal"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Figure 5c), which were approximated using poly-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Figure S4a). The other input parameters used in"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Figure S3a,c) and 3D-printed (Figure S3b,d) ther-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Figure S3a) and 0.02% (Figure S3b), respec-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Figure S4a) was used for"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Figure S7), while the input"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S9) and energy conversion"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S11) demonstrate a typical parabolic behav-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S10) is characterized by nonzero values in the"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6. The tem-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6a) of the PECS-∥"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 5a). The higher electrical conductivity of the PECS-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 5b) results in a lower internal resis-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6b) and, consequently, a higher"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6c) compared with"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6d) of the Bi0.5Sb1.5Te3 thermoelectric sample"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6e) required to provide"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 5c)."
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6f)"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 5d) achieved via the PECS technique compared with"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S12 in the Supporting Information. The model also"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6a)."
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S12, reducing the height of the 3D-1 sam-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S12a), thereby increasing the"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S12b). In"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S12c), while the input"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure S12d). Finally, considering the calculated power density"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6f). This demonstrates"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 10",
+      "caption": "Figure 6. (a) Open-circuit voltage, (b) internal resistance, (c) current density, (d) output electrical power density, (e) input heat ﬂux, and (f) energy"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "caption": "Figure S4b).67 In particular, the open-circuit voltage was mea-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "caption": "Figure 6. The experimen-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "caption": "Figure 6a), internal resis-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "caption": "Figure 6b), current density (Figure 6c), and power"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "caption": "Figure 6d) are in close agreement with the numerical"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "caption": "Figure 6e) is"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "caption": "Figure 6f)."
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "caption": "Figure 6f), supporting the reliability of the simulated eﬃciency"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 2",
+      "caption": "Table S1. To reduce the development of texture, the laser"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 2",
+      "caption": "Table 2. The as-built samples were"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "caption": "Table 1 summarizes the Lotgering factor F for all investigated"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "caption": "Table 1. Lotgering factor (F) Determined for the"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 5",
+      "caption": "Table 2). The selected parameters represented the best com-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 5",
+      "caption": "Table 2. Optimized LPBF Processing Parameters Selected"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "caption": "Table 1),"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Table 1) and comparable rel-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Table S2), yet the conductiv-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Table 3). These observations suggest that texture"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Table 3), whereas the Hall mobility varies considerably,"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Table 3."
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Table 3) indi-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "caption": "Table 3. Room-Temperature Seebeck Coeﬃcient, Hall"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Table S2), grain structure, local compositional"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Table S3). The output operating parame-"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Table S3,"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "caption": "Table S3."
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ≈1.1",
+      "context_snippet": "lographic orientation. PECS samples with moderate preferred orientation reached ZT ≈1.1, while LPBF specimens exhibited ZT ≈0.4−0.5. The lower LPBF performance reﬂects weaker texture and",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT ≈0.4",
+      "context_snippet": "moderate preferred orientation reached ZT ≈1.1, while LPBF specimens exhibited ZT ≈0.4−0.5. The lower LPBF performance reﬂects weaker texture and processing-induced defects, partly relat",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor F ≈0",
+      "context_snippet": "ar, the investigated materials exhibited a wide range of preferred orientation (Lotgering factor F ≈0.02−0.20), while maintaining com- parable Seebeck coeﬃcients (∼160−175 μV K−1). In contrast, electri",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor of 0",
+      "context_snippet": "ity.42,43 For p-type Bi−Sb−Te alloys, Qiu et al. achieved a near-single-crystal Lotgering factor of 0.9 in LPBF-processed Bi0.4Sb1.6Te3,38 demonstrating that strong crystallographic texture can be obta",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the",
+      "context_snippet": "ectioned to obtain specimens for characterization along directions parallel and perpendicular to the pressing axis, allowing evaluation of anisotropic transport properties. Throughout the manuscript,",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the PECS",
+      "context_snippet": "anuscript, PECS-∥and PECS-⊥denote transport measurements performed parallel and perpendicular to the PECS pressing axis, respectively. For XRD analysis, “pellet” denotes the sur- face perpendicular to the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing axis, whereas “bar” denotes the lon-",
+      "context_snippet": "S pressing axis, respectively. For XRD analysis, “pellet” denotes the sur- face perpendicular to the pressing axis, whereas “bar” denotes the lon- gitudinal surface parallel to the pressing axis. These XRD surface designations are therefore disti",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 2",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing axis",
+      "context_snippet": "ndicular to the pressing axis, whereas “bar” denotes the lon- gitudinal surface parallel to the pressing axis. These XRD surface designations are therefore distinguished from the transport-direction notation.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction",
+      "context_snippet": "the analyzed surfaces oriented either parallel or per- pendicular to the build/pressing direction. The samples were sequen- tially ground with SiC abrasive papers ranging from P800 to P2500 grit, f",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing direc-",
+      "context_snippet": "relative peak intensities depending on the measure- ment direction (parallel or perpendicular to the pressing direc- tion), indicating the development of preferred crystallographic orientation. A particularly notable",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the c-axis and parallel to the quintuple",
+      "context_snippet": "1b). Since the (006) reﬂection belongs to the family of (00l) planes, which are perpendicular to the c-axis and parallel to the quintuple layers, its suppression suggests preferential alignment of the lay- ered structure relative to the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction",
+      "context_snippet": "sion suggests preferential alignment of the lay- ered structure relative to the pressing direction. This behavior is consistent with the intrinsic layered crystal structure of Bi2Te3, composed of qu",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing axis",
+      "context_snippet": "two specimen geometries cut from the same cylinder: a bar measured on a surface parallel to the pressing axis and a pellet measured on a surface perpendicular to the pressing axis. (d) The layered crystal stru",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing axis",
+      "context_snippet": "d on a surface parallel to the pressing axis and a pellet measured on a surface perpendicular to the pressing axis. (d) The layered crystal structure, composed of quintuple layers (Te−Bi−Te−Bi−Te) stacked along the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factors represent the XRD-analyzed",
+      "context_snippet": "om the deconvoluted diﬀraction patterns.48 It should be noted that the reported Lotgering factors represent the XRD-analyzed sample surfaces and were not averaged over multiple indepen- dently measured regions. Table 1 summa",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor F for all investigated",
+      "context_snippet": "averaged over multiple indepen- dently measured regions. Table 1 summarizes the Lotgering factor F for all investigated Bi0.5Sb1.5Te3 samples, providing a quantitative measure of the degree of preferred crystallographic",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the build direction were",
+      "context_snippet": "th the VED value. For the lowest VED (Figure 2a−c), large pore channels aligned parallel to the build direction were observed, indicating an unstable melt pool and insuﬃcient melt- ing energy. For VED values above 6",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the build platform, most often",
+      "context_snippet": "erved in all samples. At high VED values, they predominantly appeared as cracks parallel to the build platform, most often located within the mixing layer formed by the partial melting of both the substrate and the deposit",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor (F) Determined for the",
+      "context_snippet": "t leads to higher thermal gradients and, consequently, elevated stress Table 1. Lotgering factor (F) Determined for the Investigated Samples sample F 3D-1 0.02 3D-2 0.04 Bar from PECS 0.07 Pellet from PECS 0.20 ACS Appl",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 5",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing",
+      "context_snippet": "l exhibits a bimodal grain microstructure com- posed of coarse grains elongated perpendicular to the pressing direction and regions of ﬁne, equiaxed grains. The equivalent circular diameter (ECD) of smaller gr",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor (Table 1),",
+      "context_snippet": "d 3D-2 samples diﬀers slightly between the EBSD- derived TC and the XRD-derived Lotgering factor (Table 1), which we attribute to the diﬀerent sampling scales of the two methods: the Lotgering factor reﬂects",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor reﬂects the XRD-analyzed sam-",
+      "context_snippet": "1), which we attribute to the diﬀerent sampling scales of the two methods: the Lotgering factor reﬂects the XRD-analyzed sam- ple surface as a whole, whereas the texture coeﬃcient is calcu- lated from EBSD maps acquired over",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factor between these",
+      "context_snippet": "ly averaged XRD signal, particularly considering that the absolute diﬀerence in Lotgering factor between these two samples is very small (F = 0.02 vs 0.04). In all 3D-printed samples, a distinct cellular micros",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to BD revealed that most of them",
+      "context_snippet": "t the cell boundaries (Figure S1). Morphological analysis of the cross sections parallel to BD revealed that most of them exhibited an elongated shape, which indicates epitaxial growth along the direction of the maximum t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane and thermal",
+      "context_snippet": "specimen thickness required electrical trans- port measurements to be performed in-plane and thermal diﬀusivity measurements along the build direction. The implica- tions of combining these measuremen",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the",
+      "context_snippet": "ial, specimens cut from the same consoli- dated bulk were measured parallel and perpendicular to the pressing axis, allowing direct evaluation of transport anisotropy. The Seebeck coeﬃcient shows comp",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing axis (PECS-∥), reach-",
+      "context_snippet": "e (Figure 5a). A slightly higher value is observed for the PECS sample measured parallel to the pressing axis (PECS-∥), reach- ing ∼175 μV K−1 at 520 K, while the remaining samples exhibit values close to ∼160 μV K−1 at the sa",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to",
+      "context_snippet": "bserved. The highest value, ∼2200 S cm−1 at 300 K, is measured in the direction perpendicular to the pressing axis, corresponding to transport within the basal planes (perpendicular to the c-axis)",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the c-axis), where carrier mobility is",
+      "context_snippet": "cular to the pressing axis, corresponding to transport within the basal planes (perpendicular to the c-axis), where carrier mobility is intrinsically higher.60 In contrast, the conductivity in the parallel direction is reduced to ∼1400",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction",
+      "context_snippet": "3D- 2, and PECS samples with surfaces perpendicular (c) and parallel (d) to the pressing direction. ACS Applied Materials & Interfaces www.acsami.org Research Article https://doi.org/10.1021/acsami.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factors (0",
+      "context_snippet": "orientation. By compari- son, the LPBF samples 3D-1 and 3D-2 have similarly low Lotgering factors (0.02 and 0.04; Table 1) and comparable rel- ative densities (94.6% and 93.4%; Table S2), yet the cond",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing axis,",
+      "context_snippet": "cm−1. For the PECS material, the Hall mobility increases from 120 cm2 V−1 s−1, parallel to the pressing axis, to 156 cm2 V−1 s−1, perpendicular to the pressing axis, consis- tent with the pronounced anisotropy",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing axis, consis-",
+      "context_snippet": "reases from 120 cm2 V−1 s−1, parallel to the pressing axis, to 156 cm2 V−1 s−1, perpendicular to the pressing axis, consis- tent with the pronounced anisotropy of electrical conductivity. The carrier concentration changes o",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing axis,",
+      "context_snippet": "ved, with the lowest value of ∼0.9 W m−1 K−1 at 420 K measured in the direction parallel to the pressing axis, compared to ∼1.5 W m−1 K−1 in the perpendicular direction. This behavior is consistent with the lay",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing directions)",
+      "context_snippet": "endent thermoelectric properties of Bi0.5Sb1.5Te3 samples prepared by PECS (two pressing directions) and LPBF (3D-1 and 3D-2): (a) Seebeck coeﬃcient, (b) electrical con- ductivity, (c) thermal conduct",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the pressing axis were cut",
+      "context_snippet": "xhibits appreciable transport anisotropy. The specimens mea- sured parallel and perpendicular to the pressing axis were cut from the same consolidated bulk and therefore share the same bulk density, yet their electrical con",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the pressing axis and 0",
+      "context_snippet": "ectrical and thermal transport result in maximum ZT values of approximately 1.1 parallel to the pressing axis and 0.8 perpendicular to it, corresponding to an increase of approxi- mately 40%. These results highlight",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to it, corresponding to an increase of approxi-",
+      "context_snippet": "in maximum ZT values of approximately 1.1 parallel to the pressing axis and 0.8 perpendicular to it, corresponding to an increase of approxi- mately 40%. These results highlight the practical signiﬁcance of transport anisotropy even at modes",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane, whereas thermal diﬀusivity was measured along the",
+      "context_snippet": "the LPBF sam- ples, due to the limited sample thickness, S and σ were measured in-plane, whereas thermal diﬀusivity was measured along the build direction. Although the low Lotgering factors (F = 0.02−0.04) indicate weak crystallographic",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "Lotgering factors (F =",
+      "context_snippet": "eas thermal diﬀusivity was measured along the build direction. Although the low Lotgering factors (F = 0.02−0.04) indicate weak crystallographic texture, they do not exclude transport anisotropy associa",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical transport",
+      "context_snippet": "calculated LPBF ZT values should be regarded as estimates obtained by combining in-plane electrical transport with thermal transport along the build direction, rather than as direction-resolved ﬁgures of merit",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction",
+      "context_snippet": "of 300-600 K. Considering the higher ZT value in the parallel direction to the pressing direction (Figure 5d), modeling was carried out for the Bi0.5Sb1.5Te3 PECS-∥ and 3D-1 samples, incorporating",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.6c14017",
+      "source_page": "p. 11",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to the press-",
+      "context_snippet": "les exhibited pronounced anisotropy, with superior performance in the direction parallel to the press- ing axis, reaching a maximum ZT of ∼1.1. This enhancement originates from the favorable combination",
+      "verification_status": "unverified"
+    }
+  ]
+}

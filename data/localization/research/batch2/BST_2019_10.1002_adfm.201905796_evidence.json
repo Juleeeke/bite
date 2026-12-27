@@ -1,0 +1,362 @@
+{
+  "pdf_filename": "BST_2019_10.1002_adfm.201905796.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2019_10.1002_adfm.201905796.pdf",
+  "doi": "10.1002/adfm.201905796",
+  "num_pages": 23,
+  "figures": [
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 4",
+      "caption": "Figure 1. The detailed fabrication process is discussed in"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 4",
+      "caption": "Figure 2(a-b) shows the comparison between a scanning electron microscope (SEM) image of the"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 4",
+      "caption": "Figure 2(a) and (c) shows the Te-rich areas in the BST:T film, as compared with the"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 4",
+      "caption": "Figure 2(b) and (d). Elemental"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 5",
+      "caption": "Figure S1, with SEM in lower magnification given in Figure S2. In addition, X-ray"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 5",
+      "caption": "Figure S3) verifies the"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 5",
+      "caption": "Figure 3 show the segregation and precipitation of liquid-"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 5",
+      "caption": "Figure \n3(d)). A closer look at the interface region using lattice imaging (Figure 3(b)) reveals the presence of"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 5",
+      "caption": "Figure S6). For comparison, TEM analysis of pure BST films with no extra Te"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 5",
+      "caption": "Figure S7)."
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 6",
+      "caption": "Figure 4(a), both BST and BST:T systems"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 7",
+      "caption": "Figure 4(b). The reduced Seebeck coefficient is associated with the increased"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 7",
+      "caption": "Figure 4(c) shows the room-temperature power"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 8",
+      "caption": "Figure 4(d), the BST:T film and the BST film"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 8",
+      "caption": "Figure 5(a)) was printed,"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 8",
+      "caption": "Figure 5(a) shows that the experimentally measured device"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 8",
+      "caption": "Figure 5(b, d) shows the device operating voltage and"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 8",
+      "caption": "Figure 5(c). It should be noted that the power density is one of the"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 11",
+      "caption": "Figure S8) by applying a sinusoidal heat signal at one end of the sample and measuring the"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 17",
+      "caption": "Figure 1. Converting Bi0.4Sb1.6Te3 (BST) nanoparticle ink into a flexible thermoelectric generator using"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 18",
+      "caption": "Figure 2. SEM images of (a) printed Bi0.4Sb1.6Te3 films with 8 wt.% Te and (b) printed pure"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 19",
+      "caption": "Figure 3. (a) Bright field TEM image of BST:T specimen showing the presence of pure Te in the inter-"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 19",
+      "caption": "Figure 4. Temperature-dependent (a) electrical conductivity, (b) Seebeck coefficient, and (c) power"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 20",
+      "caption": "Figure 5. Performance of a flexible TE device fabricated by screen-printing process: (a)"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 7",
+      "caption": "Table 1. The thermal conductivity of"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 7",
+      "caption": "Table 1 summarizes the room-temperature"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 20",
+      "caption": "Table 1. Comparison of room-temperature thermoelectric performance between this work and"
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 7",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "of th",
+          "e",
+          ""
+        ],
+        [
+          "",
+          "",
+          "BST:T film"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 8",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Finally, a f-TEG consisting of four BST:T TE elements (shown in the inset of Figure 5(a)) was printed,"
+        ],
+        [
+          "and tested at various temperature differences (ΔT) with the hot side varying in the range of 40-100°C"
+        ],
+        [
+          "and the cold side maintained at 20°C. Figure 5(a) shows that the experimentally measured device"
+        ],
+        [
+          "open circuit voltage linearly increases with ΔT by virtue of the Seebeck effect, which agrees with the"
+        ],
+        [
+          "calculated results within 5% at 80 °C ΔT. Figure 5(b, d) shows the device operating voltage and"
+        ],
+        [
+          "power output, respectively, as a function of electrical current tested at different ΔT. A maximum"
+        ],
+        [
+          "power output of 54 µW was obtained with a ΔT of 80 °C when the external load resistance matches"
+        ],
+        [
+          "the internal resistance of the device. The device power density increases with ΔT and reaches 18.8"
+        ],
+        [
+          "mW/cm2 at 80 °C ΔT, as shown in Figure 5(c). It should be noted that the power density is one of the"
+        ],
+        [
+          "most important criteria to evaluate the performance of TEG energy harvesters. Here, the power"
+        ],
+        [
+          "density was evaluated based on the total cross-sectional area of the four thermoelectric elements"
+        ],
+        [
+          "perpendicular to the heat flow direction. The differences between the experimental power density"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 9",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "and the calculated values increases slightly with ΔT due to the increasing electrical contact"
+        ],
+        [
+          "resistances at the junctions between the metal electrodes and the TE elements. The average contact"
+        ],
+        [
+          "resistance of the device is determined to be about 0.9 Ω at room temperature. The fully printed"
+        ],
+        [
+          "flexible thermoelectric generator with a power density of 18.8 mW/cm2 at 80 °C ΔT is sufficient to"
+        ],
+        [
+          "power the Internet of things and sensors with typical power consumptions from 100 nW to 100 mW."
+        ],
+        [
+          "[46] The screen-printed thermoelectric devices based on flexible films have potential to significantly"
+        ],
+        [
+          "reduce thermoelectric materials cost compared with bulk devices with TE element thicknesses of"
+        ],
+        [
+          "millimeters due to reduced materials consumptions. In addition, the direct conversion of"
+        ],
+        [
+          "thermoelectric particles into devices realized by the screen-printing process not only eliminates"
+        ],
+        [
+          "materials waste but also reduces manufacturing cost compared with conventional device"
+        ],
+        [
+          "manufacturing method which typically involves numerous processes such as powder hot press,"
+        ],
+        [
+          "polishing, dicing, and assembling and joining TE elements with metal electrodes. [47]"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 21",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "BiSbTe+ 8 wt.% Te",
+          "3.0",
+          "1",
+          "Screen-printing",
+          "This work"
+        ],
+        [
+          "BiSbTe",
+          "0.06",
+          "n/a",
+          "Ink-Jet printing",
+          "[11]"
+        ],
+        [
+          "BiSbTe",
+          "0.18",
+          "0.2",
+          "Direct-write",
+          "[10]"
+        ],
+        [
+          "p-type Bi Te /(PEDOT) hybrid\n2 3",
+          "1.35",
+          "0.58",
+          "Evaporation",
+          "[40]"
+        ],
+        [
+          "Doped CNT",
+          "0.7",
+          "0.1",
+          "Spray-coating",
+          "[41]"
+        ],
+        [
+          "Hybrid complex",
+          "0.06",
+          "0.3",
+          "Drop-casting",
+          "[42]"
+        ],
+        [
+          "Doped poly(3,4-\nethylenedioxythiophene)",
+          "0.45",
+          "0.42",
+          "Spin-casting",
+          "[43]"
+        ],
+        [
+          "CuI",
+          "0.4",
+          "0.21",
+          "Sputtering",
+          "[44]"
+        ],
+        [
+          "Ca Co O\n3 4 9",
+          "0.23",
+          "n/a",
+          "Sputtering",
+          "[45]"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": [
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 2",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 3 mW",
+      "context_snippet": ". The printed BiSbTe flexible films demonstrated an ultrahigh room-temperature power factor of 3 mW/mK2 and ZT about 1, significantly higher than the best reported values for flexible films. A full",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 4",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 3 mW",
+      "context_snippet": "mobility of the printed films. The printed films demonstrate a thermoelectric power factor of 3 mW/mK2 and ZT about 1 at room temperature accompanied by superior flexibility, which is unprecedente",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the heat flow direction",
+      "context_snippet": "ed based on the total cross-sectional area of the four thermoelectric elements perpendicular to the heat flow direction. The differences between the experimental power density",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 9",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 3 mW",
+      "context_snippet": "cated using a highly scalable and low-cost screen-printing method. A bulk-like power factor of 3 mW/mK2 and a ZT about 1 were achieved at room temperature, which is significantly higher than previo",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1002/adfm.201905796",
+      "source_page": "p. 11",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane electrical conductivity and Seebeck coefficient of the film were",
+      "context_snippet": "equipped with energy dispersive spectroscopy (EDS). The temperature-dependent in-plane electrical conductivity and Seebeck coefficient of the film were measured using a commercial Linseis Seebeck and resistivity instrument (LSR system, Germany). The",
+      "verification_status": "unverified"
+    }
+  ]
+}

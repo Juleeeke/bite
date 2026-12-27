@@ -1,0 +1,181 @@
+{
+  "pdf_filename": "BST_2025_10.20517_energymater.2025.48.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.20517_energymater.2025.48.pdf",
+  "doi": "10.20517/energymater.2025.48",
+  "num_pages": 15,
+  "figures": [
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 4",
+      "caption": "Figure 1 shows the schematic diagram of experimental process."
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 4",
+      "caption": "Figure 2 provide comprehensive insights into the structural evolution of"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 4",
+      "caption": "Figure 2A compares samples subjected to"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 4",
+      "caption": "Figure 2B further elucidates the influence of melt spinning and tellurium (Te) content variation on the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 5",
+      "caption": "Figure 1. The schematic diagram of experimental process."
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 5",
+      "caption": "Figure 2. (A) X-ray diffraction (XRD) patterns of Bi0.5Sb1.5Te3 powders synthesized under varying ball milling durations, with and"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 6",
+      "caption": "Figure 3A and B, ball milling is a high-energy mechanical process that subjects material"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 6",
+      "caption": "Figure 3C and D depicts the annealing treatment employed prior to melt spinning, which is essential to"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 6",
+      "caption": "Figure 3E and F highlights the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 6",
+      "caption": "Figure 4A shows a SEM image revealing the microstructure of the sample. A specific region of interest,"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 6",
+      "caption": "Figure 4B displays the elemental mapping of tellurium (Te), represented in green. The mapping reveals a"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 7",
+      "caption": "Figure 3. Microstructural evolution of Bi0.5Sb1.5Te3-x observed at different processing stages (A and B) after ball milling, (C and D)"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 7",
+      "caption": "Figure 4C shows the elemental distribution of"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 7",
+      "caption": "Figure 4D presents the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 7",
+      "caption": "Figure 5 provides a cross-sectional view of the"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 7",
+      "caption": "Figure 5A-D displays elemental distribution maps acquired via EDS,"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 8",
+      "caption": "Figure 4. Energy-dispersive X-ray spectroscopy (EDS) elemental mapping of Bi0.5Sb1.5Te 3-x. (A) Top-view SEM image of the melt-spun"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 8",
+      "caption": "Figure 6A and B, labeled \"Ribbon Composition\" and located at the bottom of the image, presents"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 8",
+      "caption": "Figure 7A-D further supports these findings, reinforcing the conclusion that the sample comprises a ternary"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 9",
+      "caption": "Figure 5. Cross-sectional energy-dispersive X-ray spectroscopy (EDS) mapping of Bi0.5Sb1.5Te3-x melt-spun ribbon. (A) Cross-sectional"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 9",
+      "caption": "Figure 6. (A) Elemental distribution across the cross-section of a Bi0.5Sb1.5Te3-x melt-spun ribbon, illustrating compositional uniformity at"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 10",
+      "caption": "Figure 7. Energy-dispersive X-ray spectroscopy (EDS) mapping of Bi0.5Sb1.5Te3-x spark plasma sintered (SPS) pellet. (A) Top-view SEM"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 10",
+      "caption": "Figure 8A illustrates the temperature-dependent"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 11",
+      "caption": "Figure 8. Temperature-dependent thermoelectric properties of Bi0.5Sb1.5Te3-x samples (A) electrical conductivity (B) Seebeck coefficient"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 11",
+      "caption": "Figure 8B for all three compositions. The Seebeck coefficient values are positive across"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 11",
+      "caption": "Figure 8C presents the temperature dependence of the power factor (PF = S2σ) for the three Bi0.5Sb1.5Te3-x"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 12",
+      "caption": "Figure 9. Temperature-dependent thermoelectric performance of Bi0.5Sb1.5Te3-x samples (A) total thermal conductivity and (B)"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 12",
+      "caption": "Figure 9A. The data reveal a general decrease in κ with"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 12",
+      "caption": "Figure 9B presents the dimensionless ZT as a function of temperature for Bi0.5Sb1.5Te3-x samples with three"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "pressing direction",
+      "context_snippet": "x) for SPSed pellets was performed on parallel and perpendicular planes of SPS pressing direction. The microstructure was analyzed by scanning electron microscopy (SEM, JEOL JSM- positively to ther",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 11",
+      "property_category": "power_factor",
+      "matched_text": "PF of 2.04 mW",
+      "context_snippet": "x samples. At room temperature, the x = -0.15 composition exhibited the lowest PF of 2.04 mW·m-1·K-2 due to its poor electrical conductivity. Conversely, the x = 0.15 sample demonstrated the",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.20517/energymater.2025.48",
+      "source_page": "p. 11",
+      "property_category": "power_factor",
+      "matched_text": "PF of \n5.72 mW",
+      "context_snippet": "ectrical conductivity. Conversely, the x = 0.15 sample demonstrated the highest PF of 5.72 mW·m-1·K-2. For all compositions, the power factor initially increased with temperature, reaching a m",
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "pdf_filename": "BST_2024_10.1007_s10854-024-13545-w.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2024_10.1007_s10854-024-13545-w.pdf",
+  "doi": "10.1007/s10854-024-13545-w",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 3",
+      "caption": "Fig. 1. This analysis identifies the different crystalline"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 3",
+      "caption": "Fig. 1   X-ray diffraction patterns of: a ­Bi0.5Sb1.5Te3 powder and b thin films"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 4",
+      "caption": "Fig. 1b. According to the stand-"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 4",
+      "caption": "Fig. 2, the average grain size"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 4",
+      "caption": "Fig. 3). This method is suitable for materials"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 4",
+      "caption": "Fig. 2   FESEM microstruc-"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 5",
+      "caption": "Fig. 4a–f."
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 5",
+      "caption": "Figure 5 displays electrical transport characteristics"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 5",
+      "caption": "Figure 5a shows that the car-"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 5",
+      "caption": "Fig. 5b."
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 5",
+      "caption": "Fig. 3   Cross-sectional"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 5",
+      "caption": "Fig. 4   FESEM images of the thin films with various thicknesses:"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 6",
+      "caption": "Fig. 5), and so the formation of the bumps can be"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 6",
+      "caption": "Fig. 5   Electrical trans-"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 7",
+      "caption": "Figure 6 exhibits electrical conductivity and resistivity"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 7",
+      "caption": "Fig. 6 shows the thicker, thin film (292 nm) has"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 7",
+      "caption": "Fig. 6   Electrical conductivity of thin films with various thick-"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 8",
+      "caption": "Fig. 7. The positive"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 8",
+      "caption": "Fig. 7 shows, when the thickness is enhanced,"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 8",
+      "caption": "Fig. 7   Seebeck coefficient for the ­Bi0.5Sb1.5Te3 thin films with"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 9",
+      "caption": "Figure 8 exhibits the power factor of the three thin"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 9",
+      "caption": "Fig. 8. All the curves"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 9",
+      "caption": "Fig. 8   The variation of power factor of the thin films with tem-"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 4",
+      "caption": "Table 1)."
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 4",
+      "caption": "Table 1   Sample codes"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 5",
+      "caption": "Table 2 shows the"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 5",
+      "caption": "Table 2   Relevant EDS results of the thin films (at. %)"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to their substrate",
+      "context_snippet": "um size effect [21]. It was shown that the thin films have a layered structure parallel to their substrate. Cross-sectional images confirm that the thicknesses of the films are in the range 138 nm to 292",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1007/s10854-024-13545-w",
+      "source_page": "p. 9",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 7.81 µW",
+      "context_snippet": "film named T1 with the higher Seebeck coefficient, has the ultimate amount of power factor of 7.81 µW/K2. cm at 473 K. Shen et al. [25] fabricated thin films with different thicknesses (1, 4, 10 and 1",
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "pdf_filename": "BST_2016_10.17814_mechanik.2016.5-6.67.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2016_10.17814_mechanik.2016.5-6.67.pdf",
+  "doi": "10.17814/mechanik.2016.5-6.67",
+  "num_pages": 2,
+  "figures": [
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 1",
+      "caption": "Fig. 1., exemplary results), it was"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 2 (elec-"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 3 (Seebeck coefficient), Fig. 4 (ther-"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 4. All of presented"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 5 aforementioned dependence for the segmented ele-"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 1. XRD of the prepared samples (Bi2Te3)x(Sb2Te3)1-x"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 2. Electrical conductivity of"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 3. Seebeck coefficient of"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 4. Thermal conductivity of the (Bi2Te3)x(Sb2Te3)1-x samples"
+    },
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "caption": "Fig. 5. Segmented material"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [
+    {
+      "doi": "10.17814/mechanik.2016.5-6.67",
+      "source_page": "p. 2",
+      "table_index_on_page": 2,
+      "rows": [
+        [
+          "Seifert W., Müller E., Walczak S.",
+          "",
+          "",
+          "„Local optimization strategy",
+          ""
+        ],
+        [
+          "based on first principles of thermoelectrics”. Physica Status Soli-",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "di A. Vol. 205, No. 12 (2008): pp.2908÷2918.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Ishida A., Thao H.T.X., Yamamoto H., Kinoshita Y., Ishikiriyama",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "M.,",
+          "„",
+          "Thermoelectric conversion efficiency in IV-VI semiconduc-",
+          "",
+          ""
+        ],
+        [
+          "tors with reduced thermal conductivity”. AIP Advances. Vol. 5,",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "No. 10 (2015): pp.107135-1÷107135-7.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Jiang J.,Chen L., Bai S.,",
+          "",
+          "",
+          "",
+          "„Thermoelectric pro-"
+        ],
+        [
+          "perties of p-type (Bi2Te3)x(Sb2Te3)1-x crystals prepared via zone",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "melting”. J. Cryst. Growth. Vol. 277, No. 1÷4 (2005): pp.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "258÷268.",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "property_snippets": []
+}

@@ -1,0 +1,121 @@
+{
+  "pdf_filename": "BST_2024_10.1063_5.0235499_arXiv预印本.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2024_10.1063_5.0235499_arXiv预印本.pdf",
+  "doi": "10.1063/5.0235499",
+  "num_pages": 13,
+  "figures": [
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 4",
+      "caption": "Fig. 1"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 4",
+      "caption": "FIG. 1."
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 4",
+      "caption": "Fig. 2(a)), indicating p-type semi-"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 4",
+      "caption": "Fig. 2(b)."
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 5",
+      "caption": "FIG. 2. Temperature dependence of the (a) thermopower, (b) electrical conductivity, and (c) power factor of"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 5",
+      "caption": "Fig. 2(d) shows the temperature-dependent"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 7",
+      "caption": "FIG. 3. Temperature dependence of the (a) thermal conductivity, (b) electronic thermal conductivity, (c)"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 7",
+      "caption": "Fig. 2(d))."
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 7",
+      "caption": "Fig. 2(c))."
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 7",
+      "caption": "Fig. 3(a). The electronic contribu-"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 7",
+      "caption": "Fig. 3(b) and it was estimated using the"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 8",
+      "caption": "Fig. 3(c). The measured values for"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 8",
+      "caption": "Fig. 3(d). The combination of sig-"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 8",
+      "caption": "Fig. 4, the results obtained in this work"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 9",
+      "caption": "FIG. 4."
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 10",
+      "caption": "Fig. 5."
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 10",
+      "caption": "FIG. 5. Temperature-dependent specific heat capacity"
+    }
+  ],
+  "table_captions": [],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 3",
+      "property_category": "zt",
+      "matched_text": "zT ≈1.4",
+      "context_snippet": "vity. This reduction combined with a higher thermopower, enabled a high peak of zT ≈1.4 at 325 K. EXPERIMENTAL DETAILS Synthesis Polycrystalline Bi0.5Sb1.5Te3+0.3 samples were synthesized",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the sintering",
+      "context_snippet": "m, 40 kV, 40 mA). Electrical conductivity (σ) and thermopower (α) were measured perpendicular to the sintering direction of the samples by cutting ≈2 × 2 × 8 mm3 bar specimens from the rods. Measure- ments were",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1063/5.0235499",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the direc-",
+      "context_snippet": "ctor of Bi0.5Sb1.5Te3+0.3 with x wt.% CrSb (x = 0, 0.125, 0.5, and 1), measured perpendicular to the direc- tion of sintering. All samples showed a positive thermopower (Fig. 2(a)), indicating p-type semi- c",
+      "verification_status": "unverified"
+    }
+  ]
+}

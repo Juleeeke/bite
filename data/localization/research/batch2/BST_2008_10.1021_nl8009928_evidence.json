@@ -1,0 +1,168 @@
+{
+  "pdf_filename": "BST_2008_10.1021_nl8009928.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2008_10.1021_nl8009928.pdf",
+  "doi": "10.1021/nl8009928",
+  "num_pages": 5,
+  "figures": [
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 2",
+      "caption": "Figure 1. (A) XRD pattern of the nanopowders after ball milling, (B) SEM, (C) bright-ﬁeld TEM image, and (D) HRTEM image of the"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure 1 shows the XRD pattern"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure 1A), SEM image (Figure 1B), bright-ﬁeld TEM"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure 1C), and HRTEM image (Figure 1D) of the"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure\n1B) and low-magniﬁcation TEM image (Figure 1C) showing"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure 1D) conﬁrms"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure 2, we compared the transport properties of three"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure 2A) because of the"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure 2B) of nanograined"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Figure 2. (A) Electrical conductivity, (B) Seebeck coefﬁcient, (C)"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 2E shows the temperature dependence of ZT for"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3A). An HRTEM"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3B) shows that grains have excellent crystal-"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 1), each"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3C, D clearly"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3C) obtained"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3E,F."
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3E and"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3F. These nanodots are formed because"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3. TEM images showing the microstructures of hot-pressed"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Figure 3C) show that the precipitates are pure Sb (marked with"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "caption": "Table\n1), and it is identical to the nanograined sample made from"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "caption": "Table 1. Mobility and Carrier Concentration at Room Temperature of Our Nanocrystalline Bulk Samples Made from"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 0.7",
+      "context_snippet": "e nanograins, precipitates, nanodots, and defects. Our material also exhibits a ZT of 0.7 at 250 °C, similar to the value obtained when ingot was used. This study demonstrates that high ZT",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 1",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.4",
+      "context_snippet": "both the thermoelectric and the mechanical properties, we have achieved a peak ZT of 1.4 in p-type BixSb2-xTe3 by ball milling and hot pressing the alloyed crystalline ingot as the * To wh",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to c axis, they have poor mechanical",
+      "context_snippet": "ing crystal- line materials present good thermoelectric properties in the plane perpendicular to c axis, they have poor mechanical properties because of weak van der Waals bonding between Te(1)-Te(1) layers. Recently, in order to",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 3",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to",
+      "context_snippet": "es of 12.7 mm in diameter and 15 mm in thickness so that samples both along and perpendicular to the plane directions were cut and measured. The difference of each property in different directions",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/nl8009928",
+      "source_page": "p. 4",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the press direction",
+      "context_snippet": "ssed nanocrystalline sample, a thicker disc was prepared and cut both along and perpendicular to the press direction. Each of the three properties is measured and found in agreement within 5%, but the ZTs are the sam",
+      "verification_status": "unverified"
+    }
+  ]
+}

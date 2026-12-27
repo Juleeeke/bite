@@ -1,0 +1,194 @@
+{
+  "pdf_filename": "BST_2025_10.1038_s41598-025-18143-2.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2025_10.1038_s41598-025-18143-2.pdf",
+  "doi": "10.1038/s41598-025-18143-2",
+  "num_pages": 12,
+  "figures": [
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 2",
+      "caption": "Figure 1 depicts the P-N-P configuration with total dimensions of 10 mm along x-axis (lx = x1 + x2 + x3), 1 mm"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 2",
+      "caption": "Fig. 1.  Schematic diagrams of PNP-type heterostructure configurations:. (a) plane geometry of x-y; (b) three-"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 3",
+      "caption": "Fig. 2) with"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 4",
+      "caption": "Fig. 2b) following device"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 4",
+      "caption": "Fig. 2.  (a) Schematic and (b) the equivalent circuit diagram of common-base TE transistor."
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 5",
+      "caption": "Fig. 3a, the simulated temperature profile exhibits a linear descent across the P1 emitter to"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 6",
+      "caption": "Figure 3b systematically maps these"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 6",
+      "caption": "Figure 4 reveals the parametric correlation between base doping concentration (Nd) and emitter parameters"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 6",
+      "caption": "Fig. 3.  (a) The temperature and (b) carrier concentration distribution in P1, N, P2 region of PNP"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 7",
+      "caption": "Figure 5 shows that the Pa2 parameter range expands with increased Nd, while collector activation positions"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 7",
+      "caption": "Figure 5 reveals the critical doping threshold (0.13 × 1019 cm−3) for Pa2 defined by Eq. 11a. At Nd = 0.20 × 1019"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 7",
+      "caption": "Fig. 7 through Nd-dependent expansion of its pa­"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 7",
+      "caption": "Fig. 5a."
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 7",
+      "caption": "Fig. 4.  (a) The range of x1 and Pa1 at forward bias and forward conduction under different Nd in the emitter-"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 5."
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. S2 shows maximum conduction parameters (x1 = 0 ~ 5 mm of base-emitter, x2 = 5 ~ 10 mm of"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 6 compares Poutmax under fixed emitter/collector configurations across doping levels. Figures 6a-b show Pout"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 6e, while Figs. 6c-d analyze x1 dependencies with peak outputs in"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 6f."
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 6 a-b reveal x2-dependent Pout enhancement under fixed x1, peaking at 102.14 µW through enhanced"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 6e, maximum Pout initially rises with Nd before declining"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Figure 6f reveals divergent Nd-position interdependencies"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Figure 7 shows multidimensional Pout dependencies on (Pa1, x1, Pa2 and x2) under peak conditions (Nd ="
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Figure 7a shows Pout growth with x2 when x1 = 4 mm and Pa1 = 0.323 × 1019 cm−3. Higher Pa2 expands the"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 7b (x1 = 4 mm, Pa2 ="
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Figure  7c reveals negative Pout-x1 coupling (x2 = 10  mm, Pa1 = 0.323 × 1019 cm−3) mediated by thermal"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Figure 7d under x2 = 10 mm, Pa2 =0.406 × 1019 cm−3"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Figure  8 reveals synchronized η-Poutmax relationships across both emitter-fixed (x1) and collector-fixed (x2)"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 5.  (a) The range of x2 and Pa2 at reverse bias under different Nd in the base-collector (N-P2) region; (b)"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 9",
+      "caption": "Fig. 6.  Under linear temperature distribution, (a-b) When the emitter position (x1) is fixed, the Poutmax varies"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 10",
+      "caption": "Fig. 8.  The Poutmax and corresponding conversion efficiency at (a) fixed emitter (x1) and (b) collector positions"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 10",
+      "caption": "Fig. 7.  The Pout as a function of (a) x2 and Pa2. In which Pa1 = 0.323 × 1019 cm−3, x1 = 4 mm. (b) x2 and Pa1. In"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 2",
+      "caption": "Table S1."
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 1",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to PN junctions",
+      "context_snippet": "hancing power output. Conventional TE studies typically align thermal gradients parallel to PN junctions. Theoretical investigations revealed three key mechanisms: Built-in voltage enhancement at cryogen",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1038/s41598-025-18143-2",
+      "source_page": "p. 9",
+      "property_category": "anisotropy_direction",
+      "matched_text": "perpendicular to the PNP direction, the output performance",
+      "context_snippet": "Compared to the temperature difference applied perpendicular to the PNP direction, the output performance of this model is significantly diminished, which can be attributed to: In this work, the ∆T of P1 a",
+      "verification_status": "unverified"
+    }
+  ]
+}

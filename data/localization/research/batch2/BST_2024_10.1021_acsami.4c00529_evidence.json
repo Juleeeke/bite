@@ -1,0 +1,291 @@
+{
+  "pdf_filename": "BST_2024_10.1021_acsami.4c00529.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2024_10.1021_acsami.4c00529.pdf",
+  "doi": "10.1021/acsami.4c00529",
+  "num_pages": 9,
+  "figures": [
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 2",
+      "caption": "Figure S1 in the Supporting"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 2",
+      "caption": "Figure S2a in the"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 2",
+      "caption": "Figure S2b. The flexible"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 3",
+      "caption": "Figure 1a. The structural optimization and"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 3",
+      "caption": "Figure 1b. In both the pure and W-doped"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 3",
+      "caption": "Figure 1c, indicating a"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 3",
+      "caption": "Figure 1d,f, revealing the presence of uniformly distributed"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 3",
+      "caption": "Figure 1e,g. Microstructure and composition were further"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 3",
+      "caption": "Figure 1. (a) Crystal structure of BST; (b) X-ray diffraction patterns of BST and W-BST thin films; (c) enlarged view of the X-ray diffraction peak for"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 3",
+      "caption": "Figure 2. (a) EDS images and (b) EPMA images of W-doped BST films. Essential components of Bi, Sb, Te, and W are displayed. Color scale in (b)"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure 2a displays the surface EDS images of the W-BST"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure S3.44 EPMA maps, shown in"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure 2b, demonstrated a uniform distribution of these"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure\nS4), which align with the EPMA measurement of 0.04 wt % with"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure S5, and the specific test"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure S6.44 During the"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure 3 demonstrates the temperature dependence of various"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure 3. Temperature dependence of thermoelectric parameters of pure and W-BST films. (a) Seebeck coefficient S (μV K−1) and electrical"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Figure 4. Calculated electronic density of states (DOS) of (a) pure BST, (b) W-substitution for Bi, (c) W-substitution for Sb, (d) W-substitution for"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 5",
+      "caption": "Figure S7. According"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 5",
+      "caption": "Figure 4a−e, which are mainly formed by the"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 5",
+      "caption": "Figure 4f−j, W doping can significantly reduce the"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 5",
+      "caption": "Figure 5. (a) Open circuit voltage U0(V) as a function of temperature difference ΔT; (b) output voltage U(V) as a function of output current at"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 3a, indicating the p-type doping of"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 3b, the PF value decreases with"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 3c gives"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure S8.44 We systematically"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 5a, the"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 5b. The output power P can be calculated according to"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 5c."
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 5d, the device PD increases"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure S9).44 Figure 5e"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure S10.44 SEM analysis shows"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 5f. We"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 5g and i."
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 5h, the output voltage significantly"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure S11 of the Supporting"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Figure 5j."
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 7",
+      "caption": "Figure 5k. At this point, the capacitor switched"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 7",
+      "caption": "Figure\nS12 of the Supporting Information,44 we directly heated 9 series-"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 2",
+      "caption": "Table S1 in the Supporting Information.44"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 3",
+      "caption": "Table S2 in the"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Table S3 in the Supporting Information.44 The cross-sectional"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 4",
+      "caption": "Table S4.44 Based on the formation energy calculations, SbW"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 5",
+      "caption": "Table S5.44 In general, the electron transport"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "caption": "Table S6.44 The"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 1",
+      "property_category": "power_factor",
+      "matched_text": "PF of 7.74\nμW",
+      "context_snippet": "temperature. Chen et al.14 reported a Te-excess Bi0.4Sb1.6Te3 film exhibiting a PF of 7.74 μW cm−1 K−2 at room temperature. These efforts lay the foundation for the preparation of flexible TEGs",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to series, thus increasing the voltage to",
+      "context_snippet": "aches the expected value, the series-parallel switch changes the capacitor from parallel to series, thus increasing the voltage to power the portable clock. In theory, this circuit system can amplify the voltage by 25 times. The v",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 6",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to series is shown in Figure 5j",
+      "context_snippet": "the voltage by 25 times. The voltage waveform of the capacitor transition from parallel to series is shown in Figure 5j. ACS Applied Materials & Interfaces www.acsami.org Research Article https://doi.org/10.1021/acsami.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 7",
+      "property_category": "anisotropy_direction",
+      "matched_text": "parallel to series, causing the voltage to increase from 76",
+      "context_snippet": "0 to 76.2 mV, as shown in Figure 5k. At this point, the capacitor switched from parallel to series, causing the voltage to increase from 76.2 mV to 1.81 V in a stepwise manner and successfully driving the portable clock to operate for abou",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane",
+      "context_snippet": "L.; Chen, G. High- performance flexible thermoelectric generators with tunable in-plane and out-of-plane architectures. Nano Energy 2023, 118, 109007. (10) Khan, S.; Kim, J.; Roh, K.; Par",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1021/acsami.4c00529",
+      "source_page": "p. 8",
+      "property_category": "anisotropy_direction",
+      "matched_text": "out-of-plane architectures",
+      "context_snippet": "High- performance flexible thermoelectric generators with tunable in-plane and out-of-plane architectures. Nano Energy 2023, 118, 109007. (10) Khan, S.; Kim, J.; Roh, K.; Park, G.; Kim, W. High power densi",
+      "verification_status": "unverified"
+    }
+  ]
+}

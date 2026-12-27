@@ -1,0 +1,528 @@
+{
+  "pdf_filename": "BST_2024_10.1016_j.rineng.2024.103354.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2024_10.1016_j.rineng.2024.103354.pdf",
+  "doi": "10.1016/j.rineng.2024.103354",
+  "num_pages": 24,
+  "figures": [
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 3",
+      "caption": "Fig. 1 demonstrates a summary about the main applications and"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 3",
+      "caption": "Fig. 1. Common and main applications of TEG modules."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 4",
+      "caption": "Fig. 2. P-type and n-type semiconductor pairs coupled"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 4",
+      "caption": "Fig. 2. Schematic of TEG functioning with the main components to generate electrical power."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 5",
+      "caption": "Fig. 3, demonstrates the advantages of the Bismuth"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 5",
+      "caption": "Fig. 4."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 5",
+      "caption": "Fig. 5 demonstrates the classification of Half Heusler materials."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 5",
+      "caption": "Fig. 3. Characteristic and applications of Bismuth Telluride Bi2Te3 [85]."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 6",
+      "caption": "Fig. 4. Depending on the color scheme, a vast array of Heusler materials may be created by combining various components [91,92]."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 6",
+      "caption": "Fig. 5. This classification categorizes half-Heusler compounds and the highest ZT based on their development over time."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 7",
+      "caption": "Fig. 6 presents some of the characteristics of SnSe. In 2014 [98], the"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 7",
+      "caption": "Fig. 7 shows the most known character­"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 7",
+      "caption": "Fig. 7. Accordingly,"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 7",
+      "caption": "Fig. 6. An important characteristic of tin selenide materials [98]."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 8",
+      "caption": "Fig. 8. This comparison draws attention to"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 8",
+      "caption": "Fig. 7. Classification and categories of Zint TE materials [107]."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 9",
+      "caption": "Fig. 9."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 9",
+      "caption": "Fig. 10, the enhancement of the figure of"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 9",
+      "caption": "Fig. 8. Comparative schematic between Inorganic and Organic materials [124]."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 10",
+      "caption": "Fig. 9. Key parameters to enhance the performance of TE devices [48,150,151]."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 10",
+      "caption": "Fig. 10. Nanomaterials classification [175,176]."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 11",
+      "caption": "Fig. 10."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 16",
+      "caption": "Fig. 11 presents a multistage TEG. The multi-stage thermoelectric"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 16",
+      "caption": "Fig. 12. Overall device perfor­"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 17",
+      "caption": "Fig. 13, computational fluid dynamics, and thermoelectric"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 17",
+      "caption": "Fig. 11. Multistage and single stage TEG modules."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 17",
+      "caption": "Fig. 12. Different studied geometries for TEC legs."
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 18",
+      "caption": "Fig. 13. Integration fins with the TEG modules t enhance the heat transfer [289,290]."
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 7",
+      "caption": "Table 1 summarize the figure of merit and the total thermal"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 8",
+      "caption": "Table 2"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 8",
+      "caption": "Table 2 shows. Several techniques, including"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 8",
+      "caption": "Table 1"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 8",
+      "caption": "Table 2"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 10",
+      "caption": "Table 3 compile the results compared"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 11",
+      "caption": "Table 4, which highlights recent"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 11",
+      "caption": "Table 5 shows a range of thermoelectric materials and their"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 11",
+      "caption": "Table 3"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 11",
+      "caption": "Table 4"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 12",
+      "caption": "Table 6 compile the results obtained from several"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 12",
+      "caption": "Table 5"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 12",
+      "caption": "Table 5 (continued)"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "caption": "Table 7 demonstrates some recent studies that demonstrates the"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "caption": "Table 6"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "caption": "Table 8 is presenting the effect of heterostructure materials on"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "caption": "Table 7"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 15",
+      "caption": "Table 8"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 15",
+      "caption": "Table 8 (continued)"
+    }
+  ],
+  "extracted_tables": [],
+  "property_snippets": [
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 7",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 10.1 µW",
+      "context_snippet": "transition from Pnma (distorted) to Cmcm (non-distorted). It displays a modest power factor of 10.1 µW/cm K2 at 850 K, which is on par with or lower than the values of usual thermoelectric materials.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 12",
+      "property_category": "anisotropy_direction",
+      "matched_text": "out-of-plane",
+      "context_snippet": "hin films Epitaxial alignment impacts functional properties, with preferred out-of-plane alignment and domain formation Exhibits maximum power factor of about 6.0 μW⋅K⁻2⋅cm⁻1 and expec",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "zt",
+      "matched_text": "ZTmax of 1.1",
+      "context_snippet": "0.70. At 400 K, Bi0.48Sb1.52Te3 sintered samples doped with 0.12% AgCuTe had a ZTmax of 1.1. Similarly, at 400 K, p-Type Bi2Te3 doped with copper (Cu) and subjected to thermal deformation si",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "zt",
+      "matched_text": "ZTmax of 1.1",
+      "context_snippet": "d with copper (Cu) and subjected to thermal deformation similarly ach­ ieved a ZTmax of 1.1. Pb-doped p-Type BiSbTe alloys showed a 150% increase in efficiency at ΔT = 220 K and a maximum po",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "zt",
+      "matched_text": "ZT 0.02",
+      "context_snippet": "thermoelectric performance achieved with SWCNT composites dried at 80◦C, with ZT 0.02 at room temperature. [207] PEDOT /SWCNT composites Mixing aqueous dispersions of SWCNT and PEDOT",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "zt",
+      "matched_text": "ZT = 0.13",
+      "context_snippet": "ity 3800 S/cm, seebeck coefficient = 28 μV/K, Power factor = 300 μW/ m⋅K2, and ZT = 0.13, the highest reported for PEDOT and CNT composites. [208] SWCNT/PEDOT Preparation of SWCNT/PEDOT, c",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "zt",
+      "matched_text": "ZT 1.0",
+      "context_snippet": "f 5.0 μW/cm2⋅K2; reduced lattice thermal conductivity to 0.34 W/m⋅K, achieving ZT 1.0; improved mechanical properties with Vickers hardness rising from 39.5 to 50.5. [214] MWCNTs/SnSe/",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "power_factor",
+      "matched_text": "power factor \nof 140 μW",
+      "context_snippet": "ng 4.0 × 10⁵ S m−1 at 95 wt % SWNT; thermopower remains stable, with a maximum power factor of 140 μW.m-1.K-2, suggesting potential for flexible thermoelectric applications. [205] SWNT/PEDOT /polyvinyl",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "power_factor",
+      "matched_text": "Power factor = 300 μW",
+      "context_snippet": "4 wt% SWCNT: electrical conductivity 3800 S/cm, seebeck coefficient = 28 μV/K, Power factor = 300 μW/ m⋅K2, and ZT = 0.13, the highest reported for PEDOT and CNT composites. [208] SWCNT/PEDOT Prepara",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 100 μW",
+      "context_snippet": "hermoelectric properties Achieved super high conductivity of 4000 S/cm; maximum power factor of 100 μW. m-1.K-2at 410 K for 0.6CNT/PANI5h; significant improvement in film flexibility and stability, en",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "power_factor",
+      "matched_text": "power factor \nof 536.8 μW",
+      "context_snippet": "ebeck coefficient of 63.3 μV.K-1, electrical conductivity of 1,338.4 S/cm, and power factor of 536.8 μW⋅m−1⋅K−2 at 360 K; excellent mechanical properties with 93.3% conductivity retained after 500 bends",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "power_factor",
+      "matched_text": "power \nfactor of 5.0 μW",
+      "context_snippet": "nSe Increased electrical conductivity from 32.6 to 45.7 S/cm at 773 K; enhanced power factor of 5.0 μW/cm2⋅K2; reduced lattice thermal conductivity to 0.34 W/m⋅K, achieving ZT 1.0; improved mechanical",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 59.35 μW",
+      "context_snippet": "iwall carbon nanotubes (MWCNTs)− 10 wt% SnSe/PEDOT composites Achieved maximum power factor of 59.35 μWm-1K-2 at 393 K; excellent flexibility with conductivity retention after 1000 bends; thermoelectric",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "seebeck",
+      "matched_text": "seebeck coefficient = 28 μV",
+      "context_snippet": "ermoelectric performance with 74 wt% SWCNT: electrical conductivity 3800 S/cm, seebeck coefficient = 28 μV/K, Power factor = 300 μW/ m⋅K2, and ZT = 0.13, the highest reported for PEDOT and CNT composites.",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "seebeck",
+      "matched_text": "Seebeck \ncoefficient of 63.3 μV",
+      "context_snippet": "lymerization time CNTF/PANI composites with 5 h polymerization time exhibited a Seebeck coefficient of 63.3 μV.K-1, electrical conductivity of 1,338.4 S/cm, and power factor of 536.8 μW⋅m−1⋅K−2 at 360 K; excel",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 13",
+      "property_category": "anisotropy_direction",
+      "matched_text": "out-of-plane direction",
+      "context_snippet": "ductivity due to poor dispersion; thermal conductivity of 0.2–0.4 W/m⋅K in the out-of-plane direction. [206] CNT/PEDOT Modified junctions between CNTs with PEDOT, use of conductive and insulating stab",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT of 0.96",
+      "context_snippet": "ency of 14.17%, whereas n-Type Bi2Te2.7Se0.3 alloys doped with MgB2 had a peak ZT of 0.96 at 325 K. Lastly, Bi2Te3-doped Cu2Se and Bi2Te3 nanopowders demonstrated improved carrier mobility",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT ≈2.6",
+      "context_snippet": "y via atomic disorder optimization and Improved electronic properties Maximum ZT ≈2.6 at 573 K, - ZT ≈1.5 at ambient temperature, Peak ZT = 0.70 at 750 K [235] Cubic SnSe Alloying with",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT ≈1.5",
+      "context_snippet": "er optimization and Improved electronic properties Maximum ZT ≈2.6 at 573 K, - ZT ≈1.5 at ambient temperature, Peak ZT = 0.70 at 750 K [235] Cubic SnSe Alloying with AgBiTe2 Enhanced c",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT = 0.70",
+      "context_snippet": "c properties Maximum ZT ≈2.6 at 573 K, - ZT ≈1.5 at ambient temperature, Peak ZT = 0.70 at 750 K [235] Cubic SnSe Alloying with AgBiTe2 Enhanced carrier concentration and mobility, Impr",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT = 0.70",
+      "context_snippet": "concentration and mobility, Improved mechanical and electrical properties Peak ZT = 0.70 at 750 K, -Average ZT = 0.29 (300–750 K) [236] Bi0.48Sb1.52Te3 sintered samples AgCuTe doping (0.1",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT = 0.29",
+      "context_snippet": "Improved mechanical and electrical properties Peak ZT = 0.70 at 750 K, -Average ZT = 0.29 (300–750 K) [236] Bi0.48Sb1.52Te3 sintered samples AgCuTe doping (0.12 wt %) Reduced lattice ther",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZTmax = 1.1",
+      "context_snippet": "grain growth Power output density = 0.31 W cm2 (Tcold = 300 K, Thot = 500 K), ZTmax = 1.1 at 400 K [237] p-Type BiSbTe alloys Pb doping (0.31 at.%) Enhanced density of states effective mass",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT = 0.96",
+      "context_snippet": "density and mobility, Increased hardness and reduced thermal conductivity Peak ZT = 0.96 at 325 K. The average ZT = 0.88 (300–500 K) and 70% enhancement in hardness compared to commercial",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT = 0.88",
+      "context_snippet": "hardness and reduced thermal conductivity Peak ZT = 0.96 at 325 K. The average ZT = 0.88 (300–500 K) and 70% enhancement in hardness compared to commercial [239] Bi0.5Sb1.5Te3-based comp",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "zt",
+      "matched_text": "ZT of 1.3",
+      "context_snippet": "ure Seebeck coefficient, and decrease in bipolar thermal conductivity. Maximum ZT of 1.3 at 430 K and average ZT above 1.1 from 300 K to 573 K, enhancing conversion efficiency for low- t",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 14",
+      "property_category": "power_factor",
+      "matched_text": "power factor ≈4.4 mW",
+      "context_snippet": "due to band engineering, optimized concentration improves efficiency Maximum power factor ≈4.4 mW m⁻1 K⁻2 at 300 K - ηmax enhanced by 150% at ΔT = 220 K [238] n-Type Bi2Te2.7Se0.3 alloys MgB2 dop",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 15",
+      "property_category": "zt",
+      "matched_text": "ZT of 2.2",
+      "context_snippet": "and enhances n-type power factor; larger ZT values of 1.8 at 300 K and peak ZT of 2.2 at 400 K, indicating promising near-room-temperature TE application. [252] Strain engineering to",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 15",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 754 μW",
+      "context_snippet": "results in a dimensionless figure-of-merit (ZT) value of 0.75 and an ultrahigh power factor of 754 μW m⁻1 K⁻2, which is equivalent to inorganic thermoelectric materials such as bis­ muth telluride at",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 15",
+      "property_category": "power_factor",
+      "matched_text": "Power \nFactor of 41.6 μW",
+      "context_snippet": "mopower of 21.9 μV K⁻1 and electrical conductivity of 867 S cm⁻1; optimized Power Factor of 41.6 μW m⁻1 K⁻2 at 4 layers, five times that of single- layer PEDOT film; effective integration of com",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 15",
+      "property_category": "seebeck",
+      "matched_text": "Seebeck coefficient of 144.1 μV",
+      "context_snippet": "nic/inorganic film interfaces by typical drop-cast compos­ ite. Consequently, a Seebeck coefficient of 144.1 μV/K is obtained, which was much greater than that of pure polymer. The main charge carriers were ho",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 15",
+      "property_category": "seebeck",
+      "matched_text": "Seebeck coefficient of 160 μV",
+      "context_snippet": "merit (ZT) of about 0.39 ± 0.07, an electrical conductivity of 167 S cm-1, a Seebeck coefficient of 160 μVK-1, and a power factor of around 427 μWm-1 K-2. According to this recent study [271], tin (II) oxi",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 15",
+      "property_category": "seebeck",
+      "matched_text": "thermopower \nof 21.9 μV",
+      "context_snippet": "chemically exfoliated MoS₂ (ce- MoS₂) nanosheets PEDOT and ce- MoS₂ Achieved thermopower of 21.9 μV K⁻1 and electrical conductivity of 867 S cm⁻1; optimized Power Factor of 41.6 μW m⁻1 K⁻2 at 4",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 16",
+      "property_category": "power_factor",
+      "matched_text": "power factor of 17.8 μW",
+      "context_snippet": "-NWs) hybrid fibers to create flexible thermoelectric (TE) generators. With a power factor of 17.8 μWm-1K-2, these fibers perform better thermo­ electrically than their constituent parts, especially af",
+      "verification_status": "unverified"
+    },
+    {
+      "doi": "10.1016/j.rineng.2024.103354",
+      "source_page": "p. 22",
+      "property_category": "anisotropy_direction",
+      "matched_text": "in-plane lattice thermal conductivity, Superlattices",
+      "context_snippet": "u, K.L. Wang, The effect of the long-range order in a quantum dot array on the in-plane lattice thermal conductivity, Superlattices Microstruct. 30 (1) (2001) 1–8. M. Darwiche et al. Results in Engineering 24 (2024) 103354 21",
+      "verification_status": "unverified"
+    }
+  ]
+}

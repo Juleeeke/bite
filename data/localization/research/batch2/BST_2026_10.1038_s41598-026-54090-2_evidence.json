@@ -1,0 +1,509 @@
+{
+  "pdf_filename": "BST_2026_10.1038_s41598-026-54090-2.pdf",
+  "pdf_path": "data/raw/pdfs/BST_2026_10.1038_s41598-026-54090-2.pdf",
+  "doi": "10.1038/s41598-026-54090-2",
+  "num_pages": 15,
+  "figures": [
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 2",
+      "caption": "Fig. 1."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 2",
+      "caption": "Fig. 2a. Each diffraction peaks correspond to a rhombohedral lattice (space group inline-eq-IEq6"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 3",
+      "caption": "Fig. 3a to verify the Vegard’s law behaviour of the samples, where lattice parameter has to vary"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 3",
+      "caption": "Fig. 2.  (a) XRD pattern and (b) Rietveld refinement plot of Bi1.76Ni0.04Sb0.2Te3 sample."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 3",
+      "caption": "Fig. 1.  Experimental workflow of bulk Bi1.8-xNixSb0.2Te3 samples."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 4",
+      "caption": "Fig. 3b. However, the inline-eq-IEq8 calculated via the Scherrer equation corresponds closely within the error margin to the"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 4",
+      "caption": "Fig. 3.  (a) Variation of lattice parameter with Ni concentration, (b) Size strain plot for the Bi1.8−xNixSb0.2Te3"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 5",
+      "caption": "Fig. 4) reveal a progressive evolution from well-ordered hexagonal plate-like crystallites in the"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 5",
+      "caption": "Fig. 5."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 5",
+      "caption": "Figure 6 illustrates the XPS survey spectra of all the prepared samples. Figure 7a, b shows the high resolution"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 5",
+      "caption": "Fig. 8a) shows that these samples behave as"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 6",
+      "caption": "Fig. 4.  FESEM micrographs and EDX spectra of (a) Bi1.8Sb0.2Te3, (b) Bi1.76Ni0.04Sb0.2Te3, and (c)"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 7",
+      "caption": "Fig. 6.  XPS survey spectra of the Bi1.8−xNixSb0.2Te3 samples."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 7",
+      "caption": "Fig. 5.  Elemental mapping of the Bi1.76Ni0.04Sb0.2Te3 samples."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 8",
+      "caption": "Fig. 7.  High-resolution X-ray photoelectron Spectra of (a) Pristine (Bi1.8Sb0.2Te3) and (b) Bi1.76Ni0.04Sb0.2Te3"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 9",
+      "caption": "Figure 8b indicates that all Bi1.8−xNixSb0.2Te3 samples presents an increasing Seebeck coefficient (inline-eq-IEq16) with"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 9",
+      "caption": "Fig. 8.  Temperature-dependent (a) electrical resistivity, (b) Seebeck coefficient, (c) power factor (PF), and (d)"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 10",
+      "caption": "Figure 8c presents the temperature-dependent power factor"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 10",
+      "caption": "Fig. 8d due to the maximum Seebeck coefficient for that sample."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 10",
+      "caption": "Fig.  9a. All"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 11",
+      "caption": "Fig. 9b, the decrease of the inline-eq-IEq4"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 11",
+      "caption": "Fig. 9c) systematically decreases as the Ni content increases. inline-eq-IEq42 for the pristine"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 11",
+      "caption": "Fig. 9d. The point defect and grain boundary scattering caused by Ni centres suppresses phonon–phonon"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 11",
+      "caption": "Fig. 9.  Temperature-dependent (a) total thermal conductivity, (b) Lorenz number, (c) electronic thermal"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 12",
+      "caption": "Figure 10a represents the temperature dependence"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 12",
+      "caption": "Fig. 10b. At this doping level, there is an optimal balance between"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 12",
+      "caption": "Fig. 10.  (a) Temperature-dependent figure of merit (ZT) and (b) the variation of ZT with Ni concentration at"
+    }
+  ],
+  "table_captions": [
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 3",
+      "caption": "Table 1. As expected for low-level Ni substitution, the"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 4",
+      "caption": "Table 1.  Rietveld refined parameters and crystallite size of Bi1.8−xNixSb0.2Te3 (0 ≤ x ≤ 0.08) samples."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 5",
+      "caption": "Table 2."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 5",
+      "caption": "Table 2. The elemental mapping demonstrates a homogeneous distribution of elements"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 5",
+      "caption": "Table 2.  Nominal and actual composition of the Bi1.8-xNixSb0.2Te3 (0 ≤ x ≤ 0.08) samples."
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 6",
+      "caption": "Table 3) reveal that induced acceptor doping increases the hole"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 9",
+      "caption": "Table 3.  Charge carrier concentration and mobility derived from the Hall effect measurements, along with"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 10",
+      "caption": "Table 3. The lowest density of"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 10",
+      "caption": "Table 3 further indicates that the inline-eq-IEq28 increases"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 12",
+      "caption": "Table 4 provides a comparison of the figure of merit for various cation-doped Bi–Sb–Te alloys as reported in"
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 12",
+      "caption": "Table 4.  Comparison of ZT values for cation-doped Bi–Sb–Te alloys reported in the literature."
+    }
+  ],
+  "extracted_tables": [
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 4",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Bi NiSb Te\n1−x x 0.2 3",
+          "x = 0",
+          "x = 0.02",
+          "x = 0.04",
+          "x = 0.06",
+          "x = 0.08"
+        ],
+        [
+          "System",
+          "Rhombohedral",
+          "Rhombohedral",
+          "Rhombohedral",
+          "Rhombohedral",
+          "Rhombohedral"
+        ],
+        [
+          "Space group",
+          "R3m",
+          "R3m",
+          "R3m",
+          "R3m",
+          "R3m"
+        ],
+        [
+          "a = b (Å)",
+          "4.3793(7)",
+          "4.3795(6)",
+          "4.3796(5)",
+          "4.3797(4)",
+          "4.3787(9)"
+        ],
+        [
+          "c (Å)",
+          "30.4405(34)",
+          "30.4493(31)",
+          "30.4483(33)",
+          "30.4468(35)",
+          "30.4464(36)"
+        ],
+        [
+          "α = β (°)",
+          "90",
+          "90",
+          "90",
+          "90",
+          "90"
+        ],
+        [
+          "γ (°)",
+          "120",
+          "120",
+          "120",
+          "120",
+          "120”"
+        ],
+        [
+          "Cell volume (Å3)",
+          "505.59(8)",
+          "505.96(7)",
+          "505.79(7)",
+          "505.78(4)",
+          "505.73(8)"
+        ],
+        [
+          "R\np",
+          "6.85",
+          "7.07",
+          "6.88",
+          "7.13",
+          "6.89"
+        ],
+        [
+          "R\nwp",
+          "8.81",
+          "8.91",
+          "8.69",
+          "9.05",
+          "8.84"
+        ],
+        [
+          "R\nexp",
+          "7.01",
+          "7.27",
+          "6.99",
+          "7.30",
+          "7.04"
+        ],
+        [
+          "χ2",
+          "1.52",
+          "1.53",
+          "1.54",
+          "1.54",
+          "1.56"
+        ],
+        [
+          "GOF",
+          "1.3",
+          "1.3",
+          "1.3",
+          "1.3",
+          "1.3"
+        ],
+        [
+          "Crystallite size (Scherrer) in nm ± 5 nm",
+          "23",
+          "30",
+          "21",
+          "30",
+          "29"
+        ],
+        [
+          "Crystallite size (SS plot) in nm ± 1 nm",
+          "25",
+          "31",
+          "21",
+          "32",
+          "31"
+        ],
+        [
+          "Strain",
+          "0.0034",
+          "0.0011",
+          "0.0006",
+          "0.0019",
+          "0.0025"
+        ],
+        [
+          "ρ(1015 m−2)",
+          "4.65",
+          "1.21",
+          "0.97",
+          "2.03",
+          "2.76"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 5",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Sample",
+          "Nominal composition",
+          "Actual composition"
+        ],
+        [
+          "x = 0",
+          "Bi Sb Te\n1.8 0.2 3",
+          "Bi Sb Te\n1.93 0.17 2.9"
+        ],
+        [
+          "x = 0.02",
+          "Bi Ni Sb Te\n1.78 0.02 0.2 3",
+          "Bi Ni Sb Te\n1.83 0.028 0.19 2.92"
+        ],
+        [
+          "x = 0.04",
+          "Bi Ni Sb Te\n1.76 0.04 0.2 3",
+          "Bi Sb Sb Te\n1.84 0.043 0.198 2.91"
+        ],
+        [
+          "x = 0.06",
+          "Bi Ni Sb Te\n1.74 0.06 0.2 3",
+          "Bi Ni Sb Te\n1.84 0.105 0.13 2.91"
+        ],
+        [
+          "x = 0.08",
+          "Bi Ni Sb Te\n1.72 0.08 0.2 3",
+          "Bi Ni Sb Te\n1.78 0.118 0.169 2.93"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 9",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Sample",
+          "x = 0",
+          "x = 0.02",
+          "x = 0.04",
+          "x = 0.06",
+          "x = 0.08"
+        ],
+        [
+          "n (1019 cm−3)",
+          "2.45",
+          "3.67",
+          "4.07",
+          "4.57",
+          "4.89"
+        ],
+        [
+          "μ (cm2/V-s)",
+          "15",
+          "14",
+          "12",
+          "10",
+          "9"
+        ],
+        [
+          "m* (10−31 kg)",
+          "4.2",
+          "6.5",
+          "9.6",
+          "7.5",
+          "8.7"
+        ],
+        [
+          "E (eV)\ng",
+          "0.08",
+          "0.09",
+          "0.13",
+          "0.09",
+          "0.10"
+        ],
+        [
+          "Density (g/cm3)",
+          "5.43",
+          "5.84",
+          "5.24",
+          "6.05",
+          "5.50"
+        ],
+        [
+          "Porosity (%)",
+          "29.6",
+          "23.9",
+          "31.4",
+          "20.7",
+          "27.6"
+        ]
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-026-54090-2",
+      "source_page": "p. 12",
+      "table_index_on_page": 1,
+      "rows": [
+        [
+          "Sl No",
+          "Compound",
+          "Methodology",
+          "ZT",
+          "T (K)",
+          "References"
+        ],
+        [
+          "1",
+          "Bi Sb Cu Te\n0.5 1.45 0.05 3",
+          "Melting and cold pressing",
+          "0.74",
+          "442",
+          "28"
+        ],
+        [
+          "2",
+          "Bi Sb Ni Te\n0.5 1.46 0.04 3",
+          "Spark plasma sintering",
+          "1.38",
+          "433",
+          "29"
+        ],
+        [
+          "3",
+          "Bi Sb Mn Te\n0.5 1.4925 0.0075 3",
+          "Hot pressing method",
+          "1.3",
+          "430",
+          "31"
+        ],
+        [
+          "4",
+          "Bi Sb Ti Te\n0.5 1.44 0.06 3",
+          "Melting and hot pressing",
+          "1.1",
+          "323",
+          "32"
+        ],
+        [
+          "5",
+          "Bi Sb Yb Te\n0.5 1.4925 0.0075 3",
+          "Hot pressing method",
+          "1.3",
+          "330",
+          "44"
+        ],
+        [
+          "6",
+          "Bi Ni Sb Te\n1.76 0.04 0.2 3",
+          "Solid-state reaction",
+          "0.09",
+          "350",
+          "Present work"
+        ]
+      ]
+    }
+  ],
+  "property_snippets": []
+}
