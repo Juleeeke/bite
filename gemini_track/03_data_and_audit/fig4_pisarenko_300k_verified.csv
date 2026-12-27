@@ -1,0 +1,18 @@
+source,form,direction,p_1e19,S,sigma,mu_H,mu_W
+Deng 2018 (EES),bulk,perpendicular_to_press,3.22,210.0,980.0,195.0,501.934374518822
+Deng 2018 (EES),composite,perpendicular_to_press,3.75,185.0,1220.0,203.0,467.03164826232603
+Deng 2018 (EES),composite,perpendicular_to_press,5.2,154.0,1560.0,181.0,414.71722701305896
+Deng 2018 (EES),composite,perpendicular_to_press,7.11,119.0,2220.0,140.0,384.3614234995609
+Deng 2018 (EES),bulk,perpendicular_to_press,2.22,222.0,870.0,249.0,512.2679530662539
+Deng 2018 (EES),bulk,perpendicular_to_press,2.41,216.0,960.0,242.0,527.2015465084935
+Deng 2018 (EES),bulk,perpendicular_to_press,2.72,209.0,1070.0,238.0,541.6961668760913
+Deng 2018 (EES),composite,perpendicular_to_press,3.16,199.0,1280.0,236.0,576.8501683971178
+Deng 2018 (EES),composite,perpendicular_to_press,3.72,176.0,1420.0,232.0,489.298444796882
+Candolfi 2025 (Nat. Comm.),bulk,perpendicular_to_press,3.9,160.0,1437.152440698,230.0,410.24306627816617
+Candolfi 2025 (Nat. Comm.),bulk,perpendicular_to_press,4.7,160.0,1317.790281465,175.0,376.17048162072655
+Ind. ZM +3% Te 2025 (ACS AMI),bulk,parallel_to_growth,2.8,228.0,1034.49340904112,230.6,653.0842157281114
+Shin 2018 FeTe2 (ACS AMI),bulk,perpendicular_to_press,3.04,185.0,1199.0,247.0,458.99257890699096
+Shin 2018 FeTe2 (ACS AMI),composite,perpendicular_to_press,4.24,172.0,1376.0,203.0,452.41684392804945
+Shin 2018 FeTe2 (ACS AMI),composite,perpendicular_to_press,4.36,173.0,1379.0,198.0,458.75367811945506
+Shin 2018 FeTe2 (ACS AMI),composite,perpendicular_to_press,3.54,198.0,1192.0,210.0,530.9746177913182
+Shin 2018 FeTe2 (ACS AMI),composite,perpendicular_to_press,3.68,181.0,1135.0,193.0,414.6567542447498

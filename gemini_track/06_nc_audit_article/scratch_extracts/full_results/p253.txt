@@ -1,0 +1,192 @@
+=== PID 253 | 2022 | Yiming Cheng | 10.1021/acsami.2c10424 | BST_2022_10.1021_acsami.2c10424.pdf (9 pp) ===
+--- [Page 1] ---
+thermoelectric ZT remains elusive. Here we report a composite that contains nanostructured BaTiO3 embedded in a Bi0.5Sb1.5Te3
+free charge carriers with increasing BaTiO3 content. Additionally, as a result of the energy-filtering effect and ferroelectric
+polarization, the Seebeck coefficient was improved by ∼10% with a ∼10% improvement in power factors. The BaTiO3 phase can
+effectively scatters phonons reducing lattice thermal conductivity κl (0.5 W m−1 K−1) and increasing ZT to 1.31 at 363 K in
+Bi0.5Sb1.5Te3 composites with 2 vol % BaTiO3 content giving an improvement of ∼25% over pure Bi0.5Sb1.5Te3. Our work indicates
+that the introduction of ferroelectric nanoparticles is an effective method for optimizing the ZT of Bi0.5Sb1.5Te3-based thermoelectric
+materials can recycle industrial and domestic waste heat and
+moving parts.2 Usually the dimensionless figure of merit ZT =
+materials where S, σ, and κ represent Seebeck coefficient,
+electrical conductivity, and thermal conductivity.3 The thermal
+conductivity consists of electron thermal conductivity (κe) and
+lattice thermal conductivity (κl). Pursuing a higher ZT value
+and conversion efficiency requires a high Seebeck coefficient,
+high electrical conductivity, and low thermal conductivity.
+Unfortunately, these parameters are closely related to carrier
+obtaining high thermoelectric properties a challenge. At
+present, there are two main approaches to improve ZT.
+--- [Page 2] ---
+engineering can be used to enhance the Seebeck coefficient
+and electrical conductivity for a high power factor. For phonon
+engineering, the main purpose is to reduce the lattice thermal
+conductivity and enhance phonon scattering by means of
+ZT of the ingot material is now reported to be 1. A higher ZT
+with it further commercial opportunities to make an impact
+and reduce the lattice thermal conductivity.13−17 For example,
+sintering (SPS). The Seebeck coefficient was increased, while
+the thermal conductivity (κ) decreased upon the addition of
+nanoparticles due to enhanced carrier scattering. In situ
+leads to an increase in ZT due to phonon scattering and a
+reduction in the lattice thermal conductivity. By contrast, Rogl
+produced, but there was no observed increase in ZT.
+electric matrix. This provides a new strategy to optimize ZT.
+enhancements (∼25%) of ZT values (∼1.3) in Bi0.5Sb1.5Te3
+composites with 2 vol % BaTiO3 content, compared with
+Bi0.5Sb1.5Te3 (ZT ∼1.06).
+ingot were used as raw material. The BST ingot was manually crushed
+pressure of 60 MPa in an SPS furnace (SPS-3T-3-MIN(L), Chenhua,
+JEM2100, JEOL, Japan). The Seebeck coefficient and the resistivity of
+thermoelectric measurement system. The thermal diffusion coefficient
+(D) was measured by laser flash thermal analyzer (LFA-427,
+NETZSCH, Germany). The specific heat capacities Cp of composites
+were calculated by weighting the specific heat capacities of BST23 and
+The thermal conductivity is calculated by the formula κ = CpDd. The
+measurement inaccuracy is usually 5% of the Seebeck coefficient, 3%
+of the resistivity, and 7% of the thermal conductivity, respectively.
+Therefore, the combined uncertainty of ZT value is 12%. The Hall
+under a 0.55 T magnetic field using a Hall Effect Measurement
+Figure 1 shows the X-ray diffraction patterns of nano BaTiO3
+Figure 2 shows the secondary electron morphology images
+of the fracture surface with different magnifications of pure
+Figure 1. XRD patterns of bulk samples with different volume
+--- [Page 3] ---
+Figure 3 shows the secondary electron morphology images
+Figure 3a, the grain size of BST matrix is below 5 μm and
+smaller than that of pure BST in Figure 2. Smaller particles
+restrain the grain growth of BST during the sintering process.
+Figure 3b shows elemental analysis on the sample with the
+measured elemental analysis shown in Figure 3c. In the areas of
+restricted grain growth there are high levels of Ba, Ti, and O
+with an atomic ratio of Ba to Ti at about 1:1. Figure 3d−i
+the areas of constrained grain growth and absent in the
+introduction of BaTiO3 has limited the grain growth of the
+Figure 4 shows the TEM micrographs of 2 vol % BaTiO3/
+a blue dotted line in Figure 4a, are from BST grains. As shown
+in Figure 4b, the area marked with the blue dotted line has
+(009) plane of BST. We also show in Figure 4b an area marked
+Figure 2. (a, b) FEG-SEM micrographs of the fracture surface of pure Bi0.5Sb1.5Te3 showing grains of BST and the typical layered structure.
+Figure 3. (a) FEG-SEM micrographs of the fracture surface of 2 vol % BaTiO3/BST sample, (b, c) with the accompanying EDS composition map
+constituent elements of BaTiO3 can be found in the areas of BST with restricted grain growth.
+--- [Page 4] ---
+inhibiting the grain growth of BST particles.
+The differential scanning calorimetry (DSC) measurement
+Figure 5. The ferroelectric phase of BaTiO3 has a Curie point
+a single polarization direction. Different BaTiO3 grains have
+different polarization directions.25 When BaTiO3 has a grain
+transformation of BaTiO3.26 We show in Figure 5 that an
+(Figure 5, inset).
+Figure 6 shows the temperature-dependent curves of
+in heavily doped semiconductors. Table 1 gives a list of the
+With the increase in BaTiO3 content, the carrier concentration
+decreases from 3.31 × 1019 to 2.18 × 1019 cm−3, while the
+carrier mobility of all samples are found to be similar.
+material, BaTiO3 cannot effectively transfer carriers leading to
+dipole interacts with mobile carriers adding to the disruption of
+theory,27 the carrier concentration and resistivity of the
+content. The data shown in Table 1 does not support that
+Figure 7 shows a schematic diagram of the energy barrier
+directions and the higher temperature paraelectric phase. The
+that impacts the interfacial band bending due to an internal
+dipole. When the carriers migrate at the interface, low energy
+carriers will be blocked, and only high energy carriers can pass
+Figure 4. (a, b) TEM micrographs of 2 vol % BaTiO3/BST powders after ball milling showing nanostructured powder size with evidence of sub
+Figure 5. Differential scanning calorimetry curve of 4 vol % BaTiO3/
+--- [Page 5] ---
+the carrier concentration from 3.31 × 1019 to 2.73 × 1019 cm−3
+Figure 8 shows the Seebeck coefficients of thermoelectric
+temperature. A positive Seebeck coefficient of the BST
+compound indicates p-type conductive behavior. The Seebeck
+coefficient can be expressed as the formula:33,34
+elementary charge, Planck constant, and effective mass,
+respectively. The Seebeck coefficient is negatively correlated
+with carrier concentration n. For a pure BST compound, the
+Figure 6. Temperature dependence of electrical resistivity of bulk samples with different BaTiO3 contents.
+Table 1. Room-Temperature Carrier Concentrations (n),
+Mobility (μ), Seebeck Coefficient, and Electrical Resistivity
+(1019 cm−3)
+(cm2 V−1 S−1)
+Seebeck
+(μVK−1)
+Figure 7. Schematic representation of energy-filtering effect in BaTiO3/BST composites. The influence of band-bending according to the presence
+--- [Page 6] ---
+Seebeck coefficient increases when the temperature is below
+bipolar thermal diffusion leads to a reduced Seebeck coefficient
+BST composites, the Seebeck coefficient increases with the
+reduction in carrier concentration of the composites (shown in
+Table 1). It is noteworthy that the Seebeck coefficient of the
+decreases.35 There is a further impact from the move to a
+ferroelectricity. The electron mobility in the cubic phase of
+BaTiO3 has been reported as 0.5 cm2 V−1 s−1, and this
+decreases to 0.13 cm2 V−1 s−1 parallel to the c-axis for the
+related Seebeck coefficient increases from 215 μV/K (pure
+BST) to 237 μV/K (4 vol % BaTiO3) at 363 K. According to
+the power factor, which is related to PF = S2/ρ, this also
+increases, as shown in Figure 8b. The power factor of the
+composite with 4 vol % BaTiO3 content is about 3150 μW m−1
+K−2 and there is slight improvement of ∼10% compared with
+that of BST sample (2850 μW m−1 K−2) at 363 K.
+Figure 9 shows the temperature-dependent thermal
+conductivity of BaTiO3/BST composites with different
+found by microscopy. The thermal conductivity of pure BST
+mechanism of carriers and phonons. Above 363 K, thermal
+conductivity increases with increasing temperature due to the
+Figure 8. Temperature dependence of (a) Seebeck coefficient and (b) power factor (PF) of bulk samples with different BaTiO3 contents.
+Figure 9. Temperature dependence of (a) thermal conductivity, (b) electron thermal conductivity (κe), and (c) lattice thermal conductivity (κl) of
+--- [Page 7] ---
+thermal excitation of minority carriers and existence of bipolar
+When we investigate the impact of BaTiO3 content over the
+same temperature range, the thermal conductivity of the
+increasing BaTiO3 content. The thermal conductivity of the
+0.83 W m−1 K−1 at 333 K. This is a ∼20% decrease compared
+with that of pure BST (1.03 W m−1 K−1). BaTiO3 has a higher
+thermal conductivity ∼3.67 W m−1 K−1 near room temper-
+ature,33 so this decrease in thermal conductivity is due to
+ization. Electronic thermal conductivity can be calculated using
+κe = LT/ρ (where L is the Lorentz constant ∼1.49 × 10−8
+W·Ω·K−2). As shown in Figure 9b, electronic thermal
+conductivity decreases with increasing BaTiO3 content. Lattice
+thermal conductivity can be calculated according to the
+formula κl = κ −κe, shown in Figure 9c. The κl of pure BST
+increases with temperature. The lowest lattice thermal
+conductivity of the pure BST sample is ∼0.67 W m−1 K−1 at
+%) was introduced into the composites, the κl of the
+impact of carrier mobility and phonon scattering.26,37 As a
+result, the κl of the composite decreases to ∼0.5 W m−1 K−1 for
+middle frequencies reducing κl in the composite, as shown in
+Figure 9d. (The powders of BST and BaTiO3 have a small
+grain size (as shown in Figure 4). During the sintering process,
+has a dominant contribution to decrease κl in the composite.
+intrinsically high κl of BaTiO3 has more contribution to the
+κl of the composite, and the value of κl gradually increases to
+0.83 W m−1 K−1 for 4 vol %.
+Figure 10 shows ZT values of the samples with different
+BaTiO3 content at different temperatures and a comparison of
+values from the literature. The ZT values of composite
+power factor and thermal conductivity, the maximum ZT value
+∼24% higher than pure BST. We show in Figure 10b a
+comparison of other works38−40 with the BaTiO3/BST
+composite produced here showing the highest ZT value.
+boundaries. The BaTiO3 particles influence carrier motion,
+positive influence on the power factors of the composite.
+middle frequencies, the BaTiO3 produces a minimum of κl in
+the composite. We find that at 2 vol % BaTiO3 κl decreases to
+∼0.5 W m−1 K−1. The maximum ZT value of the composites
+attributed to an increased power factor and decreased thermal
+conductivity. The ZT value is ∼24% higher than that of pure
+Figure 10. (a) Temperature dependence of ZT of bulk samples with different volume contents of BaTiO3. (b) Comparison of work on optimizing
+--- [Page 8] ---
+challenges in thermoelectric power generation: From materials to
+Ren, Y.; He, X.; Chu, W.; et al. Combination of carrier concentration
+Bi0.5Sb1.5Te3 alloys for enhanced thermoelectric figure of merit (ZT)
+Enhanced thermoelectric performance through carrier scattering at
+E.; Rogl, P. Attempts to further enhance ZT in skutterudites via
+Heat capacity of the n -Bi2Te2.88Se0.12 and p-Bi0.52Sb1.48Te3 solid
+Bi0.5Sb1.5Te3 Alloys for Carrier Energy Filtering Effect by Melt
+--- [Page 9] ---
+heterostructure: Role of semiconductor channel carrier concentration.
+control. ACS Appl. Mater. Interfaces 2017, 9 (29), 24518−24526.
+(33) Xing, J.; Radovic, M.; Muliana, A. Thermal properties of
+R. Effect of Internal Electric Fields on Charge Carrier Dynamics in a
+instability to achieve ultralow thermal conductivity and high

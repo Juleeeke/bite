@@ -1,0 +1,160 @@
+=== PID 214 | 2024 | Wei Zhao | 10.1021/acs.nanolett.4c01304 | BST_2024_10.1021_acs.nanolett.4c01304.pdf (10 pp) ===
+--- [Page 1] ---
+thermal conductivity. Consequently, the introduction of a mere 0.1 mol % of POM
+into the Bi0.4Sb1.6Te3 matrix realizes a state-of-the-art zT value of 1.46 at 348 K, a
+conversion efficiency of the integrated module of 6.0%. The enhancement of carrier
+mobility and the suppression of thermal conduction achieved by introducing the
+devices and thermal management.
+These materials often possess a critical size that is comparable
+carrier trapping elements in electronic devices.11,13−15 Despite
+versa.16−18 The dimensionless figure of merit (zT) is a key
+materials. It is defined as zT = S2σT/κtot, where S, σ, T, and κtot
+are the Seebeck coefficient, electrical conductivity, working
+temperature, and total thermal conductivity, respectively.19,20
+A high zT requires a high power factor (PF = S2σ) and low
+κtot.21,22 Electrically, the quantum confinement effect, originally
+properties.6,23,24 Thermally, κtot can be decomposed into
+electronic (κc), bipolar (κbp), and lattice thermal conductivity
+(κlat). The interdependent relationship of S, σ, and κc poses a
+challenge to enhance zT.3,21,25 Commonly, κlat ≫κc; hence,
+reducing κtot by reducing κlat without affecting S or σ can
+decouple electrical and thermal transport. This reduction in κlat
+--- [Page 2] ---
+application.24,28 However, the temperature-dependent thermal
+performance of Bi2Te3 is hampered by the negative bipolar
+address this issue, it is crucial to restrain thermal properties
+compositional/structural stability and structural diversity at
+Seebeck coefficient by adjusting the carrier concentration
+(Figure 1a). Additionally, the orbital hybridization decreases
+the density of state effective mass (mDOS
+* ) (Figure 1b) and
+increases the carrier mobility (μH). Moreover, the sub-1 nm
+electrons but comparable to the phonon mean free path. These
+decouple the thermal and electrical transport. Compared with
+phonon-scattering centers, and reduce κlat more efficiently
+(Figure 1c). The subnanometer size and heterogeneity in
+chemical bonding can also introduce interfacial thermal
+resistance to suppress phonon transport. As a result, our 0.1
+mol % PW/Bi0.4Sb1.6Te3 composite exhibits a maximum zT of
+1.46 at 348 K and an average zT of 1.28 from 298 to 473 K,
+temperature gradient of 222 K (Figure 1d).
+The Bi0.4Sb1.6Te3 matrix was synthesized by a hydrothermal
+SbW). After evaluation of the thermal stability of POM
+Figure 1. A state-of-the-art zT for thermoelectric power generation by combining with POM clusters via (a) implementing carrier concentration,
+(b) orbital hybridization, and (c) high density of interfaces. (d) The conversion efficiency of manufactured PW/Bi0.4Sb1.6Te3 module compared
+with those of commercial and some other measured (Bi,Sb)2Te3-based TE materials. Reproduced with permission from ref 19. Copyright 2023
+Wiley-VCH GmbH. Reproduced with permission from refs 33−36, 38. Copyright 2008 Royal Society of Chemistry. Reproduced with permission
+--- [Page 3] ---
+conducted. As seen in Figure 2a and Figures S7a and S8a,
+elements (Figure 2b,c). High-angle annular dark-field scanning
+of PW clusters in the composite (Figure 2d). The major
+mappings of the 0.1 mol % PW/Bi0.4Sb1.6Te3 (Figure 2d). After
+Based on the results of Bader charge analysis (Figure 2e), we
+Compared to the PW standard sample, the white-line intensity
+matrix (Figure 2f and Figure S11a), indicating a strong
+Figure 2. (a) TEM image of a 0.1 mol % PW/Bi0.4Sb1.6Te3 nanoplate. The inset is the selected area electron diffraction (SAED) pattern. (b) The
+--- [Page 4] ---
+SiW/Bi0.4Sb1.6Te3 samples (Figure 2g) demonstrate the radial
+the POM clusters (Figure 3a and Figures S14 and S15). We
+properties extending parallel and perpendicular to the direction
+of sintering pressure in Figures 3 and 4 (parallel) and Figure
+S19 (perpendicular). Showing a typical degenerate semi-
+dependent electrical conductivity (σ) of all samples declines
+Figure 3. Electrical transport properties parallel to the pressing direction and band structure information for Bi0.4Sb1.6Te3 matrix and PW/
+Bi0.4Sb1.6Te3 composites. (a) The comparison of three Keggin type POM/Bi0.4Sb1.6Te3 composites in electrical conductivity and Seebeck coefficient
+at 298 K. (b) The electrical conductivities and (c) the Seebeck coefficients of Bi0.4Sb1.6Te3 matrix and PW/Bi0.4Sb1.6Te3 composites. (d) The
+diagram of the electronic structure at the interface between the PW cluster and the Bi0.4Sb1.6Te3 matrix. (e) The carrier concentrations of
+temperature. (g) The densities of state (DOS) of Bi0.4Sb1.6Te3 and PW cluster. (h) The carrier mobilities of Bi0.4Sb1.6Te3 matrix and PW/
+Bi0.4Sb1.6Te3 composites. (i) The power factor values of Bi0.4Sb1.6Te3 matrix and PW/Bi0.4Sb1.6Te3 composites.
+--- [Page 5] ---
+function of T−1.5 to reveal the scattering mechanism of carriers
+(Figure 3b), indicating that acoustic phonon scattering (APS)
+minority carriers. With the addition of the PW cluster, the
+that of the Bi0.4Sb1.6Te3 matrix (Figure 3b). In contrast to the
+positive effect of POM clusters on the Seebeck coefficient (S)
+(Figure 3c) implies a decrease in carrier density.
+conducted and recorded Hall measurements as shown in Table
+S4. The value of σ depends on its carrier concentration pH and
+mobility μH, as expressed as σ = pHeμH, where e is the
+PW clusters (donor) to the Bi0.4Sb1.6Te3 matrix (Figure 3d).45
+Compared with the Bi0.4Sb1.6Te3 matrix, the pH of the
+majority hole carriers;45,46 especially, the introduction of POM
+Figure 4. Thermal transport properties and comprehensive TE properties parallel to the pressing direction of Bi0.4Sb1.6Te3 and PW/Bi0.4Sb1.6Te3
+composites. (a) Total thermal conductivity. (b) Temperature dependence of measured lattice and bipolar thermal conductivity. (c) Experimental
+and calculated data (without regard to bipolar diffusion) of the composites after considering the main phonon scattering mechanism, including
+frequency-dependent spectral lattice thermal conductivity of 0.1 mol % PW/Bi0.4Sb1.6Te3 composite (calculated by the Debye−Callaway model).
+(e) The phonon densities of state of Bi0.4Sb1.6Te3 matrix and PW cluster. (f) zT values of Bi0.4Sb1.6Te3 matrix and PW/Bi0.4Sb1.6Te3 composites.
+--- [Page 6] ---
+cluster. The small band effective mass (m*) of the PW cluster
+maximum (VBM) (Figure 3g), the orbital hybridization leads
+effects on S (Figure 3f). To unveil the influence of PW clusters
+mol % PW/Bi0.4Sb1.6Te3 composite is 3.38 mW m−1 K−2
+(Figure 3i). In summary, the electron transfer between the
+Figure 5. (a) The comparison of zTmax and zTavg values of our 0.1 mol % PW/Bi0.4Sb1.6Te3 composite with those of other recently reported
+(Bi,Sb)2Te3 materials. Reproduced with permission from ref 21. Copyright 2008 Royal Society of Chemistry. Reproduced with permission from ref
+30. Copyright 2021 Wiley-VCH GmbH. Reproduced with permission from ref 58. Copyright 2023 Wiley-VCH GmbH. Reproduced with
+type (NiW6), (d) Wells-Dawson type (P2W18), and (e) Keggin type (M = P, Si or Sb). (f) zTmax and zTavg values of POM/Bi0.4Sb1.6Te3 composites
+--- [Page 7] ---
+an important role in suppressing thermal transport. Figure 4a
+demonstrates the effects of PW clusters on the total thermal
+conductivity (κtot); the addition of 0.1 mol % PW cluster has
+effectively decreased κtot from 0.94 to 0.73 W m−1 K−1 at 323
+K. Generally, κtot consists of the lattice section (κlat), the carrier
+section (κc), and the bipolar section (κbp), videlicet, κtot = κlat +
+κc + κbp. After deducting κc, the sum of κlat and κbp shows a
+(Figure 4b). To clarify the contribution of κlat, κbp is separated
+according to the literature (Figure 4b). To gain insight into κlat,
+we adopt the Debye−Callaway model to fit κlat data (Figure 4c;
+comparison to the Bi0.4Sb1.6Te3 matrix, the enlarged density of
+thereby decreasing κlat. The disorder of PW clusters dispersed
+in κlat.51−53 Additionally, the incorporation of PW clusters
+in κlat (see details in the Supporting Information).
+The frequency-dependent spectral lattice thermal conduc-
+tivity (κs) in Figure 4d reveals the primary factors responsible
+matrix also contribute to the ultralow κlat.55 The low κlat of
+the interfacial thermal resistance (Rk) between different
+constituent phases.56 Figure 4e illustrates a notable disparity
+result in the large Rk, thereby leading to the unexpected low κlat
+Figure 4f shows the calculated zT for the PW/Bi0.4Sb1.6Te3
+κtot, a maximum zT (zTmax) value of ∼1.46 is obtained at 348
+measured along the perpendicular direction (∼1.21). The
+average zT (zTavg) of the 0.1 mol % PW/Bi0.4Sb1.6Te3 sample is
+8.8%.57 Compared with other recently reported results for
+(Bi,Sb)2Te3, both zTmax and zTavg values in the present study
+(Figure 5a). To further evaluate the power-generation capacity,
+alloy, via a simple soldering method. As illustrated in Figure 5b,
+research in TE materials (Figure 5f). Both Anderson type
+(Na,K)8[Ni(IV)W6O24]·xH2O (NiW6, Figure 5c) and Wells-
+Dawson type K6P2W18O62 (P2W18, Figure 5d) POM clusters at
+the sub-1 nm scale express positive effects on the Bi0.4Sb1.6Te3
+to manipulate thermal and electrical transport mechanisms,
+devices and thermal management.
+an effective reduction of κlat. As a result, our 0.1 mol % PW/
+Bi0.4Sb1.6Te3 composite achieves a zTmax of 1.46 at 348 K and a
+zTavg of 1.28 from 298 to 473 K. The excellent performance of
+lattice thermal conductivity, the material parameters for
+the calculation of interfacial thermal resistance the TGA,
+structure, UPS spectra, distortion, charge carrier
+cycle stability, micrographs of Vickers indentations,
+--- [Page 8] ---
+30922010201). L.F. thanks the Jiangsu Provincial Innovation
+J.; Dong, Q. F. The Intrinsic Charge Carrier Behaviors and
+Wang, D. Z.; Ren, Z. F.; Fleurial, J. P.; Gogna, P. New directions for
+--- [Page 9] ---
+telluride (Bi0.5Sb1.5Te3+x) through controlled porosity. J. Materiomics
+Cl-doping through shape-controlled nano precursors. Nano Energy
+Dravid, V. P.; Uher, C.; Kanatzidis, M. G.; Tang, X. Thermal
+conductivity in Bi0.5Sb1.5Te3+x and the role of dense dislocation arrays
+ultra-fast thermally induced reaction. Energy Environ. Sci. 2017, 10
+in BiSbTe Alloy by Microstructure Modulation via Cyclic Spark
+Z.; Li, J.-F. High ZT in p-type thermoelectric (Bi,Sb)2Te3 with built-
+(46) Sah, C.-t.; Noyce, R.; Shockley, W. Carrier Generation and
+Conductivity and Dynamics of CsHSO4 and H3PW12O40 Composites
+nanotubes with a large power factor. Energy Environ. Sci. 2013, 6 (3),
+Zhang, G. Size-dependent phononic thermal transport in low-
+(53) Zhang, G. Microscopic mechanism for manipulating thermal
+from ingot scrap: Maximizing thermoelectric performance by tailoring
+Size-dependent phononic thermal transport in low-dimensional
+thermal conductivity of particulate composites with interfacial thermal
+(57) Pei, Q.-X.; Guo, J.-Y.; Suwardi, A.; Zhang, G. Insights into
+interfacial thermal conductance in Bi2Te3-based systems for thermo-

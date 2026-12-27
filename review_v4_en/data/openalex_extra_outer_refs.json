@@ -1,0 +1,1459 @@
+[
+  {
+    "cat": "bst_2023",
+    "doi": "10.1039/d3me00002h",
+    "year": 2023,
+    "cites": 132,
+    "authors": [
+      "Png Z M",
+      "Wang C",
+      "Yeo J C C",
+      "Lee J J C",
+      "Surat’man N E B",
+      "Tan Y L"
+    ],
+    "title": "Stimuli-responsive structure–property switchable polymer materials",
+    "journal": "Molecular Systems Design & Engineering",
+    "volume": "8",
+    "issue": "9",
+    "first_page": "1097",
+    "last_page": "1129"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1038/s41467-023-40954-y",
+    "year": 2023,
+    "cites": 108,
+    "authors": [
+      "Xue Y",
+      "Kang Y",
+      "Dong J",
+      "Li R",
+      "Ye J",
+      "Fan Y"
+    ],
+    "title": "Self-triggered thermoelectric nanoheterojunction for cancer catalytic and immunotherapy",
+    "journal": "Nature Communications",
+    "volume": "14",
+    "issue": "1",
+    "first_page": "5140",
+    "last_page": "5140"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.enconman.2023.117669",
+    "year": 2023,
+    "cites": 65,
+    "authors": [
+      "Luo D",
+      "Li Y",
+      "Yan Y",
+      "Hu X",
+      "Fan X",
+      "Chen W"
+    ],
+    "title": "Realizing ultrahigh ZT value and efficiency of the Bi2Te3 thermoelectric module by periodic heating",
+    "journal": "Energy Conversion and Management",
+    "volume": "296",
+    "issue": "",
+    "first_page": "117669",
+    "last_page": "117669"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.cej.2023.141450",
+    "year": 2023,
+    "cites": 50,
+    "authors": [
+      "Shi J",
+      "Wu X",
+      "Geng X",
+      "Hu L",
+      "Liu F",
+      "Ao W"
+    ],
+    "title": "Anisotropy engineering in solution-derived nanostructured Bi2Te3 thin films for high-performance flexible thermoelectric devices",
+    "journal": "Chemical Engineering Journal",
+    "volume": "458",
+    "issue": "",
+    "first_page": "141450",
+    "last_page": "141450"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/smll.202306701",
+    "year": 2023,
+    "cites": 40,
+    "authors": [
+      "Pang K",
+      "Yuan M",
+      "Zhang Q",
+      "Li Y",
+      "Zhang Y",
+      "Zhou W"
+    ],
+    "title": "High Performance Thermoelectric Power of Bi 0.5 Sb 1.5 Te 3 Through Synergistic Cu 2 GeSe 3 and Se Incorporations",
+    "journal": "Small",
+    "volume": "20",
+    "issue": "12",
+    "first_page": "e2306701",
+    "last_page": "e2306701"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/adfm.202301681",
+    "year": 2023,
+    "cites": 39,
+    "authors": [
+      "Mallick M M",
+      "Franke L",
+      "Rösch A G",
+      "Hussein M",
+      "Long Z",
+      "Eggeler Y M"
+    ],
+    "title": "High‐Sensitivity Flexible Thermocouple Sensor Arrays Via Printing and Photonic Curing",
+    "journal": "Advanced Functional Materials",
+    "volume": "34",
+    "issue": "20",
+    "first_page": "2301681",
+    "last_page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/pssa.202300425",
+    "year": 2023,
+    "cites": 31,
+    "authors": [
+      "Yu Y",
+      "Cojocaru‐Mirédin O",
+      "Wuttig M"
+    ],
+    "title": "Atom Probe Tomography Advances Chalcogenide Phase‐Change and Thermoelectric Materials",
+    "journal": "physica status solidi (a)",
+    "volume": "221",
+    "issue": "22",
+    "first_page": "2300425",
+    "last_page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.3390/app13105971",
+    "year": 2023,
+    "cites": 31,
+    "authors": [
+      "Xing Y",
+      "Tang K",
+      "Wang J",
+      "Hu K C",
+      "Xiao Y",
+      "Lyu J"
+    ],
+    "title": "High-Performance Wearable Bi2Te3-Based Thermoelectric Generator",
+    "journal": "Applied Sciences",
+    "volume": "13",
+    "issue": "10",
+    "first_page": "5971",
+    "last_page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1039/d2ta09850d",
+    "year": 2023,
+    "cites": 31,
+    "authors": [
+      "Zhu B",
+      "Luo Y",
+      "Wu H",
+      "Sun D",
+      "Liu L",
+      "Shu S"
+    ],
+    "title": "Enhanced thermoelectric performance in Bi 0.5 Sb 1.5 Te 3 /SiC composites prepared by low-temperature liquid phase sintering",
+    "journal": "Journal of Materials Chemistry A",
+    "volume": "11",
+    "issue": "16",
+    "first_page": "8912",
+    "last_page": "8921"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/adma.202304751",
+    "year": 2023,
+    "cites": 29,
+    "authors": [
+      "Jin Q",
+      "Zhao Y",
+      "Long X",
+      "Jiang S",
+      "Qian C",
+      "Ding F"
+    ],
+    "title": "Flexible Carbon Nanotube‐Epitaxially Grown Nanocrystals for Micro‐Thermoelectric Modules",
+    "journal": "Advanced Materials",
+    "volume": "35",
+    "issue": "46",
+    "first_page": "e2304751",
+    "last_page": "e2304751"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.rineng.2023.101203",
+    "year": 2023,
+    "cites": 29,
+    "authors": [
+      "Wudil Y S"
+    ],
+    "title": "Ensemble learning-based investigation of thermal conductivity of Bi2Te2.7Se0.3-based thermoelectric clean energy materials",
+    "journal": "Results in Engineering",
+    "volume": "18",
+    "issue": "",
+    "first_page": "101203",
+    "last_page": "101203"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1007/s40843-023-2696-1",
+    "year": 2023,
+    "cites": 28,
+    "authors": [
+      "Liu M",
+      "Li W",
+      "Pei Y"
+    ],
+    "title": "Screening metal diffusion barriers for thermoelectric Bi0.5Sb1.5Te3",
+    "journal": "Science China Materials",
+    "volume": "67",
+    "issue": "1",
+    "first_page": "289",
+    "last_page": "294"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.mtphys.2023.101200",
+    "year": 2023,
+    "cites": 26,
+    "authors": [
+      "Bai F",
+      "Yu H",
+      "Peng D",
+      "Pang H",
+      "Yu L",
+      "Chen L"
+    ],
+    "title": "Strong acoustic-optical phonon coupling in high-performance thermoelectric material Bi0.5Sb1.5Te3",
+    "journal": "Materials Today Physics",
+    "volume": "37",
+    "issue": "",
+    "first_page": "101200",
+    "last_page": "101200"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.ceramint.2023.02.233",
+    "year": 2023,
+    "cites": 26,
+    "authors": [
+      "Ma F",
+      "Ao D",
+      "Liu X",
+      "Liu W"
+    ],
+    "title": "Ti-doping inducing high-performance flexible p-type Bi0.5Sb1.5Te3-based thin film",
+    "journal": "Ceramics International",
+    "volume": "49",
+    "issue": "11",
+    "first_page": "18584",
+    "last_page": "18591"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/smll.202306786",
+    "year": 2023,
+    "cites": 21,
+    "authors": [
+      "Jiang Q",
+      "Pan D",
+      "Wang Y",
+      "Liu Y",
+      "Luo Y",
+      "Yang J"
+    ],
+    "title": "High Thermoelectric Performance Related to PVDF Ferroelectric Domains in P‐Type Flexible PVDF‐Bi0.5Sb1.5Te3 Composite Film",
+    "journal": "Small",
+    "volume": "20",
+    "issue": "19",
+    "first_page": "e2306786",
+    "last_page": "e2306786"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/adma.202208994",
+    "year": 2023,
+    "cites": 143,
+    "authors": [
+      "Zhang Y",
+      "Li Z",
+      "Singh S",
+      "Nozariasbmarz A",
+      "Li W",
+      "Genç A"
+    ],
+    "title": "Defect‐Engineering‐Stabilized AgSbTe 2 with High Thermoelectric Performance",
+    "journal": "Advanced Materials",
+    "volume": "35",
+    "issue": "11",
+    "first_page": "e2208994",
+    "last_page": "e2208994"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/adfm.202301423",
+    "year": 2023,
+    "cites": 91,
+    "authors": [
+      "Sun Y",
+      "Wu H",
+      "Dong X",
+      "Xie L",
+      "Liu Z",
+      "Liu R"
+    ],
+    "title": "High Performance BiSbTe Alloy for Superior Thermoelectric Cooling",
+    "journal": "Advanced Functional Materials",
+    "volume": "33",
+    "issue": "28",
+    "first_page": "2301423",
+    "last_page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.nanoen.2023.108176",
+    "year": 2023,
+    "cites": 59,
+    "authors": [
+      "Sun Y",
+      "Qin H",
+      "Zhang C",
+      "Wu H",
+      "Yin L",
+      "Liu Z"
+    ],
+    "title": "Sb2Te3 based alloy with high thermoelectric and mechanical performance for low-temperature energy harvesting",
+    "journal": "Nano Energy",
+    "volume": "107",
+    "issue": "",
+    "first_page": "108176",
+    "last_page": "108176"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/smll.202205202",
+    "year": 2023,
+    "cites": 29,
+    "authors": [
+      "Lee S",
+      "Jung S",
+      "Park G M",
+      "Na M Y",
+      "Kim K",
+      "Hong J"
+    ],
+    "title": "Selective Dissolution‐Derived Nanoporous Design of Impurity‐Free Bi2Te3 Alloys with High Thermoelectric Performance",
+    "journal": "Small",
+    "volume": "19",
+    "issue": "14",
+    "first_page": "e2205202",
+    "last_page": "e2205202"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.26599/jac.2023.9220825",
+    "year": 2023,
+    "cites": 14,
+    "authors": [
+      "Park G M",
+      "Lee S",
+      "Kang J",
+      "Baek S",
+      "Kim H",
+      "Kim J"
+    ],
+    "title": "Understanding secondary phase inclusion and composition variations in the microstructure design of n-type Bi 2Te 3 alloys via selective dissolution of KCl",
+    "journal": "Journal of Advanced Ceramics",
+    "volume": "12",
+    "issue": "12",
+    "first_page": "2360",
+    "last_page": "2370"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.jallcom.2023.168763",
+    "year": 2023,
+    "cites": 14,
+    "authors": [
+      "Lemine A S",
+      "Fayyaz O",
+      "Shakoor A",
+      "Ahmad Z",
+      "Bhadra J",
+      "Al-Thani N J"
+    ],
+    "title": "Effect of cold and hot compactions on corrosion behavior of p- and n-type bismuth telluride-based alloys developed through microwave sintering process",
+    "journal": "Journal of Alloys and Compounds",
+    "volume": "939",
+    "issue": "",
+    "first_page": "168763",
+    "last_page": "168763"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1088/1361-6463/acbec1",
+    "year": 2023,
+    "cites": 13,
+    "authors": [
+      "Zhang H",
+      "Zhang C",
+      "Gregory D H",
+      "Yin Z",
+      "Wang Y",
+      "He P"
+    ],
+    "title": "A review of pressure manipulating structure and performance in thermoelectrics",
+    "journal": "Journal of Physics D: Applied Physics",
+    "volume": "56",
+    "issue": "18",
+    "first_page": "183001",
+    "last_page": "183001"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.jpcs.2023.111329",
+    "year": 2023,
+    "cites": 13,
+    "authors": [
+      "Theja V C S",
+      "Karthikeyan V",
+      "Nayak S",
+      "Kandira K U",
+      "Assi D S",
+      "Kannan V"
+    ],
+    "title": "Facile composite engineering to boost thermoelectric power conversion in ZnSb device",
+    "journal": "Journal of Physics and Chemistry of Solids",
+    "volume": "178",
+    "issue": "",
+    "first_page": "111329",
+    "last_page": "111329"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.3390/nano13020257",
+    "year": 2023,
+    "cites": 11,
+    "authors": [
+      "Zhang J",
+      "Xu H",
+      "Zheng Z",
+      "Wang C",
+      "Li X",
+      "Li F"
+    ],
+    "title": "Effects of Si Substrates with Variable Initial Orientations on the Growth and Thermoelectric Properties of Bi-Sb-Te Thin Films",
+    "journal": "Nanomaterials",
+    "volume": "13",
+    "issue": "2",
+    "first_page": "257",
+    "last_page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.3390/nano13010208",
+    "year": 2023,
+    "cites": 11,
+    "authors": [
+      "Zhang Z",
+      "Gurtaran M",
+      "Li X",
+      "Un H",
+      "Qin Y",
+      "Dong H"
+    ],
+    "title": "Characterization of Magnetron Sputtered BiTe-Based Thermoelectric Thin Films",
+    "journal": "Nanomaterials",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "208",
+    "last_page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1021/acsaem.3c02249",
+    "year": 2023,
+    "cites": 9,
+    "authors": [
+      "Xie W",
+      "Wu X",
+      "Chen Z",
+      "Li C",
+      "Cao W",
+      "Wang Z"
+    ],
+    "title": "Enhancement of Thermoelectric Properties of p-Type Bi0.4Sb1.6Te3 Incorporated by BaFe12O19 Magnetic Nanoparticles",
+    "journal": "ACS Applied Energy Materials",
+    "volume": "6",
+    "issue": "23",
+    "first_page": "12013",
+    "last_page": "12021"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.matchar.2023.112987",
+    "year": 2023,
+    "cites": 7,
+    "authors": [
+      "El-Makaty F M",
+      "Nawaz M",
+      "Shakoor A",
+      "Hamouda A",
+      "Youssef K M"
+    ],
+    "title": "Microstructural effect on the corrosion behavior of n- and p-type bismuth tellurides fabricated by induction melting",
+    "journal": "Materials Characterization",
+    "volume": "202",
+    "issue": "",
+    "first_page": "112987",
+    "last_page": "112987"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1038/s41467-023-43228-9",
+    "year": 2023,
+    "cites": 196,
+    "authors": [
+      "Li J",
+      "Han Z",
+      "Yu J",
+      "Zhuang H",
+      "Hu H",
+      "Su B"
+    ],
+    "title": "Wide-temperature-range thermoelectric n-type Mg3(Sb,Bi)2 with high average and peak zT values",
+    "journal": "Nature Communications",
+    "volume": "14",
+    "issue": "1",
+    "first_page": "7428",
+    "last_page": "7428"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1038/s41467-023-37114-7",
+    "year": 2023,
+    "cites": 185,
+    "authors": [
+      "Qin B",
+      "Wang D",
+      "Hong T",
+      "Wang Y",
+      "Liu D",
+      "Wang Z"
+    ],
+    "title": "High thermoelectric efficiency realized in SnSe crystals via structural modulation",
+    "journal": "Nature Communications",
+    "volume": "14",
+    "issue": "1",
+    "first_page": "1366",
+    "last_page": "1366"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/aenm.202300937",
+    "year": 2023,
+    "cites": 138,
+    "authors": [
+      "Ayachi S",
+      "He X",
+      "Yoon H J"
+    ],
+    "title": "Solar Thermoelectricity for Power Generation",
+    "journal": "Advanced Energy Materials",
+    "volume": "13",
+    "issue": "28",
+    "first_page": "2300937",
+    "last_page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/ece2.17",
+    "year": 2023,
+    "cites": 108,
+    "authors": [
+      "Shi X",
+      "Cao T",
+      "Chen W",
+      "Hu B",
+      "Sun S",
+      "Liu W"
+    ],
+    "title": "Advances in flexible inorganic thermoelectrics",
+    "journal": "EcoEnergy",
+    "volume": "1",
+    "issue": "2",
+    "first_page": "296",
+    "last_page": "343"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1038/s41467-023-37707-2",
+    "year": 2023,
+    "cites": 105,
+    "authors": [
+      "Karthikeyan V",
+      "Surjadi J U",
+      "Li X",
+      "Fan R",
+      "Theja V C S",
+      "Li W J"
+    ],
+    "title": "Three dimensional architected thermoelectric devices with high toughness and power conversion efficiency",
+    "journal": "Nature Communications",
+    "volume": "14",
+    "issue": "1",
+    "first_page": "2069",
+    "last_page": "2069"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1038/s41467-023-43879-8",
+    "year": 2023,
+    "cites": 89,
+    "authors": [
+      "Sun Y",
+      "Guo F",
+      "Feng Y",
+      "Li C",
+      "Zou Y",
+      "Cheng J"
+    ],
+    "title": "Performance boost for bismuth telluride thermoelectric generator via barrier layer based on low Young’s modulus and particle sliding",
+    "journal": "Nature Communications",
+    "volume": "14",
+    "issue": "1",
+    "first_page": "8085",
+    "last_page": "8085"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1016/j.isci.2023.106494",
+    "year": 2023,
+    "cites": 73,
+    "authors": [
+      "Ryu B",
+      "Chung J",
+      "Kumagai M",
+      "MATO T",
+      "Ando Y",
+      "Gunji S"
+    ],
+    "title": "Best thermoelectric efficiency of ever-explored materials",
+    "journal": "iScience",
+    "volume": "26",
+    "issue": "4",
+    "first_page": "106494",
+    "last_page": "106494"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1039/d3ya00085k",
+    "year": 2023,
+    "cites": 50,
+    "authors": [
+      "Mulla R",
+      "White A O",
+      "Dunnill C W",
+      "Barron A R"
+    ],
+    "title": "The role of graphene in new thermoelectric materials",
+    "journal": "Energy Advances",
+    "volume": "2",
+    "issue": "5",
+    "first_page": "606",
+    "last_page": "614"
+  },
+  {
+    "cat": "bst_2023",
+    "doi": "10.1002/smsc.202300245",
+    "year": 2023,
+    "cites": 34,
+    "authors": [
+      "Zhang Y",
+      "Xu G",
+      "Nozariasbmarz A",
+      "Li W",
+      "Raman L",
+      "Xing C"
+    ],
+    "title": "Thermoelectric Cooling Performance Enhancement in BiSeTe Alloy by Microstructure Modulation via Hot Extrusion",
+    "journal": "Small Science",
+    "volume": "4",
+    "issue": "2",
+    "first_page": "2300245",
+    "last_page": "2300245"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1021/acs.jpclett.5b01094",
+    "year": 2015,
+    "cites": 866,
+    "authors": [
+      "Kou L",
+      "Chen C",
+      "Smith S C"
+    ],
+    "title": "Phosphorene: Fabrication, Properties, and Applications",
+    "journal": "The Journal of Physical Chemistry Letters",
+    "volume": "6",
+    "issue": "14",
+    "first_page": "2794",
+    "last_page": "2805"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1038/ncomms2630",
+    "year": 2013,
+    "cites": 773,
+    "authors": [
+      "Regner K T",
+      "Sellan D P",
+      "Su Z",
+      "Amon C H",
+      "McGaughey A J H",
+      "Malen J A"
+    ],
+    "title": "Broadband phonon mean free path contributions to thermal conductivity measured using frequency domain thermoreflectance",
+    "journal": "Nature Communications",
+    "volume": "4",
+    "issue": "1",
+    "first_page": "1640",
+    "last_page": "1640"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1016/j.ijft.2021.100063",
+    "year": 2021,
+    "cites": 561,
+    "authors": [
+      "Jouhara H",
+      "Żabnieńśka-Góra A",
+      "Khordehgah N",
+      "Doraghi Q",
+      "Ahmad L",
+      "Norman L"
+    ],
+    "title": "Thermoelectric generator (TEG) technologies and applications",
+    "journal": "International Journal of Thermofluids",
+    "volume": "9",
+    "issue": "",
+    "first_page": "100063",
+    "last_page": "100063"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1109/access.2021.3064066",
+    "year": 2021,
+    "cites": 534,
+    "authors": [
+      "Sanislav T",
+      "Mois G D",
+      "Zeadally S",
+      "Folea S C"
+    ],
+    "title": "Energy Harvesting Techniques for Internet of Things (IoT)",
+    "journal": "IEEE Access",
+    "volume": "9",
+    "issue": "",
+    "first_page": "39530",
+    "last_page": "39549"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.3866/pku.whxb202108017",
+    "year": 2021,
+    "cites": 513,
+    "authors": [
+      "Chang C",
+      "Chen W",
+      "Chen Y",
+      "Chen Y",
+      "Chen Y",
+      "Ding F"
+    ],
+    "title": "Recent Progress on Two-Dimensional Materials",
+    "journal": "Acta Physico-Chimica Sinica",
+    "volume": "0",
+    "issue": "0",
+    "first_page": "2108017",
+    "last_page": "0"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.3390/en13143606",
+    "year": 2020,
+    "cites": 482,
+    "authors": [
+      "Zoui M A",
+      "Bentouba S",
+      "Stocholm J G",
+      "Bourouis M"
+    ],
+    "title": "A Review on Thermoelectric Generators: Progress and Applications",
+    "journal": "Energies",
+    "volume": "13",
+    "issue": "14",
+    "first_page": "3606",
+    "last_page": ""
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1007/s40820-022-00863-z",
+    "year": 2022,
+    "cites": 427,
+    "authors": [
+      "Pan D",
+      "Yang G C",
+      "Abo-Dief H M",
+      "Dong J",
+      "Su F",
+      "Liu C"
+    ],
+    "title": "Vertically Aligned Silicon Carbide Nanowires/Boron Nitride Cellulose Aerogel Networks Enhanced Thermal Conductivity and Electromagnetic Absorbing of Epoxy Composites",
+    "journal": "Nano-Micro Letters",
+    "volume": "14",
+    "issue": "1",
+    "first_page": "118",
+    "last_page": "118"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1038/nenergy.2016.153",
+    "year": 2016,
+    "cites": 403,
+    "authors": [
+      "Kraemer D",
+      "Jie Q",
+      "McEnaney K",
+      "Cao F",
+      "Liu W",
+      "Weinstein L A"
+    ],
+    "title": "Concentrating solar thermoelectric generators with a peak efficiency of 7.4%",
+    "journal": "Nature Energy",
+    "volume": "1",
+    "issue": "11",
+    "first_page": "16153",
+    "last_page": ""
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1088/0957-4484/26/3/032001",
+    "year": 2014,
+    "cites": 391,
+    "authors": [
+      "Sothmann B",
+      "Sánchez R",
+      "Jordan A N"
+    ],
+    "title": "Thermoelectric energy harvesting with quantum dots",
+    "journal": "Nanotechnology",
+    "volume": "26",
+    "issue": "3",
+    "first_page": "032001",
+    "last_page": "032001"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1088/0957-4484/27/46/462001",
+    "year": 2016,
+    "cites": 347,
+    "authors": [
+      "Ponraj J S",
+      "Xu Z",
+      "Dhanabalan S C",
+      "Mu H",
+      "Wang Y",
+      "Yuan J"
+    ],
+    "title": "Photonics and optoelectronics of two-dimensional materials beyond graphene",
+    "journal": "Nanotechnology",
+    "volume": "27",
+    "issue": "46",
+    "first_page": "462001",
+    "last_page": "462001"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.7566/jpsj.82.102001",
+    "year": 2013,
+    "cites": 2033,
+    "authors": [
+      "Ando Y"
+    ],
+    "title": "Topological Insulator Materials",
+    "journal": "Journal of the Physical Society of Japan",
+    "volume": "82",
+    "issue": "10",
+    "first_page": "102001",
+    "last_page": "102001"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1002/er.4252",
+    "year": 2018,
+    "cites": 719,
+    "authors": [
+      "Hayat M B",
+      "Ali D",
+      "Monyake K C",
+      "Alagha L",
+      "Ahmed N"
+    ],
+    "title": "Solar energy-A look into power generation, challenges, and a solar-powered future",
+    "journal": "International Journal of Energy Research",
+    "volume": "43",
+    "issue": "3",
+    "first_page": "1049",
+    "last_page": "1067"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1038/s41467-019-13067-8",
+    "year": 2019,
+    "cites": 448,
+    "authors": [
+      "Luderer G",
+      "Pehl M",
+      "Arvesen A",
+      "Gibon T",
+      "Bodirsky B L",
+      "Boer H S d"
+    ],
+    "title": "Environmental co-benefits and adverse side-effects of alternative power sector decarbonization strategies",
+    "journal": "Nature Communications",
+    "volume": "10",
+    "issue": "1",
+    "first_page": "5229",
+    "last_page": "5229"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1039/c9tc05710b",
+    "year": 2020,
+    "cites": 380,
+    "authors": [
+      "Freer R",
+      "Powell A V"
+    ],
+    "title": "Realising the potential of thermoelectric technology: a Roadmap",
+    "journal": "Journal of Materials Chemistry C",
+    "volume": "8",
+    "issue": "2",
+    "first_page": "441",
+    "last_page": "463"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1039/d1ma00290b",
+    "year": 2021,
+    "cites": 357,
+    "authors": [
+      "Shahrim N A",
+      "Ahmad Z",
+      "Azman A W",
+      "Buys Y F",
+      "Sarifuddin N"
+    ],
+    "title": "Mechanisms for doped PEDOT:PSS electrical conductivity improvement",
+    "journal": "Materials Advances",
+    "volume": "2",
+    "issue": "22",
+    "first_page": "7118",
+    "last_page": "7138"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1038/s41467-021-27916-y",
+    "year": 2022,
+    "cites": 304,
+    "authors": [
+      "Bu Z",
+      "Zhang X",
+      "Hu Y",
+      "Chen Z",
+      "Lin S",
+      "Li W"
+    ],
+    "title": "A record thermoelectric efficiency in tellurium-free modules for low-grade waste heat recovery",
+    "journal": "Nature Communications",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "237",
+    "last_page": "237"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1016/j.envdev.2021.100640",
+    "year": 2021,
+    "cites": 255,
+    "authors": [
+      "Calvo G",
+      "Valero A"
+    ],
+    "title": "Strategic mineral resources: Availability and future estimations for the renewable energy sector",
+    "journal": "Environmental Development",
+    "volume": "41",
+    "issue": "",
+    "first_page": "100640",
+    "last_page": "100640"
+  },
+  {
+    "cat": "cost_recycle",
+    "doi": "10.1038/s41467-021-21391-1",
+    "year": 2021,
+    "cites": 241,
+    "authors": [
+      "Ying P",
+      "He R",
+      "Mao J",
+      "Zhang Q",
+      "Reith H",
+      "Sui J"
+    ],
+    "title": "Towards tellurium-free thermoelectric modules for power generation from low-grade heat",
+    "journal": "Nature Communications",
+    "volume": "12",
+    "issue": "1",
+    "first_page": "1121",
+    "last_page": "1121"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1038/s41563-021-00918-3",
+    "year": 2021,
+    "cites": 981,
+    "authors": [
+      "Qian X",
+      "Zhou J",
+      "Chen G"
+    ],
+    "title": "Phonon-engineered extreme thermal conductivity materials",
+    "journal": "Nature Materials",
+    "volume": "20",
+    "issue": "9",
+    "first_page": "1188",
+    "last_page": "1202"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1038/s41563-021-01109-w",
+    "year": 2021,
+    "cites": 955,
+    "authors": [
+      "Yan Q",
+      "Kanatzidis M G"
+    ],
+    "title": "High-performance thermoelectrics and challenges for practical devices",
+    "journal": "Nature Materials",
+    "volume": "21",
+    "issue": "5",
+    "first_page": "503",
+    "last_page": "513"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1016/j.matdes.2023.111661",
+    "year": 2023,
+    "cites": 935,
+    "authors": [
+      "Nazir A",
+      "Gokcekaya O",
+      "Billah K M M",
+      "Ertuğrul O",
+      "Jiang J",
+      "Sun J"
+    ],
+    "title": "Multi-material additive manufacturing: A systematic review of design, properties, applications, challenges, and 3D printing of materials and cellular metamaterials",
+    "journal": "Materials & Design",
+    "volume": "226",
+    "issue": "",
+    "first_page": "111661",
+    "last_page": "111661"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1038/s41586-021-04105-x",
+    "year": 2022,
+    "cites": 607,
+    "authors": [
+      "Bernevig B A",
+      "Felser C",
+      "Beidenkopf H"
+    ],
+    "title": "Progress and prospects in magnetic topological materials",
+    "journal": "Nature",
+    "volume": "603",
+    "issue": "7899",
+    "first_page": "41",
+    "last_page": "51"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1021/acs.chemrev.3c00196",
+    "year": 2023,
+    "cites": 560,
+    "authors": [
+      "Costa C M",
+      "Cardoso V F",
+      "Martins P",
+      "Correia D M",
+      "Gonçalves R",
+      "Costa P F R"
+    ],
+    "title": "Smart and Multifunctional Materials Based on Electroactive Poly(vinylidene fluoride): Recent Advances and Opportunities in Sensors, Actuators, Energy, Environmental, and Biomedical Applications",
+    "journal": "Chemical Reviews",
+    "volume": "123",
+    "issue": "19",
+    "first_page": "11392",
+    "last_page": "11487"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1039/d1cs00347j",
+    "year": 2021,
+    "cites": 528,
+    "authors": [
+      "Zheng Y",
+      "Slade T J",
+      "Hu L",
+      "Tan X Y",
+      "Luo Y",
+      "Luo Z"
+    ],
+    "title": "Defect engineering in thermoelectric materials: what have we learned?",
+    "journal": "Chemical Society Reviews",
+    "volume": "50",
+    "issue": "16",
+    "first_page": "9022",
+    "last_page": "9054"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1021/acs.chemrev.1c00218",
+    "year": 2021,
+    "cites": 493,
+    "authors": [
+      "Massetti M",
+      "Jiao F",
+      "Ferguson A J",
+      "Zhao D",
+      "Wijeratne K",
+      "Würger A"
+    ],
+    "title": "Unconventional Thermoelectric Materials for Energy Harvesting and Sensing Applications",
+    "journal": "Chemical Reviews",
+    "volume": "121",
+    "issue": "20",
+    "first_page": "12465",
+    "last_page": "12547"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1016/j.jare.2022.01.008",
+    "year": 2022,
+    "cites": 490,
+    "authors": [
+      "Shah M A",
+      "Pirzada B M",
+      "Price G J",
+      "Shibiru A L",
+      "Qurashi A"
+    ],
+    "title": "Applications of nanotechnology in smart textile industry: A critical review",
+    "journal": "Journal of Advanced Research",
+    "volume": "38",
+    "issue": "",
+    "first_page": "55",
+    "last_page": "75"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1038/s41378-021-00248-z",
+    "year": 2021,
+    "cites": 488,
+    "authors": [
+      "Xu C",
+      "Song Y",
+      "Han M",
+      "Zhang H"
+    ],
+    "title": "Portable and wearable self-powered systems based on emerging energy harvesting technology",
+    "journal": "Microsystems & Nanoengineering",
+    "volume": "7",
+    "issue": "1",
+    "first_page": "25",
+    "last_page": "25"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1186/s12951-024-02901-x",
+    "year": 2024,
+    "cites": 479,
+    "authors": [
+      "Ma X",
+      "Tian Y",
+      "Yang R",
+      "Wang H",
+      "Allahou L W",
+      "Chang J"
+    ],
+    "title": "Nanotechnology in healthcare, and its safety and environmental risks",
+    "journal": "Journal of Nanobiotechnology",
+    "volume": "22",
+    "issue": "1",
+    "first_page": "715",
+    "last_page": "715"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1016/j.pmatsci.2022.101003",
+    "year": 2022,
+    "cites": 400,
+    "authors": [
+      "Cao T",
+      "Shi X",
+      "Chen Z"
+    ],
+    "title": "Advances in the design and assembly of flexible thermoelectric device",
+    "journal": "Progress in Materials Science",
+    "volume": "131",
+    "issue": "",
+    "first_page": "101003",
+    "last_page": "101003"
+  },
+  {
+    "cat": "review_comp",
+    "doi": "10.1016/j.mtphys.2021.100402",
+    "year": 2021,
+    "cites": 330,
+    "authors": [
+      "Prunet G",
+      "Pawula F",
+      "Fleury G",
+      "Cloutet É",
+      "Robinson A J",
+      "Hadziioannou G"
+    ],
+    "title": "A review on conductive polymers and their hybrids for flexible and wearable thermoelectric applications",
+    "journal": "Materials Today Physics",
+    "volume": "18",
+    "issue": "",
+    "first_page": "100402",
+    "last_page": "100402"
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1016/j.joule.2021.11.008",
+    "year": 2021,
+    "cites": 246,
+    "authors": [
+      "Yang J",
+      "Li G",
+      "Zhu H",
+      "Chen N",
+      "Lu T",
+      "Gao J"
+    ],
+    "title": "Next-generation thermoelectric cooling modules based on high-performance Mg3(Bi,Sb)2 material",
+    "journal": "Joule",
+    "volume": "6",
+    "issue": "1",
+    "first_page": "193",
+    "last_page": "204"
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1016/j.nanoen.2021.106706",
+    "year": 2021,
+    "cites": 244,
+    "authors": [
+      "Liu H",
+      "Sun Q",
+      "Zhong Y",
+      "Deng Q",
+      "Gan L",
+      "Lv F"
+    ],
+    "title": "High-performance in n-type PbTe-based thermoelectric materials achieved by synergistically dynamic doping and energy filtering",
+    "journal": "Nano Energy",
+    "volume": "91",
+    "issue": "",
+    "first_page": "106706",
+    "last_page": "106706"
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1088/1674-1056/27/4/048403",
+    "year": 2018,
+    "cites": 233,
+    "authors": [
+      "Hong M",
+      "Chen Z",
+      "Zou J"
+    ],
+    "title": "Fundamental and progress of Bi 2 Te 3 -based thermoelectric materials",
+    "journal": "Chinese Physics B",
+    "volume": "27",
+    "issue": "4",
+    "first_page": "048403",
+    "last_page": "048403"
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1021/acsnano.8b03099",
+    "year": 2018,
+    "cites": 177,
+    "authors": [
+      "Liu Y",
+      "Zhang Y",
+      "Lim K H",
+      "Ibáñez M",
+      "Ortega S",
+      "Li M"
+    ],
+    "title": "High Thermoelectric Performance in Crystallographically Textured n-Type Bi2Te3–xSex Produced from Asymmetric Colloidal Nanocrystals",
+    "journal": "ACS Nano",
+    "volume": "12",
+    "issue": "7",
+    "first_page": "7174",
+    "last_page": "7184"
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1038/s41928-021-00622-9",
+    "year": 2021,
+    "cites": 163,
+    "authors": [
+      "Kim F",
+      "Yang S E",
+      "Ju H",
+      "Choo S",
+      "Lee J",
+      "Kim G"
+    ],
+    "title": "Direct ink writing of three-dimensional thermoelectric microarchitectures",
+    "journal": "Nature Electronics",
+    "volume": "4",
+    "issue": "8",
+    "first_page": "579",
+    "last_page": "587"
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1002/adfm.201807235",
+    "year": 2018,
+    "cites": 150,
+    "authors": [
+      "Shu R",
+      "Zhou Y",
+      "Wang Q",
+      "Han Z",
+      "Zhu Y",
+      "Liu Y"
+    ],
+    "title": "Mg3+δSbxBi2−x Family: A Promising Substitute for the State‐of‐the‐Art n‐Type Thermoelectric Materials near Room Temperature",
+    "journal": "Advanced Functional Materials",
+    "volume": "29",
+    "issue": "4",
+    "first_page": "1807235",
+    "last_page": ""
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1039/c8ta00525g",
+    "year": 2018,
+    "cites": 135,
+    "authors": [
+      "Li D",
+      "Li J",
+      "Li J C",
+      "Wang Y S",
+      "Zhang J",
+      "Qin X"
+    ],
+    "title": "High thermoelectric performance of n-type Bi 2 Te 2.7 Se 0.3 via nanostructure engineering",
+    "journal": "Journal of Materials Chemistry A",
+    "volume": "6",
+    "issue": "20",
+    "first_page": "9642",
+    "last_page": "9649"
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1002/advs.202201353",
+    "year": 2022,
+    "cites": 131,
+    "authors": [
+      "Chen C",
+      "Wang T",
+      "Yu Z",
+      "Hutabalian Y",
+      "Ranganayakulu V K",
+      "Chen C"
+    ],
+    "title": "Modulation Doping Enables Ultrahigh Power Factor and Thermoelectric ZT in n‐Type Bi 2 Te 2.7 Se 0.3",
+    "journal": "Advanced Science",
+    "volume": "9",
+    "issue": "20",
+    "first_page": "e2201353",
+    "last_page": "e2201353"
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.3389/fmats.2023.1133287",
+    "year": 2023,
+    "cites": 114,
+    "authors": [
+      "Peymanfar R",
+      "Dogari H",
+      "Selseleh‐Zakerin E",
+      "Hedayatzadeh M H",
+      "Daneshvar S",
+      "Ramsheh N A"
+    ],
+    "title": "Recent advances in microwave-absorbing materials fabricated using organic conductive polymers",
+    "journal": "Frontiers in Materials",
+    "volume": "10",
+    "issue": "",
+    "first_page": "1133287",
+    "last_page": ""
+  },
+  {
+    "cat": "ntype_pair",
+    "doi": "10.1016/j.scib.2024.04.034",
+    "year": 2024,
+    "cites": 108,
+    "authors": [
+      "Li Y",
+      "Bai S",
+      "Wen Y",
+      "Zhao Z",
+      "Wang L",
+      "Liu S"
+    ],
+    "title": "Realizing high-efficiency thermoelectric module by suppressing donor-like effect and improving preferred orientation in n-type Bi2(Te, Se)3",
+    "journal": "Science Bulletin",
+    "volume": "69",
+    "issue": "11",
+    "first_page": "1728",
+    "last_page": "1737"
+  }
+]

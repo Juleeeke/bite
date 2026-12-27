@@ -1,0 +1,13 @@
+step_code,gate_label,n_papers,pct_of_in_scope_57,pct_of_positive_48
+1,In-scope bulk/composite BST (2008-2026),57,100.0,118.8
+2,Within-paper control present,53,93.0,110.4
+3,Positive peak zT improvement claimed,48,84.2,100.0
+4a,No algebraic or cross-direction fail (incl. 2 not_checkable),47,82.5,97.9
+4b,Explicitly physics-checked pass (excl. Wei 2020 & Qiu 2019),45,78.9,93.8
+5,Explicit co-directional (elec == therm; no fail),31,54.4,64.6
+6,"Single-factor isolated (Tier 1; 19 incl. Wei 2020, 18 checked)",20,35.1,41.7
+7,"Exceeds +15% floor (Tier 1; 17 total, 16 checked)",17,29.8,35.4
+8,"Exceeds +20% floor (Tier 1; 15 total, 14 checked)",15,26.3,31.2
+9,"Non-weak control (zT_ctrl >= 0.90; 12 total, 11 checked)",11,19.3,22.9
+10,Competitive control (zT_ctrl >= 1.00; 9/9 physics-checked),9,15.8,18.8
+11,Also reports stability/aging or reproducibility (8/8 checked),8,14.0,16.7

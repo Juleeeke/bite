@@ -1,0 +1,2703 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="advs71451" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style superscripted?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Adv Sci (Weinh)</journal-id><journal-id journal-id-type="iso-abbrev">Adv Sci (Weinh)</journal-id><journal-id journal-id-type="pmc-domain-id">2933</journal-id><journal-id journal-id-type="pmc-domain">advsci</journal-id><journal-id journal-id-type="nlm-id">101664569</journal-id><journal-id journal-id-type="publisher-id">ADVS</journal-id><journal-title-group><journal-title>Advanced Science</journal-title></journal-title-group><issn pub-type="epub">2198-3844</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12622560</article-id><article-id pub-id-type="pmcid-ver">PMC12622560.1</article-id><article-id pub-id-type="pmcaid">12622560</article-id><article-id pub-id-type="pmcaiid">12622560</article-id><article-id pub-id-type="pmid">40827528</article-id><article-id pub-id-type="doi">10.1002/advs.202512417</article-id><article-id pub-id-type="publisher-id">ADVS71451</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Cu<sub>3</sub>SbSe<sub>3</sub>‐Alloying‐Induced High Thermoelectric Performance and Mechanical Robustness in Bi<sub>2</sub>Te<sub>3</sub>‐Based Thermoelectric Materials</article-title></title-group><contrib-group><contrib id="advs71451-cr-0001" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="R">Ruiheng</given-names></name><xref rid="advs71451-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs71451-cr-0002" contrib-type="author"><name name-style="western"><surname>Shi</surname><given-names initials="XL">Xiao‐Lei</given-names></name><xref rid="advs71451-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="advs71451-cr-0003" contrib-type="author"><name name-style="western"><surname>Zhu</surname><given-names initials="J">Jianglong</given-names></name><xref rid="advs71451-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs71451-cr-0004" contrib-type="author"><name name-style="western"><surname>Deng</surname><given-names initials="Q">Qian</given-names></name><xref rid="advs71451-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs71451-cr-0005" contrib-type="author"><name name-style="western"><surname>Ou</surname><given-names initials="W">Wenxin</given-names></name><xref rid="advs71451-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs71451-cr-0006" contrib-type="author"><name name-style="western"><surname>Zheng</surname><given-names initials="J">Jie</given-names></name><xref rid="advs71451-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs71451-cr-0007" contrib-type="author"><name name-style="western"><surname>Tan</surname><given-names initials="X">Xiaobo</given-names></name><xref rid="advs71451-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs71451-cr-0008" contrib-type="author"><name name-style="western"><surname>Rao</surname><given-names initials="X">Xuri</given-names></name><xref rid="advs71451-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="advs71451-cr-0009" contrib-type="author"><name name-style="western"><surname>Sun</surname><given-names initials="Q">Qiang</given-names></name><xref rid="advs71451-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="advs71451-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Hong</surname><given-names initials="M">Min</given-names></name><xref rid="advs71451-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>min.hong@unisq.edu.au</email></address></contrib><contrib id="advs71451-cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ang</surname><given-names initials="R">Ran</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7229-9668</contrib-id><xref rid="advs71451-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="advs71451-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="advs71451-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><address><email>rang@scu.edu.cn</email></address></contrib><contrib id="advs71451-cr-0012" contrib-type="author" corresp="yes"><name name-style="western"><surname>Chen</surname><given-names initials="ZG">Zhi‐Gang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9309-7993</contrib-id><xref rid="advs71451-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>zhigang.chen@qut.edu.au</email></address></contrib></contrib-group><aff id="advs71451-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Key Laboratory of Radiation Physics and Technology</named-content>
+<named-content content-type="organisation-division">Ministry of Education</named-content>
+<named-content content-type="organisation-division">Institute of Nuclear Science and Technology</named-content>
+<institution>Sichuan University</institution>
+<city>Chengdu</city>
+<postal-code>610064</postal-code>
+<country country="CN">China</country>
+</aff><aff id="advs71451-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Chemistry and Physics</named-content>
+<named-content content-type="organisation-division">ARC Research Hub in Zero‐emission Power Generation for Carbon Neutrality</named-content>
+<named-content content-type="organisation-division">and Centre for Materials Science</named-content>
+<institution>Queensland University of Technology</institution>
+<city>Brisbane</city>
+<named-content content-type="country-part">QLD</named-content>
+<postal-code>4000</postal-code>
+<country country="AU">Australia</country>
+</aff><aff id="advs71451-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">State Key Laboratory of Oral Diseases</named-content>
+<named-content content-type="organisation-division">National Clinical Research Center for Oral Diseases</named-content>
+<named-content content-type="organisation-division">West China Hospital of Stomatology</named-content>
+<institution>Sichuan University</institution>
+<city>Chengdu</city>
+<named-content content-type="country-part">Sichuan</named-content>
+<postal-code>610041</postal-code>
+<country country="CN">China</country>
+</aff><aff id="advs71451-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Centre for Future Materials</named-content>
+<named-content content-type="organisation-division">University of Southern Queensland</named-content>
+<institution>Springfield Campus</institution>
+<city>Springfield Central</city>
+<named-content content-type="country-part">QLD</named-content>
+<postal-code>4300</postal-code>
+<country country="AU">Australia</country>
+</aff><aff id="advs71451-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Institute of New Energy and Low‐Carbon Technology</named-content>
+<institution>Sichuan University</institution>
+<city>Chengdu</city>
+<postal-code>610065</postal-code>
+<country country="CN">China</country>
+</aff><aff id="advs71451-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">College of Physics</named-content>
+<institution>Sichuan University</institution>
+<city>Chengdu</city>
+<postal-code>610064</postal-code>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>E‐mail: <email>min.hong@unisq.edu.au</email>; <email>rang@scu.edu.cn</email>; <email>zhigang.chen@qut.edu.au</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>19</day><month>8</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2025</year></pub-date><volume>12</volume><issue seq="990">42</issue><issue-id pub-id-type="pmc-issue-id">500760</issue-id><issue-id pub-id-type="doi">10.1002/advs.v12.42</issue-id><elocation-id>e12417</elocation-id><history>
+<date date-type="rev-recd"><day>23</day><month>7</month><year>2025</year></date>
+<date date-type="received"><day>04</day><month>7</month><year>2025</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>19</day><month>08</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>18</day><month>11</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-24 14:02:31.510"><day>24</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). Advanced Science published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ADVS-12-e12417.pdf"><?pdf-name ADVS-12-e12417.pdf?><?pdf-size 6840941?><?pdf-md5 2d53d28ccbba6562bae7a02bc93b1c84?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:296f/12622560/2d53d28ccbba/ADVS-12-e12417.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ADVS-12-e12417.pdf"/><abstract><title>Abstract</title><p>Bi<sub>2</sub>Te<sub>3</sub>‐based thermoelectric materials remain the only commercially viable candidates for low‐grade waste heat recovery. However, their moderate thermoelectric performance and limited mechanical robustness constrain broader industrial applications. Here, a synergistic enhancement of both the thermoelectric and mechanical properties of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> is demonstrated by alloying with Cu<sub>3</sub>SbSe<sub>3</sub> via high‑energy ball milling followed by hot pressing. This approach optimizes carrier concentration and reduces microscale porosity, yielding a significant improvement in the power factor across the entire temperature range. Simultaneously, the introduction of stacking faults and dislocations intensifies phonon scattering, effectively suppressing lattice thermal conductivity. As a result, the optimized sample achieves a peak <italic toggle="yes">zT</italic> of ≈1.45 at 378 K and an average <italic toggle="yes">zT</italic> of ≈1.3 over 303–503 K. Its mechanical properties are also substantially enhanced, with a Vickers hardness of 96 Hv and a compressive strength of 187 MPa. A 7‑pair thermoelectric device fabricated from the optimized material delivers a maximum conversion efficiency of ≈6.9% at a temperature difference of 182 K. This work highlights the efficacy of combining microstructural engineering with strategic alloying as a promising route to advance both the thermoelectric and mechanical performance of Bi<sub>2</sub>Te<sub>3</sub>‑based materials.</p></abstract><abstract id="advs71451-abs-0001" abstract-type="graphical"><p>Combining microstructural engineering with Cu<sub>3</sub>SbSe<sub>3</sub> alloying significantly improves the performance of Bi<sub>2</sub>Te<sub>3</sub>‑based thermoelectric materials, yielding a high <italic toggle="yes">zT</italic> of ≈1.45 (average <italic toggle="yes">zT</italic> ≈1.3 over 303–503 K), excellent mechanical robustness (Vickers hardness of 96 Hv and compressive strength of 187 MPa), and an impressive conversion efficiency of ≈6.9% at a Δ<italic toggle="yes">T</italic> of 182 K.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ADVS-12-e12417-g001.jpg"><?image-name ADVS-12-e12417-g001.jpg?><?image-size 17161?><?image-md5 82733e3462fd56a5932148ddd3464345?><?image-image-server-status NEVER_LOAD?><?image-original-height 104?><?image-original-width 180?><?image-scaled-height 104?><?image-scaled-width 180?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/82733e3462fd/ADVS-12-e12417-g001.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="advs71451-kwd-0001">alloying</kwd><kwd id="advs71451-kwd-0002">bismuth telluride</kwd><kwd id="advs71451-kwd-0003">conversion efficiency</kwd><kwd id="advs71451-kwd-0004">mechanical property</kwd><kwd id="advs71451-kwd-0005">thermoelectric</kwd></kwd-group><counts><fig-count count="7"/><table-count count="0"/><page-count count="11"/><word-count count="6692"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 13, 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.2 mode:remove_FC converted:14.11.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="advs71451-cit-0001">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>, et al. “<article-title>Cu<sub>3</sub>SbSe<sub>3</sub>‐Alloying‐Induced High Thermoelectric Performance and Mechanical Robustness in Bi<sub>2</sub>Te<sub>3</sub>‐Based Thermoelectric Materials</article-title>.” <source>Adv. Sci.</source>
+<volume>12</volume>, no. <issue>42</issue> (<year>2025</year>): <elocation-id>e12417</elocation-id>. <pub-id pub-id-type="doi">10.1002/advs.202512417</pub-id>
+<pub-id pub-id-type="pmcid">PMC12622560</pub-id><pub-id pub-id-type="pmid">40827528</pub-id></mixed-citation>
+</p></notes></front><body><sec id="advs71451-sec-0010"><label>1</label><title>Introduction</title><p>The efficiency of internal combustion engines is intrinsically limited, with roughly 60% of fossil fuel energy lost as waste heat.<sup>[</sup>
+<xref rid="advs71451-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+<sup>]</sup> Harvesting and converting this waste thermal energy into electricity presents a compelling approach for addressing the global energy crisis.<sup>[</sup>
+<xref rid="advs71451-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> Thermoelectric generators have gained significant attention due to their ability to directly and reliably convert thermal energy into electrical power in an environmentally friendly manner.<sup>[</sup>
+<xref rid="advs71451-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>]</sup> However, their widespread implementation is severely constrained by the inherent properties of thermoelectric materials. The performance of thermoelectric materials is evaluated by the dimensionless figure of merit, <italic toggle="yes">zT</italic> = <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σT</italic>/<italic toggle="yes">κ</italic>, where <italic toggle="yes">σ</italic> is the electrical conductivity, <italic toggle="yes">S</italic> is the Seebeck coefficient, <italic toggle="yes">T</italic> is the absolute temperature, and <italic toggle="yes">κ</italic> is the total thermal conductivity, consisting of lattice (<italic toggle="yes">κ</italic>
+<sub>l</sub>), electronic (<italic toggle="yes">κ</italic>
+<sub>e</sub>), and bipolar (<italic toggle="yes">κ</italic>
+<sub>b</sub>) contributions.<sup>[</sup>
+<xref rid="advs71451-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>]</sup> Higher <italic toggle="yes">zT</italic> values enable greater conversion efficiency. To this end, various strategies have been developed to optimize <italic toggle="yes">zT</italic>, including carrier concentration tuning, band structure engineering, and phonon engineering through the design of multi‐scale microstructural features.<sup>[</sup>
+<xref rid="advs71451-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>]</sup>
+</p><p>Although several emerging thermoelectric materials, such as Ag<sub>2</sub>Se<sup>[</sup>
+<xref rid="advs71451-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> and Mg<sub>3</sub>(Sb, Bi)<sub>2</sub>,<sup>[</sup>
+<xref rid="advs71451-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup> have drawn significant attention due to their near‐room‐temperature performance and broad application prospects, Bi<sub>2</sub>Te<sub>3</sub>‐based alloys remain the only commercially viable thermoelectric materials for room‐temperature applications.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> As typical layered compounds, Bi<sub>2</sub>Te<sub>3</sub> alloys feature weak van der Waals bonding between layers, making them prone to dissociation along the <italic toggle="yes">c</italic>‐axis and resulting in high mechanical fragility and limited processing capability.<sup>[</sup>
+<xref rid="advs71451-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+<sup>]</sup> To enable large‐scale commercialization of Bi<sub>2</sub>Te<sub>3</sub>‐based thermoelectric materials and devices, it is critical to optimize both their thermoelectric and mechanical properties.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+<sup>]</sup> In particular, robust mechanical strength is vital for long‐term stability and reliability under the thermal and mechanical stresses encountered in service.<sup>[</sup>
+<xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>]</sup> Moreover, with Bi<sub>2</sub>Te<sub>3</sub>‐based modules increasingly being explored for advanced applications such as human‐machine interfaces, biomedical devices, and nuclear energy recovery, there is an urgent need for materials with enhanced mechanical properties that can satisfy the stringent requirements of these emerging fields.<sup>[</sup>
+<xref rid="advs71451-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>]</sup>
+</p><p>In <italic toggle="yes">p</italic>‐type Bi<sub>2</sub>Te<sub>3</sub>, excess Te is commonly introduced to optimize thermoelectric performance. For example, liquid‐phase compaction with ≈25 wt.% Te promotes the formation of intensive dislocation arrays at low‐energy grain boundaries, effectively scattering intermediate‐frequency phonons and significantly reducing <italic toggle="yes">κ</italic>
+<sub>l</sub>.<sup>[</sup>
+<xref rid="advs71451-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>]</sup> Meanwhile, the addition of 2–5 wt.% Te has been shown to lower the hole carrier concentration (<italic toggle="yes">p</italic>
+<sub>H</sub>) by suppressing the formation of anti‐site defect <inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADVS-12-e12417-e006.jpg"><?image-name ADVS-12-e12417-e006.jpg?><?image-size 1092?><?image-md5 9f1e7fc7489432e3c284674d43626e20?><?image-image-server-status NEVER_LOAD?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/9f1e7fc74894/ADVS-12-e12417-e006.jpg?></inline-graphic>, thereby enhancing electrical properties and reducing <italic toggle="yes">κ</italic>
+<sub>e</sub>.<sup>[</sup>
+<xref rid="advs71451-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>]</sup> Similarly, trace doping with ≈1 mol% Te (Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub>) can fine‐tune the defect chemistry by balancing the “donor‐like” effect (<inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADVS-12-e12417-e007.jpg"><?image-name ADVS-12-e12417-e007.jpg?><?image-size 2175?><?image-md5 df8b8e96ac0371771ea4e9f06f1fd62c?><?image-image-server-status NEVER_LOAD?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/df8b8e96ac03/ADVS-12-e12417-e007.jpg?></inline-graphic>) and mitigating <inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADVS-12-e12417-e005.jpg"><?image-name ADVS-12-e12417-e005.jpg?><?image-size 906?><?image-md5 4c1d466369c4c6676a8e1ce38d22b888?><?image-image-server-status NEVER_LOAD?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/4c1d466369c4/ADVS-12-e12417-e005.jpg?></inline-graphic> defects, yielding improved thermoelectric performance.<sup>[</sup>
+<xref rid="advs71451-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+<sup>]</sup> However, this enhancement of thermoelectric properties often compromises mechanical strength, as trace amounts of Te segregating to grain boundaries can promote grain boundary sliding, while the volatilization of Te‐rich phases during sintering may introduce micro‐porosity.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8d</sup>
+</xref>
+<sup>]</sup> Recently, dopants such as MgB<sub>2</sub>, Ag<sub>8</sub>GeTe<sub>6</sub>, Ag<sub>5</sub>SbSe<sub>4</sub>, and NaBiS<sub>2</sub> have been shown to simultaneously enhance both thermoelectric and mechanical properties in <italic toggle="yes">p</italic>‐type Bi<sub>2</sub>Te<sub>3</sub>‐based materials.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>]</sup> This solid‐solution strengthening approach not only optimizes <italic toggle="yes">p</italic>
+<sub>H</sub> but also introduces a range of defect structures, including twin boundaries (TB) and dislocations. Notably, stacking faults (SF) often arise near grain boundaries, greatly increasing the likelihood of TB formation.<sup>[</sup>
+<xref rid="advs71451-bib-0012" ref-type="bibr">
+<sup>12a</sup>
+</xref>
+<sup>]</sup> The resulting coherent and semi‐coherent TB structures effectively scatter phonons while preserving favorable charge transport properties.<sup>[</sup>
+<xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> Moreover, these TBs impede dislocation motion and can even absorb dislocations through interfacial migration, thereby simultaneously boosting the strength and plasticity of the material.<sup>[</sup>
+<xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10a</sup>
+</xref>
+<sup>]</sup> This strategy offers a promising pathway for overcoming the mechanical limitations of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> while further enhancing its thermoelectric performance.</p><p>In this study, we simultaneously enhanced the thermoelectric and mechanical properties of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> by alloying it with the ternary, non‐stoichiometric compound Cu<sub>3</sub>SbSe<sub>3</sub>, which has an intrinsically low <italic toggle="yes">κ</italic> (≈0.3 W m<sup>−1</sup> K<sup>−1</sup>) near room temperature.<sup>[</sup>
+<xref rid="advs71451-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>]</sup> High‐energy ball (HBM) milling ensured the uniform dispersion of Cu<sub>3</sub>SbSe<sub>3</sub> within the matrix lattice, which in turn facilitated the formation of <inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADVS-12-e12417-e002.jpg"><?image-name ADVS-12-e12417-e002.jpg?><?image-size 792?><?image-md5 82617c4e4f91907f675cacd11018f251?><?image-image-server-status NEVER_LOAD?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/82617c4e4f91/ADVS-12-e12417-e002.jpg?></inline-graphic> defects, thereby effectively optimizing the <italic toggle="yes">p</italic>
+<sub>H</sub>. Rapid hot pressing (HP) preserved this homogeneity during densification. Simultaneously, the reduction of microscale porosity and the introduction of coherent TB minimized the loss of carrier mobility (<italic toggle="yes">µ</italic>
+<sub>H</sub>), yielding a significant boost in the power factor (<italic toggle="yes">PF</italic>). Moreover, the formation of SFs and dislocations introduced strong phonon scattering, maintaining low <italic toggle="yes">κ</italic>, as illustrated in <bold>Figure</bold>
+<xref rid="advs71451-fig-0001" ref-type="fig">
+<bold>1</bold>a</xref>. As a result, the optimized sample achieved a maximum figure of merit (<italic toggle="yes">zT</italic>
+<sub>max</sub>) of ≈1.45 at 378 K and an average zT (<italic toggle="yes">zT</italic>
+<sub>ave</sub>) of ≈1.3 over the range of 303–503 K (Figure <xref rid="advs71451-fig-0001" ref-type="fig">1b</xref>). These microstructural refinements also strengthened the material, yielding a Vickers hardness of 96 Hv and a compressive strength of 187 MPa. A 1 cm × 1 cm thermoelectric device, composed of this <italic toggle="yes">p</italic>‐type sample and an <italic toggle="yes">n</italic>‐type hot‐extruded Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> leg, demonstrated a maximum conversion efficiency (<italic toggle="yes">η</italic>
+<sub>max</sub>) of ≈6.9% under a temperature gradient (Δ<italic toggle="yes">T</italic>) of 182 K (Figure <xref rid="advs71451-fig-0001" ref-type="fig">1c</xref>).<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>]</sup> This work highlights the effectiveness of combining microstructural engineering and targeted doping strategies to simultaneously optimize the thermoelectric and mechanical performance of Bi<sub>2</sub>Te<sub>3</sub>‐based materials.</p><fig position="float" fig-type="Figure" id="advs71451-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Introduction of the strategy for achieving high thermoelectric performance in <italic toggle="yes">p</italic>‐type Bi<sub>2</sub>Te<sub>3</sub>‐based thermoelectrics. a) Schematic illustration showing that incorporating the low‐thermal‐conductivity Cu<sub>3</sub>SbSe<sub>3</sub> second phase into the Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> matrix introduces various defects that more effectively scatter phonons, thereby reducing the total thermal conductivity (<italic toggle="yes">κ</italic>). Here, SF is abbreviated from stacking fault. b) Maximum and average <italic toggle="yes">zT</italic> (<italic toggle="yes">zT</italic>
+<sub>max</sub> and <italic toggle="yes">zT</italic>
+<sub>ave</sub>) values achieved in this work, along with a comparison to results from similar studies.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs71451-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> c) Maximum conversion efficiency (<italic toggle="yes">η</italic>
+<sub>max</sub>) of a thermoelectric device based on this material across different temperature differences (Δ<italic toggle="yes">T</italic>) values, compared with those reported in the literature.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>]</sup> Here, BST is abbreviated from bismuth‐antimony‐telluride‐based materials, SC is abbreviated from super‐tetrahedron cluster, and ZIF is abbreviated from zeolitic imidazolate frameworks.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ADVS-12-e12417-g007.jpg"><?image-name ADVS-12-e12417-g007.jpg?><?image-size 162174?><?image-md5 a18345ec51598f697100bd308085b46b?><?image-image-server-status NEVER_LOAD?><?image-original-height 651?><?image-original-width 600?><?image-scaled-height 651?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/a18345ec5159/ADVS-12-e12417-g007.jpg?><?thumb-name ADVS-12-e12417-g007.gif?><?thumb-size 9169?><?thumb-md5 3b5b289ae2cc23bcfc10ad43325581b0?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 109?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/296f/12622560/3b5b289ae2cc/ADVS-12-e12417-g007.gif?></graphic></fig></sec><sec id="advs71451-sec-0020"><label>2</label><title>Results and Discussion</title><p>As shown in <bold>Figure</bold>
+<xref rid="advs71451-fig-0002" ref-type="fig">
+<bold>2</bold>a</xref>, the phase structure of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + <italic toggle="yes">x </italic>wt.% Cu<sub>3</sub>SbSe<sub>3</sub> samples were characterized by X‐ray diffraction (XRD) (The phase structure of the pre‐synthesized Cu<sub>3</sub>SbSe<sub>3</sub> is shown in Figure <xref rid="advs71451-supinfo-0001" ref-type="">S1</xref>, Supporting Information). All diffraction peaks can be well‐indexed to the standard Bi–Sb–Te pattern (PDF#49‐1713) with a space group of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-5" display="inline"><mml:mrow><mml:mrow><mml:mi>R</mml:mi><mml:mover accent="true"><mml:mn>3</mml:mn><mml:mo>¯</mml:mo></mml:mover><mml:mi>m</mml:mi></mml:mrow></mml:mrow></mml:math>.<sup>[</sup>
+<xref rid="advs71451-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>]</sup> In the enlarged XRD profiles near 28°, the primary diffraction peak shifts systematically toward higher angles with increasing Cu<sub>3</sub>SbSe<sub>3</sub> content, indicating a contraction of the lattice parameters. This shift is likely attributable to the atomic size differences between Cu (117 pm), Bi (146 pm), Sb (141 pm), Te (137 pm), and Se (117 pm). In addition, energy‐dispersive X‐ray spectroscopy (EDS) elemental mapping (Figure <xref rid="advs71451-supinfo-0001" ref-type="">S2</xref>, Supporting Information) confirms the uniform distribution of all constituent elements throughout the samples.</p><fig position="float" fig-type="Figure" id="advs71451-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Characterizations of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub> sample. a) X‐ray diffraction (XRD) patterns of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + <italic toggle="yes">x</italic> wt.%Cu<sub>3</sub>SbSe<sub>3</sub> samples. b,c) Fracture surface image and magnified view of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub>. d,e) Fracture surface image and magnified view of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub>. f) Low‐magnification transmission electron microscopy (TEM) image showing micropores and grain boundaries. g) High‐resolution TEM (HRTEM) image of high‐intensity stacking faults. h,i) Low‐magnification TEM image displaying twin boundaries (TB) and HRTEM of localized regions of "i". j) Inverted fast Fourier transform (IFFT) images of selected regions highlighting dislocations. k) Geometric phase analysis (GPA) illustrating the stress–strain distribution.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ADVS-12-e12417-g006.jpg"><?image-name ADVS-12-e12417-g006.jpg?><?image-size 193007?><?image-md5 78b2e218cc42d39b80986e765d1f8129?><?image-image-server-status NEVER_LOAD?><?image-original-height 617?><?image-original-width 600?><?image-scaled-height 617?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/78b2e218cc42/ADVS-12-e12417-g006.jpg?><?thumb-name ADVS-12-e12417-g006.gif?><?thumb-size 10902?><?thumb-md5 d5b0f8a256475e6570ad4e12ee6c4cce?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 103?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/296f/12622560/d5b0f8a25647/ADVS-12-e12417-g006.gif?></graphic></fig><p>To assess the influence of Cu<sub>3</sub>SbSe<sub>3</sub> doping on the microstructure of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub>, the fracture morphology and elemental distribution of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub> were examined by SEM. Low‑magnification images (Figure <xref rid="advs71451-supinfo-0001" ref-type="">S3a,b</xref>, Supporting Information) reveal the overall microstructure, with grain size statistics (via Gaussian fitting) indicating negligible changes upon doping (Figure <xref rid="advs71451-supinfo-0001" ref-type="">S3c,d</xref>, Supporting Information). Figure <xref rid="advs71451-fig-0002" ref-type="fig">2b–e</xref> presents the fracture surface image and magnified views of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> and Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub>, respectively. All samples display characteristic transgranular fracture surfaces and scattered micropores, presumably arising from the volatilization of the Te‑rich phase. Due to the low amount of excess Te, these micropores have a negligible effect on sample density, as shown in Table <xref rid="advs71451-supinfo-0001" ref-type="">S1</xref> (Supporting Information). In Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub>, the micropores occur both within the grains and at grain boundaries, whereas in Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub>, they are primarily located along the grain boundaries. This shift may be attributed to the defect redistribution and Sb incorporation at cation vacancy sites, which help balance the cation‐to‐anion ratio and suppress excessive pore formation. The grain‑boundary pores mitigate carrier scattering while providing phonon scattering, thereby maintaining low <italic toggle="yes">κ</italic>. Moreover, the reduced pore intensity alleviates stress concentration, resulting in improved strength and hardness of the material.</p><p>Micro‐ and nanostructures play a pivotal role in determining thermoelectric properties. To investigate the microstructural evolution at the nanoscale, Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub> samples were analyzed by transmission electron microscopy (TEM). As shown in Figure <xref rid="advs71451-supinfo-0001" ref-type="">S4</xref> (Supporting Information), Bi, Sb, Cu, Te, and Se are uniformly distributed, confirming the successful incorporation of Cu<sub>3</sub>SbSe<sub>3</sub> into the Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> matrix. Moreover, based on the (<italic toggle="yes">χ</italic>, <italic toggle="yes">r</italic>) model,<sup>[</sup>
+<xref rid="advs71451-bib-0015" ref-type="bibr">
+<sup>15d</sup>
+</xref>
+<sup>]</sup> Se is prone to occupy Te‐site substitutional defects. Figure <xref rid="advs71451-fig-0002" ref-type="fig">2f</xref> highlights grain boundaries (marked by yellow dashed lines) and nanoscale pores primarily located along these boundaries. The high‐resolution TEM (HRTEM) image (Figure <xref rid="advs71451-fig-0002" ref-type="fig">2g</xref>) reveals the presence of SFs under HBM, with the inset showing the selected‐area electron diffraction (SAED) pattern, which confirms that the SF lies on the [100] basal plane. Moderate SF intensities serve as effective barriers to dislocation motion, thereby enhancing the material strength and hardness. TBs were identified in low‐magnification TEM images, as illustrated in Figure <xref rid="advs71451-fig-0002" ref-type="fig">2h</xref>. The formation of TBs is attributed to the low SF energy of the Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub> sample, with SFs near grain boundaries facilitating TB generation. Compared to adjacent regions, the TB area exhibited a sharp contrast from the surrounding matrix. This marked region “i” in Figure <xref rid="advs71451-fig-0002" ref-type="fig">2h</xref> was selected for further analysis by HRTEM, as shown in Figure <xref rid="advs71451-fig-0002" ref-type="fig">2i</xref>, which confirms that the lattice structure across the TB is highly symmetric and coherent, allowing for effective phonon scattering while preserving excellent charge transport properties. TBs, as special grain boundaries with low interfacial energies and high symmetry, are more stable than typical grain boundaries, providing an effective barrier to dislocation motion and thereby further increasing the strength and hardness of the material. Figure <xref rid="advs71451-fig-0002" ref-type="fig">2j</xref> shows an area with high‐intensity atomic‐scale dislocations revealed by inverse fast Fourier transform (IFFT) analysis, and Figure <xref rid="advs71451-fig-0002" ref-type="fig">2k</xref> presents the associated strain fluctuations observed by geometric phase analysis (GPA), highlighting the direct correlation between lattice defects and strain distribution.</p><p>To elucidate the influence of Cu<sub>3</sub>SbSe<sub>3</sub> addition on the charge transport behavior, <bold>Figure</bold>
+<xref rid="advs71451-fig-0003" ref-type="fig">
+<bold>3</bold>a</xref> summarizes the charge transport properties of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + <italic toggle="yes">x</italic> wt.% Cu<sub>3</sub>SbSe<sub>3</sub> at 303 K, highlighting the variations in <italic toggle="yes">σ</italic> and <italic toggle="yes">S</italic>. As the Cu<sub>3</sub>SbSe<sub>3</sub> content increases, the <italic toggle="yes">p</italic>
+<sub>H</sub> rises, primarily due to the contribution of <inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADVS-12-e12417-e003.jpg"><?image-name ADVS-12-e12417-e003.jpg?><?image-size 792?><?image-md5 82617c4e4f91907f675cacd11018f251?><?image-image-server-status NEVER_LOAD?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/82617c4e4f91/ADVS-12-e12417-e003.jpg?></inline-graphic> in generating additional hole carriers. At 503 K (Figure <xref rid="advs71451-fig-0003" ref-type="fig">3b</xref>), <italic toggle="yes">p</italic>
+<sub>H</sub> further increases due to the thermal excitation of carriers.<sup>[</sup>
+<xref rid="advs71451-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>]</sup> In addition, the onset temperature for intrinsic excitation shifts from 378 to 403 K, suggesting a potential widening of the bandgap. The temperature dependence of the <italic toggle="yes">µ</italic>
+<sub>H</sub> for all samples follows a <italic toggle="yes">T</italic>
+<sup>−3/2</sup> trend, indicating that charge transport is dominated by acoustic phonon scattering (Figure <xref rid="advs71451-fig-0003" ref-type="fig">3c</xref>).<sup>[</sup>
+<xref rid="advs71451-bib-0020" ref-type="bibr">
+<sup>20e</sup>
+</xref>
+<sup>]</sup> Notably, <italic toggle="yes">µ</italic>
+<sub>H</sub> shows only a slight decrease when <italic toggle="yes">x</italic> ≥ 0.03, which can be attributed to the reduced micropore intensity and the presence of coherent twin boundaries that help mitigate carrier scattering.</p><fig position="float" fig-type="Figure" id="advs71451-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Electrical transport properties of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + <italic toggle="yes">x</italic> wt.% Cu<sub>3</sub>SbSe<sub>3</sub> samples. a) Carrier transport properties at 303K. Temperature‐dependent properties: b) hole carrier concentration (<italic toggle="yes">p</italic>
+<sub>H</sub>), c) hole carrier mobility (<italic toggle="yes">µ</italic>
+<sub>H</sub>), d) electrical conductivity (<italic toggle="yes">σ</italic>), e) Seebeck coefficient (<italic toggle="yes">S</italic>), f) weight mobility (<italic toggle="yes">µ</italic>
+<sub>w</sub>), and g) power factor (<italic toggle="yes">PF = S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic>). h) Relationship between <italic toggle="yes">p</italic>
+<sub>H</sub> and <italic toggle="yes">PF</italic> at 303 K. i) Comparison of the average <italic toggle="yes">PF</italic> (<italic toggle="yes">PF</italic>
+<sub>ave</sub>) of this work with previous reports.<sup>[</sup>
+<xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="advs71451-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="advs71451-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup>
+</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ADVS-12-e12417-g005.jpg"><?image-name ADVS-12-e12417-g005.jpg?><?image-size 113014?><?image-md5 d036d8447870b8a37b2cc4a19d8ec563?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 728?><?image-original-width 820?><?image-scaled-height 485?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/d036d8447870/ADVS-12-e12417-g005.jpg?><?thumb-name ADVS-12-e12417-g005.gif?><?thumb-size 7749?><?thumb-md5 a192f1e2b31eacb2a41c6f3d2b463528?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 89?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/296f/12622560/a192f1e2b31e/ADVS-12-e12417-g005.gif?></graphic></fig><p>In Figure <xref rid="advs71451-fig-0003" ref-type="fig">3d</xref>, the <italic toggle="yes">σ</italic> decreases monotonically with increasing temperature, a characteristic behavior of degenerate semiconductors. The observed rise in <italic toggle="yes">σ</italic> upon the addition of Cu<sub>3</sub>SbSe<sub>3</sub> can be attributed to the enhanced <italic toggle="yes">p</italic>
+<sub>H</sub>. Figure <xref rid="advs71451-fig-0003" ref-type="fig">3e</xref> shows the <italic toggle="yes">S</italic>, where the positive sign confirms <italic toggle="yes">p</italic>‐type conduction. <italic toggle="yes">S</italic> initially increases with temperature but subsequently decreases due to thermal excitation of minority carriers, indicative of the bipolar conduction effect.<sup>[</sup>
+<xref rid="advs71451-bib-0004" ref-type="bibr">
+<sup>4a</sup>
+</xref>
+<sup>]</sup> Notably, the temperature at which <italic toggle="yes">S</italic> reaches its maximum shifts to higher temperatures with increasing Cu<sub>3</sub>SbSe<sub>3</sub> content, suggesting an effective suppression of the bipolar effect.</p><p>The charge carrier transport properties were analyzed using an effective‐mass model, with detailed calculations presented in the <xref rid="advs71451-supinfo-0001" ref-type="">Supporting Information</xref>. The Pisarenko plots (<italic toggle="yes">p</italic>
+<sub>H</sub>–<italic toggle="yes">S</italic>) at 303 K, shown in Figure <xref rid="advs71451-supinfo-0001" ref-type="">S5</xref> (Supporting Information), reveal that the density‐of‐states effective mass (<italic toggle="yes">m</italic>
+<sup>*</sup>) is ≈1.3 m<sub>e</sub> across all Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + <italic toggle="yes">x</italic> wt.% Cu<sub>3</sub>SbSe<sub>3</sub> samples, indicating that the band structure remains largely unaffected by Cu<sub>3</sub>SbSe<sub>3</sub> doping. Density functional theory (DFT) calculations for Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> and Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub> further confirm this trend, demonstrating that Cu<sub>3</sub>SbSe<sub>3</sub> has minimal impact on the overall band structure (Figure <xref rid="advs71451-supinfo-0001" ref-type="">S6</xref>, Supporting Information). However, the calculations reveal a slight widening of the bandgap and a shift of the Fermi level deeper into the valence band upon Cu<sub>3</sub>SbSe<sub>3</sub> incorporation, supporting its role in suppressing the bipolar diffusion effect and increasing <italic toggle="yes">p</italic>
+<sub>H</sub>. The electron localization functions (ELFs) for Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> and Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub> are shown in Figure <xref rid="advs71451-supinfo-0001" ref-type="">S7</xref> (Supporting Information), with the corresponding crystal structures presented in Figure <xref rid="advs71451-supinfo-0001" ref-type="">S8</xref> (Supporting Information). The ELF scale ranges from 0 to 1, where lower values (blue) denote off‐domain electron localization. In the Cu<sub>3</sub>SbSe<sub>3</sub>‐doped sample, off‐domain regions (ELF ≈0) appear prominently as blue circular domains around Cu atoms, alongside slightly green domains near Se atoms, indicating significant electron delocalization. This explains the minimal reduction in <italic toggle="yes">µ</italic>
+<sub>H</sub> observed for the <italic toggle="yes">x</italic> = 0.04 composition.</p><p>The negligible decrease in <italic toggle="yes">µ</italic>
+<sub>H</sub> allows <italic toggle="yes">S</italic> to remain at a high level, thereby enhancing the weighted mobility (<italic toggle="yes">µ</italic>
+<sub>w</sub>) across all doped samples (Figure <xref rid="advs71451-fig-0003" ref-type="fig">3f</xref>), indicating improved charge transport characteristics. As a result, the combined effect of increased <italic toggle="yes">σ</italic> and preserved high <italic toggle="yes">S</italic> leads to a significant improvement in the <italic toggle="yes">PF</italic> (Figure <xref rid="advs71451-fig-0003" ref-type="fig">3g</xref>). Notably, the <italic toggle="yes">PF</italic> increased from 40 µW cm<sup>−1</sup> K<sup>−2</sup> for pristine Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> to 49 µW cm<sup>−1</sup> K<sup>−2</sup> for the <italic toggle="yes">x</italic> = 0.04 sample. Figure <xref rid="advs71451-fig-0003" ref-type="fig">3h</xref> illustrates the <italic toggle="yes">PF</italic> as a function of <italic toggle="yes">p</italic>
+<sub>H</sub>, showing a shift from the gray dashed line toward the blue solid line, approaching the optimal <italic toggle="yes">p</italic>
+<sub>H</sub> range required for maximum <italic toggle="yes">PF</italic> (<italic toggle="yes">PF</italic>
+<sub>max</sub>). As shown in Figure <xref rid="advs71451-fig-0003" ref-type="fig">3i</xref>, the average <italic toggle="yes">PF</italic> (<italic toggle="yes">PF</italic>
+<sub>ave</sub>) of the <italic toggle="yes">x</italic> = 0.04 sample between 303 and 503 K reaches 35.2 µW cm<sup>−1</sup> K<sup>−2</sup>, surpassing those of Bi<sub>2</sub>Te<sub>3</sub>‐based materials doped with other Cu‐based compounds.<sup>[</sup>
+<xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="advs71451-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="advs71451-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup> This high <italic toggle="yes">PF</italic>
+<sub>ave</sub> is advantageous for achieving an improved <italic toggle="yes">zT</italic>
+<sub>ave</sub> and higher thermoelectric module output power.</p><p>In terms of thermal transport properties, <bold>Figure</bold>
+<xref rid="advs71451-fig-0004" ref-type="fig">
+<bold>4</bold>
+</xref> illustrates the behavior of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + <italic toggle="yes">x</italic> wt.% Cu<sub>3</sub>SbSe<sub>3</sub>. The thermal diffusivity (<italic toggle="yes">D</italic>) values are presented in Figure <xref rid="advs71451-supinfo-0001" ref-type="">S9a</xref> (Supporting Information), and the <italic toggle="yes">κ</italic> value was calculated using the equation <italic toggle="yes">κ</italic> = <italic toggle="yes">D</italic> × <italic toggle="yes">C</italic>
+<sub>p</sub> × <italic toggle="yes">ρ</italic>, where <italic toggle="yes">C</italic>
+<sub>p</sub> (specific heat) was estimated based on the Dulong–Petit law and <italic toggle="yes">ρ</italic> is the geometrical density of the sample, determined by the Archimedes’ method. As shown in Figure <xref rid="advs71451-fig-0004" ref-type="fig">4a</xref>, the <italic toggle="yes">κ</italic> initially decreases to a minimum with increasing temperature and then rises due to the onset of bipolar conduction. Additionally, <italic toggle="yes">κ</italic> increases slightly with Cu<sub>3</sub>SbSe<sub>3</sub> alloying. The <italic toggle="yes">κ</italic>
+<sub>e</sub> was calculated for all samples using the Wiedemann–Franz law (Figure <xref rid="advs71451-supinfo-0001" ref-type="">S9b</xref>, Supporting Information).<sup>[</sup>
+<xref rid="advs71451-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+<sup>]</sup> By subtracting <italic toggle="yes">κ</italic>
+<sub>e</sub> from the <italic toggle="yes">κ</italic>, the <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>b</sub> were extracted (Figure <xref rid="advs71451-fig-0004" ref-type="fig">4b</xref>). The introduction of Cu<sub>3</sub>SbSe<sub>3</sub> significantly suppresses <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>b</sub>. At room temperature, <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>b</sub> decreased from 0.65 W m<sup>−1</sup> K<sup>−1</sup> in pristine Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> to 0.54 W m<sup>−1</sup> K<sup>−1</sup> in the sample with 0.06 wt.% Cu<sub>3</sub>SbSe<sub>3</sub>. Since <italic toggle="yes">κ</italic>
+<sub>b</sub> is negligible at low temperatures, <italic toggle="yes">κ</italic>
+<sub>l</sub> is assumed to dominate, following an approximate 1/<italic toggle="yes">T</italic> behavior above the Debye temperature. Hence, <italic toggle="yes">κ</italic>
+<sub>l</sub> values prior to the onset of bipolar conduction were estimated (Table <xref rid="advs71451-supinfo-0001" ref-type="">S2</xref>, Supporting Information).<sup>[</sup>
+<xref rid="advs71451-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<sup>]</sup> As illustrated in Figure <xref rid="advs71451-fig-0004" ref-type="fig">4c</xref>, Cu<sub>3</sub>SbSe<sub>3</sub> doping effectively suppresses both <italic toggle="yes">κ</italic>
+<sub>l</sub> and <italic toggle="yes">κ</italic>
+<sub>b</sub>.</p><fig position="float" fig-type="Figure" id="advs71451-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Thermal transport properties of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + <italic toggle="yes">x</italic> wt.% Cu<sub>3</sub>SbSe<sub>3</sub> samples. Temperature‐dependent a) thermal conductivity (<italic toggle="yes">κ</italic>), b) lattice thermal conductivity (<italic toggle="yes">κ</italic>
+<sub>l</sub>) + bipolar thermal conductivity (<italic toggle="yes">κ</italic>
+<sub>b</sub>)<sub>,</sub> and c) <italic toggle="yes">κ</italic>
+<sub>l</sub> and <italic toggle="yes">κ</italic>
+<sub>b</sub>. d) Room temperature sound velocities: longitudinal (<italic toggle="yes">v</italic>
+<sub>L</sub>), transverse (<italic toggle="yes">v</italic>
+<sub>T</sub>), and average (<italic toggle="yes">v</italic>) velocities, along with the Grüneisen parameter (<italic toggle="yes">γ</italic>). e) Experimental and calculated <italic toggle="yes">κ</italic>
+<sub>l</sub> based on the Debye–Callaway model (without considering bipolar diffusion). f) Frequency‐dependent spectral lattice thermal conductivity (<italic toggle="yes">κ</italic>
+<sub>s</sub>) of Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub>. Here, UN, GB, PD, D, and SF are abbreviated from Umklapp and Normal processes, grain boundaries, point defects, dislocations, and stacking faults, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ADVS-12-e12417-g003.jpg"><?image-name ADVS-12-e12417-g003.jpg?><?image-size 160780?><?image-md5 b62a9d72f8b6b55a4a2edb1b624b9d09?><?image-image-server-status NEVER_LOAD?><?image-original-height 726?><?image-original-width 600?><?image-scaled-height 726?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/b62a9d72f8b6/ADVS-12-e12417-g003.jpg?><?thumb-name ADVS-12-e12417-g003.gif?><?thumb-size 8727?><?thumb-md5 768d5e542e33333f030220c83b209dcb?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 121?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/296f/12622560/768d5e542e33/ADVS-12-e12417-g003.gif?></graphic></fig><p>The sound velocities and Grüneisen parameters (<italic toggle="yes">γ</italic>) remained nearly unchanged with increasing Cu<sub>3</sub>SbSe<sub>3</sub> content, indicating negligible lattice softening and minimal enhancement of lattice anharmonicity (Figure <xref rid="advs71451-fig-0004" ref-type="fig">4d</xref>). To evaluate the relative contributions of different scattering mechanisms in the microstructurally engineered samples, the Debye–Callaway model was applied, as shown in Figure <xref rid="advs71451-fig-0004" ref-type="fig">4e</xref>. The dominant phonon scattering mechanisms comprise Umklapp and Normal processes (UN), point defects (PD), grain boundaries (GB), SF, and dislocations (D). The gradual shift from the black to the red dashed lines reflects the effective <italic toggle="yes">κ</italic>
+<sub>l</sub> reduction caused by SF and D. Figure <xref rid="advs71451-fig-0004" ref-type="fig">4f</xref> presents the frequency‐dependent spectral lattice thermal conductivity (<italic toggle="yes">κ</italic>
+<sub>s</sub>), where the reduced area between adjacent curves confirms the introduction of additional phonon scattering centers. UN and PD predominantly scatter high‐frequency phonons, while GB, SF, and D target low‐to‐mid‐frequency phonons. As a result, the rich variety of scattering centers promotes broad‐spectrum phonon scattering, yielding an effective reduction in <italic toggle="yes">κ</italic>
+<sub>l</sub>.</p><p>Superior thermoelectric materials typically require a favorable combination of high <italic toggle="yes">µ</italic>
+<sub>H</sub> and low <italic toggle="yes">κ</italic>
+<sub>l</sub>. <bold>Figure</bold>
+<xref rid="advs71451-fig-0005" ref-type="fig">
+<bold>5</bold>a</xref> presents the inverse <italic toggle="yes">κ</italic>
+<sub>l</sub> versus <italic toggle="yes">µ</italic>
+<sub>H</sub>, illustrating that the samples in this work outperform most recently reported (Bi, Sb)<sub>2</sub>Te<sub>3</sub> alloys, indicating that doping effectively suppresses electron–phonon coupling.<sup>[</sup>
+<xref rid="advs71451-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs71451-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="advs71451-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>]</sup> As shown in Figure <xref rid="advs71451-fig-0005" ref-type="fig">5b</xref>, this leads to a significant enhancement in thermoelectric performance, with the <italic toggle="yes">zT</italic>
+<sub>max</sub> rising from 1.26 for Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> to ≈1.45 for the <italic toggle="yes">x</italic> = 0.04 sample at 378 K. The repeatability of the thermoelectric performance is confirmed in Figure <xref rid="advs71451-supinfo-0001" ref-type="">S10</xref> (Supporting Information). The anisotropy of (Bi, Sb)<sub>2</sub>Te<sub>3</sub> was further evaluated by comparing transport properties along different orientations (Figure <xref rid="advs71451-supinfo-0001" ref-type="">S11</xref>, Supporting Information), with the direction parallel to the hot‐pressing axis yielding superior performance. In addition to the improvement in <italic toggle="yes">zT</italic>
+<sub>max</sub>, the <italic toggle="yes">zT</italic> value is enhanced across the entire temperature range, resulting in a substantially higher <italic toggle="yes">zT</italic>
+<sub>ave</sub>. Figures <xref rid="advs71451-fig-0005" ref-type="fig">5c,1b</xref> compare the <italic toggle="yes">zT</italic> and <italic toggle="yes">zT</italic>
+<sub>ave</sub> of the <italic toggle="yes">x</italic> = 0.04 sample with recent reports.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs71451-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="advs71451-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="advs71451-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+<sup>]</sup> For the <italic toggle="yes">x</italic> = 0.04 sample, a <italic toggle="yes">zT</italic>
+<sub>ave</sub> of ≈1.3 was achieved over the temperature range of 303–503 K, which is highly competitive in Bi<sub>2</sub>Te<sub>3</sub>‐based system.<sup>[</sup>
+<xref rid="advs71451-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+<sup>]</sup>
+</p><fig position="float" fig-type="Figure" id="advs71451-fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Thermoelectric and mechanical properties. a) Comparison of the degree of electroacoustic decoupling in this study with previously reported data.<sup>[</sup>
+<xref rid="advs71451-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs71451-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="advs71451-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>]</sup> b) Temperature‐dependent <italic toggle="yes">zT</italic>. c) Comparison of <italic toggle="yes">zT</italic> in this study with those reported for high‐performance <italic toggle="yes">p</italic>‐type (Bi, Sb)<sub>2</sub>Te<sub>3</sub> alloys.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs71451-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="advs71451-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="advs71451-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+<sup>]</sup> d) Room‐temperature Vickers hardness compared with literature data.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="advs71451-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="advs71451-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>]</sup> e) Performance in the compressive stress test. f) Comparison of the maximum <italic toggle="yes">zT</italic>, Vickers hardness, and compressive stress of the <italic toggle="yes">x</italic> = 0.04 sample with some reports.<sup>[</sup>
+<xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup>
+</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ADVS-12-e12417-g002.jpg"><?image-name ADVS-12-e12417-g002.jpg?><?image-size 169037?><?image-md5 9d8172a80ec2b6c43c9b6bc2cde31477?><?image-image-server-status NEVER_LOAD?><?image-original-height 747?><?image-original-width 600?><?image-scaled-height 747?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/9d8172a80ec2/ADVS-12-e12417-g002.jpg?><?thumb-name ADVS-12-e12417-g002.gif?><?thumb-size 9369?><?thumb-md5 60651b9555ad6ed0794d3dea396ef419?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 125?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/296f/12622560/60651b9555ad/ADVS-12-e12417-g002.gif?></graphic></fig><p>To assess the mechanical performance, room‐temperature Vickers microhardness and uniaxial compression tests were conducted, as shown in Figure <xref rid="advs71451-fig-0005" ref-type="fig">5d,e</xref>, respectively. The introduction of Cu<sub>3</sub>SbSe<sub>3</sub> significantly increased the Vickers hardness, from 67 Hv for Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> to 96 Hv for the <italic toggle="yes">x</italic> = 0.04 sample, making it highly competitive compared with other reported (Bi, Sb)<sub>2</sub>Te<sub>3</sub>‐based materials (Figure <xref rid="advs71451-fig-0005" ref-type="fig">5d</xref>; Figure <xref rid="advs71451-supinfo-0001" ref-type="">S12</xref>, Supporting Information).<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="advs71451-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="advs71451-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>]</sup> The compressive stress–strain results (Figure <xref rid="advs71451-fig-0005" ref-type="fig">5e</xref>) further confirm that the <italic toggle="yes">x</italic> = 0.04 sample achieved a compressive strength of 187 MPa, making it well‐suited for subsequent mechanical processing and dicing for device assembly, as illustrated in the inset of Figure <xref rid="advs71451-fig-0005" ref-type="fig">5e</xref>. This remarkable strength is attributed to two main factors: 1) the reduction of micropore density, which minimizes stress concentrations, and 2) the introduction of high‐intensity SFs and TBs, which impede dislocation motion, prevent dislocation accumulation, and enable dislocation absorption and migration across interfaces, thereby enhancing the material plasticity. In the field of metals, the engineering of nanoscale microstructural features has long been recognized as an effective approach for achieving an optimal balance between superior mechanical and physical properties. These advances further improve the reliability and durability of thermoelectric modules. Figure <xref rid="advs71451-fig-0005" ref-type="fig">5f</xref> summarizes the <italic toggle="yes">zT</italic>
+<sub>max</sub> and mechanical properties (Vickers hardness and compressive strength) of the <italic toggle="yes">x</italic> = 0.04 sample in comparison with other state‐of‐the‐art <italic toggle="yes">p</italic>‐type Bi<sub>2</sub>Te<sub>3</sub>‐based materials, highlighting its competitive advantage and underscoring its significance for practical thermoelectric applications.<sup>[</sup>
+<xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup>
+</p><p>To ensure that high‐performance thermoelectric materials can be fully utilized in device applications, finite element analysis (FEA) was performed using the measured thermoelectric properties (see Figure <xref rid="advs71451-supinfo-0001" ref-type="">S13</xref>, Supporting Information for the transport parameters of the <italic toggle="yes">n</italic>‐type material). The boundary conditions used in the simulations are detailed in the <xref rid="advs71451-supinfo-0001" ref-type="">Supporting Information</xref>. As shown in <bold>Figure</bold>
+<xref rid="advs71451-fig-0006" ref-type="fig">
+<bold>6</bold>a,b</xref>, the <italic toggle="yes">η</italic>
+<sub>max</sub> and maximum output power (<italic toggle="yes">P</italic>
+<sub>max</sub>) were analyzed as functions of <italic toggle="yes">H</italic>/<italic toggle="yes">A</italic>
+<sub>pn</sub> (with <italic toggle="yes">A</italic>
+<sub>pn</sub> = <italic toggle="yes">A</italic>
+<sub>p</sub> + <italic toggle="yes">A</italic>
+<sub>n</sub>, where <italic toggle="yes">A</italic>
+<sub>p</sub> and <italic toggle="yes">A</italic>
+<sub>n</sub> are the cross‐sectional areas of the <italic toggle="yes">p</italic>‐ and <italic toggle="yes">n</italic>‐type legs, respectively, and <italic toggle="yes">H</italic> is their leg height) and <italic toggle="yes">A</italic>
+<sub>p</sub>/<italic toggle="yes">A</italic>
+<sub>n</sub>. In general, <italic toggle="yes">η</italic>
+<sub>max</sub> increased with <italic toggle="yes">H</italic>/<italic toggle="yes">A</italic>
+<sub>pn</sub> due to the higher open‐circuit voltage (<italic toggle="yes">V</italic>
+<sub>oc</sub>) (Figure <xref rid="advs71451-fig-0006" ref-type="fig">6c</xref>), while <italic toggle="yes">P</italic>
+<sub>max</sub> decreased gradually with <italic toggle="yes">H</italic>/<italic toggle="yes">A</italic>
+<sub>pn</sub> due to an increase in internal resistance (<italic toggle="yes">R</italic>
+<sub>in</sub>), as shown in Figure <xref rid="advs71451-fig-0006" ref-type="fig">6d</xref>. At a fixed <italic toggle="yes">H</italic>/<italic toggle="yes">A</italic>
+<sub>pn</sub>, both <italic toggle="yes">P</italic>
+<sub>max</sub> and <italic toggle="yes">η</italic>
+<sub>max</sub> reached their peaks at specific <italic toggle="yes">A</italic>
+<sub>p</sub>/<italic toggle="yes">A</italic>
+<sub>n</sub> ratios, ≈1.05 and 1.3, respectively, indicating that simultaneous optimization of <italic toggle="yes">P</italic>
+<sub>max</sub> and <italic toggle="yes">η</italic>
+<sub>max</sub> through <italic toggle="yes">A</italic>
+<sub>p</sub>/<italic toggle="yes">A</italic>
+<sub>n</sub> adjustment alone is challenging. Notably, the dependence of <italic toggle="yes">P</italic>
+<sub>max</sub> on <italic toggle="yes">A</italic>
+<sub>p</sub>/<italic toggle="yes">A</italic>
+<sub>n</sub> was weaker than that of <italic toggle="yes">η</italic>
+<sub>max</sub>, as evidenced by the smoother, nearly parallel contours in Figure <xref rid="advs71451-fig-0006" ref-type="fig">6b</xref>, suggesting that <italic toggle="yes">η</italic>
+<sub>max</sub> is more sensitive to variations in <italic toggle="yes">A</italic>
+<sub>p</sub>/<italic toggle="yes">A</italic>
+<sub>n</sub>. Based on these results, an <italic toggle="yes">A</italic>
+<sub>p</sub>/<italic toggle="yes">A</italic>
+<sub>n</sub> ratio of 1.3 was selected to balance both <italic toggle="yes">P</italic>
+<sub>max</sub> and <italic toggle="yes">η</italic>
+<sub>max</sub>. The <italic toggle="yes">p</italic>‐ and <italic toggle="yes">n</italic>‐type legs were designed with approximate cross‐sectional dimensions of 1.6 mm × 1.6 mm and 1.4 mm × 1.4 mm, respectively, yielding a leg height of 2.5 mm and an <italic toggle="yes">H</italic>/<italic toggle="yes">A</italic>
+<sub>pn</sub> value of ≈0.55.</p><fig position="float" fig-type="Figure" id="advs71451-fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Simulation and tested results of the thermoelectric device based on Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3.01</sub> + 0.04 wt.% Cu<sub>3</sub>SbSe<sub>3</sub> bulks. a) Calculated 3D map projections of the <italic toggle="yes">η</italic>
+<sub>max</sub> as a function of <italic toggle="yes">H</italic>/<italic toggle="yes">A</italic>
+<sub>pn</sub> and <italic toggle="yes">A</italic>
+<sub>p</sub>/<italic toggle="yes">A</italic>
+<sub>n</sub>, where <italic toggle="yes">H</italic>, <italic toggle="yes">A</italic>
+<sub>p</sub>, and <italic toggle="yes">A</italic>
+<sub>n</sub> are their leg height and the cross‐sectional areas of the <italic toggle="yes">p</italic>‐ and <italic toggle="yes">n</italic>‐type legs, respectively (with <italic toggle="yes">A</italic>
+<sub>pn</sub> = <italic toggle="yes">A</italic>
+<sub>p</sub> + <italic toggle="yes">A</italic>
+<sub>n</sub>). 3D plots showing the relationships with b) maximum output power (<italic toggle="yes">P</italic>
+<sub>max</sub>), c) open‐circuit voltage (<italic toggle="yes">V</italic>
+<sub>oc</sub>), and d) internal resistance (<italic toggle="yes">R</italic>
+<sub>in</sub>). Variation of e) output power (<italic toggle="yes">P</italic>), and f) conversion efficiency (<italic toggle="yes">η</italic>) with current (<italic toggle="yes">I</italic>) at different Δ<italic toggle="yes">T</italic> for the 7 pairs of modules prepared. g) Comparison of experimental measurements and simulation results for <italic toggle="yes">V</italic>
+<sub>oc</sub>, <italic toggle="yes">R</italic>
+<sub>in</sub>, and <italic toggle="yes">P</italic>
+<sub>max</sub> as a function of Δ<italic toggle="yes">T</italic>. The deviation from the simulated values increases with Δ<italic toggle="yes">T</italic>, likely due to the concomitant rise in <italic toggle="yes">R</italic>
+<sub>in</sub>. h) Continuous performance measurements of (Bi, Sb)<sub>2</sub>Te<sub>3</sub>‐based modules under a Δ<italic toggle="yes">T</italic> of ≈185 K. i) Comparison of the performance of <italic toggle="yes">η</italic>
+<sub>max</sub> and <italic toggle="yes">zT</italic>
+<sub>ave</sub> in this work with some reported data.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs71451-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="advs71451-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>]</sup>
+</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="ADVS-12-e12417-g004.jpg"><?image-name ADVS-12-e12417-g004.jpg?><?image-size 106495?><?image-md5 01ecb2c236a3ca925b172bf39f2f282e?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 707?><?image-original-width 820?><?image-scaled-height 471?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/296f/12622560/01ecb2c236a3/ADVS-12-e12417-g004.jpg?><?thumb-name ADVS-12-e12417-g004.gif?><?thumb-size 8018?><?thumb-md5 23e4b3e8516c8af5c6d092b091fdef6f?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 86?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/296f/12622560/23e4b3e8516c/ADVS-12-e12417-g004.gif?></graphic></fig><p>Based on the optimized device geometry, thermoelectric modules were successfully assembled. The linear voltage–current (<italic toggle="yes">V</italic>–<italic toggle="yes">I</italic>) characteristics shown in Figure <xref rid="advs71451-supinfo-0001" ref-type="">S14a</xref> (Supporting Information) confirm stable device operation. The output power (<italic toggle="yes">P</italic>) of the module reached its maximum when the load resistance matched the <italic toggle="yes">R</italic>
+<sub>in</sub>. As illustrated in Figure <xref rid="advs71451-fig-0006" ref-type="fig">6e</xref>, <italic toggle="yes">P</italic>
+<sub>max</sub> increased from 0.028 W at Δ<italic toggle="yes">T</italic> = 63 K to 0.19 W at Δ<italic toggle="yes">T</italic> = 182 K. At higher Δ<italic toggle="yes">T</italic>, parasitic losses such as those caused by contact resistance at the barrier layers resulted in a significant rise in the module's <italic toggle="yes">R</italic>
+<sub>in</sub> relative to the simulated values, leading to a lower <italic toggle="yes">P</italic>
+<sub>max</sub> (Figure <xref rid="advs71451-fig-0006" ref-type="fig">6f</xref>). In addition to contact resistance, other real‐world factors, including thermal interface degradation, packaging‐induced constraints, and lateral heat leakage may also contribute to the observed discrepancy, as these effects are not fully captured in the idealized simulation framework. Meanwhile, the heat flow (<italic toggle="yes">Q</italic>) measured at the cold side (Figure <xref rid="advs71451-supinfo-0001" ref-type="">S14b</xref>, Supporting Information) exhibited a slight upward trend with increasing current, largely because the actual Δ<italic toggle="yes">T</italic> across the device was slightly smaller than the Δ<italic toggle="yes">T</italic> registered by the thermocouples, compounded by radiant heat losses from the heater. As a result, the experimentally measured device performance (Figure <xref rid="advs71451-fig-0006" ref-type="fig">6g</xref>, Δ<italic toggle="yes">T</italic> = 182 K) achieved a <italic toggle="yes">η</italic>
+<sub>max</sub> of ≈6.9%, slightly lower than the simulated prediction. To confirm reliability, two additional devices (Figures <xref rid="advs71451-supinfo-0001" ref-type="">S15</xref>, <xref rid="advs71451-supinfo-0001" ref-type="">S16</xref>, Supporting Information) were evaluated, yielding highly reproducible results with a &lt;5% error margin. Moreover, a 15 h continuous heating test at Δ<italic toggle="yes">T</italic> ≈ 185 K (Figure <xref rid="advs71451-fig-0006" ref-type="fig">6h</xref>) demonstrated negligible performance degradation. These results underscore that the efficiency of thermoelectric generation is governed by both the Carnot efficiency and the intrinsic thermoelectric properties of the materials:
+<disp-formula id="advs71451-disp-0001">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-7" display="block"><mml:mrow><mml:mrow><mml:msub><mml:mi>η</mml:mi><mml:mi>max</mml:mi></mml:msub><mml:mo linebreak="badbreak">=</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>T</mml:mi><mml:mi mathvariant="normal">h</mml:mi></mml:msub><mml:mo>−</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi mathvariant="normal">c</mml:mi></mml:msub></mml:mrow><mml:msub><mml:mi>T</mml:mi><mml:mi mathvariant="normal">h</mml:mi></mml:msub></mml:mfrac><mml:mspace width="0.28em"/><mml:mfrac><mml:mrow><mml:msqrt><mml:mrow><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:mi>z</mml:mi><mml:msub><mml:mi>T</mml:mi><mml:mi>ave</mml:mi></mml:msub></mml:mrow></mml:msqrt><mml:mo>−</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow><mml:msqrt><mml:mrow><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:mi>z</mml:mi><mml:msub><mml:mi>T</mml:mi><mml:mi>ave</mml:mi></mml:msub></mml:mrow></mml:msqrt><mml:mo>+</mml:mo><mml:mfenced separators="" open="(" close=")"><mml:mfrac><mml:msub><mml:mi>T</mml:mi><mml:mi mathvariant="normal">c</mml:mi></mml:msub><mml:msub><mml:mi>T</mml:mi><mml:mi mathvariant="normal">h</mml:mi></mml:msub></mml:mfrac></mml:mfenced></mml:mrow></mml:mfrac></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p><p>Using the relationship between <italic toggle="yes">η</italic>
+<sub>max</sub> and <italic toggle="yes">zT</italic>
+<sub>ave</sub>, the power generation performance of the module and the comparative thermoelectric properties of the material are summarized in Figure <xref rid="advs71451-fig-0006" ref-type="fig">6i</xref>. The thermoelectric material achieved a <italic toggle="yes">zT</italic>
+<sub>ave</sub> of ≈1.3 over the temperature range of 303–503 K, while the corresponding module reached a maximum <italic toggle="yes">η</italic>
+<sub>max</sub> of ≈6.9% at Δ<italic toggle="yes">T</italic> = 182 K. Compared with other high‐performance systems, this work demonstrates a superior balance between material properties and device‐level performance.<sup>[</sup>
+<xref rid="advs71451-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="advs71451-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="advs71451-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="advs71451-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="advs71451-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="advs71451-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>]</sup>
+</p></sec><sec id="advs71451-sec-0030"><label>3</label><title>Conclusion</title><p>In conclusion, we successfully enhanced the thermoelectric performance of <italic toggle="yes">p</italic>‐type Bi<sub>2</sub>Te<sub>3</sub>‐based alloys by simultaneously optimizing the <italic toggle="yes">p</italic>
+<sub>H</sub> and microstructure through alloying with Cu<sub>3</sub>SbSe<sub>3</sub>. The homogenous dispersion of the dopant effectively tuned <italic toggle="yes">p</italic>
+<sub>H</sub>, while the reduction of micro‐holes and the formation of coherent TBs minimized <italic toggle="yes">µ</italic>
+<sub>H</sub> loss, yielding a significant improvement in the <italic toggle="yes">PF</italic> across the entire temperature range, reaching ≈49 µW cm<sup>−1</sup> K<sup>−2</sup> at room temperature. Meanwhile, the introduction of scattering centers such as SFs and dislocations strengthened phonon scattering, leading to reduced <italic toggle="yes">κ</italic>. As a result, the optimized sample achieved a <italic toggle="yes">zT</italic>
+<sub>max</sub> of ≈1.45 at 378 K, with an impressive <italic toggle="yes">zT</italic>
+<sub>ave</sub> of ≈1.3 across 303–503 K. In addition, microstructural engineering substantially enhanced the mechanical properties, yielding a Vickers hardness of 96 Hv and a compressive strength of 187 MPa. A 7‐pair module fabricated from these optimized materials achieved a <italic toggle="yes">η</italic>
+<sub>max</sub> of ≈6.9% at Δ<italic toggle="yes">T</italic> = 182 K. This work highlights the efficacy of combining microstructural engineering with targeted doping as a promising pathway for simultaneously optimizing the thermoelectric and mechanical performance of Bi<sub>2</sub>Te<sub>3</sub>‐based alloys, advancing their application in high‐performance thermoelectric devices.</p></sec><sec sec-type="COI-statement" id="advs71451-sec-0050"><title>Conflict of Interest</title><p>The authors declare no conflict of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="advs71451-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="advs71451-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADVS-12-e12417-s001.docx" position="float" orientation="portrait"><?suppdata-name ADVS-12-e12417-s001.docx?><?suppdata-size 22660200?><?suppdata-md5 3cb3462f7a03c044e3de2e2e69ac42b3?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.wordprocessingml.document?><?suppdata-cloudpmc-urn urn:app:296f/12622560/3cb3462f7a03/ADVS-12-e12417-s001.docx?></media></supplementary-material></sec></body><back><ack id="advs71451-sec-0040"><title>Acknowledgements</title><p>R.L. and X.S. contributed equally to this work. This work was financially supported by the National Key Research and Development Program of China (Grant No. 2022YFB3803900), the Guangxi Key Research and Development Program of China (Grant No. GuiKe AB25069373), the Regional Innovation Cooperation Project of the Sichuan Science and Technology Program (Grant No. 2024YFHZ0204), and the Innovation Research Program of Sichuan University (Grant No.2020SCUNL112). This work was financially supported by the Australian Research Council, HBIS‐UQ Innovation Centre for Sustainable Steel project, and QUT Capacity Building Professor Program.</p><p>Open access publishing facilitated by Queensland University of Technology, as part of the Wiley ‐ Queensland University of Technology agreement via the Council of Australian University Librarians.</p></ack><sec sec-type="data-availability" id="advs71451-sec-0070"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="advs71451-bibl-0001"><ref id="advs71451-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="advs71451-cite-0001">a) <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Bell</surname>
+</string-name>, <source>Science</source>
+<year>2008</year>, <volume>321</volume>, <fpage>1457</fpage>;<pub-id pub-id-type="pmid">18787160</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1158899</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0002">b) <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2022</year>, <volume>13</volume>, <fpage>237</fpage>.<pub-id pub-id-type="pmid">35017505</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-021-27916-y</pub-id><pub-id pub-id-type="pmcid">PMC8752736</pub-id></mixed-citation></ref><ref id="advs71451-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="advs71451-cite-0003">a) <string-name name-style="western">
+<given-names>R. O.</given-names>
+<surname>Fitriani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Long</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Barma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Riaz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F. M.</given-names>
+<surname>Sabri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Said</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Saidur</surname>
+</string-name>, <source>Renew. Sust. Energy Rev.</source>
+<year>2016</year>, <volume>64</volume>, <fpage>635</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0004">b) <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2021</year>, <volume>14</volume>, <fpage>6506</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="advs71451-cite-0005">a) <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Chem. Rev.</source>
+<year>2020</year>, <volume>120</volume>, <fpage>7399</fpage>;<pub-id pub-id-type="pmid">32614171</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.chemrev.0c00026</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0006">b) <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Dargusch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2017</year>, <volume>8</volume>, <elocation-id>1701797</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="advs71451-cite-0007">a) <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Poudel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Minnich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Muto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Vashaee</surname>
+</string-name>, <source>Science</source>
+<year>2008</year>, <volume>320</volume>, <fpage>634</fpage>;<pub-id pub-id-type="pmid">18356488</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1156446</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0008">b) <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Wright</surname>
+</string-name>, <source>Nature</source>
+<year>1958</year>, <volume>181</volume>, <fpage>834</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="advs71451-cite-0009">a) <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Cui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Pennycook</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐W.</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sui</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>2019</year>, <volume>116</volume>, <elocation-id>21998</elocation-id>;<pub-id pub-id-type="pmid">31611406</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1911085116</pub-id><pub-id pub-id-type="pmcid">PMC6825297</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0010">b) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>LaLonde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source>Nature</source>
+<year>2011</year>, <volume>473</volume>, <fpage>66</fpage>;<pub-id pub-id-type="pmid">21544143</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature09996</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0011">c) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Slade</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐Z.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Chem. Soc. Rev.</source>
+<year>2021</year>, <volume>50</volume>, <fpage>9022</fpage>.<pub-id pub-id-type="pmid">34137396</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/d1cs00347j</pub-id></mixed-citation></ref><ref id="advs71451-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="advs71451-cite-0012">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐l.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Duan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2023</year>, <volume>16</volume>, <fpage>1870</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="advs71451-cite-0013">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhou</surname>
+</string-name>, <source>J. Magnes. Alloy</source>
+<year>2022</year>, <volume>10</volume>, <fpage>1719</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="advs71451-cite-0014">a) <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Gamage</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ren</surname>
+</string-name>, <source>Science</source>
+<year>2019</year>, <volume>365</volume>, <fpage>495</fpage>;<pub-id pub-id-type="pmid">31320557</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aax7792</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0015">b) <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nisar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mansoor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. X.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2024</year>, <volume>15</volume>, <fpage>923</fpage>;<pub-id pub-id-type="pmid">38296942</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-024-45092-7</pub-id><pub-id pub-id-type="pmcid">PMC10830499</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0016">c) <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <source>Nature</source>
+<year>2024</year>, <volume>631</volume>, <fpage>777</fpage>;<pub-id pub-id-type="pmid">38987600</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-024-07621-8</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0017">d) <string-name name-style="western">
+<given-names>H.‐L.</given-names>
+<surname>Zhuang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Li</surname>
+</string-name>, <source>Natl. Sci. Rev.</source>
+<year>2024</year>, <volume>11</volume>, <elocation-id>nwae329</elocation-id>;<pub-id pub-id-type="pmid">39439720</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nsr/nwae329</pub-id><pub-id pub-id-type="pmcid">PMC11495490</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0018">e) <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Pang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.‐Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>Adv. Mater.</source>
+<year>2023</year>, <volume>35</volume>, <elocation-id>2300338</elocation-id>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/adma.202300338</pub-id><pub-id pub-id-type="pmid">36862991</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0019">f) <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mansoor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jabar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S. A.</given-names>
+<surname>Shah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Javed</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Najam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ishaq</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zheng</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2025</year>, <volume>18</volume>, <fpage>2485</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0020">g) <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐D.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2025</year>, <volume>16</volume>, <fpage>633</fpage>.<pub-id pub-id-type="pmid">39805848</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-025-56015-5</pub-id><pub-id pub-id-type="pmcid">PMC11730660</pub-id></mixed-citation></ref><ref id="advs71451-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="advs71451-cite-0021">a) <string-name name-style="western">
+<given-names>I. T.</given-names>
+<surname>Witting</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. C.</given-names>
+<surname>Chasapis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ricci</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Peters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Heinz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Hautier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source>Adv. Electron. Mater.</source>
+<year>2019</year>, <volume>5</volume>, <elocation-id>1800904</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0022">b) <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Chem. Asian J.</source>
+<year>2020</year>, <volume>15</volume>, <fpage>2775</fpage>.<pub-id pub-id-type="pmid">32696486</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/asia.202000793</pub-id></mixed-citation></ref><ref id="advs71451-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="advs71451-cite-0023">a) <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Qu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sui</surname>
+</string-name>, <source>Adv. Sci.</source>
+<year>2022</year>, <volume>9</volume>, <elocation-id>2200432</elocation-id>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/advs.202200432</pub-id><pub-id pub-id-type="pmcid">PMC9108614</pub-id><pub-id pub-id-type="pmid">35304836</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0024">b) <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.‐H.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Niu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Kan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Mater. Today Phys.</source>
+<year>2023</year>, <volume>32</volume>, <elocation-id>101035</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0025">c) <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Pang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Miao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Noudem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.‐Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2024</year>, <volume>34</volume>, <elocation-id>2315591</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="advs71451-cite-0026">a) <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Lai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wuttig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <source>Adv. Sci.</source>
+<year>2023</year>, <volume>10</volume>, <elocation-id>2302688</elocation-id>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/advs.202302688</pub-id><pub-id pub-id-type="pmcid">PMC10502665</pub-id><pub-id pub-id-type="pmid">37386820</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0027">b) <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Noudem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2024</year>, <volume>17</volume>, <fpage>6091</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="advs71451-cite-0028">a) <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Ou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ang</surname>
+</string-name>, <source>Chem. Eng. J.</source>
+<year>2024</year>, <volume>497</volume>, <elocation-id>154624</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0029">b) <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Jia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Sun</surname>
+</string-name>, <source>Small</source>
+<year>2024</year>, <volume>20</volume>, <elocation-id>2405019</elocation-id>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/smll.202405019</pub-id><pub-id pub-id-type="pmid">39392147</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0030">c) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Tian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. H.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Qiu</surname>
+</string-name>, <source>Appl. Therm. Eng.</source>
+<year>2022</year>, <volume>204</volume>, <elocation-id>117949</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0031">d) <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Jing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Xiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ze</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bai</surname>
+</string-name>, <source>Appl. Energy</source>
+<year>2023</year>, <volume>350</volume>, <elocation-id>121776</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0032">e) <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>Energy Convers. Manage.</source>
+<year>2023</year>, <volume>297</volume>, <elocation-id>117706</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0033">f) <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dargusch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. Q. M.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Science</source>
+<year>2024</year>, <volume>386</volume>, <fpage>1265</fpage>;<pub-id pub-id-type="pmid">39666792</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.ads5868</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0034">g) <string-name name-style="western">
+<given-names>Q.‐Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.‐Y.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Prog. Mater. Sci.</source>
+<year>2024</year>, <volume>150</volume>, <elocation-id>101420</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="advs71451-cite-0035">
+<string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Mun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Roh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. H.</given-names>
+<surname>Shin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <source>Science</source>
+<year>2015</year>, <volume>348</volume>, <fpage>109</fpage>.<pub-id pub-id-type="pmid">25838382</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aaa4166</pub-id></mixed-citation></ref><ref id="advs71451-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="advs71451-cite-0036">
+<string-name name-style="western">
+<given-names>X. a.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Duan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <source>J. Alloys. Compd.</source>
+<year>2008</year>, <volume>448</volume>, <fpage>308</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="advs71451-cite-0037">a) <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sui</surname>
+</string-name>, <source>Chem. Eng. J.</source>
+<year>2021</year>, <volume>425</volume>, <elocation-id>130670</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0038">b) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sui</surname>
+</string-name>, <source>Nano Energy</source>
+<year>2023</year>, <volume>107</volume>, <elocation-id>108176</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0039">c) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Qu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sui</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2024</year>, <volume>17</volume>, <fpage>738</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0040">d) <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2014</year>, <volume>24</volume>, <fpage>5211</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="advs71451-cite-0041">a) <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Noudem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Cui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.‐Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2023</year>, <volume>33</volume>, <elocation-id>2305686</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0042">b) <string-name name-style="western">
+<given-names>Y.‐C.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.‐Y.</given-names>
+<surname>Zhong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐H.</given-names>
+<surname>Ge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2024</year>, <volume>17</volume>, <fpage>2326</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="advs71451-cite-0043">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.‐S.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cojocaru‐Mirédin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Schwarz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Stoffers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Scheu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐Q.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wuttig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐Y.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.‐Q.</given-names>
+<surname>Zu</surname>
+</string-name>, <source>Nano Energy</source>
+<year>2017</year>, <volume>37</volume>, <fpage>203</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="advs71451-cite-0044">
+<string-name name-style="western">
+<given-names>T.‐R.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐F.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Li</surname>
+</string-name>, <source>RSC Adv.</source>
+<year>2015</year>, <volume>5</volume>, <elocation-id>42848</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="advs71451-cite-0045">a) <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Qu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Chai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sui</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2024</year>, <volume>14</volume>, <elocation-id>2302818</elocation-id>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/adma.202411738</pub-id><pub-id pub-id-type="pmid">39444021</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0046">b) <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Xu</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2024</year>, <volume>34</volume>, <elocation-id>2401240</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0047">c) <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wolverton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2018</year>, <volume>11</volume>, <fpage>1520</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0048">d) <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Maythalony</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Xu</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2024</year>, <volume>17</volume>, <fpage>5679</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="advs71451-cite-0049">a) <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ang</surname>
+</string-name>, <source>ACS Appl. Mater. Interfaces</source>
+<year>2022</year>, <volume>14</volume>, <elocation-id>45582</elocation-id>;<pub-id pub-id-type="pmid">36170600</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.2c13527</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0050">b) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Tong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhuang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>ACS Appl. Mater. Interfaces</source>
+<year>2022</year>, <volume>14</volume>, <elocation-id>55780</elocation-id>;<pub-id pub-id-type="pmid">36475592</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.2c17532</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0051">c) <string-name name-style="western">
+<given-names>M. U.</given-names>
+<surname>Muzaffar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <source>Mater. Today Phys.</source>
+<year>2019</year>, <volume>9</volume>, <elocation-id>100130</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0052">d) <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Sang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. F.</given-names>
+<surname>Yun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R. G.</given-names>
+<surname>Mitchell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Casillas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>See</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2021</year>, <volume>31</volume>, <elocation-id>2008851</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0053">e) <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Xing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐S.</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2016</year>, <volume>9</volume>, <fpage>3120</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="advs71451-cite-0054">a) <string-name name-style="western">
+<given-names>L.‐P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.‐J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐G.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐H.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐J.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>NPG Asia Mater</source>
+<year>2014</year>, <volume>6</volume>, <elocation-id>88</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0055">b) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Witting</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.‐H.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Felser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Li</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2019</year>, <volume>12</volume>, <fpage>624</fpage>.</mixed-citation></ref><ref id="advs71451-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="advs71451-cite-0056">
+<string-name name-style="western">
+<given-names>H.‐L.</given-names>
+<surname>Zhuang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.‐H.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Li</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2021</year>, <volume>31</volume>, <elocation-id>2009681</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="advs71451-cite-0057">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Pang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Noudem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Cui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.‐Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>Small</source>
+<year>2024</year>, <volume>20</volume>, <elocation-id>2306701</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/smll.202306701</pub-id><pub-id pub-id-type="pmid">37948419</pub-id></mixed-citation></ref><ref id="advs71451-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="advs71451-cite-0058">
+<string-name name-style="western">
+<given-names>H.‐S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. M.</given-names>
+<surname>Gibbs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source>APL Mater.</source>
+<year>2015</year>, <volume>3</volume>, <elocation-id>041506</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="advs71451-cite-0059">
+<string-name name-style="western">
+<given-names>V. D.</given-names>
+<surname>Blank</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Buga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. A.</given-names>
+<surname>Kulbachinskii</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. G.</given-names>
+<surname>Kytin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. V.</given-names>
+<surname>Medvedev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. Y.</given-names>
+<surname>Popov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. B.</given-names>
+<surname>Stepanov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. F.</given-names>
+<surname>Skok</surname>
+</string-name>, <source>Phys. Rev. B</source>
+<year>2012</year>, <volume>86</volume>, <elocation-id>075426</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="advs71451-cite-0060">a) <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Xu</surname>
+</string-name>, <source>ACS Nano</source>
+<year>2024</year>, <volume>18</volume>, <elocation-id>13924</elocation-id>;<pub-id pub-id-type="pmid">38743703</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsnano.4c03926</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0061">b) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Pang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Noudem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.‐Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>Small Methods</source>
+<year>2024</year>, <volume>8</volume>, <elocation-id>2301256</elocation-id>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/smtd.202301256</pub-id><pub-id pub-id-type="pmid">38009750</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0062">c) <string-name name-style="western">
+<given-names>H.‐L.</given-names>
+<surname>Zhuang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Li</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2022</year>, <volume>15</volume>, <fpage>2039</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0063">d) <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.‐Q.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>ACS Appl. Mater. Interfaces</source>
+<year>2021</year>, <volume>13</volume>, <elocation-id>57514</elocation-id>.<pub-id pub-id-type="pmid">34817164</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.1c19893</pub-id></mixed-citation></ref><ref id="advs71451-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="advs71451-cite-0064">a) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sui</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2023</year>, <volume>33</volume>, <elocation-id>2301423</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0065">b) <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐J.</given-names>
+<surname>Jung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. Y.</given-names>
+<surname>Na</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.‐C.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐H.</given-names>
+<surname>Baek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Kim</surname>
+</string-name>, <source>Small</source>
+<year>2023</year>, <volume>19</volume>, <elocation-id>2205202</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="advs71451-cite-0066">a) <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. D.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2021</year>, <volume>11</volume>, <elocation-id>2102578</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs71451-cite-0067">b) <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. D.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Small Methods</source>
+<year>2019</year>, <volume>3</volume>, <elocation-id>1900582</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="advs71451-cite-0068">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Noudem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>ACS Appl. Mater. Interfaces</source>
+<year>2021</year>, <volume>13</volume>, <elocation-id>24937</elocation-id>.<pub-id pub-id-type="pmid">34014653</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.1c05525</pub-id></mixed-citation></ref><ref id="advs71451-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="advs71451-cite-0069">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2015</year>, <volume>5</volume>, <elocation-id>1401391</elocation-id>.</mixed-citation></ref><ref id="advs71451-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="advs71451-cite-0070">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Jiang</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2020</year>, <volume>10</volume>, <elocation-id>1902986</elocation-id>.</mixed-citation></ref></ref-list></back></article>

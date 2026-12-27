@@ -1,0 +1,143 @@
+=== PID 25 | 2008 | Yi Ma | 10.1021/nl8009928 | BST_2008_10.1021_nl8009928.pdf (5 pp) ===
+--- [Page 1] ---
+By ball milling alloyed bulk crystalline ingots into nanopowders and hot pressing them, we had demonstrated high ﬁgure-of-merit in
+nanostructured bulk bismuth antimony telluride. In this study, we use the same ball milling and hot press technique, but start with elemental
+chunks of bismuth, antimony, and tellurium to avoid the ingot formation step. We show that a peak ZT of about 1.3 in the temperature range
+ingots. The ZT improvement is caused mostly by the lower thermal conductivity, similar as the case using ingot. Transmission electron
+microscopy observations of the microstructures suggest that the lower thermal conductivity is mainly due to the increased phonon scattering
+from the increased grain boundaries of the nanograins, precipitates, nanodots, and defects. Our material also exhibits a ZT of 0.7 at 250 °C,
+similar to the value obtained when ingot was used. This study demonstrates that high ZT values can be achieved in nanostructured bulk
+ingot, in addition to its advantage of lower manufacturing cost.
+merit ZT ) (S2σ/k)T,3–5 where Z is the ﬁgure-of-merit, T is
+the absolute temperature, S is the Seebeck coefﬁcient, σ is
+the electrical conductivity, and k is the total thermal
+conductivity with contributions from the lattice (kL) and the
+and discover higher ZT materials. One traditional way to
+improve ZT is to reduce the lattice thermal conductivity kL
+improved ZT, mostly because of the reduced kL. However,
+heat transfer and cost. High ZT values at high temperatures
+melting and crystal growth technique.
+remarkable anisotropy, which originates from the rhombo-
+unidirectional crystal growth methods such as zone melting
+plane perpendicular to c axis, they have poor mechanical
+achieved a peak ZT of 1.4 in p-type BixSb2-xTe3 by ball
+milling and hot pressing the alloyed crystalline ingot as the
+--- [Page 2] ---
+Te into alloy nanopowders ﬁrst and then hot pressing them
+into dense bulk to demonstrate a similar high ZT.15 This
+process eliminates the ingot formation step and is more cost
+effective and environmentally friendly. A peak ZT of about
+about 10% lower than those obtained by using ingot as the
+crystalline ingot.
+mm in the glovebox and pressed into bulk disk samples using
+a direct current induced hot-press in air.15 As-prepared
+nanopowders and hot pressed bulk samples were character-
+pressed disks for the thermoelectric properties characteriza-
+Figure 1. (A) XRD pattern of the nanopowders after ball milling, (B) SEM, (C) bright-ﬁeld TEM image, and (D) HRTEM image of the
+--- [Page 3] ---
+tion. The electrical conductivity of the sample was measured
+nique, and the Seebeck coefﬁcient was measured by a static
+disk plane. The thermal diffusivity was measured by the
+determined by a commercial instrument (DSC 200-F3,
+Netzsch Instruments, Inc.). We then calculated the thermal
+conductivity as the product of thermal diffusivity, speciﬁc
+examine the directional dependence of properties, we also
+pressed samples of 12.7 mm in diameter and 15 mm in
+thickness so that samples both along and perpendicular to
+the plane directions were cut and measured. The difference
+of each property in different directions is within 5%, and
+the ZT is basically the same in different directions, proving
+the isotropy of the ZTs. These results obtained on the
+for which thermal diffusivity is measured using the Angstro¨m
+Results and Discussion. Figure 1 shows the XRD pattern
+(Figure 1A), SEM image (Figure 1B), bright-ﬁeld TEM
+image (Figure 1C), and HRTEM image (Figure 1D) of the
+1B) and low-magniﬁcation TEM image (Figure 1C) showing
+of about 10 nm. The HRTEM image (Figure 1D) conﬁrms
+In Figure 2, we compared the transport properties of three
+nanograined sample made from crystalline ingot, and the
+crystalline ingot. The behaviors of the two nanograined
+samples are similar. The electrical conductivity of the
+of the crystalline ingot sample (Figure 2A) because of the
+higher carrier concentration measured by Hall method (Table
+ingot.15 The Seebeck coefﬁcient (Figure 2B) of nanograined
+nanograined ingot sample, both of which have a lower
+Seebeck coefﬁcient than that of the crystalline ingot sample
+Seebeck coefﬁcient near room temperature is due to higher
+carrier concentration while the larger Seebeck coefﬁcient at
+higher temperatures is due to suppression of minority carrier
+Figure 2. (A) Electrical conductivity, (B) Seebeck coefﬁcient, (C)
+power factor, (D) thermal conductivity, and (E) ZT dependence of
+temperature of hot-pressed nanocrystalline bulk samples made from
+elemental chunks in comparison with a commercial ingot15 and a
+nanocrystalline bulk sample made from ingot.15
+--- [Page 4] ---
+2C shows the corresponding power factor of the three
+power factor comparable to that of the crystalline ingot below
+100 °C but higher above 100 °C than that of the ingot, while
+power factor than that made from ingot. Thermal conductivity
+lower than that of the ingot as expected because of the
+higher than that of the sample made from ingot,15 probably
+that were used in the ingot and a minor structural difference
+Figure 2E shows the temperature dependence of ZT for
+the samples pressed from nanopowders ball milled from
+elemental chunks in comparison with the commercial ingot
+and the nanocrystalline bulk sample made from ingot.15 The
+peak ZT value shifts to a higher temperature and remains
+signiﬁcantly higher than that of the ingot at all temperatures,
+bulk made from ingot.15 The peak ZT of our hot pressed
+the best Bi2Te3-based alloy ingots. The superior ZT at high
+ZT at this temperature.
+The hot-pressed samples from nanopowders are expected
+grains.15 To conﬁrm the isotropic property in the hot-pressed
+both along and perpendicular to the press direction. Each of
+within 5%, but the ZTs are the same since a higher power
+thermal conductivity (k, 5%).
+To understand the mechanism of ZT enhancement in hot
+pressed samples, a TEM investigation of the nanostructure
+low magniﬁcation TEM image (Figure 3A). An HRTEM
+image (Figure 3B) shows that grains have excellent crystal-
+in comparison with the starting nanopowders (Figure 1), each
+grain shows nanosized features within it. Figure 3C, D clearly
+inside the grains which may occur during the hot press
+spectroscopic (EDX) patterns (inset of Figure 3C) obtained
+on the precipitates conﬁrm that they are pure Sb. However,
+the samples from ingots.15 Also, we have observed bound-
+dispersed inside the BiSbTe matrix as shown in Figure 3E,F.
+about 2-3 nm (indicated by the arrows) in Figure 3E and
+10-15 nm in Figure 3F. These nanodots are formed because
+Table 1. Mobility and Carrier Concentration at Room Temperature of Our Nanocrystalline Bulk Samples Made from
+Elemental Chunks in Comparison with the Commercial Ingot and the Nanocrystalline Bulk Samples Made from Ingots
+mobility (cm2/V-sec)
+carrier concentration (cm-3)
+commercial ingot
+255 (along c direction)
+1.8×1019
+nanocrystalline bulk made from ingots
+264 (uniform all directions)
+2.5×1019
+273 (uniform all directions)
+2.9×1019
+Figure 3. TEM images showing the microstructures of hot-pressed
+of Figure 3C) show that the precipitates are pure Sb (marked with
+--- [Page 5] ---
+ranges and therefore contribute to the reduction of the thermal
+conductivity. The reason why the ZT is systematically about
+of nanopowders from ball milling the ingot is probably due
+in the ingot and also the minor structural difference that Sb
+whether a further decrease on the thermal conductivity can
+such as Zn, Cd, and so forth can further decrease the thermal
+conductivity.
+It is very important to point out that the typical ZT values
+are very repeatable with variations of less than 5% from run
+parameters study on composition, ball milling time, hot press
+and hot press technique to synthesize high ZT nanocrystalline
+and Te. A peak ZT value of about 1.3 between 75 and 100
+was achieved when ingot was used as the starting materials.
+simpliﬁed in comparison to using of alloyed crystalline
+ingots. The technique is extendable to other materials that
+are hard to be made into ingot form, and is also more
+forming ingot ﬁrst and then ball milling.
+(3) Rowe D. M., Ed., CRC Handbook of Thermoelectrics (CRC Press,
+(4) Goldsmid H. J., Thermoelectric Refrigeration (Plenum Press, New
+(5) Tritt T. M., Ed., Semiconductors and Semimetals (Academic Press,

@@ -1,0 +1,218 @@
+
+==================== Wiley AdvSci 2019 Liquid-phase HD (PMC6839625.xml) | DOI: 10.1002/advs.201901702 ====================
+  [DIR] (1):
+    - Figure 4 SEM images of the cross sections parallel to the pressing direction for the a) HD‐0Te sample and b) LPHD‐16Te sample.
+  [RT_PROPS] (2):
+    - reduced room temperature κ L from 1.2 to 0.8 W m −1 K −1 and reported on a peak zT ≈ 1.1 at 625 K in the hot deformed Bi 1.85 In 0.15 Te 2 Se alloys.
+    - In particular, the minimal room temperature κ L ≈ 0.43 W m −1 K −1 is achieved at x = 24, almost 50% reduction than that of HD SbI 3 ‐doped sample.
+  [ZT] (14):
+    - For their n‐type polycrystalline compounds, the maximum figures of merit ( zT s) are often less than 1.0 due to the degraded carrier mobility resulting from the loss of texture.
+    - As a result, a high zT value of 1.1 at 400 K is obtained, about 75% increment over the normal one‐step hot deformed alloys.
+    - Benefitting from the suppression of recrystallization, improvement of texture, and enhancement of phonon scattering, contributing to boosted carrier mobility and reduced lattice thermal conductivity, a peak zT ≈ 1.1 at 400 K is successfully obtained for Bi 2 (Te,Se) 3 .
+    - Through LPS, a peak zT ≈ 0.98 at 370 K and a peak zT ≈ 0.7 at 398 K have been obtained by Zhang et al.
+  [TABLES] (1):
+    - TBL: Table 1 The orientation factor F of (000 l ) plane for the HD‐0Te and LPHD‐ x Te bulk samples x content 0 1 2 4 8 12 16 24 32 F value 0.09 0.12 0.14 0.17 0.17 0.18 0.20 0.17 0.17 John Wiley & Sons, Ltd.
+
+==================== Nature NC 2023 Low-T z Mg3Bi2/BST (PMC10427716.xml) | DOI: 10.1038/s41467-023-40648-5 ====================
+  [DIR] (1):
+    - Measurement of thermoelectric properties For high-temperature (>300 K) measurement, both electrical and thermal transport properties were measured at the same direction.
+  [DEV] (2):
+    - As for the power generations of CGBi1.25/Bi 0.5 Sb 1.5 Te 3 modules, a conversion efficiency as high as 5.8% was demonstrated within the temperature range of 280–450 K, as shown in Fig.
+    - Additionally, a ∆T of 25 K in this module could produce an output power of 4 mW with a conversion efficiency >1%, which can use the tiny temperature difference between human skin and the environment to support the operation of wearable electronic devices 48 .
+
+==================== AAAS SciAdv 2026 NTE module (PMC12829564.xml) | DOI: 10.1126/sciadv.aed3783 ====================
+  [ZT] (2):
+    - Oxide NTE composites enhance the zT value of Bi 0.4 Sb 1.6 Te 3 and PbTe by notably reducing electronic or lattice thermal conductivity.
+    - Furthermore, the total combined uncertainty in the experimental determination of zT was assessed to be ~13.5%.
+  [DEV] (9):
+    - Notably, the NTE-modified Mg 3 (Sb,Bi) 2 /Bi 0.4 Sb 1.6 Te 3 two-pair module achieves a record-high conversion efficiency (η) of 8.4% at Δ T = 350 K with a 71% interfacial thermal stress reduction, maintaining a stable interface and unchanged η throughout 1000-hour (42 days) thermal cycling.
+    - Then, experimentally, the CTE of Mg 3 (Sb,Bi) 2 modified by the FeZr 2 NTE particle is notably lower than that of the NTE-free sample, precisely matching the CTE of the Mg 2 Cu interface layer in the range of 323 to 673 K.Moreover, we fabricate an NTE-modified Mg 3 (Sb,Bi) 2 /Bi 0.4 Sb 1.6 Te 3 two-
+    - ( E ) Visualized distribution of von Mises stress in the NTE-free and NTE-modified Mg 3 (Sb,Bi) 2 /Mg 2 Cu and Bi 0.4 Sb 1.6 Te 3 /Cu two-pair module after the hot side was heated from 298 to 648 K [on the right side is a long-term annealing SEM image of the interface of the NTE-free and NTE-modifie
+    - Subsequently, the Mg 3 (Sb,Bi) 2 single-leg device was annealed at a high temperature of 673 K for 30 days.
+
+==================== AAAS SciAdv 2026 Corrugating vdW (PMC13232612.xml) | DOI: 10.1126/sciadv.aef9733 ====================
+  [RT_PROPS] (1):
+    - Figure 2B further separates the lattice and bipolar contributions (κ l + κ b ), highlighting a minimum of 0.48 W m −1 K −1 at 300 K.
+  [ZT] (8):
+    - As a result, the material reaches a peak zT of 1.43 at 350 kelvin, while the fabricated module delivers a conversion efficiency of 7.5% under a 250-kelvin temperature gradient—both representing state-of-the-art performances for n-type Bi 2 Te 3 systems.
+    - Nanostructuring strategies have successfully improved the performance of p-type (Bi,Sb) 2 Te 3 , achieving peak zT up to ~1.4 ( 27 ), but have proven ineffective in n-type Bi 2 (Te,Se) 3 because of its more strongly anisotropic transport ( 28 , 29 ).
+    - Sui and colleagues applied a “layered crystal stacking hot deformation” process to generate planar deformation, yielding reduced thermal conductivity and a peak zT of 1.2 ( 40 ).
+    - In particular, Bi 1.997 Ga 0.003 Te 2.7 Se 0.3 + 0.08 wt % CuI achieves a peak zT of 1.43 at 350 K and a high average zT ave of 1.21 over 300 to 500 K ( Fig.
+  [DEV] (4):
+    - As a result, the material reaches a peak zT of 1.43 at 350 kelvin, while the fabricated module delivers a conversion efficiency of 7.5% under a 250-kelvin temperature gradient—both representing state-of-the-art performances for n-type Bi 2 Te 3 systems.
+    - Furthermore, a 17-pair module constructed from this material delivers a conversion efficiency η of 7.5% under a temperature difference Δ T of 250 K ( Fig.
+    - At Δ T = 250 K, the module achieves a maximum efficiency η max of 7.5% ( Fig.
+    - 2 exhibits a maximum efficiency of 7.2% at Δ T = 250 K, only slightly lower than module no.
+
+==================== Nature NC 2025 Liu edge dislocations (PMC12589581.xml) | DOI: 10.1038/s41467-025-64749-5 ====================
+  [DIR] (1):
+    - To ensure comparability of the result, the κ in random and directional composition distribution areas are measured along the same direction by same method under same condition in different areas.
+
+==================== RSC Adv 2019 Wei p-type BST (PMC9059881.xml) | DOI: 10.1039/c8ra09771b ====================
+  [DIR] (2):
+    - Therefore, the electrical and thermal transport properties in our works were measured along the same direction (parallel to the hot-pressing direction) to eliminate the anisotropic effect.
+    - 2a and 3a , both the electrical and thermal transport properties were measured parallel to the direction of applied pressure for the hot pressing.
+  [ZT] (2):
+    - An optimal zT value of ∼1.2 is achieved near room temperature for the sample containing 6 at% Ti, and its average zT value below 150 °C increases to ∼1.1, demonstrating the great potential of this material for room-temperature thermoelectric devices.
+    - 4 shows the temperature-dependent thermoelectric figure of merit z T of the Ti x Bi 0.5 Sb 1.5− x Te 3 samples.
+  [TABLES] (2):
+    - TBL: Lattice constants a and c of Ti x Bi 0.5 Sb 1.5− x Te 3 samples Ti content a (Å) c (Å) x = 0 4.3013 (12) 30.5040 (06) x = 0.06 4.2921 (15) 30.4450 (06) x = 0.08 4.2893 (22) 30.4430 (10) x = 0.10 4.2880 (04) 30.4310 (13) x = 0.16 4.2901 (05) 30.4480 (11)
+    - TBL: Carrier concentration ( n ) and mobility ( μ ) of Ti x Bi 0.5 Sb 1.5− x Te 3 samples Ti content n (10 19 cm −3 ) μ (cm 2 V −1 s −1 ) x = 0 2.6 201 x = 0.06 2.4 213 x = 0.08 1.9 216 x = 0.10 1.4 230 x = 0.16 1.1 238
+
+==================== MDPI Mat 2017 Hao Cu-BST + 6% module (PMC5503401.xml) | DOI: 10.3390/ma10030251 ====================
+  [DIR] (2):
+    - In this manuscript, we will just show the electrical and thermal transports along the direction parallel to the sintering press because this direction shows better TE properties.
+    - These obtained powders were then consolidated by spark plasma sintering (SPS) to form dense cylinders with a height of about 12 mm, which are used to characterize the TE properties along the directions parallel and perpendicular to the pressing.
+  [RT_PROPS] (1):
+    - At 300 K, the σ for Cu 0.005 Bi 0.5 Sb 1.495 Te 3 is about 13.7 × 10 4 Sm −1 , almost 3.5 times larger than that in the matrix compound.
+  [ZT] (7):
+    - Combining the suppression on the intrinsic excitation, a high thermoelectric performance—with a maximum thermoelectric figure of merit of around 1.4 at 430 K—has been achieved in Cu 0.005 Bi 0.5 Sb 1.495 Te 3 , which is 70% higher than the Bi 0.5 Sb 1.5 Te 3 matrix.
+    - However, the peak zT s of these alloys usually appear around room temperature because of their small band gaps (less than 0.2 eV) [ 5 ].
+    - High zT s, about 1.4 at 400–500 K, have been successfully obtained in Cu 0.005 Bi 0.5 Sb 1.495 Te 3 .
+    - Cu x Bi 0.5 Sb 1.5- x Te 3 x = 0 x = 0.01 d (µm) 2.05 1.52 P (10 -41 s 3 ) 8.06 7.09 U (10 -18 sK -1 ) 9.14 23.50 Figure 6 shows the temperature dependence of TE figure of merit zT for Cu-doped Cu x Bi 0.5 Sb 1.5- x Te 3 samples.
+  [DEV] (1):
+    - Furthermore, the TE modules based on the developed Cu 0.005 Bi 0.5 Sb 1.495 Te 3 material show a high energy conversion efficiency, about 6% under a temperature gradient of 217 K, superior to the modules using undoped materials.
+  [TABLES] (1):
+    - TBL: Table 1 Fitting parameters for low-temperature lattice thermal conductivity by using the Debye model. Cu x Bi 0.5 Sb 1.5- x Te 3 x = 0 x = 0.01 d (µm) 2.05 1.52 P (10 -41 s 3 ) 8.06 7.09 U (10 -18 sK -1 ) 9.14 23.50
+
+==================== MDPI Mat 2017 Kim Pb-BST (PMC5551806.xml) | DOI: 10.3390/ma10070763 ====================
+  [RT_PROPS] (2):
+    - The value of σ of Bi 0.48 Sb 1.52 Te 3 at 300 K is about 640 S/cm, which increased significantly to 2700 S/cm ( x = 0.02) with an increase in Pb content.
+    - As seen in Figure 2 b, the ( κ tot - κ elec ) value decreased by over 14% to 0.55 W/mK for x = 0.02, as compared to 0.64 W/mK of the undoped sample at 300 K.
+  [ZT] (2):
+    - [ 1 ] reported a peak zT of 1.4 at 100 °C in nanograin composite Bi 0.5 Sb 1.5 Te 3 .
+    - The zT values at temperatures above 400 K increased as the substitution increased to x = 0.01, as shown in the inset of Figure 3 b.
+
+==================== MDPI Mat 2015 Mun Fe-BST (PMC5455449.xml) | DOI: 10.3390/ma8030959 ====================
+  [DIR] (1):
+    - Figure 1 ( a ) Crystal structure of Bi 2 Te 3 -based thermoelectric materials; ( b ) X-ray diffraction (XRD) patterns of the zone-melted ingot of Bi 0.48 Sb 1.52 Te 3 (ZM-BST) sample in the plane parallel to the growth direction and for BST and Fe-BST samples in the planes perpendicular to the spark
+  [ZT] (7):
+    - An enhanced ZT of 1.09 at 300 K was obtained in 1.0 at% Fe-doped Bi 0.48 Sb 1.52 Te 3 by these synergetic effects.
+    - The compositions of commercialized p -type and n -type ingots are near Bi 0.5 Sb 1.5 Te 3 and Bi 2 Te 2.7 Se 0.3 , respectively, and their ZT values are about 1.0 at 300 K [ 1 , 2 ].
+    - reported that enhanced ZT of 1.1 at 300 K could be obtained in polycrystalline Bi 0.52 Sb 1.48 Te 3 made from pulverized ingot by spark plasma sintering (SPS) [ 3 ].
+    - By this compositional tuning, we could obtain simultaneously enhanced ZT (~1.07 at 360 K) and appropriate σ (~980 S·cm −1 at 300 K) in Bi 0.42 Sb 1.58 Te 3 .
+
+==================== MDPI Mat 2021 MgO/VO2 BST (PMC8151586.xml) | DOI: 10.3390/ma14102506 ====================
+  [DIR] (1):
+    - All samples were cut and characterized in a direction parallel to the hot-press direction.
+  [TABLES] (1):
+    - TBL: Table 1 The average grain size d , internal lattice strain ε , Hall carrier concentration n H , Hall mobility μ H , and carrier effective mass m * of MgO and VO 2 BST composites. - d (nm) ε (10 −4 ) n H (10 19 cm −3 ) μ H (cm 2 V −1 s −1 ) m * ( m e ) BST 72 0.4568 3.45 189 0.8841 BST/MgO 5% 75 1.3825 3.17 161 0.8711 B
+
+==================== MDPI Mat 2024 Ioannou particle size (PMC10820907.xml) | DOI: 10.3390/ma17020318 ====================
+  [DIR] (2):
+    - This re-configuration allowed for the measurement of D along the in-plane direction (perpendicular to the hot-press direction), the same direction in which the Seebeck coefficient and electrical resistivity were measured.
+    - (B) Hot-pressed pellets: Figure 2 b shows a typical XRD diffraction pattern of a Bi 0.3 Sb 1.7 Te 3 sample in two directions, namely, the in-plane direction (the X-ray beam was incident on the surface of the sample that was perpendicular to the hot-press direction) and the cross-plane direction (the
+  [RT_PROPS] (3):
+    - The highest Seebeck coefficient ( S ~ 227 μV/K at 400 K) was achieved by MBM, while the sample with the largest powder particle size MHG (>180 μm) recorded the lowest value ( S ~ 188 μV/K at 400 K).
+    - As shown in Figure 5 d, MHG (≤45 μm) samples exhibited the lowest lattice thermal conductivity ( κ lattice ~ 0.67 W/m.K) at room temperature.
+    - The thermal conductivity value of approximately 0.67 W/m.K for the MHG (≤45 μm) sample at room temperature is notably lower, although it does not come close to the theoretical lower limit of thermal conductivity ( κ min ~ 0.31 W/m.K) [ 10 , 29 ].
+  [ZT] (10):
+    - A peak ZT (350 K) of ~1.13 was recorded for hot-pressed samples prepared from mechanical alloyed powder.
+    - Moreover, hot-pressed samples prepared from ≤45 μm powder exhibited similar ZT (~1.1).
+    - As a result, a high ZT of 1.5 was achieved at 390 K.
+    - The highest ZT value obtained was 1.23 at 350 K for the 32–75 μm powder bulk samples [ 13 ].
+  [TABLES] (2):
+    - TBL: Table 1 Lotgering factor ( LF ), geometrical density and relative density of the hot-pressed Bi 0.3 Sb 1.7 Te 3 samples. Powder Type Sample Lotgering Factor ( LF ) Pellet Density ρ (g/cm 3 ) Relative Density (%) μm-particles MHG (>180 μm) 0.25 6.42 94 MHG (180–100 μm) 0.14 6.44 94 MHG (100–45 μm) 0.13 6.11 90 MHG ( 0.0
+    - TBL: Table 2 Lotgering factor ( LF ), geometrical density and relative density of the hot-pressed Bi 0.3 Sb 1.7 Te 3 samples prepared using MHG, MBM, MA powders and mixtures of MHG and MBM powders. Powder Type Sample Lotgering Factor ( LF ) Pellet Density ρ (g/cm 3 ) Relative Density (%) μm-particles MHG (>180 μm) 0.25 6.42
+
+==================== MDPI Mat 2021 Madavali water atomization (PMC8432709.xml) | DOI: 10.3390/ma14174870 ====================
+  [DIR] (2):
+    - All thermoelectric transport properties were measured in the direction perpendicular to the pressing.
+    - Note that all of our specimens were prepared perpendicular to the pressing direction.
+  [ZT] (12):
+    - The 75–125 μm powder specimen exhibited a relatively high thermoelectric figure of merit, ZT of 1.257 due to this higher electric conductivity.
+    - reported p-type Bi-Sb-Te based nano-crystalline (NC) specimens with a maximum ZT of 1.4 at 100 °C by ball milling and hot pressing [ 14 ].
+    - developed dense dislocation arrays in p-type Bi 0.5 Sb 1.5 Te 3+x alloys at the grain boundaries, and achieved a ZT of 1.8 at 320 K [ 15 ].
+    - argued that 0.03 wt% Ga excess BiSbTe alloys exhibited a high ZT of 1.13 due to a significant decrease in lattice thermal conductivity owing to phonon scattering [ 16 ] at the interfaces.
+  [TABLES] (1):
+    - TBL: Table 1 Room temperature carrier mobility, and concentration of p-type Cu 0.07 Bi 0.5 Sb 1.5 Te 3 bulk specimens. Sample Name Carrier Mobility ( μ ) (10 2 cm 2 V −1 s −1 ) Carrier Concentration ( n ) (10 19 cm −3 ) 32–75 μm 2.72 2.83 75–125 μm 3.1 2.69 125–200 μm 3.3 2.49 3.18 2.86
+
+==================== MDPI Mat 2021 Shin powder heat treat (PMC8203093.xml) | DOI: 10.3390/ma14112993 ====================
+  [RT_PROPS] (1):
+    - A maximum power factor at 300 K was about 3.61 × 10 −3 Wm −1 K −2 for the 803 K samples, primarily owing to enhanced electrical conductivity.
+  [ZT] (3):
+    - Consequently, the peak ZT of 0.92 at 350 K was obtained for the 803 K sample, which could be useful in commercial thermoelectric power generation.
+    - The peak ZT of 0.92 at 350 K was obtained for the 803 K sample.
+    - Consequently, the peak ZT of 0.92 at 350 K was obtained for the 803 K sample, which could be useful for commercial thermoelectric power generation.
+  [TABLES] (2):
+    - TBL: Table 1 X-ray fluorescence (XRF) results of trace elements in Bi 0 . 5 Sb 1 . 5 Te 3 powder and bulk samples. Sample WA Powder 673 K 723 K 743 K 773 K 803 K 823 K Bi 14.864 ± 0.2 15.349 ± 0.1 15.46 ± 0.1 15.6 ± 0.09 15.68 ± 0.1 15.703 ± 0.1 15.735 ± 0.1 Sb 24.374 ± 0.5 24.566 ± 0.3 24.523 ± 0.3 24.649 ± 0.4 24.849 ± 0.
+    - TBL: Table 2 The relative density, Seebeck coefficient ( S ), carrier concentration ( n ), mobility ( μ ), and carrier effective mass ( m* ) for the bulk samples. Sample Relative Density (%) S (µV/K) n (10 19 /cm 3 ) µ (cm 2 /Vs) m*/m 0 673 K 99.0 ± 0.3 237.24 ± 2.5 1.02 ± 0.05 284.78 ± 7 0.86 723 K 99.3 ± 0.17 245.01 ± 1.7
+
+==================== Nature SciRep 2013 Puneet interfacial defects (PMC3827612.xml) | DOI: 10.1038/srep03212 ====================
+  [DIR] (4):
+    - It is noteworthy that all transport properties were measured in the same direction (perpendicular to the SPS direction; see supplementary information, Fig.
+    - It is important to measure all thermoelectric properties in the same direction to avoid an overestimation of ZT .
+    - For this reason, we consistently measured κ in the same direction as α and ρ ( cf.
+    - In order to measure all the properties along the same direction, we cut several bars of our samples and re-stuck them together after rotating the bars by 90 degrees using JB Weld® (a thermally conducting and electrically insulating glue).
+  [ZT] (2):
+    - Thus far, researchers have successfully enhanced ZT in p -type Bi 2 Te 3 by subjecting the bulk materials to nano-structuring processes, such as ball milling 13 , melt spinning 14 , 15 , thermal forging 16 , 17 and hydrothermal synthesis 18 , 19 , etc ., and melt-spun p -type Bi 2 Te 3 ranks high in
+    - Furthermore, the concomitant changes in α , ρ , and κ are nearly balanced out in the exf8h-SPS sample for T > 300 K, making ZT values constant (~1.0) in the range of 380–500 K.
+
+==================== Nature SciRep 2017 Serrano-Sanchez BST (PMC5524901.xml) | DOI: 10.1038/s41598-017-05428-4 ====================
+  [RT_PROPS] (1):
+    - In Bi 0.5 Sb 1.5 Te 3 prepared by ball-milling and hot-pressing 22 the Seebeck-coefficients at 300 K are close to 220 μV K −1 .
+  [ZT] (12):
+    - We present a straightforward and fast method to synthesize already nanostructured pellets that show an enhanced ZT due to a remarkably low thermal conductivity and unusually high Seebeck coefficient for a nominal composition optimized for arc-melting: Bi 0.35 Sb 1.65 Te 3 .
+    - assessed the thermoelectric performance for BiSbTe 3 stoichiometry in single (Bi 1−x Sb x ) 2 Te 3 nanoplates, which showed extremely low values of thermal conductivity ranging from 0.4 to 1.0 Wm −1 K −1 and a figure of merit of 0.30 21 .
+    - Nanocrystalline Bi-Sb-Te alloys synthesized by ball milling and hot-pressing have shown ZT as high as 1.4 22 .
+    - In order to reduce bulk thermal conductivity, bismuth-antimony-telluride alloys were synthesized from their oxide reagents in a high temperature melting and reduction process, which allows control of microstructure morphology, reaching values of ZT = 0.7 for Bi 0.4 Sb 1.6 Te 3 23 .
+  [TABLES] (1):
+    - TBL: Table 1 Unit-cell parameters and main interatomic distances in the Bi 2−x Sb x Te 3 system from NPD data. Bi 2 Te 3 * Bi SbTe 3 Bi 0.5 Sb 1.5 Te 3 Bi 0.35 Sb 1.65 Te 3 Sb 2 Te 3 a (Å) 4.3859(2) 4.3337(1) 4.3008(1) 4.2894(6) 4.2673(2) c (Å) 30.495(2) 3.5052(2) 30.5007(2) 30.4795(1) 30.451(2) V (Å 3 ) 508.03(5) 496.21(4)
+
+==================== SpringerOpen NRL 2012 Kim Cu-BST (PMC3265405.xml) | DOI: 10.1186/1556-276X-7-2 ====================
+  [ZT] (2):
+    - Figure 5 shows the dimensionless thermoelectric figure of merit ( ZT ) for Cu-dispersed Bi 0.5 Sb 1.5 Te 3 , which was determined by Equation 5 [ 14 ]: Figure 5 Thermoelectric figure of merit of Cu-dispersed Bi 0.5 Sb 1.5 Te 3 .
+    - The maximum ZT of 1.1 was obtained at 373-423 K for the 0.05 wt.% Cu(OAc) 2 added Bi 0.5 Sb 1.5 Te 3 nanocomposite.
+  [TABLES] (1):
+    - TBL: Table 1 Electronic transport properties of Cu-dispersed Bi 0.5 Sb 1.5 Te 3 at room temperature Specimen R H (cm 3 /C) n (cm -3 ) μ (cm 2 /Vs) m * ( m o ) BAT 0.254 2.4 × 10 19 121.4 0.85 BAT + 0.05 wt% Cu(OAc) 2 0.010 6.2 × 10 19 131.1 1.98 BAT + 0.1 wt% Cu(OAc) 2 0.046 1.3 × 10 20 91.5 1.57 BAT + 0.3 wt% Cu(OAc) 2 0.0
+
+==================== Springer JMS 2022 Madavali anisotropy (BST_2022_10.1007_s10853-022-07698-4.pdf) | DOI: 10.1007/s10853-022-07698-4 ====================
+  [DIR] (3):
+    - We carried out system- atic investigations of microstructural behavior, transport properties and mechanical properties along the directions perpendicular and parallel to the pressing.
+    - All of the thermoelectric transport properties were measured along both directions, perpendicular and parallel to the pressing direction, to study their anisotropic nature.
+    - Figure 1c shows the XRD pattern of the gas atomized powders and, the SPS-ed bulks along the directions parallel and perpendicular to the pressing.
+  [ZT] (7):
+    - The maximum thermoelectric ﬁgure of merit, ZT of 1.2 was achieved at 350 K in the perpendicular specimen, more than 20% higher than the parallel sample.
+    - reported sin- gle crystal Bi–Sb–Te-based alloys fabricated by zone- melting process with a peak ZT of 1.14 at 350 K [8].
+    - reported that Bi2Te2.7- Se0.3 polycrystalline alloys re-pressed by hot pressing exhibited a signiﬁcant improvement in ZT, from 0.85 to 1.04, resulting from the increase in electrical con- ductivity along the ab-plane due to speciﬁc orienta- tion [4].
+    - These recrystallization induced nanostructures strongly weakened the spe- cially oriented textures, and remarkably improved the thermoelectric ﬁgure of merit, ZT [ 1.3 at room temperature.
+
+==================== Wiley AdvMater 2017 PbTe-BST (BST_2017_10.1002_adma.201605140.pdf) | DOI: 10.1002/adma.201605140 ====================
+  [ZT] (4):
+    - The as-obtained nanocomposites show an optimized power factor (S2σ) that peaks at a higher temperature than previous BiSbTe compounds, a strongly reduced κl as compared to bulk-grain counterpart, a remarkably suppressed κbi and a high zT (~1.0) in the range of 513-613 K.
+    - Clearly the zT of the 0.005 Pb sample is better than those of the other two compositions below 450 K, reaching a peak of This article is protected by copyright.
+    - The zT of the 0.010 Pb sample increases from 0.35 (at 313 K) to 1.02 (at 513 K) and maintains higher than 1.0 (at 613 K) before dropping below 1.0 (0.95 at 638 K).
+    - The zT of the 0.015 Pb sample increases steadily from 0.21 (at 313 K) to 0.95 (638 K).
+
+==================== T&F STAM 2025 Kumari SPS vs HP (BST_2025_10.1080_27660400.2025.2586299.pdf) | DOI: 10.1080/27660400.2025.2586299 ====================
+  [DIR] (4):
+    - The brown-colored shape, a rectangular bar, and the disk-shaped pellet (Figure 7(b)) are used to measure the TE properties parallel to the pressing direction.
+    - The C-axis measurement indicates the measurement parallel to the pressing direction.
+    - The turquoise-colored shape, consisting of a rectangular bar and a slab (Figure 7(d)), is used for measuring the TE properties perpendicular to the pressing direction.
+    - The A-axis measurement indicates the measurement perpendicular to the pressing direction.
+  [RT_PROPS] (5):
+    - At RT, the SPS A-axis sample exhibits an S value of 245 μV/K, which is 6% lower than that of the HP A-axis sample.
+    - At RT, the κ values in both directions lie in the range of 0.96–0.99 W/mK and show similar values across the entire temperature range.
+    - At RT, the HP A-Axis sample exhibits a σ value of 1089 S/cm, which is approximately 12% higher than the SPS A-axis value of 947 S/cm.
+    - At RT, the HP A-axis sample shows an S value of -146 μV/K, 13% lower in magnitude compared to the SPS A-axis sample (-166 μV/K).
+  [ZT] (7):
+    - The composition range is broad, and the reported zT values span 0 to 2.3, consistently showing peak performance around a 300-500 K temperature range.
+    - In HP samples, no anisotropy is detected, as both A-axis and C-axis yield identical zT values, with a maximum of 1.2 measured at 50 °C.
+    - In SPS samples, however, anisotropy is evident; the A-axis zT is 13% higher than the C-axis RT, reaching its peak value of 1.2 at 100 °C.
+    - N-Type Bi2Te2.7Se0.3 The temperature-dependent TE properties (σ, S, κ, PF, κPh, and zT) of the n-type material Bi2Te2.7Se0.3 were systematically studied for A-axis and C-axis samples processed through spark HP and SPS.
+  [DEV] (2):
+    - The simulation predicted a maximum power output of 2.51 W and a conversion efficiency of 3.58% under a 120 K temperature difference for a realistic module design that includes contact and interfacial resistances.
+    - (a) Open-circuit voltage 𝑉0, (b) Open-circuit heat input 𝑄0, (c) maximum power 𝑃max, and (d) optimal thermoelectric conversion efficiency 𝜂opt over Δ𝑇 range from 1 K to 300 K.
+
+==================== MDPI Metals 2021 Mech+TE BST (2021_10.3390_met11071060.pdf) | DOI: 10.3390/met11071060 ====================
+  [DIR] (3):
+    - Structure and Performance of CHCM Material Figure 5 shows the XRD patterns of CHCM samples parallel to the pressure direction under different deformation conditions at 714 K.
+    - It can be observed from Figure 6c,d that there is a certain degree of anisotropy in the direction parallel and perpendicular to the pressure, which is consistent with the above XRD results.
+    - Thermoelectric properties perpendicular to the pressure direction were measured for the CHCM sample with 30% deformation, and the ZM sample acts as a comparison, as shown in Figure 8.
+  [RT_PROPS] (1):
+    - The CHCM sample has the largest Seebeck coefﬁcient of 240 µV/K near room temperature, and the Seebeck coefﬁcient ﬁrst decreases slowly as the temperature rising, then decreases rapidly after 400 K due to intrinsic excitation.
+  [ZT] (4):
+    - Finally, a maximum thermoelectric ﬁgure of merit (ZT) value of 0.6 was achieved for CHCM sample.
+    - The maximum ZT value is about 1.0 at room temperature [20].
+    - A maximum ZT value of 0.6 is achieved around room temperature.
+    - Finally, a maximum ZT value of 0.6 was achieved for CHCM sample.

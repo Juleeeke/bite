@@ -1,0 +1,12 @@
+study,doi,T_h,dT_max,scale,note
+Qiu et al. (2019) Micro-SLM,10.1039/c9ee02044f,300.0,61.78,Micro (28-pair),4x4 mm2 SLM micro-module
+Qiu et al. (2019) Macro-ZM,10.1039/c9ee02044f,300.0,63.12,Macro (127-pair),40x40 mm2 commercial ZM
+Jin et al. (2024) CsPbI3,10.1021/acsnano.4c03926,298.0,64.0,Compact (7-pair),10x10 mm2 CsPbI3/BST
+Qiu et al. (2019) Macro-SLM,10.1039/c9ee02044f,300.0,64.81,Macro (127-pair),40x40 mm2 annealed SLM
+Zhuang et al. (2024) A-HF,10.1093/nsr/nwae329,298.0,69.6,Micro (2x2 mm2),Same device at Th=298 K
+Li et al. (2026) ZnSb-Se,10.1002/advs.75529,303.0,70.0,Compact (7-pair),10x10 mm2 multifunctional
+Liu et al. (2024) NSR,10.1093/nsr/nwae448,303.0,70.1,Compact (7-pair),n-BTS+Cu / p-BST
+S. I. Kim et al. (2015),10.1126/science.aaa4166,300.0,81.0,Single-stage module,Fig. 1E verbatim Th=300 K (corrected from 343 K)
+Jin et al. (2024) CsPbI3 (347 K),10.1021/acsnano.4c03926,347.0,81.0,Compact (7-pair),Same 7-pair device at Th=347 K
+Zhuang et al. (2024) A-HF (323 K),10.1093/nsr/nwae329,323.0,79.3,Micro (2x2 mm2),Same device at Th=323 K
+Zhuang et al. (2024) A-HF (348 K),10.1093/nsr/nwae329,348.0,89.3,Micro (2x2 mm2),Same device at Th=348 K

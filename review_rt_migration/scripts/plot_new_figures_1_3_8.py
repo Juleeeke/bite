@@ -154,7 +154,7 @@ def make_new_fig1():
             0.30, 2.55, '#FEF5E7', C_AMBER,
             '3. Mechanical shear donor-like effect (vs. O$_2$ / surface oxidation)',
             r'$\mathrm{V}_{\mathrm{Bi/Sb}}^{\prime\prime\prime} + \mathrm{Sb}_{\mathrm{Te}}^{\prime} \longrightarrow \mathrm{Sb}_{\mathrm{Bi/Sb}}^{\times} + \mathrm{V}_{\mathrm{Te}}^{\bullet\bullet} + 6e^{\prime}$',
-            'Compensates $h^{\\bullet}$ in p-BST ($T_{\\max}\\downarrow$); air/O$_2$ exposure can compete via defect/oxide shifts'
+            'Compensates $h^{\\bullet}$ in p-BST ($T_{\\max}\\downarrow$);\nair/O$_2$ exposure can compete via defect/oxide shifts'
         ),
     ]
     for y0, h, bg, ec, hdr, eq_str, foot in cards:
@@ -162,9 +162,10 @@ def make_new_fig1():
                                       fc=bg, ec=ec, lw=1.15, zorder=1))
         ax_b.add_patch(FancyBboxPatch((0.18, y0 + h - 0.62), 9.64, 0.62, boxstyle='round,pad=0.04',
                                       fc=ec, ec='none', alpha=0.14, zorder=2))
-        ax_b.text(0.42, y0 + h - 0.30, hdr, va='center', ha='left', fontsize=7.7, fontweight='bold', color=ec, zorder=3)
-        ax_b.text(5.0, y0 + 1.22, eq_str, va='center', ha='center', fontsize=8.1, color='#111111', zorder=3)
-        ax_b.text(0.42, y0 + 0.40, foot, va='center', ha='left', fontsize=7.0, color='#2C3E50', fontweight='bold', zorder=3)
+        ax_b.text(0.42, y0 + h - 0.30, hdr, va='center', ha='left', fontsize=7.5, fontweight='bold', color=ec, zorder=3)
+        ax_b.text(5.0, y0 + 1.34, eq_str, va='center', ha='center', fontsize=8.0, color='#111111', zorder=3)
+        ax_b.text(5.0, y0 + 0.46, foot, va='center', ha='center', fontsize=6.7, color='#2C3E50',
+                  fontweight='bold', linespacing=1.22, zorder=3)
 
     # -------------------------------------------------------------------------
     # Panel c: Strictly Qualitative Physical Schematic of Degeneracy-Bipolar Shift

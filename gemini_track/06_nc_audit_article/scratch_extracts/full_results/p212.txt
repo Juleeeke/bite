@@ -1,0 +1,172 @@
+=== PID 212 | 2024 | Muhammed Yilmaz | 10.1021/acsami.3c19309 | BST_2024_10.1021_acsami.3c19309.pdf (11 pp) ===
+--- [Page 1] ---
+synthesis process, some of the TE materials are not reproducible.
+nontoxic, scalable, and highly reproducible paint-based TE module
+conductivity of the paint TE material is controlled by the
+concentration of graphite and sodium silicate, while the Seebeck
+withstand an operating temperature of up to 160 °C. At a temperature of 57 °C, the highest power factors of the as-synthesized
+n- and p-type TE paints are 1.34 and 1.42 μW/(cm K2), respectively. It is also found that the TE module can have a higher output
+voltage when the cold side of the TE module is allowed to float in the air in comparison to that when it is in contact with the human
+temperature gradient of 30 °C, a maximum output power of 6.8 μW is attained.
+dimensionless form, it is given as zT = S2σT/k,8,9 where S is
+the Seebeck coefficient, σ is the electrical conductivity, T is the
+absolute temperature, and k is the total thermal conductivity.
+cross-plane configuration, where the TE legs are perpendicular
+stability,16,17 and the production process is both reproducible
+--- [Page 2] ---
+Since the graphite traces have high electrical conductivity and
+very low Seebeck coefficient,24,25 the power factor of the TEG
+Seebeck coefficient and lower thermal conductivity in
+comparison with that of the graphite trace TE paints.26
+generated a maximum power factor of 223 μW m−1 K−2.31
+comparison with that of organic TE paints. Generally,
+conductivity and durability should be chosen to enable the TE
+Figure 1. Paint-based TEG: (a) paint-based TE material, (b) brush painting the TE legs, (c) painted TE legs on a paper substrate, (d)
+--- [Page 3] ---
+and highly reproducible paint-based TE module for converting
+conductivity of the TE material. Sodium silicate is also a cheap
+many surfaces. Thus, the electrical conductivity can be
+controlled by the amounts of graphite and sodium silicate,
+whereas the Seebeck coefficient can be controlled by the n-
+nontoxic, scalable, and highly reproducible. These features
+compacted on the paper to reduce the gaps between the
+p-type) were used for Seebeck and electrical resistivity
+measurement (ZEM-3 Ulvac Co.). Hall effect measurements
+were performed at room temperature (DX-50 Hall System
+in Figure 1a−e, while Figure 1f shows a typical measurement
+strip heater on the back side is shown in Figure 2a−c, while
+Figure 2d presents the measurement of an open-circuit voltage.
+Seebeck coefficient, Th is the hot side temperature, Tc is the
+Figure 2. Paint-based TEG: (a) front view, (b) lateral view, (c) back view, and (d) measurement of open-circuit voltage.
+--- [Page 4] ---
+electrical conductivity was determined with the optimization of
+silicate, hall coefficient and electrical conductivity measure-
+ments were performed as shown in Table 1.
+As can be seen in Table 1, both carrier mobility and
+electrical conductivity increase as the sodium silicate decreases
+electrical conductivity of the paint. When the sodium silicate is
+high Seebeck coefficient and electrical conductivity, as shown
+in Table 2. As seen in Table 2, the optimum concentration of
+57 °C. Figure 3a presents the variation of the Seebeck
+Seebeck coefficient monotonically increases with an increase in
+temperature; for example, the Seebeck coefficient is −86 μV/K
+at room temperature and increases to −150 μV/K at 57 °C. In
+Figure 3b, the electrical conductivity also increases with an
+increase in the temperature. A maximum electrical conductivity
+of 63 S/cm is obtained at a maximum temperature of 57 °C.
+Figure 3c presents the power factor of the n-type TE paint and
+is derived from the product of the square of the Seebeck
+coefficient and the electrical conductivity (S2σ). It can be seen
+that the power factor increases with the increase in
+temperature, because both the Seebeck coefficient and the
+electrical conductivity increase with the temperature. From
+room temperature to 57 °C, the power factor increases from
+0.1 to 1.34 μW/(cm K2). This result indicates that the n-type
+Figure 4a shows the variation of the Seebeck coefficient of
+increases from 25 to 57 °C, the Seebeck coefficient increases
+from 141 to 147 μV/K. The electrical conductivity of the p-
+temperature as shown in Figure 4b. At the maximum
+temperature of 57 °C, the highest electrical conductivity of
+66.4 S/cm is obtained; this value is slightly higher than that of
+power factor increases with the increase in temperature due to
+4c. The highest power factor of 1.43 μW/(cm K2) is obtained
+at the highest temperature of 57 °C. The power factor is higher
+The temperature dependence of the Seebeck coefficient and
+electrical conductivity tends to exhibit opposite trends. In
+other words, while electrical conductivity tends to increase
+with temperature, the Seebeck coefficient shows a tendency to
+compounds demonstrate an increase in both the Seebeck
+coefficient and electrical conductivity with temperature. The
+shown in Table 1, which illustrates the impact of sodium
+silicate-graphite ratios on electrical conductivity, mobility, and
+carrier density, it is observed that the graphite ratio plays a
+Table 1. Hall Measurements of Different Concentrations of Graphite and Sodium Silicate
+Hall coefficient
+carrier concentration
+carrier mobility
+[cm2/(V s)]
+electrical conductivity
+(S/cm)
+Table 2. Optimization of the Concentration of Sodium
+(S/cm)
+Seebeck
+(μV/K)
+power factor
+[μW/(cm K2)]
+(S/cm)
+Seebeck
+(μV/K)
+power factor
+[μW/(cm K2)]
+--- [Page 5] ---
+significant role in the increase in electrical conductivity, while
+Seebeck coefficient (see in Table 2). The SEM images along
+conductivity can be associated with the semiconducting
+temperature, the thermally induced carrier density originating
+increase in the Seebeck coefficient can be related to the
+scattering or trapping of low-energy carriers within the
+increased charged carrier density at the cluster boundaries
+microscopy) and temperature-dependent Hall measurement
+SEM analyses. Figure 5a,b shows the PXRD pattern obtained
+consistent with the literature; the main peaks of Figure 5a
+0874), while Figure 5b reflects the natural crystal structures of
+Figure 6a,b presents the scanning electron microscopy−
+bipolar plate for proton exchange membrane in fuel cells.
+the layer, thus not only enhancing the electrical conductivity
+Figure 6, SEM images and the color map demonstrate that the
+Figure 3. Transport properties of the n-type paint-based TE material: (a) Seebeck coefficient, (b) electrical conductivity, and (c) power factor.
+--- [Page 6] ---
+by looking at Figure 7a,b where the hot side of the TEG is
+and a thermal camera is used to record the temperatures. Even
+Figure 4. Transport properties of the p-type paint-based TE material: (a) Seebeck coefficient, (b) electrical conductivity, and (c) power factor.
+Figure 5. PXRD graphs: (a) p-type Sb1.5Bi0.5Te3 and (b) n-type 2% Cu−Bi2Te2.7Se0.3.
+--- [Page 7] ---
+module can be operated at higher temperatures repeatedly for
+a long period of time. Figure 7c shows the variation of the
+can be seen in Figure 8: (a) hand, (b) neck, (c) leg, and (d)
+voltage is measured, as shown in Figure 8e; it can be seen that
+air, in comparison with when the cold side is in contact with
+comparison with the latter case. The performance is expected
+measurements in Figure 8e were carried out in a laboratory at a
+Figure 6. SEM analysis: (a) p-type Sb1.5Bi0.5Te3 and (b) n-type 2% Cu−Bi2Te2.7Se0.3.
+Figure 7. (a) Thermal image of the paint-based TEG at a low temperature, (b) thermal image of the paint-based TEG at a high temperature, and
+--- [Page 8] ---
+were repeated outdoors in the winter of Istanbul, Turkey, with
+Figure 9a. As expected, the output performance increases with
+powers are 1.19, 3.77, and 6.8 μW for the temperature
+reproducible, and can be easily applied to many surfaces,
+A cycle bending test was carried out on the paint-based TEG
+as shown in Figure 9b. This is to determine the suitability of
+based TEG is expected to undergo bending cycles, and that
+Figure 8. Application of the paint-based TEG: (a) wrist, (b) neck, (c) leg, and (d) palm and (e) open-circuit voltage.
+--- [Page 9] ---
+internal resistance varies with the bending cycle, then the TEG
+at the nth bending cycle is given in Figure 9b where the
+internal resistance with the bending cycle is negligible even
+after 300 cycles. This shows that the paint-based TEG is
+Table 3 displays the performance comparison of paper-based
+geometry of the TE legs. The data in Table 3 shows that TEGs
+Chalcogenides contribute to high Seebeck coefficients and
+relatively low thermal conductivity near room temperature,
+while the addition of graphite enhances electrical conductivity.
+and highly reproducible paint-based TEG for heat energy
+• The highest power factors of the as-synthesized n- and
+p-type TE paints are 1.34 μW/(cm K2) and 1.42 μW/
+float in the air in comparison to when it is in contact
+corresponding output power of 1.19, 3.77, and 6.8 μW is
+Figure 9. (a) Output performance of the paint-based TEG. (b) Variation of the internal resistance with bending cycle.
+Table 3. Performance Comparison of Paper-Based TEGs
+N_VTE [μV/(K pair)]
+MWCNT and C-CNF41
+--- [Page 10] ---
+Mohaddes, F.; Ramesh, V. P.; Sargolzaeiaval, Y.; Snouwaert, N.;
+Özturk, M. C.; Vashaee, D. Review of Wearable Thermoelectric
+Tang, X.; Uher, C. Lower Thermal Conductivity and Higher
+Thermoelectric Generators Using Ag2Se Films with Large Carrier
+Mobility. Nano Energy 2021, 87, 106223.
+Generator with High Seebeck Coefficients Made from Polymer
+Misra, V.; Vashaee, D.; Dickey, M. D.; Ozturk, M. C. Flexible
+Thermal Conductivity Silicone Filler. npj Flexible Electron. 2021, 5
+--- [Page 11] ---
+Mangavati, S. Enhancement of Power Factor of Screen Printed
+Seebeck Coefficient and Electrical Conductivity in ZnSnO by the

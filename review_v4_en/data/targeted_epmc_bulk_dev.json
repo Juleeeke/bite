@@ -1,0 +1,407 @@
+[
+  {
+    "doi": "10.1002/advs.78266",
+    "pmcid": "PMC13672693",
+    "year": 2026,
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "title": "Interfacial Reconstruction Enables Enhanced Thermoelectric Performance in Bismuth Telluride-Based Alloys.",
+    "abstract": "Bismuth telluride-based alloys are the benchmark thermoelectric materials for near-room-temperature power generation and solid-state cooling, yet further performance improvements through conventional optimization strategies remain challenging. Here, we introduce an interfacial reconstruction strategy by incorporating SnSe into Bi0.4Sb1.6Te3. Interdiffusion and chemical reconstruction at the Bi0.4Sb1.6Te3/SnSe heterointerfaces synergistically regulate charge-carrier transport and phonon scattering. As a result, the optimized composite achieves a peak dimensionless figure of merit (ZT) of \u223c1.38 at 363\u00a0K and an average ZT of \u223c1.25 across 303-423 K. Moreover, a single-leg thermoelectric device fabricated from this material delivers an energy conversion efficiency of \u223c6.47% under a temperature difference of 200 K. These results establish interfacial reconstruction as a simple and effective approach to improving the thermoelectric performance of bismuth telluride-based alloys.",
+    "in53": false
+  },
+  {
+    "doi": "10.1016/j.isci.2026.115544",
+    "pmcid": "PMC13091770",
+    "year": 2026,
+    "journal": "iScience",
+    "title": "Cold-press sintering and particle-size engineering of Bi0.3Sb1.7Te3 for enhanced thermoelectric performance.",
+    "abstract": "Microstructural engineering is a crucial approach to improving the conversion efficiency of thermoelectric materials and enabling their broad application. In this study, Bi0.3Sb1.7Te3 samples were fabricated via cold pressing, hot pressing, and combined cold/hot pressing, each followed by vacuum sintering, allowing for a systematic comparison of the effect of processing on thermoelectric properties. The cold-press sintered sample exhibited excellent Seebeck coefficient and electrical conductivity. Furthermore, combining particle size control through ball milling and centrifugation with the cold-press sintering process significantly enhanced the TE performance. The sample with an average particle size of \u223c200 nm achieved a high ZT of 1.18 at 300 K, attributed to the enhancement of the Seebeck coefficient by filtering of low energy charge carriers and the reduction of thermal conductivity through interface scattering. These findings highlight the pivotal role of microstructural engineering through powder processing in optimizing the near-room-temperature performance of Bi0.3Sb1.7Te3, providing guidance for further enhancement of p-type Bi-Sb-Te thermoelectrics.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/s41467-025-62611-2",
+    "pmcid": "PMC12357899",
+    "year": 2025,
+    "journal": "Nature communications",
+    "title": "Ultrahigh thermoelectricity obtained in classical BiSbTe alloy processed under super-gravity.",
+    "abstract": "Thermoelectric materials allow direct conversion between heat and electricity and may be useful for power generation or solid-state refrigeration. However, improving thermoelectric performance is challenging because of the strong coupling between the electrical and thermal transport properties. We demonstrate a new super-gravity-field re-melting fabrication technology that synergistically optimizes the thermoelectric performance. Using a super-gravity field, the brittle (Bi,Sb)2Te3 alloy undergoes unusual plastic deformation and forms mounts of microstructure defects, which is rarely observed in common fabrication process. As a result, the microstructure reconstruction and carrier concentration optimization were simultaneously realized, resulting in an ultra-low lattice thermal conductivity of 1.91 in the BiSbTe alloy. The strong enhancement of thermoelectric properties was validated in a thermoelectric module with high conversion efficiency of 6.4% and corresponding output power density of 0.34\u2009W/cm2 when subjected to a temperature difference of 185\u2009K. This work highlights a new super-gravity strategy to achieve a high thermoelectric performance, which may be applicable to other thermoelectric materials.",
+    "in53": true
+  },
+  {
+    "doi": "10.1002/smll.74188",
+    "pmcid": "PMC13568885",
+    "year": 2026,
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "title": "Mechanically Robust Dicing-Free Thermoelectric Module Fabrication Using Anion-Cation co-Doped Bismuth Tellurides.",
+    "abstract": "We present a thermoelectric performance enhancement by anion-cation co-doping in p-type bismuth tellurides with a cost-effective and mechanically robust thermoelectric module fabrication process. Polycrystalline (BST)1 - x(NaCl)x (0 \u2264 x \u2264 5.0 mol%) samples were synthesized via melting and hot-press sintering, and their anisotropic transport properties were investigated. At low NaCl concentrations, Na+ and Cl- act as effective substitutional dopants, optimizing carrier concentration and mobility while suppressing bipolar thermal conduction via local lattice strain. At higher NaCl contents, nanoscale precipitates form, providing additional phonon scattering without degrading electronic transport. Consequently, a maximum ZT \u2248 1.49 at 350 K and an average ZTavg \u2248 1.4(300-425 K) were achieved. In parallel, a mechanically robust module architecture using an electrically insulating, low-thermal-conductivity PEEK support eliminates wafering and dicing processes. A 31-pair module fabricated with optimized p-type (BST)1 - x(NaCl)x and n-type (CuI)0.3\u2005Bi2\u2005Te2.7\u2005Se0.3 materials exhibit competitive thermoelectric performance to that of commercial Bi2\u2005Te3-based modules. These results demonstrate a pathway toward economically competitive and mechanically robust next-generation thermoelectric modules.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma17235751",
+    "pmcid": "PMC11642318",
+    "year": 2024,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Modulation of BixSb2-xTe3 Alloy Application Temperature via Optimizing Material Composition.",
+    "abstract": "Bi2Te3-based alloys are representatively commercialized thermoelectric materials for refrigeration and power generation. Refrigeration mainly utilizes thermoelectric properties near room temperature, while the power generation temperature is relatively high. However, it is difficult for bismuth telluride to maintain good thermoelectric properties throughout the entire temperature range of 300-500 K. Herein, a series of BixSb2-xTe3 alloys with different Bi contents were prepared by a simple preparation method and systematically investigated, and their best application temperature range was found. The Bi content can modulate carrier concentration and band gap, and the maximum dimensionless figure of merit (ZT) value of BixSb2-xTe3 can be achieved in the corresponding application temperature range. The maximum ZT of Bi0.3Sb1.7Te3 with a Bi content equal to 0.3 reaches 1.14 at 400 K, and the average ZT is 1.06 in the range of 300-500 K, which is suitable for both power generation and refrigeration. Therefore, power generation technologies with higher application temperatures should be selected from BixSb2-xTe3 materials with Bi content less than 0.3, and refrigeration technologies with lower application temperatures should be selected with Bi content greater than 0.3. This work provides experimental guidance for finding the composition of Bi2Te3-based alloys in scientific research and practical applications.",
+    "in53": true
+  },
+  {
+    "doi": "10.1093/nsr/nwae329",
+    "pmcid": "PMC11495490",
+    "year": 2024,
+    "journal": "National science review",
+    "title": "Strong and efficient bismuth telluride-based thermoelectrics for Peltier microcoolers.",
+    "abstract": "Thermoelectric Peltier coolers (PCs) are being increasingly used as temperature stabilizers for optoelectronic devices. Increasing integration drives PC miniaturization, requiring thermoelectric materials with good strength. We demonstrate a simultaneous gain of thermoelectric and mechanical performance in (Bi, Sb)2Te3, and successfully fabricate micro PCs (2\u00a0\u00d7\u00a02\u00a0mm2 cross-section) that show excellent maximum cooling temperature difference of 89.3\u00a0K with a hot-side temperature of 348\u00a0K. A multi-step process involving annealing, hot-forging and composition design, is developed to modify the atomic defects and nano- and microstructures. The peak ZT is improved to \u223c1.50 at 348\u00a0K, and the flexural and compressive strengths are significantly enhanced to \u223c140\u00a0MPa and \u223c224\u00a0MPa, respectively. These achievements hold great potential for advancing solid-state refrigeration technology in small spaces.",
+    "in53": false
+  },
+  {
+    "doi": "10.1002/smsc.202400284",
+    "pmcid": "PMC12245113",
+    "year": 2025,
+    "journal": "Small science",
+    "title": "Nanocomposite Strategy toward Enhanced Thermoelectric Performance in Bismuth Telluride.",
+    "abstract": "Bismuth telluride-based thermoelectric (TE) materials have been commercially applied in near-room temperature refrigeration. However, enhancing their TE performance remains crucial for expanding their application fields. Nanocomposite strategy has been widely reported as an effective approach to improving the TE performance of bismuth telluride-based materials. In this review, the nanoinclusions are categorized into different groups, including nonmetallic hard nanoparticles, metallic nanoparticles, compounds with low thermal conductivity, and low-dimensional materials. A comprehensive overview of relevant researches and present typical cases and recent advancements is provided. It is worth noting that nonmetallic hard nanoparticles are most widely used for reinforcing bismuth telluride-based materials; the noticeable enhancement can be attributed to the interfaces that induce phonon scattering to reduce lattice thermal conductivity as well as multiple scattering effects along with energy filtering to increase the Seebeck coefficient. Although there exist challenges in terms of interface characterization and dispersion improvement for nanoinclusions, it is undeniable that the nanocomposite strategy offers a viable pathway to enhance the TE performance of bismuth telluride-based materials. Therefore, further exploration in this direction is warranted to promote the development and application of TE technology at near-room temperature.",
+    "in53": false
+  },
+  {
+    "doi": "10.1016/j.isci.2026.116977",
+    "pmcid": "PMC13524735",
+    "year": 2026,
+    "journal": "iScience",
+    "title": "Electrodeposited Bi2Te3-carbon black nanocomposites with enhanced thermoelectric and mechanical properties.",
+    "abstract": "Thermoelectric thin films based on bismuth telluride (Bi2Te3) are widely used for room temperature energy harvesting, but improving electrical, thermal, and mechanical properties simultaneously remains challenging. In this study, Bi2Te3-carbon black nanoparticle nanocomposite films were synthesized by electrodeposition and then systematically characterized. Porous carbon black nanoparticle incorporation increased electrical conductivity to 1,418 S cm-1, more than double that of pristine Bi2Te3, while maintaining competitive Seebeck coefficients, leading to a 15% enhancement in power factor. Thermal conductivity decreased by over 50% due to the enhanced phonon scattering from nanoparticle interfaces and reduced grain size, resulting in a more than 3-fold increase in figure of merit. In addition, the films exhibited improved micromechanical properties, with hardness and elastic modulus increasing by approximately 1.25 and 2 times, respectively. These results demonstrate a scalable strategy to develop mechanically robust, high-performance thermoelectric films for microscale waste-heat energy harvesting.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/s41467-025-66578-y",
+    "pmcid": "PMC12749814",
+    "year": 2025,
+    "journal": "Nature communications",
+    "title": "Hidden in plain heat: anomalous Lorenz number in the thermoelectric alloy Bi0.4Sb1.6Te3.",
+    "abstract": "Ternary and quaternary alloys based on Bi2Te3 remain to date the most efficient materials for thermoelectric cooling around room temperature. Among the various strategies developed over the last decades to further enhance their performance, nanostructuration induced by melt-spinning has proven to be effective, yielding higher values of the dimensionless thermoelectric figure of merit, attributed primarily to a significant decrease in the lattice thermal conductivity \u03baL . Here, we present measurements of the total thermal conductivity \u03ba of two polycrystalline samples of the alloy Bi0.4Sb1.6Te3 prepared by conventional powder metallurgy and melt-spinning at low temperatures and under high magnetic fields of up to 14\u2009T that challenge this view. By directly accessing \u03baL without relying on the Wiedemann-Franz law, we show that both samples exhibit a similar \u03baL(T) dependence below \u223c70\u2009K. The difference with the \u03baL(T) dependences predicted by this simple law is tied to anomalously low Lorenz number L , the values and temperature dependence of which are shaped by inelastic scattering processes that relax charge and energy flows in an inequivalent manner. Not captured by conventional transport models, the finite-temperature, downward deviations of L(T) are successfully reproduced by a theoretical model that includes inelastic electron-electron and electron-optical phonon scattering. These findings show that the melt-spinning-induced nanostructuration has a weaker influence on \u03baL than previously thought, and pave the way to a better understanding of the deviations from the Wiedemann-Franz law reported in a growing number of complex thermoelectric materials.",
+    "in53": true
+  },
+  {
+    "doi": "10.3390/ma17020318",
+    "pmcid": "PMC10820907",
+    "year": 2024,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Effect of Starting Powder Particle Size on the Thermoelectric Properties of Hot-Pressed Bi0.3Sb1.7Te3 Alloys.",
+    "abstract": "P-type Bi0.3Sb1.7Te3 polycrystalline pellets were fabricated using different methods: melting and mechanical alloying, followed by hot-press sintering. The effect of starting powder particle size on the thermoelectric properties was investigated in samples prepared using powders of different particle sizes (with micro- and/or nano-scale dimensions). A peak ZT (350 K) of ~1.13 was recorded for hot-pressed samples prepared from mechanical alloyed powder. Moreover, hot-pressed samples prepared from \u226445 \u03bcm powder exhibited similar ZT (~1.1). These high ZT values are attributed both to the presence of high-density grain boundaries, which reduced the lattice thermal conductivity, as well as the formation of antisite defects during milling and grinding, which resulted in lower carrier concentrations and higher Seebeck coefficient values. In addition, Bi0.3Sb1.7Te3 bulk nanocomposites were fabricated in an attempt to further reduce the lattice thermal conductivity. Surprisingly, however, the lattice thermal conductivity showed an unexpected increasing trend in nanocomposite samples. This surprising observation can be attributed to a possible overestimation of the lattice thermal conductivity component by using the conventional Wiedemann-Franz law to estimate the electronic thermal conductivity component, which is known to occur in nanocomposite materials with significant grain boundary electrical resistance.",
+    "in53": false
+  },
+  {
+    "doi": "10.1002/advs.75529",
+    "pmcid": "PMC13335580",
+    "year": 2026,
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "title": "Coupled Vacancy and Phonon-Scattering Engineering Drive Defect Evolution Toward Multifunctional High-Performance Bi2Te3 Thermoelectrics.",
+    "abstract": "Thermoelectric (TE) materials with high-efficiency solid-state cooling and low-grade heat harvesting are crucial for sustainable energy technologies. Although Bi2Te3-based compounds remain the only commercially viable near-room-temperature TE system, their deployment is still constrained by moderate conversion efficiency, limited mechanical robustness, and restricted multifunctionality. Here, we propose a dual-regulation strategy that integrates intermetallic ZnSb and Se dopants to synergistically modulate carrier and phonon transport in Bi0.4Sb1.6Te3.01. ZnSb incorporation compensates for Sb vacancies, suppresses Te volatilization, and decreases carrier concentration, thereby enhancing the Seebeck coefficient and power factor. Concurrently, Se doping introduces hierarchical phonon-scattering centers and induces swapped-bilayer configurations near twin boundaries, strengthening interlayer coupling and improving mechanical integrity. The optimized Bi0.4Sb1.6Te2.97Se0.04 + 0.15% ZnSb achieves a peak zT of \u223c1.51 at 353\u00a0K and an average zT of \u223c1.47 below 403\u00a0K, together with high Vickers hardness (\u223c97\u00a0Hv) and compressive strength (\u223c188\u00a0MPa). A finite-element-optimized multifunctional device further delivers a maximum cooling temperature difference of \u223c70\u00a0K at 303\u00a0K and a power-generation efficiency of \u223c7.1% under a 208\u00a0K temperature gradient, with exceptional stability under room-temperature wearable conditions. This study establishes a scalable design framework linking atomic-scale defect manipulation to device-level performance for practical, multifunctional Bi2Te3-based thermoelectrics.",
+    "in53": false
+  },
+  {
+    "doi": "10.1002/advs.202512417",
+    "pmcid": "PMC12622560",
+    "year": 2025,
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "title": "Cu3SbSe3-Alloying-Induced High Thermoelectric Performance and Mechanical Robustness in Bi2Te3-Based Thermoelectric Materials.",
+    "abstract": "Bi2Te3-based thermoelectric materials remain the only commercially viable candidates for low-grade waste heat recovery. However, their moderate thermoelectric performance and limited mechanical robustness constrain broader industrial applications. Here, a synergistic enhancement of both the thermoelectric and mechanical properties of Bi0.4Sb1.6Te3.01 is demonstrated by alloying with Cu3SbSe3 via high\u2011energy ball milling followed by hot pressing. This approach optimizes carrier concentration and reduces microscale porosity, yielding a significant improvement in the power factor across the entire temperature range. Simultaneously, the introduction of stacking faults and dislocations intensifies phonon scattering, effectively suppressing lattice thermal conductivity. As a result, the optimized sample achieves a peak zT of \u22481.45 at 378\u00a0K and an average zT of \u22481.3 over 303-503\u00a0K. Its mechanical properties are also substantially enhanced, with a Vickers hardness of 96\u00a0Hv and a compressive strength of 187\u00a0MPa. A 7\u2011pair thermoelectric device fabricated from the optimized material delivers a maximum conversion efficiency of \u22486.9% at a temperature difference of 182\u00a0K. This work highlights the efficacy of combining microstructural engineering with strategic alloying as a promising route to advance both the thermoelectric and mechanical performance of Bi2Te3\u2011based materials.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/s41467-023-43879-8",
+    "pmcid": "PMC10700503",
+    "year": 2023,
+    "journal": "Nature communications",
+    "title": "Performance boost for bismuth telluride thermoelectric generator via barrier layer based on low Young's modulus and particle sliding.",
+    "abstract": "The lack of desirable diffusion barrier layers currently prohibits the long-term stable service of bismuth telluride thermoelectric devices in low-grade waste heat recovery. Here we propose a new design principle of barrier layers beyond the thermal expansion matching criterion. A titanium barrier layer with loose structure is optimized, in which the low Young's modulus and particle sliding synergistically alleviates interfacial stress, while the TiTe2 reactant enables metallurgical bonding and ohmic contact between the barrier layer and the thermoelectric material, leading to a desirable interface characterized by high-thermostability, high-strength, and low-resistivity. Highly competitive conversion efficiency of 6.2% and power density of 0.51\u2009W\u2009cm-2 are achieved for a module with leg length of 2\u2009mm at the hot-side temperature of 523\u2009K, and no degradation is observed following operation for 360\u2009h, a record for stable service at this temperature, paving the way for its application in low-grade waste heat recovery.",
+    "in53": false
+  },
+  {
+    "doi": "10.1002/advs.202200432",
+    "pmcid": "PMC9108614",
+    "year": 2022,
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "title": "Nanotwins Strengthening High Thermoelectric Performance Bismuth Antimony Telluride Alloys.",
+    "abstract": "Bi2 Te3 based thermoelectric alloys have been commercialized in solid-state refrigeration, but the poor mechanical properties restrict their further application. Nanotwins have been theoretically proven to effectively strengthen these alloys and could be sometimes constructed by strong deformation during synthesis. However, the obscure underlying formation mechanism restricts the feasibility of twin boundary engineering on Bi2 Te3 based materials. Herein, thorough microstructure characterizations are employed on a series of Bi0.4 Sb1.6 Te3+ \u03b4 alloys to systematically investigate the twins' formation mechanism. The results show that the twins belong to the annealing type formed in the sintering process, which is sensitive to Te deficiency, rather than the deformation one. The Te deficiency combined with mechanical deformation is prerequisite for constructing dense nanotwins. By reducing the \u03b4 below -0.01 and undergoing strong deformation, samples with a high density of nanotwins are obtained and exhibit an ultrahigh compressive strength over 250\u00a0MPa, nearly twice as strong as the previous record reported in hierarchical nanostructured (Bi, Sb)2 Te3 alloy. Moreover, benefitting from the suppressed intrinsic excitation, the average zT value of this robust material could reach near 1.1 within 30-250\u00a0\u00b0C. This work opens a new pathway to design high-performance and mechanically stable Bi2 Te3 based alloys for miniature device development.",
+    "in53": true
+  },
+  {
+    "doi": "10.1002/advs.202400870",
+    "pmcid": "PMC11187870",
+    "year": 2024,
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "title": "Synergistic Combination of Sb2Si2Te6 Additives for Enhanced Average ZT and Single-Leg Device Efficiency of Bi0.4Sb1.6Te3-based Composites.",
+    "abstract": "Thermoelectric materials are highly promising for waste heat harvesting. Although thermoelectric materials research has expanded over the years, bismuth telluride-based alloys are still the best for near-room-temperature applications. In this work, a \u224838% enhancement of the average ZT (300-473\u00a0K) to 1.21 is achieved by mixing Bi0.4Sb1.6Te3 with an emerging thermoelectric material Sb2Si2Te6, which is significantly higher than that of most BiySb2-yTe3-based composites. This enhancement is facilitated by the unique interface region between the Bi0.4Sb1.6Te3 matrix and Sb2Si2Te6-based precipitates with an orderly atomic arrangement, which promotes the transport of charge carriers with minimal scattering, overcoming a common factor that is limiting ZT enhancement in such composites. At the same time, high-density dislocations in the same region can effectively scatter the phonons, decoupling the electron-phonon transport. This results in a \u224856% enhancement of the thermoelectric quality factor at 373 K, from 0.41 for the pristine sample to 0.64 for the composite sample. A single-leg device is fabricated with a high efficiency of 5.4% at \u0394T = 164 K further demonstrating the efficacy of the Sb2Si2Te6 compositing strategy and the importance of the precipitate-matrix interface microstructure in improving the performance of materials for relatively low-temperature applications.",
+    "in53": true
+  },
+  {
+    "doi": "10.3390/ma14174870",
+    "pmcid": "PMC8432709",
+    "year": 2021,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Development of High-Performance Thermoelectric Materials by Microstructure Control of P-Type BiSbTe Based Alloys Fabricated by Water Atomization.",
+    "abstract": "Developing inexpensive and rapid fabrication methods for high efficiency thermoelectric alloys is a crucial challenge for the thermoelectric industry, especially for energy conversion applications. Here, we fabricated large amounts of p-type Cu0.07Bi0.5Sb1.5Te3 alloys, using water atomization to control its microstructure and improve thermoelectric performance by optimizing its initial powder size. All the water atomized powders were sieved with different aperture sizes, of 32-75 \u03bcm, 75-125 \u03bcm, 125-200 \u03bcm, and -1 cm-1 was obtained for the 125-200 \u03bcm samples due to their large grain sizes and subsequent high mobility. The Seebeck coefficient slightly increased with decreasing particle size due to scattering of carriers at fine grain boundaries. The higher power factor values of 4.20, 4.22 \u00d7 10-3 W/mk2 were, respectively, obtained for large powder specimens, such as 125-200 \u03bcm and 75-125 \u03bcm, due to their higher electrical conductivity. In addition, thermal conductivity increased with increasing particle size due to the improvement in carriers and phonons transport. The 75-125 \u03bcm powder specimen exhibited a relatively high thermoelectric figure of merit, ZT of 1.257 due to this higher electric conductivity.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/s41467-023-40648-5",
+    "pmcid": "PMC10427716",
+    "year": 2023,
+    "journal": "Nature communications",
+    "title": "Improved figure of merit (z) at low temperatures for superior thermoelectric cooling in Mg3(Bi,Sb)2.",
+    "abstract": "The low-temperature thermoelectric performance of Bi-rich n-type Mg3(Bi,Sb)2 was limited by the electron transport scattering at grain boundaries, while removing grain boundaries and bulk crystal growth of Mg-based Zintl phases are challenging due to the volatilities of elemental reactants and their severe corrosions to crucibles at elevated temperatures. Herein, for the first time, we reported a facile growth of coarse-grained Mg3Bi2-xSbx crystals with an average grain size of ~800\u2009\u03bcm, leading to a high carrier mobility of 210 cm2\u2009\u00b7\u2009V-1\u2009\u00b7\u2009s-1 and a high z of 2.9\u2009\u00d7\u200910-3\u2009K-1 at 300\u2009K. A [Formula: see text]T of 68\u2009K at Th of 300\u2009K, and a power generation efficiency of 5.8% below 450\u2009K have been demonstrated for Mg3Bi1.5Sb0.5- and Mg3Bi1.25Sb0.75-based thermoelectric modules, respectively, which represent the cutting-edge advances in the near-room temperature thermoelectrics. In addition, the developed grain growth approach can be potentially extended to broad Zintl phases and other Mg-based alloys and compounds.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma14112993",
+    "pmcid": "PMC8203093",
+    "year": 2021,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Effect of Powder Heat Treatment on Chemical Composition and Thermoelectric Properties of Bismuth Antimony Telluride Alloys Fabricated by Combining Water Atomization and Spark Plasma Sintering.",
+    "abstract": "In this work, Bi0.5Sb1.5Te3 materials were produced by an economically viable and time efficient water atomization process. The powder samples were heat treated at different temperatures (673 K, 723 K, 743 K, 773 K, 803 K, and 823 K) followed by spark plasma sintering (SPS). It was found that the Te evaporated slightly at 723 K and 743 K and became dominated at 773 K, 803 K, and 823 K, which severely influences the thermoelectric properties. The electrical conductivity was significantly improved for over 803 K heat treated samples due to the remarkable improvement in hole concentration. The power factor values for the 803 K and 823 K samples were significantly larger at T > 350 K compared to other samples. Consequently, the peak ZT of 0.92 at 350 K was obtained for the 803 K sample, which could be useful in commercial thermoelectric power generation.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma14030536",
+    "pmcid": "PMC7865327",
+    "year": 2021,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Synthesis of Uniformly Sized Bi0.5Sb1.5Te3.0 Nanoparticles via Mechanochemical Process and Wet-Milling for Reduced Thermal Conductivity.",
+    "abstract": "In this study, Bi0.5Sb1.5Te3.0 (BST) nanoparticles (NPs) with high crystallinities were synthesized via a mechanochemical process (MCP). X-ray diffraction (XRD), and Raman and X-ray photoelectron spectroscopy (XPS) spectra of the BST NPs showed that the Bi, Sb, and Te powders successfully formed BiSbTe phase and transmission electron microscopy (TEM) images, verifying the high crystallinity and smaller size, albeit agglomerated. The as-synthesized BST NPs with agglomerated clusters were ground into smaller sizes of approximately 41.8 nm with uniform distribution through a simple wet-milling process during 7 days. The thermal conduction behaviors of bulk alloys fabricated by spark plasma sintering (SPS) of the BST NPs were studied by comparing those of samples fabricated from as-synthesized BST NPs and a BST ingot. The thermal conductivities (\u03ba) of the BST nanocomposites were significantly reduced by introducing BST NPs with smaller grain sizes and finer distributions in the temperature range from 300 to 500 K. The BST nanocomposites fabricated from wet-milled BST NPs offered ultralow \u03ba values of 0.84 W m-1 K-1 at approximately 398 K.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma14247567",
+    "pmcid": "PMC8704284",
+    "year": 2021,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Investigation of Phase Segregation in p-Type Bi0.5Sb1.5Te3 Thermoelectric Alloys by In Situ Melt Spinning to Determine Possible Carrier Filtering Effect.",
+    "abstract": "One means of enhancing the performance of thermoelectric materials is to generate secondary nanoprecipitates of metallic or semiconducting properties in a thermoelectric matrix, to form proper band bending and, in turn, to induce a low-energy carrier filtering effect. However, forming nanocomposites is challenging, and proper band bending relationships with secondary phases are largely unknown. Herein, we investigate the in situ phase segregation behavior during melt spinning with various metal elements, including Ti, V, Nb, Mo, W, Ni, Pd, and Cu, in p-type Bi0.5Sb1.5Te3 (BST) thermoelectric alloys. The results showed that various metal chalcogenides were formed, which were related to the added metal elements as secondary phases. The electrical conductivity, Seebeck coefficient, and thermal conductivity of the BST composite with various secondary phases were measured and compared with those of pristine BST alloys. Possible band alignments with the secondary phases are introduced, which could be utilized for further investigation of a possible carrier filtering effect when forming nanocomposites.",
+    "in53": true
+  },
+  {
+    "doi": "10.3390/ma14102506",
+    "pmcid": "PMC8151586",
+    "year": 2021,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Phonon Scattering and Suppression of Bipolar Effect in MgO/VO2 Nanoparticle Dispersed p-Type Bi0.5Sb1.5Te3 Composites.",
+    "abstract": "Bismuth-Telluride-based compounds are unique materials for thermoelectric cooling applications. Because Bi2Te3 is a narrow gap semiconductor, the bipolar diffusion effect is a critical issue to enhance thermoelectric performance. Here, we report the significant reduction of thermal conductivity by decreasing lattice and bipolar thermal conductivity in extrinsic phase mixing of MgO and VO2 nanoparticles in Bi0.5Sb1.5Te3 (BST) bulk matrix. When we separate the thermal conductivity by electronic \u03bael, lattice \u03balat, and bipolar \u03babi thermal conductivities, all the contributions in thermal conductivities are decreased with increasing the concentration of oxide particle distribution, indicating the effective phonon scattering with an asymmetric scattering of carriers. The reduction of thermal conductivity affects the improvement of the ZT values. Even though significant carrier filtering effect is not observed in the oxide bulk composites due to micro-meter size agglomeration of particles, the interface between oxide and bulk matrix scatters carriers giving rise to the increase of the Seebeck coefficient and electrical resistivity. Therefore, we suggest the extrinsic phase mixing of nanoparticles decreases lattice and bipolar thermal conductivity, resulting in the enhancement of thermoelectric performance over a wide temperature range.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma10070763",
+    "pmcid": "PMC5551806",
+    "year": 2017,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Effect of Substitutional Pb Doping on Bipolar and Lattice Thermal Conductivity in p-Type Bi0.48Sb1.52Te\u2083.",
+    "abstract": "Cation substitutional doping is an effective approach to modifying the electronic and thermal transports in Bi\u2082Te\u2083-based thermoelectric alloys. Here we present a comprehensive analysis of the electrical and thermal conductivities of polycrystalline Pb-doped p-type bulk Bi0.48Sb1.52Te\u2083. Pb doping significantly increased the electrical conductivity up to ~2700 S/cm at x = 0.02 in Bi0.48-xPbxSb1.52Te\u2083 due to the increase in hole carrier concentration. Even though the total thermal conductivity increased as Pb was added, due to the increased hole carrier concentration, the thermal conductivity was reduced by 14-22% if the contribution of the increased hole carrier concentration was excluded. To further understand the origin of reduction in the thermal conductivity, we first estimated the contribution of bipolar conduction to thermal conductivity from a two-parabolic band model, which is an extension of the single parabolic band model. Thereafter, the contribution of additional point defect scattering caused by Pb substitution (Pb in the cation site) was analyzed using the Debye-Callaway model. We found that Pb doping significantly suppressed both the bipolar thermal conduction and lattice thermal conductivity simultaneously, while the bipolar contribution to the total thermal conductivity reduction increased at high temperatures. At Pb doping of x = 0.02, the bipolar thermal conductivity decreased by ~30% from 0.47 W/mK to 0.33 W/mK at 480 K, which accounts for 70% of the total reduction.",
+    "in53": false
+  },
+  {
+    "doi": "10.1039/d3ra06731a",
+    "pmcid": "PMC10772705",
+    "year": 2024,
+    "journal": "RSC advances",
+    "title": "Comprehensive study of nanostructured Bi2Te3 thermoelectric materials - insights from synchrotron radiation XRD, XAFS, and XRF techniques.",
+    "abstract": "In this contribution, a comprehensive study of nanostructured Bi2Te3 (BT) thermoelectric material was performed using a combination of synchrotron radiation-based techniques such as XAFS, and XRF, along with some other laboratory techniques such as XRD, XPS, FESEM, and HRTEM. This study aims to track the change in morphological, compositional, average and local/electronic structures of Bi2Te3 of two different phases; nanostructure (thin film) and nanopowders (NPs). Bi2Te3 nanomaterial was fabricated as pellets using zone melting process in a one step process, while Bi2Te3 thin film was deposited on sodalime glass substrate using a vacuum thermal evaporation technique. Synchrotron radiation-based Bi LIII-edge fluorescence-mode X-ray absorption fine structure (XAFS) technique was performed to probe locally the electronic and fine structures of BT thin film around the Bi atom, while transmission-mode XAFS was used for BT NPs distributed in the PVP matrix. The structural features of the collected Bi LIII XANES spectra of thin film and powder samples of BT are compared with the simulated XANES spectrum of BT calculated using FDMNES code at 5 \u00c5 cluster size. Combining different off-line structural characterization techniques (XRD, FESEM, XPS, and HRTEM), along with those of synchrotron radiation-based techniques (XAFS and XRF) is necessary for complementary and supported average crystal, chemical, morphological and local electronic structural analyses for unveiling the variation between Bi2Te3 in the nanostructure/thin film and nanopowder morphology, and then connecting between the structural features and functions of BT in two different morphologies. After that, we measured the Seebeck coefficient and the power factor values for both the BT nanopowder and thin film.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/nano11082053",
+    "pmcid": "PMC8400796",
+    "year": 2021,
+    "journal": "Nanomaterials (Basel, Switzerland)",
+    "title": "Minute-Made, High-Efficiency Nanostructured Bi2Te3 via High-Throughput Green Solution Chemical Synthesis.",
+    "abstract": "Scalable synthetic strategies for high-quality and reproducible thermoelectric (TE) materials is an essential step for advancing the TE technology. We present here very rapid and effective methods for the synthesis of nanostructured bismuth telluride materials with promising TE performance. The methodology is based on an effective volume heating using microwaves, leading to highly crystalline nanostructured powders, in a reaction duration of two minutes. As the solvents, we demonstrate that water with a high dielectric constant is as good a solvent as ethylene glycol (EG) for the synthetic process, providing a greener reaction media. Crystal structure, crystallinity, morphology, microstructure and surface chemistry of these materials were evaluated using XRD, SEM/TEM, XPS and zeta potential characterization techniques. Nanostructured particles with hexagonal platelet morphology were observed in both systems. Surfaces show various degrees of oxidation, and signatures of the precursors used. Thermoelectric transport properties were evaluated using electrical conductivity, Seebeck coefficient and thermal conductivity measurements to estimate the TE figure-of-merit, ZT. Low thermal conductivity values were obtained, mainly due to the increased density of boundaries via materials nanostructuring. The estimated ZT values of 0.8-0.9 was reached in the 300-375 K temperature range for the hydrothermally synthesized sample, while 0.9-1 was reached in the 425-525 K temperature range for the polyol (EG) sample. Considering the energy and time efficiency of the synthetic processes developed in this work, these are rather promising ZT values paving the way for a wider impact of these strategic materials with a minimum environmental impact.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma8030959",
+    "pmcid": "PMC5455449",
+    "year": 2015,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Fe-Doping Effect on Thermoelectric Properties of p-Type Bi0.48Sb1.52Te\u2083.",
+    "abstract": "The substitutional doping approach has been shown to be an effective strategy to improve ZT of Bi\u2082Te\u2083-based thermoelectric raw materials. We herein report the Fe-doping effects on electronic and thermal transport properties of polycrystalline bulks of p-type Bi0.48Sb1.52Te\u2083. After a small amount of Fe-doping on Bi/Sb-sites, the power factor could be enhanced due to the optimization of carrier concentration. Additionally, lattice thermal conductivity was reduced by the intensified point-defect phonon scattering originating from the mass difference between the host atoms (Bi/Sb) and dopants (Fe). An enhanced ZT of 1.09 at 300 K was obtained in 1.0 at% Fe-doped Bi0.48Sb1.52Te\u2083 by these synergetic effects.",
+    "in53": false
+  },
+  {
+    "doi": "10.1126/sciadv.aar5606",
+    "pmcid": "PMC5983911",
+    "year": 2018,
+    "journal": "Science advances",
+    "title": "Thermal conductivity in Bi0.5Sb1.5Te3+x and the role of dense dislocation arrays at grain boundaries.",
+    "abstract": "Several prominent mechanisms for reduction in thermal conductivity have been shown in recent years to improve the figure of merit for thermoelectric materials. Such a mechanism is a hierarchical all-length-scale architecturing that recognizes the role of all microstructure elements, from atomic to nano to microscales, in reducing (lattice) thermal conductivity. In this context, there have been recent claims of remarkably low (lattice) thermal conductivity in Bi0.5Sb1.5Te3 that are attributed to seemingly ordinary grain boundary dislocation networks. These high densities of dislocation networks in Bi0.5Sb1.5Te3 were generated via unconventional materials processing with excess Te (which formed liquid phase, thereby facilitating sintering), followed by spark plasma sintering under pressure to squeeze out the liquid. We reproduced a practically identical microstructure, following practically identical processing strategies, but with noticeably different (higher) thermal conductivity than that claimed before. We show that the resultant microstructure is anisotropic, with notable difference of thermal and charge transport properties across and along two orthonormal directions, analogous to anisotropic crystals. Thus, we believe that grain boundary dislocation networks are not the primary cause of enhanced ZT through reduction in thermal conductivity. Instead, we can reproduce the purported high ZT through a favorable but impractical and incorrect combination of thermal conductivity measured along the pressing direction of anisotropy while charge transport measured in the direction perpendicular to the anisotropic direction. We believe that our work underscores the need for consistency in charge and thermal transport measurements for unified and verifiable measurements of thermoelectric (and related) properties and phenomena.",
+    "in53": true
+  },
+  {
+    "doi": "10.1039/c8ra09771b",
+    "pmcid": "PMC9059881",
+    "year": 2019,
+    "journal": "RSC advances",
+    "title": "Enhanced room-temperature thermoelectric performance of p-type BiSbTe by reducing carrier concentration.",
+    "abstract": "Improving room-temperature thermoelectric performance of p-type (Bi,Sb)2Te3 is essential for its practical application. However, the usual doping or alloying methods increase the carrier concentration and result in enhanced thermoelectric properties at high temperatures but not room temperature. In this work, we find that Ti is a promising dopant to shift the optimum thermoelectric properties of p-type (Bi,Sb)2Te3 to room temperature by reducing its carrier concentration. p-type Bi0.5Sb1.5-x Ti x Te3 samples with various Ti contents have been prepared using a simple melting method. The carrier concentration of Bi0.5Sb1.5-x Ti x Te3 is reduced by partially replacing Sb with Ti, leading to not only a significantly increased Seebeck coefficient but also an improved power factor near room temperature. Moreover, the total thermal conductivity near room temperature also decreases owing to the combined effect of decreased electrical conductivity and an anisotropic microstructure. An optimal zT value of \u223c1.2 is achieved near room temperature for the sample containing 6 at% Ti, and its average zT value below 150 \u00b0C increases to \u223c1.1, demonstrating the great potential of this material for room-temperature thermoelectric devices.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma7042577",
+    "pmcid": "PMC5453363",
+    "year": 2014,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Bismuth Telluride and Its Alloys as Materials for Thermoelectric Generation.",
+    "abstract": "Bismuth telluride and its alloys are widely used as materials for thermoelectric refrigeration. They are also the best materials for use in thermoelectric generators when the temperature of the heat source is moderate. The dimensionless figure of merit, ZT, usually rises with temperature, as long as there is only one type of charge carrier. Eventually, though, minority carrier conduction becomes significant and ZT decreases above a certain temperature. There is also the possibility of chemical decomposition due to the vaporization of tellurium. Here we discuss the likely temperature dependence of the thermoelectric parameters and the means by which the composition may be optimized for applications above room temperature. The results of these theoretical predictions are compared with the observed properties of bismuth telluride-based thermoelements at elevated temperatures. Compositional changes are suggested for materials that are destined for generator modules.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/s41598-019-44225-z",
+    "pmcid": "PMC6536541",
+    "year": 2019,
+    "journal": "Scientific reports",
+    "title": "Thermoelectric properties enhancement of p-type composite films using wood-based binder and mechanical pressing.",
+    "abstract": "Thermoelectric generators (TEGs) fabricated using additive manufacturing methods are attractive because they offer the advantages of scalability, lower cost, and potentially higher power density than conventional TEGs. Additive manufacturing of TEGs requires active thermoelectric particles to be dispersed in a polymer binder to synthesize printable slurries, and printed films to be subsequently subjected to a long and high temperature curing to enhance their thermoelectic properties. A large amount of polymer binder present in composite films results in a sizable loss in the electrical conductivity. In addition, a long and high-temperature film curing results is a slow and energy intensive fabrication process. In this work, we demonstrate the feasibility of using a small amount (\u226410-3 wt ratio) of novel nanofiber cellulose (NFC) as a binder to provide sufficient adhesion strength to hold the TE particles together in the composite films. We also demonstrate a pressure induced densification process to enhance the thermoelectic properties of printed composite films. This novel approach has the potential to fundamentally transform the manufacting method for printing TEGs by eliminating the need of long-duration and high-temperature curing. A higher applied pressure leads to a compact packing and densification of films resulting in an improvement in the electrical conductivity. The highest power factor achieved for best performing p-type thermoelectric-NFC composite film subjected to pressure induced densification is 611\u2009\u03bcW/m-K2.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/s41598-017-05428-4",
+    "pmcid": "PMC5524901",
+    "year": 2017,
+    "journal": "Scientific reports",
+    "title": "Enhanced figure of merit in nanostructured (Bi,Sb)2Te3 with optimized composition, prepared by a straightforward arc-melting procedure.",
+    "abstract": "Sb-doped Bi2Te3 is known since the 1950s as the best thermoelectric material for near-room temperature operation. Improvements in material performance are expected from nanostructuring procedures. We present a straightforward and fast method to synthesize already nanostructured pellets that show an enhanced ZT due to a remarkably low thermal conductivity and unusually high Seebeck coefficient for a nominal composition optimized for arc-melting: Bi0.35Sb1.65Te3. We provide a detailed structural analysis of the Bi2-xSbxTe3 series (0\u2009\u2264\u2009x\u2009\u2264\u20092) based on neutron powder diffraction as a function of composition and temperature that reveals the important role played by atomic vibrations. Arc-melting produces layered platelets with less than 50\u2009nm-thick sheets. The low thermal conductivity is attributed to the phonon scattering at the grain boundaries of the nanosheets. This is a fast and cost-effective production method of highly efficient thermoelectric materials.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma10060617",
+    "pmcid": "PMC5553525",
+    "year": 2017,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Thermal Stability of P-Type BiSbTe Alloys Prepared by Melt Spinning and Rapid Sintering.",
+    "abstract": "P-type BiSbTe alloys have been widely implemented in waste heat recovery from low-grade heat sources below 600 K, which may involve assorted environments and conditions, such as long-term service, high-temperature exposure (generally 473-573 K) and mechanical forces. It is important to evaluate the service performance of these materials in order to prevent possible failures in advance and extend the life cycle. In this study, p-type Bi0.5Sb1.5Te\u2083 commercial zone-melting (ZM) ingots were processed by melt spinning and subsequent plasma-activated sintering (MS-PAS), and were then subjected to vacuum-annealing at 473 and 573 K, respectively, for one week. The results show that MS-PAS samples exhibit excellent thermal stability when annealed at 473 K. However, thermal annealing at 573 K for MS-PAS specimens leads to the distinct sublimation of the element Te, which degrades the hole concentration remarkably and results in inferior thermoelectric performance. Furthermore, MS-PAS samples annealed at 473 K demonstrate a slight enhancement in flexural and compressive strengths, probably due to the reduction of residual stress induced during the sintering process. The current work guides the reliable application of p-type Bi0.5Sb1.5Te\u2083 compounds prepared by the MS-PAS technique.",
+    "in53": false
+  },
+  {
+    "doi": "10.1039/c8ra06765a",
+    "pmcid": "PMC9088033",
+    "year": 2018,
+    "journal": "RSC advances",
+    "title": "Cost effective synthesis of p-type Zn-doped MgAgSb by planetary ball-milling with enhanced thermoelectric properties.",
+    "abstract": "As promising candidates for the progress of low-temperature thermoelectric devices, MgAgSb-based thermoelectric materials have drawn a great deal of attention. However, due to complicated phase changes, high content of impurities and high volatilization of Mg, it is difficult to synthesize pure phase MgAgSb-based thermoelectric materials via conventional methods. Here, MgAgSb alloy was successfully synthesized by a combination of common planetary ball milling and spark plasma sintering. Furthermore, the introduction of Zn improved the purity of alloys, leading to optimization of the electrical transport properties. As a result, the power factor was improved from 1087 \u03bcW m-1 K-2 for MgAg0.9Sb0.95 to 1394 \u03bcW m-1 K-2 for Mg0.97Zn0.03Ag0.9Sb0.95 at 473 K, and the ZT reached \u223c0.7 at 473 K. These results suggest that MgAgSb-based thermoelectric materials have a good thermoelectric application potential and this study can be used as guidance for the synthesis and performance improvement of other thermoelectric materials. Our synthesis route sets forth a new avenue for accelerating commercial applications of MgAgSb-based thermoelectric power generation or refrigeration.",
+    "in53": false
+  },
+  {
+    "doi": "10.3390/ma10030251",
+    "pmcid": "PMC5503401",
+    "year": 2017,
+    "journal": "Materials (Basel, Switzerland)",
+    "title": "Roles of Cu in the Enhanced Thermoelectric Properties in Bi0.5Sb1.5Te\u2083.",
+    "abstract": "Recently, Cu-containing p-type Bi0.5Sb1.5Te\u2083 materials have shown high thermoelectric performances and promising prospects for practical application in low-grade waste heat recovery. However, the position of Cu in Bi0.5Sb1.5Te\u2083 is controversial, and the roles of Cu in the enhancement of thermoelectric performance are still not clear. In this study, via defects analysis and stability test, the possibility of Cu intercalation in p-type Bi0.5Sb1.5Te\u2083 materials has been excluded, and the position of Cu is identified as doping at the Sb sites. Additionally, the effects of Cu dopants on the electrical and thermal transport properties have been systematically investigated. Besides introducing additional holes, Cu dopants can also significantly enhance the carrier mobility by decreasing the Debye screen length and weakening the interaction between carriers and phonons. Meanwhile, the Cu dopants interrupt the periodicity of lattice vibration and bring stronger anharmonicity, leading to extremely low lattice thermal conductivity. Combining the suppression on the intrinsic excitation, a high thermoelectric performance-with a maximum thermoelectric figure of merit of around 1.4 at 430 K-has been achieved in Cu0.005Bi0.5Sb1.495Te\u2083, which is 70% higher than the Bi0.5Sb1.5Te\u2083 matrix.",
+    "in53": false
+  },
+  {
+    "doi": "10.1021/acsomega.8b02379",
+    "pmcid": "PMC6643506",
+    "year": 2018,
+    "journal": "ACS omega",
+    "title": "Tuning of the Thermoelectric Properties of Bi2Te3 Nanorods Using Helium Ion Irradiation.",
+    "abstract": "The present study reports an enhancement of the power factor of Bi2Te3 nanorods NRs) by helium (He+) ion irradiation. High-resolution transmission electron microscopy studies revealed the formation of amorphous layers on the surface of the NRs at the high ion fluence. This amorphous nature is due to the accumulation of migrating point defect clusters at the surface of the NRs. Raman scattering experiments provide further insight to the observed structural modifications. At higher ion fluence, impurity-dominated scattering processes significantly enhance the value of the Seebeck coefficient of Bi2Te3 NRs. The He+ ion irradiation up to the ion fluence of 1 \u00d7 1016 ions/cm2 improves the thermoelectric transport properties with the highest power factor, 8.2 \u03bcW/m K2, at 390 K. Further investigations may result in the possibility of fabricating the Bi2Te3 NRs as thermoelectric generators with a high power factor for space applications.",
+    "in53": false
+  },
+  {
+    "doi": "10.34133/2020/1672051",
+    "pmcid": "PMC7064820",
+    "year": 2020,
+    "journal": "Research (Washington, D.C.)",
+    "title": "The Electronic Transport Channel Protection and Tuning in Real Space to Boost the Thermoelectric Performance of Mg3+\u03b4 Sb2-y Bi y near Room Temperature.",
+    "abstract": "The optimization of thermoelectric materials involves the decoupling of the transport of electrons and phonons. In this work, an increased Mg1-Mg2 distance, together with the carrier conduction network protection, has been shown as an effective strategy to increase the weighted mobility (U = \u03bcm \u22173/2) and hence thermoelectric power factor of Mg3+\u03b4 Sb2-y Bi y family near room temperature. Mg3+\u03b4 Sb0.5Bi1.5 has a high carrier mobility of 247\u2009cm2\u2009V-1\u2009s-1 and a record power factor of 3470\u2009\u03bcW\u2009m-1\u2009K-2 at room temperature. Considering both efficiency and power density, Mg3+\u03b4 Sb1.0Bi1.0 with a high average ZT of 1.13 and an average power factor of 3184\u2009\u03bcW\u2009m-1\u2009K-2 in the temperature range of 50-250\u00b0C would be a strong candidate to replace the conventional n-type thermoelectric material Bi2Te2.7Se0.3. The protection of the transport channel through Mg sublattice means alloying on Sb sublattice has little effect on electron while it significantly reduces phonon thermal conductivity, providing us an approach to decouple electron and phonon transport for better thermoelectric materials.",
+    "in53": false
+  },
+  {
+    "doi": "10.1039/c9ra01738k",
+    "pmcid": "PMC9064154",
+    "year": 2019,
+    "journal": "RSC advances",
+    "title": "Bi2Te3 single crystals with high room-temperature thermoelectric performance enhanced by manipulating point defects based on first-principles calculation.",
+    "abstract": "Intrinsic Bi2Te3 is a representative thermoelectric (TE) material with high performance at low temperature, which enables applications for electronic cooling. However, antisite defects easily form in p-type Bi2Te3, resulting in the difficulty of further property enhancement. In this work, the formation energy of native point defects in Bi2Te3 supercells and the electronic structure of Bi2Te3 primitive unit cell were calculated using first-principles. The antisite defect Bi_Te1 has a lower formation energy (0.68 eV) under the Te-lack condition for p-type Bi2Te3. The effects of point defects on TE properties were investigated via a series of p-type Bi2Te3-x (x = 0, 0.02, 0.04, 0.06, 0.08) single crystals prepared by the temperature gradient growth method (TGGM). Apart from the increased power factor (PF\u2225) which originates from the increased carrier concentration (n \u2225) and m*, the thermal conductivity (\u03ba \u2225) was also cut down by the increased point defects. Benefitting from the high PF\u2225 of 4.09 mW m-1 K-2 and the low \u03ba \u2225 of 1.77 W m-1 K-1, the highest ZT \u2225 of 0.70 was obtained for x = 0.06 composition at 300 K, which is 30% higher than that (0.54) of the intrinsic Bi2Te3.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/srep32501",
+    "pmcid": "PMC5036087",
+    "year": 2016,
+    "journal": "Scientific reports",
+    "title": "Eco-friendly p-type Cu2SnS3 thermoelectric material: crystal structure and transport properties.",
+    "abstract": "As a new eco-friendly thermoelectric material, copper tin sulfide (Cu2SnS3) ceramics were experimentally studied by Zn-doping. Excellent electrical transport properties were obtained by virtue of 3-dimensionally conductive network for holes, which are less affected by the coexistence of cubic and tetragonal phases that formed upon Zn subsitition for Sn; a highest power factors ~0.84\u2009mW m-1 K-2 at 723\u2009K was achieved in the 20% doped sample. Moreover, an ultralow lattice thermal conductivity close to theoretical minimum was observed in these samples, which could be related to the disordering of atoms in the coexisting cubic and tetragonal phases and the interfaces. Thanks to the phonon-glass-electron-crystal features, a maximum ZT\u2009~\u20090.58 was obtained at 723\u2009K, which stands among the tops for sulfide thermoelectrics at the same temperature.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/s41467-026-77574-1",
+    "pmcid": "PMC13645740",
+    "year": 2026,
+    "journal": "Nature communications",
+    "title": "Superior flexibility merges high power density in single-crystal Bi2Te3 film thermoelectric generators.",
+    "abstract": "Developing high-performance, mechanically robust power sources is critical for wearable microelectronic networks. Flexible thermoelectric technology offers a promising solution, but the central challenge remains the synergistic optimization of mechanical flexibility and functional performance in high-efficiency materials. Here, we report an antisite defect suppression strategy to resolve these conflicting demands in Bi2Te3 single-crystal thin films. By utilizing Se alloying, we tailor interplanar energetics to improve yield strength while enabling an unusual microcrack propagation mechanism that retains superior plasticity. This defect engineering approach also optimizes carrier mobility, leading to ultrahigh power factors of 50.6 for n-type and 48.2 \u03bcW cm-1 K-2 for p-type single-crystal films. A flexible thermoelectric generator fabricated from these films demonstrates robust bendability over 10,000 cycles and achieves a record power density of 805.0\u2009W\u2009m-2 under a temperature difference of 79.6\u2009K in natural cooling conditions. This study highlights intrinsic defect engineering's transformative potential for next-generation durable, high-power flexible thermoelectric generators.",
+    "in53": false
+  },
+  {
+    "doi": "10.1038/s41598-025-18143-2",
+    "pmcid": "PMC12480754",
+    "year": 2025,
+    "journal": "Scientific reports",
+    "title": "Output performance of Bi-Sb-Te based thermoelectric-transistor model on parallel temperature gradient.",
+    "abstract": "A novel thermoelectricity-amplified transistor model based on thermoelectric (TE) materials is proposed, which synergistically integrating the Seebeck effect and bipolar junction transistor operation. The design leverages temperature gradient-induced carrier transport in a Bi-Sb-Te PNP heterojunction in lateral configuration under unidirectional thermal excitation. By combining voltage generation from the Seebeck effect (\u0394T-driven) with the inherent current amplification of transistors, this self-powered device demonstrates enhanced energy conversion capabilities without requiring external bias. Numerical simulations demonstrated that under a 50\u00a0K thermal gradient, the optimized single device configuration achieves 102.14 \u00b5W output power (Pout) with 1.04% energy conversion efficiency (\u03b7), showcasing its viability for low-grade heat recovery applications.",
+    "in53": false
+  },
+  {
+    "doi": "10.1126/sciadv.adn9959",
+    "pmcid": "PMC11122684",
+    "year": 2024,
+    "journal": "Science advances",
+    "title": "Unraveling electronic origins for boosting thermoelectric performance of p-type (Bi,Sb)2Te3.",
+    "abstract": "P-type Bi2-xSbxTe3 compounds are crucial for thermoelectric applications at room temperature, with Bi0.5Sb1.5Te3 demonstrating superior performance, attributed to its maximum density-of-states effective mass (m*). However, the underlying electronic origin remains obscure, impeding further performance optimization. Herein, we synthesized high-quality Bi2-xSbxTe3 (00 l) films and performed comprehensive angle-resolved photoemission spectroscopy (ARPES) measurements and band structure calculations to shed light on the electronic structures. ARPES results directly evidenced that the band convergence along the [Formula: see text]-[Formula: see text] direction contributes to the maximum m* of Bi0.5Sb1.5Te3. Moreover, strategic manipulation of intrinsic defects optimized the hole density of Bi0.5Sb1.5Te3, allowing the extra valence band along [Formula: see text]-[Formula: see text] to contribute to the electrical transport. The synergy of the above two aspects documented the electronic origins of the Bi0.5Sb1.5Te3's superior performance that resulted in an extraordinary power factor of ~5.5 milliwatts per meter per square kelvin. The study offers valuable guidance for further performance optimization of p-type Bi2-xSbxTe3.",
+    "in53": false
+  },
+  {
+    "doi": "10.1098/rsos.210714",
+    "pmcid": "PMC8965406",
+    "year": 2022,
+    "journal": "Royal Society open science",
+    "title": "Time-dependent investigation of a mechanochemical synthesis of bismuth telluride-based materials and their structural and thermoelectric properties.",
+    "abstract": "Here, we report on the time dependence of a synthesis procedure for generation of both n- and p-type bismuth telluride-based materials. To initiate the reaction, the starting materials were first mechanical pre-reacted. The Rietveld refinements of X-ray diffraction (XRD) data collected after different milling times demonstrate that Bi2Te3 was formed after only 10 min, and longer milling times do not alter the composition. To complete the phase formation, the powders were treated by field-assisted sintering and heat treatment afterwards. The effect of this fast procedure on the structural and thermoelectric properties was investigated. Samples were obtained with relative densities above 99%. A clear preferred orientation of the crystallites in the samples is evidenced by Rietveld refinements of XRD data. The thermoelectric characteristics demonstrate a good performance despite the short milling time. Further, it was demonstrated for this fast synthesis that the physical transport properties can be varied with well-known n- and p-type dopants like CHI3 or Pb. For these non-optimized materials, a ZT value of 0.7 (n-type) and 0.9 (p-type) between 400 and 450 K was achieved. The long-term stability is demonstrated by repeated measurements up to 523 K showing no significant alteration of the thermoelectric performance.",
+    "in53": false
+  },
+  {
+    "doi": "10.1039/d0ra09278a",
+    "pmcid": "PMC8694521",
+    "year": 2021,
+    "journal": "RSC advances",
+    "title": "Fermi level tuning in modified Bi2Te3 system for thermoelectric applications.",
+    "abstract": "The techniques of size reduction and defect engineering have attracted great interest as an effective strategy for developing new and modified thermoelectric materials with high performance. Here, we investigated the thermoelectric properties of the Bi2Te3 system modified by Fermi level tuning through the methods of nanostructuring and doping. Band structure modification and Fermi level shift contribute to the better thermoelectric performance of the material. A minimum thermal conductivity of 0.72 W K-1 was obtained at 440 K with a reduction of 50% as compared to the pristine sample. The improved transport properties along with considerably reduced thermal conductivity result in a two-fold improved figure of merit of 0.295 at 420 K for the nanostructured sample Bi0.4Sb1.6Te3 over pristine Bi2Te3.",
+    "in53": false
+  },
+  {
+    "doi": "10.1002/advs.202105709",
+    "pmcid": "PMC9108658",
+    "year": 2022,
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "title": "Electronic Topological Transition as a Route to Improve Thermoelectric Performance in Bi0.5 Sb1.5 Te3.",
+    "abstract": "The electronic structure near the Fermi surface determines the electrical properties of the materials, which can be effectively tuned by external pressure. Bi0.5 Sb1.5 Te3 is a p-type thermoelectric material which holds the record high figure\u00a0of merit at room temperature. Here it is examined whether the figure\u00a0of merit of this model system can be further enhanced through some external parameter. With the application of pressure, it is surprisingly found that the power factor of this material exhibits \u03bb behavior with a high value of 4.8 mW m-1 K-2 at pressure of 1.8 GPa. Such an enhancement is found to be driven by pressure-induced electronic topological transition, which is revealed by multiple techniques. Together with a low thermal conductivity of about 0.89 W m-1 K-1 at the same pressure, a figure\u00a0of merit of 1.6 is achieved at room temperature. The results and findings highlight the electronic topological transition as a new route for improving the thermoelectric\u00a0properties.",
+    "in53": true
+  },
+  {
+    "doi": "10.1186/s40580-020-0218-x",
+    "pmcid": "PMC7052102",
+    "year": 2020,
+    "journal": "Nano convergence",
+    "title": "Ultrathin MEMS thermoelectric generator with Bi2Te3/(Pt, Au) multilayers and Sb2Te3 legs.",
+    "abstract": "Multilayer structure is one of the research focuses of thermoelectric (TE) material in recent years. In this work, n-type 800\u00a0nm Bi2Te3/(Pt, Au) multilayers are designed with p-type Sb2Te3 legs to fabricate ultrathin microelectromechanical systems (MEMS) TE devices. The power factor of the annealed Bi2Te3/Pt multilayer reaches 46.5\u00a0\u03bcW\u00a0cm-1\u00a0K-2 at 303\u00a0K, which corresponds to more than a 350% enhancement when compared to pristine Bi2Te3. The annealed Bi2Te3/Au multilayers have a lower power factor than pristine Bi2Te3. The power of the device with Sb2Te3 and Bi2Te3/Pt multilayers measures 20.9\u00a0nW at 463\u00a0K and the calculated maximum output power reaches 10.5\u00a0nW, which is 39.5% higher than the device based on Sb2Te3 and Bi2Te3, and 96.7% higher than the Sb2Te3 and Bi2Te3/Au multilayers one. This work can provide an opportunity to improve TE properties by using multilayer structures and novel ultrathin MEMS TE devices in a wide variety of applications.",
+    "in53": false
+  },
+  {
+    "doi": "10.1186/1556-276x-7-2",
+    "pmcid": "PMC3265405",
+    "year": 2012,
+    "journal": "Nanoscale research letters",
+    "title": "Thermoelectric properties of Cu-dispersed bi0.5sb1.5te3.",
+    "abstract": "A novel and simple approach was used to disperse Cu nanoparticles uniformly in the Bi0.5Sb1.5Te3 matrix, and the thermoelectric properties were evaluated for the Cu-dispersed Bi0.5Sb1.5Te3. Polycrystalline Bi0.5Sb1.5Te3 powder prepared by encapsulated melting and grinding was dry-mixed with Cu(OAc)2 powder. After Cu(OAc)2 decomposition, the Cu-dispersed Bi0.5Sb1.5Te3 was hot-pressed. Cu nanoparticles were well-dispersed in the Bi0.5Sb1.5Te3 matrix and acted as effective phonon scattering centers. The electrical conductivity increased systematically with increasing level of Cu nanoparticle dispersion. All specimens had a positive Seebeck coefficient, which confirmed that the electrical charge was transported mainly by holes. The thermoelectric figure of merit was enhanced remarkably over a wide temperature range of 323-523 K.PACS: 72.15.Jf: 72.20.Pa.",
+    "in53": false
+  }
+]

@@ -1,0 +1,11 @@
+item,rel_path,n_records
+Primary PDF audit Batch 0 (11 named priority papers),02_primary_source_verification/audit_batch0_named11.json,11
+Primary PDF audit Batch 1 (9 gold & shared papers),02_primary_source_verification/audit_batch1.json,9
+Primary PDF audit Batch 2 (11 papers P004-P102),02_primary_source_verification/audit_batch2.json,11
+Primary PDF audit Batch 3 (11 papers P129-P196),02_primary_source_verification/audit_batch3.json,11
+Primary PDF audit Batch 4 (11 papers P204-P295),02_primary_source_verification/audit_batch4.json,11
+500-dpi calibrated curve digitization output,02_primary_source_verification/digitization_v3/priority_digitized_raw.json,5
+53-paper mechanism & dose taxonomy,02_primary_source_verification/paper_taxonomy_53.json,53
+PRISMA 300-DOI disposition table,06_prisma_and_reference_audit/prisma_300_doi_level_disposition.csv,300
+68-reference verified bibliographic table,06_prisma_and_reference_audit/references_68_full_verified.csv,68
+Frozen v2 baseline snapshot (read-only audit reference),02_primary_source_verification/v2_paired_measurements_snapshot.csv,136

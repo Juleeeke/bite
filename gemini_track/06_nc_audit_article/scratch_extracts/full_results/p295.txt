@@ -1,0 +1,151 @@
+=== PID 295 | 2021 | Dong Ho Kim | 10.3390/ma14247567 | BST_2021_10.3390_ma14247567.pdf (10 pp) ===
+--- [Page 1] ---
+Possible Carrier Filtering Effect
+Determine Possible Carrier Filtering
+proper band bending and, in turn, to induce a low-energy carrier ﬁltering effect. However, forming
+nanocomposites is challenging, and proper band bending relationships with secondary phases are
+which were related to the added metal elements as secondary phases. The electrical conductivity,
+Seebeck coefﬁcient, and thermal conductivity of the BST composite with various secondary phases
+were measured and compared with those of pristine BST alloys. Possible band alignments with
+carrier ﬁltering effect when forming nanocomposites.
+Keywords: thermoelectric; phase segregation; melt spinning; carrier ﬁltering effect
+zT = [S2·σ/(κele + κlatt)] × T, where S is the Seebeck coefﬁcient, σ is the electrical conductivity,
+κele is the electronic thermal conductivity, κlatt is the lattice thermal conductivity, and T is
+the absolute temperature [1–4]. Accordingly, a high zT value can be achieved by increasing
+S2·σ and reducing the thermal conductivities (κele and κlatt). However, these thermoelectric
+using zT values. Control of the carrier concentration, resonance doping, band engineering,
+and carrier ﬁltering effects have been suggested for enhancing S2·σ [5–8]. However, other
+strategies exist for reducing thermal conductivity. These include inducing point defects,
+Of these approaches, carrier energy ﬁltering can effectively improve zT by increasing
+--- [Page 2] ---
+which induce strong energy dependence on the carrier relaxation time. When proper phase
+segregation is introduced in thermoelectric materials, the carrier energy ﬁltering effect can
+be achieved, thereby enhancing the thermoelectric performance through low-energy carrier
+scattering can be strengthened by the segregated phases to reduce κlatt.
+Experimental evidence of S enhancement by the carrier ﬁltering effect has been re-
+in S of approximately 20%, as compared with that of the Bi0.5Sb1.5Te3 matrix, which origi-
+nated from the energy ﬁltering of carriers [15]. Even more noticeable enhancements in S
+zT values of 1.56 at 400 K by inducing PbSe nanocomposites with suppressed lattice and
+bipolar thermal conductivities that effectively inhibit minor charge carriers [18].
+of a possible carrier ﬁltering effect. The possible band alignments with secondary phases
+rapid solidiﬁcation through melt spinning (Cu wheel rotation, 3600 rpm). The molten ingot
+was sprayed under a pressure of 0.03 MPa in an argon atmosphere. Using an agate mortar,
+sintered at 430 °C by spark plasma sintering (SPS) for 5 min under a pressure of 50 MPa.
+RIKO, Yokohama, Japan) perpendicular to the SPS pressing direction. The κ values were
+also computed from the theoretical density (ρs), heat capacity (Cp), and thermal diffusivity
+(D) in the same direction (κ = ρs × Cp × D). Then, the diffusivities λ were measured by the
+Figure 1 shows the XRD patterns of the experimental samples of Bi0.5Sb1.5Te3(M)0.1
+--- [Page 3] ---
+Figure 1. XRD patterns of Bi0.5Sb1.5Te3M0.1 (M = Ti, V, Nb, Mo, W, Ni, Pd and Cu).
+ondary phases are shown in Figures 2 and 3. Figure 2 shows the energy bands of the
+and VTe2 were 4.62, 4.44, 4.5, 4.86, and 4.92 eV, respectively [19–21]. Possible carrier ﬁl-
+Figure 2. Band alignments at heterointerfaces between Bi0.5Sb1.5Te3 and secondary phases (NbTe2, NiTe2, W, TiTe2,
+--- [Page 4] ---
+Figure 3. Band alignments in a Bi0.5Sb1.5Te3–M heterojunction (M = semiconductor).
+Figure 3 shows the energy bands of the Bi0.5Sb1.5Te3(M)0.1 (M = Pd, Mo, and Cu)
+in Figure 3a. A possible ﬁltering barrier of 0.04 eV in Bi0.5Sb1.5Te3Pd0.1 is shown. In the
+case of Bi0.5Sb1.5Te3Mo0.1, because of the relatively wide Eg as compared to that of BST, an
+expected band diagram is given in Figure 3b. It formed a hole barrier of 0.26 eV, whereas
+unavailable, the illustration is shown with no quantitative values. Table 1 lists the work
+Table 1. Work functions or band gap (Eg) and electron afﬁnity (χ) of the precipitates.
+are shown in Figure 4a. The σ value of the pristine BST sample was 767 S/cm at room tem-
+perature and decreased to 448 S/cm with increasing temperature. For the Bi0.5Sb1.5Te3Ti0.1
+(Figure 2), the decreasing slope of σ with increasing temperature was much lower than
+that of the pristine BST, whereas the σ of Bi0.5Sb1.5Te3Ti0.1 and Bi0.5Sb1.5Te3V0.1 generally
+decreased and increased, respectively, as compared with that of the pristine BST. Note that
+these two samples did not form adequate energy barriers for hole carrier ﬁltering (Figure 2);
+484 S/cm at room temperature. For the other samples (M = Nb, Ni, and W), the σ values all
+--- [Page 5] ---
+increased, as compared with that of the pristine sample. The σ values of Bi0.5Sb1.5Te3Nb0.1
+and Bi0.5Sb1.5Te3Ni0.1 reached their maxima at 2143 and 1154 S/cm at room temperature,
+respectively. The σ value of Bi0.5Sb1.5Te3W0.1 was similar to that of the pristine BST at the
+Figure 4. Temperature dependences of the (a) electrical conductivity, (b) Seebeck coefﬁcient, and (c) power factor in
+dependent function in Figure 4b. The S values of all the samples were suppressed as
+compared with that of the pristine BST. The BST sample had a peak S magnitude of
+209 µV/K at 360 K and decreased to 171 µV/K with increasing temperature (at 480 K). At
+room temperature, S decreased to 194, 142, 117, 99, and 63 µV/K for the W-, Ni-, V-, Nb-
+Figure 4c shows the temperature dependence of S2·σ (power factor) for the
+similar power factor values to the pristine BST sample over the entire temperature range.
+transport of the BST matrix. Otherwise, the power factors decreased to 2.34, 1.97, 1.08, and
+0.19 mW/mK2 for the Ni-, Nb-, V-, and Ti-added samples. With the addition of Ti and V,
+σ and S decreased simultaneously, and the power factor was then reduced considerably.
+As a result, the power factors were moderately reduced. For the Nb-added samples, the
+power factors at high temperatures of 440 and 480 K were higher than that of the pristine
+rier ﬁltering effect [26]. With a small addition of x = 0.01, power factor enhancements were
+observed with an increase in the effective mass, suggesting that a possible carrier ﬁltering
+samples, which exhibited semiconducting secondary phases, are shown in Figure 5a. Firstly,
+--- [Page 6] ---
+Figure 5. Temperature dependences of the (a) electrical conductivity, (b) Seebeck coefﬁcient, and (c) power factor in
+The σ value of the Bi0.5Sb1.5Te3Cu0.1 sample showed a maximum of 3188 S/cm at
+300 K, whereas that of the Bi0.5Sb1.5Te3Mo0.1 sample showed a maximum of 2494 S/cm. In
+the case of the Bi0.5Sb1.5Te3Pd0.1 sample, the maximum σ value was 1063 S/cm.
+function in Figure 5b. The S values for Bi0.5Sb1.5Te3 (M)0.1 (M = Mo, Pd, and Cu) were
+suppressed to 169, 98, and 85 µV/K as compared with 206 µV/K for the pristine BST
+The temperature dependences of the power factors for the Bi0.5Sb1.5Te3(M)0.1
+(M = Mo, Pd, and Cu) samples are shown in Figure 5c. The power factor of Bi0.5Sb1.5Te3Pd0.1
+decreased slightly as compared with that of the pristine BST. For the Pd- and Cu-added
+samples, the power factors decreased further, to 2.42 and 2.23 mW/mK2, respectively, at
+3.4. Thermal Conductivity (κtot, κelec, κlatt)
+To further investigate the total thermal conductivity (κtot) behavior in Bi0.5Sb1.5Te3(M)0.1
+(M = Ti, V, Nb, Mo, W, Ni, Pd, and Cu), we determined the κtot values to be mainly bi-
+nary parts of thermal conductivity, namely, κele and κlatt. They were calculated using the
+κtot = κele + κlatt
+The κele values were calculated using the Wiedemann–Franz equation, as follows:
+κele = L × σ × T
+where L is the Lorenz number (calculated as L = 1.5 + exp(−|S|/116)). L and S are treated
+as units in terms of 10−8 WΩK−2 and µV/K, respectively [27].
+The κtot and κlatt values for the Bi0.5Sb1.5Te3(M)0.1 (M = Ti, V, Nb, Ni, and W) sam-
+ples, as functions of temperature, are shown in Figure 6a,b, respectively. As shown in
+Equation (1), we computed the κlatt values by subtracting the κele values (which were
+calculated in advance) from the κtot values. The κlatt values of the standard BST sample
+were increased from 0.99 to 1.42 W/mK as the measuring temperature increased. For the
+Bi0.5Sb1.5Te3Ni0.1 sample, κtot and κlatt increased. κlatt was signiﬁcantly reduced for the V-
+affect the thermal conductivity of the BST matrix much.
+--- [Page 7] ---
+Figure 6. (a) κtot and (b) κlatt as a function of temperature for Bi0.5Sb1.5Te3M0.1 (M = Ti, V, Nb, Ni and W); (c) κtot and (d)
+κlatt as a function of temperature for Bi0.5Sb1.5Te3M0.1 (M = Ni, Pd and Cu).
+The κtot and κlatt values, as functions of temperature, for the Bi0.5Sb1.5Te3(M)0.1
+(M = Mo, Pd, and Cu) samples are shown in Figure 6c,d. For the Bi0.5Sb1.5Te3Pd0.1 samples,
+the general behavior of κtot and κlatt with temperature were relatively similar to that of
+the pristine BST. Bi0.5Sb1.5Te3(M)0.1 (M = Cu and Mo) with higher σ values (Figure 5a)
+exhibited a much higher κtot and showed a gradual decrease with increasing temperature.
+The κlatt for Bi0.5Sb1.5Te3(M)0.1 (M = Cu and Mo) was much lower than that of the pristine
+some degrees of reduction in κlatt were shown due to the presence of secondary phases,
+as observed in Figure 6 [28]. However, adding Nb or Pd, which form NbTe2 and PdTe2,
+respectively, increased the κlatt, or had little effect. At this stage, these different results can-
+not be elaborated. Further investigation into the possible carrier ﬁltering effects of smaller
+κlatt [26,29].
+3.5. Thermoelectric Figure of Merit zT
+the ﬁgure of merit zT. The ﬁgure of merit zT values are shown in Figure 7a,b. In Figure 7a,
+the Ti-added samples, which showed a signiﬁcantly reduced power factor due to the
+simultaneous reduction of σ and S, exhibited a considerably reduced zT. For the Ni-added
+sample, a lower zT was observed under all temperatures, which was mainly due to the
+increased κtot and κlatt. Therefore, the Bi0.5Sb1.5Te3(M)0.1 (M = Ti and Ni) samples showed
+--- [Page 8] ---
+a lower zT over the entire temperature range. For the Bi0.5Sb1.5Te3(M)0.1 (M = V and
+Nb) samples, the zT at low temperatures decreased, whereas that at a high temperature
+(480 K) exhibited a slightly higher value as compared with the zT values of the pristine BST.
+The addition of W did not form any chalcogenides, which seemed to affect the thermal
+conductivity of the BST matrix. It showed an improvement in zT of approximately 5% as
+compared with that of the pristine BST. In Figure 7b, the Pd-added samples, which showed a
+moderately decreased power factor with slightly increased κtot and κlatt, exhibited a reduced
+zT over the entire temperature range. In the range of 300–440 K, the Bi0.5Sb1.5Te3(M)0.1
+(M = Mo, and Cu) samples had lower zT values than that of the pristine BST. However,
+zT values than that of the pristine BST.
+Figure 7. Figure of merit zT of (a) Bi0.5Sb1.5Te3M0.1 (M = Ti, V, Nb, Mo and W) and (b) Bi0.5Sb1.5Te3M0.1 (M = Ni, Pd
+Ni, Pd, and Cu, respectively). The electrical conductivity, Seebeck coefﬁcient, and thermal
+conductivity of the BST composite with various secondary phases were measured and
+compared with those of the pristine BST alloys. The possible band alignments with the
+possible carrier ﬁltering effect when forming nanocomposites.
+--- [Page 9] ---
+Kim, H.S.; Lee, K.H.; Yoo, J.Y.; Shin, W.H.; Roh, J.W.; Hwang, J.Y.; Kim, S.W.; Kim, S.I. Suppression of bipolar conduction via
+Choi, J.; Lee, J.Y.; Lee, S.-S.; Park, C.R.; Kim, H. High-Performance Thermoelectric Paper Based on Double Carrier-Filtering
+Eivari, H.A.; Sohbatzadeh, Z.; Mele, P.; Assadi, M.H.N. Low thermal conductivity: Fundamentals and theoretical aspects in
+Gayner, C.; Amouyal, T. Energy Filtering of Charge Carriers: Current Trends, Challenges, and Prospects for Thermoelectric
+energy ﬁltering of carriers in (Bi2Te3)0.2(Sb2Te3)0.8 bulk alloy embedded with amorphous SiO2 nanoparticles. Int. J. Appl. Phys.
+Zhang, Z.; Wu, Y.; Zhang, H.; Zeng, Z.; Hu, Z. Enhancement of Seebeck coefﬁcient in Sb-rich Sb2Te3 thin ﬁlm. J. Mater. Sci. Mater.
+Alloys for Carrier Energy Filtering Effect by.Melt Spinning. Appl. Sci. 2021, 11, 910. [CrossRef]
+Kim, H.-S.; Gibbs, Z.M.; Tang, Y.; Wang, H.; Snyder, G.J. Characterization of Lorenz number with Seebeck coefﬁcient measurement.
+--- [Page 10] ---
+attainable low thermal conductivity in thermoelectric (Bi,Sb)2Te3 alloys. Mater. Energy Today 2021, 21, 100795. [CrossRef]
+Thermoelectric Properties of n-Type Bi2Te2.7Se0.3 Fabricated by Melt-Spinning Technique for Possible Carrier Filtering Effect.

@@ -1,0 +1,850 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="research-article" xml:lang="en" dtd-version="1.4"><?da-xref-anchor-style superscripted?><front><journal-meta><journal-id journal-id-type="nlm-ta">Adv Sci (Weinh)</journal-id><journal-id journal-id-type="iso-abbrev">Adv Sci (Weinh)</journal-id><journal-id journal-id-type="pmc-domain-id">2933</journal-id><journal-id journal-id-type="pmc-domain">advsci</journal-id><journal-id journal-id-type="nlm-id">101664569</journal-id><journal-id journal-id-type="publisher-id">ADVS</journal-id><journal-title-group><journal-title>Advanced Science</journal-title></journal-title-group><issn pub-type="epub">2198-3844</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC5770668</article-id><article-id pub-id-type="pmcid-ver">PMC5770668.1</article-id><article-id pub-id-type="pmcaid">5770668</article-id><article-id pub-id-type="pmcaiid">5770668</article-id><article-id pub-id-type="pmid">29375980</article-id><article-id pub-id-type="doi">10.1002/advs.201700696</article-id><article-id pub-id-type="publisher-id">ADVS484</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Communication</subject></subj-group><subj-group subj-group-type="heading"><subject>Communications</subject></subj-group></article-categories><title-group><article-title>High Thermoelectric Power Factor of High‐Mobility 2D Electron Gas</article-title></title-group><contrib-group><contrib id="advs484-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ohta</surname><given-names initials="H">Hiromichi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-7013-0343</contrib-id><address><email>hiromichi.ohta@es.hokudai.ac.jp</email></address><xref ref-type="aff" rid="advs484-aff-0001">
+<sup>1</sup>
+</xref><xref ref-type="aff" rid="advs484-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="advs484-cr-0002" contrib-type="author"><name name-style="western"><surname>Kim</surname><given-names initials="SW">Sung Wng</given-names></name><xref ref-type="aff" rid="advs484-aff-0003">
+<sup>3</sup>
+</xref></contrib><contrib id="advs484-cr-0003" contrib-type="author"><name name-style="western"><surname>Kaneki</surname><given-names initials="S">Shota</given-names></name><xref ref-type="aff" rid="advs484-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="advs484-cr-0004" contrib-type="author"><name name-style="western"><surname>Yamamoto</surname><given-names initials="A">Atsushi</given-names></name><xref ref-type="aff" rid="advs484-aff-0004">
+<sup>4</sup>
+</xref></contrib><contrib id="advs484-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Hashizume</surname><given-names initials="T">Tamotsu</given-names></name><address><email>hashi@rciqe.hokudai.ac.jp</email></address><xref ref-type="aff" rid="advs484-aff-0002">
+<sup>2</sup>
+</xref><xref ref-type="aff" rid="advs484-aff-0005">
+<sup>5</sup>
+</xref></contrib></contrib-group><aff id="advs484-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Research Institute for Electronic Science</named-content>
+<institution>Hokkaido University</institution>
+<named-content content-type="street">N20W10, Kita</named-content>
+<named-content content-type="city">Sapporo</named-content>
+<named-content content-type="post-code">001‐0020</named-content>
+<country country="JP">Japan</country>
+</aff><aff id="advs484-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Graduate School of Information Science and Technology</named-content>
+<institution>Hokkaido University</institution>
+<named-content content-type="street">N14W9, Kita</named-content>
+<named-content content-type="city">Sapporo</named-content>
+<named-content content-type="post-code">060‐0814</named-content>
+<country country="JP">Japan</country>
+</aff><aff id="advs484-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">Department of Energy Science</named-content>
+<institution>Sungkyunkwan University (SKKU)</institution>
+<named-content content-type="city">Suwon</named-content>
+<named-content content-type="post-code">16419</named-content>
+<country country="KR">Republic of Korea</country>
+</aff><aff id="advs484-aff-0004">
+<label><sup>4</sup></label>
+<named-content content-type="organisation-division">Research Institute for Energy Conservation</named-content>
+<institution>National Institute of Advanced Industrial Science and Technology (AIST)</institution>
+<named-content content-type="street">Umezono 1‐1‐1</named-content>
+<named-content content-type="city">Tsukuba</named-content>
+<named-content content-type="post-code">305‐8568</named-content>
+<country country="JP">Japan</country>
+</aff><aff id="advs484-aff-0005">
+<label><sup>5</sup></label>
+<named-content content-type="organisation-division">Research Center for Integrated Quantum Electronics</named-content>
+<institution>Hokkaido University</institution>
+<named-content content-type="street">N13W8, Kita</named-content>
+<named-content content-type="city">Sapporo</named-content>
+<named-content content-type="post-code">060‐0814</named-content>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label>E‐mail: <email>hiromichi.ohta@es.hokudai.ac.jp</email>, <email>hashi@rciqe.hokudai.ac.jp</email></corresp></author-notes><pub-date pub-type="epub"><day>24</day><month>11</month><year>2017</year></pub-date><pub-date pub-type="collection"><month>1</month><year>2018</year></pub-date><volume>5</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">304924</issue-id><issue-id pub-id-type="doi">10.1002/advs.v5.1</issue-id><elocation-id>1700696</elocation-id><history><date date-type="received"><day>07</day><month>10</month><year>2017</year></date></history><pub-history><event event-type="pmc-release"><date><day>24</day><month>11</month><year>2017</year></date></event><event event-type="pmc-live"><date><day>26</day><month>01</month><year>2018</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2019-01-17 18:56:11.220"><day>17</day><month>01</month><year>2019</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2017 The Authors. Published by WILEY‐VCH Verlag GmbH &amp; Co. KGaA, Weinheim</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ADVS-5-na.pdf"><?pdf-name ADVS-5-na.pdf?><?pdf-size 1852774?><?pdf-md5 fdab14ad4d6a295b1bd431497e96f9e1?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:6960/5770668/fdab14ad4d6a/ADVS-5-na.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ADVS-5-na.pdf"/><abstract><title>Abstract</title><p>Thermoelectric conversion is an energy harvesting technology that directly converts waste heat from various sources into electricity by the Seebeck effect of thermoelectric materials with a large thermopower (<italic toggle="yes">S</italic>), high electrical conductivity (σ), and low thermal conductivity (κ). State‐of‐the‐art nanostructuring techniques that significantly reduce κ have realized high‐performance thermoelectric materials with a figure of merit (<italic toggle="yes">ZT</italic> = <italic toggle="yes">S</italic>
+<sup>2</sup>∙σ∙<italic toggle="yes">T</italic>∙κ<sup>−1</sup>) between 1.5 and 2. Although the power factor (PF = <italic toggle="yes">S</italic>
+<sup>2</sup>∙σ) must also be enhanced to further improve <italic toggle="yes">ZT</italic>, the maximum PF remains near 1.5–4 mW m<sup>−1</sup> K<sup>−2</sup> due to the well‐known trade‐off relationship between <italic toggle="yes">S</italic> and σ. At a maximized PF, σ is much lower than the ideal value since impurity doping suppresses the carrier mobility. A metal‐oxide‐semiconductor high electron mobility transistor (MOS‐HEMT) structure on an AlGaN/GaN heterostructure is prepared. Applying a gate electric field to the MOS‐HEMT simultaneously modulates <italic toggle="yes">S</italic> and σ of the high‐mobility electron gas from −490 µV K<sup>−1</sup> and ≈10<sup>−1</sup> S cm<sup>−1</sup> to −90 µV K<sup>−1</sup> and ≈10<sup>4</sup> S cm<sup>−1</sup>, while maintaining a high carrier mobility (≈1500 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>). The maximized PF of the high‐mobility electron gas is ≈9 mW m<sup>−1</sup> K<sup>−2</sup>, which is a two‐ to sixfold increase compared to state‐of‐the‐art practical thermoelectric materials.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="advs484-kwd-0001">2D electron gas</kwd><kwd id="advs484-kwd-0002">AlGaN/GaN‐MOS‐HEMT</kwd><kwd id="advs484-kwd-0003">thermoelectric power factor</kwd></kwd-group><funding-group><award-group><funding-source>National Research Foundation of Korea</funding-source><award-id>NRF‐2015R1A5A1036133</award-id><award-id>NRF‐2015M3D1A1070639</award-id></award-group></funding-group><counts><fig-count count="7"/><table-count count="0"/><page-count count="6"/><word-count count="3841"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>component-id</meta-name><meta-value>advs484</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2018</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_NLMPMC version:version=5.3.1 mode:remove_FC converted:17.01.2018</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="advs484-cit-0035">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ohta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kaneki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yamamoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hashizume</surname>
+</string-name>, <source>Adv. Sci.</source>
+<year>2018</year>, <volume>5</volume>, <elocation-id>1700696</elocation-id>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://doi.org/10.1002/advs.484">https://doi.org/10.1002/advs.484</ext-link>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/advs.201700696</pub-id><pub-id pub-id-type="pmcid">PMC5770668</pub-id><pub-id pub-id-type="pmid">29375980</pub-id></mixed-citation>
+</p></notes></front><body><p>Currently, more than 60% of the energy produced from fossil fuels is lost as waste heat. Consequently, thermoelectric energy conversion has attracted much attention as an energy harvesting technology since thermoelectric devices can directly convert waste heat from various sources such as electric power plants, factories, and automobiles into electricity.<xref rid="advs484-bib-0001" ref-type="ref">1</xref> The energy conversion efficiency is generally evaluated using the dimensionless figure of merit, <italic toggle="yes">ZT</italic> = <italic toggle="yes">S</italic>
+<sup>2</sup>∙σ∙<italic toggle="yes">T</italic>∙κ<sup>−1</sup>, where <italic toggle="yes">Z</italic> is the figure of merit, <italic toggle="yes">T</italic> is the absolute temperature, <italic toggle="yes">S</italic> is the thermopower (≡Seebeck coefficient), σ is the electrical conductivity, and κ is the sum of the electronic (κ<sub>ele</sub>) and lattice thermal conductivities (κ<sub>lat</sub>) of a thermoelectric material. To date, state‐of‐the‐art nanostructuring techniques, which can reduce κ<sub>lat</sub> significantly through phonon scattering by nanosized structural defects,<xref rid="advs484-bib-0002" ref-type="ref">2</xref> have realized high‐performance thermoelectric materials showing a large <italic toggle="yes">ZT</italic> of 1.5–2. However, κ<sub>lat</sub> reduction techniques generally deteriorate σ due to the significant decrease in carrier mobility (μ), leading to a moderate net benefit in the maximized <italic toggle="yes">ZT</italic>, which is determined by the ratio of μ/κ<sub>lat</sub> (quality factor).<xref rid="advs484-bib-0003" ref-type="ref">3</xref>
+</p><p>On the other hand, the product <italic toggle="yes">S</italic>
+<sup>2</sup>∙σ, which is called the power factor (PF), is also used to evaluate a thermoelectric material. Although a low κ is strongly required when the material is placed in a thermally isolated atmosphere such as space (in a vacuum), a high PF is more critical than a low κ when the surrounding atmosphere heats and cools the material. In fact, Yamamoto et al. experimentally demonstrated that thermoelectric devices with large κ metals composed of Constantan (N‐leg) and Chromel (P‐leg) sheets efficiently generate electric power in a butane gas flame.<xref rid="advs484-bib-0004" ref-type="ref">4</xref> In this case, heat transfer is governed by convection heat flow, which cancels the conduction in the material. Thus, a high PF is necessary for efficient power generation rather than low κ when a material is not in a thermally isolated atmosphere.</p><p>The PF must be optimized due to well‐known trade‐off relationship between <italic toggle="yes">S</italic> and σ in terms of the volume carrier concentration (<italic toggle="yes">n</italic>
+<sub>v</sub>); as <italic toggle="yes">n</italic>
+<sub>v</sub> increases, σ increases, whereas |<italic toggle="yes">S</italic>| decreases. Optimized PF values of state‐of‐the‐art bulk thermoelectric materials range between 1.5 and 4 mW m<sup>−1</sup> K<sup>−2</sup> at room temperature, without exception of recently reported Nb<sub>1−</sub>
+<italic toggle="yes"><sub>x</sub></italic>Ti<italic toggle="yes"><sub>x</sub></italic>FeSb half‐Heusler (10.6 mW m<sup>−1</sup> K<sup>−2</sup>).<xref rid="advs484-bib-0005" ref-type="ref">5</xref> Examples include SnSe (PF ≈ 4 mW m<sup>−1</sup> K<sup>−2</sup>),<xref rid="advs484-bib-0006" ref-type="ref">6</xref> Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> (PF ≈ 4 mW m<sup>−1</sup> K<sup>−2</sup>),[[qv: 2b,c]] AgPb<italic toggle="yes"><sub>m</sub></italic>SbTe<sub>2+</sub>
+<italic toggle="yes"><sub>m</sub></italic> (3.6 mW m<sup>−1</sup> K<sup>−2</sup>),[[qv: 2a]] CsBi<sub>4</sub>Te<sub>6</sub> (3.4 mW m<sup>−1</sup> K<sup>−2</sup>),<xref rid="advs484-bib-0007" ref-type="ref">7</xref> SiGe alloy (1.5 mW m<sup>−1</sup> K<sup>−2</sup>),<xref rid="advs484-bib-0008" ref-type="ref">8</xref> Na<sub>0.88</sub>CoO<sub>2</sub> (3.4 mW m<sup>−1</sup> K<sup>−2</sup>),<xref rid="advs484-bib-0009" ref-type="ref">9</xref> Nb‐doped SrTiO<sub>3</sub> (≈2.5 mW m<sup>−1</sup> K<sup>−2</sup>),<xref rid="advs484-bib-0010" ref-type="ref">10</xref> PbTe‐SrTe (1.4 mW m<sup>−1</sup> K<sup>−2</sup>),<xref rid="advs484-bib-0011" ref-type="ref">11</xref> and rough Si nanowire (PF ≈ 3 mW m<sup>−1</sup> K<sup>−2</sup>).<xref rid="advs484-bib-0012" ref-type="ref">12</xref> Thus, the PF enhancement is limited by difficulties realizing a simultaneous increase in <italic toggle="yes">S</italic> and σ. Additionally, there is another trade‐off relationship between the carrier mobility (μ) and <italic toggle="yes">n</italic>
+<sub>v</sub>; σ at the maximized PF is much lower than the ideal value since impurity doping significantly suppresses μ (<bold>Figure</bold>
+<xref rid="advs484-fig-0001" ref-type="fig">
+<bold>1</bold>
+</xref>a). In a typical semiconductor, μ decreases ≈1/10 by conventional impurity doping.<xref rid="advs484-bib-0013" ref-type="ref">13</xref>
+</p><fig fig-type="Figure" xml:lang="en" id="advs484-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>Schematic illustration of thermoelectric power generation in an n‐type semiconductor. a) Conventional impurity doped n‐type semiconductor. Carrier electron flow from the hot to the cold side due to the Seebeck effect. Low mobility of the carrier electron originates from ionized impurity scattering. b) Electric field induced high‐mobility 2DEG. Larger electric power can be obtained compared with (a).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="ADVS-5-na-g001.jpg"><?image-name ADVS-5-na-g001.jpg?><?image-size 39025?><?image-md5 2288a4219a465cd9837c3aeb63f0405b?><?image-image-server-status NEVER_LOAD?><?image-original-height 457?><?image-original-width 400?><?image-scaled-height 457?><?image-scaled-width 400?><?image-cloudpmc-urn urn:cdn:blobs/6960/5770668/2288a4219a46/ADVS-5-na-g001.jpg?><?thumb-name ADVS-5-na-g001.gif?><?thumb-size 5316?><?thumb-md5 63a34575a7334e2ee960454fbda3f297?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 114?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6960/5770668/63a34575a733/ADVS-5-na-g001.gif?></graphic></fig><p>Herein we propose that a high‐mobility 2D electron gas (2DEG) at a semiconductor heterointerface is a viable solution to overcome the bottleneck in thermoelectric trade‐off relations. In 2DEG, μ is not suppressed since the high‐mobility channel lacks an impurity (Figure <xref rid="advs484-fig-0001" ref-type="fig">1</xref>b). Furthermore, the PF by the electric field carrier concentration modulation can be optimized by the metal‐oxide‐semiconductor (MOS) structure on such a 2DEG. In this study, we investigate the PF of a 2DEG, which is induced at an AlGaN/GaN heterointerface by the electric field thermopower modulation method.<xref rid="advs484-bib-0014" ref-type="ref">14</xref> The maximized PF of the 2DEG is ≈9 mW m<sup>−1</sup> K<sup>−2</sup> at room temperature, which is an order magnitude greater than that of the doped GaN bulk and two‐ to sixfold greater than those of state‐of‐the‐art thermoelectric materials, while maintaining a higher σ (= 6030 S cm<sup>−1</sup>) than state‐of‐the‐art thermoelectric materials (σ = 1000–2500 S cm<sup>−1</sup>).</p><p>We fabricated an Al<sub>2</sub>O<sub>3</sub>/AlGaN/GaN metal‐oxide‐semiconductor high electron mobility transistor (MOS‐HEMT)<xref rid="advs484-bib-0015" ref-type="ref">15</xref> and measured the thermoelectric properties of the 2DEG by introducing a temperature difference during a gate voltage (<italic toggle="yes">V</italic>
+<sub>g</sub>) application to modulate the Fermi energy (<italic toggle="yes">E</italic>
+<sub>F</sub>) (<bold>Figure</bold>
+<xref rid="advs484-fig-0002" ref-type="fig">
+<bold>2</bold>
+</xref>a). We used a commercially available Al<sub>0.24</sub>Ga<sub>0.76</sub>N (20 nm)/GaN (900 nm)/Fe‐doped GaN (300 nm) heterostructure film, which was grown on a semi‐insulating (0001) SiC substrate by metal organic chemical vapor deposition (Figure <xref rid="advs484-fig-0002" ref-type="fig">2</xref>b). The sheet resistance (<italic toggle="yes">R</italic>
+<sub>s</sub>), Hall mobility (μ<sub>Hall</sub>), and sheet carrier concentration (<italic toggle="yes">n</italic>
+<sub>s</sub>) were 423 Ω sq<sup>−1</sup>, 1730 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>, and 8.53 × 10<sup>12</sup> cm<sup>−2</sup>, respectively, at room temperature. The gate length (<italic toggle="yes">L</italic>) and width (<italic toggle="yes">W</italic>) of the MOS‐HEMTs were 800 µm and 400 µm, respectively. Details of our MOS‐HEMT preparation are described in the Experimental Section and elsewhere.<xref rid="advs484-bib-0015" ref-type="ref">15</xref>
+</p><fig fig-type="Figure" xml:lang="en" id="advs484-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>Electric field thermopower modulation measurement of AlGaN/GaN MOS‐HEMT. a) Schematic energy band diagram of 2DEG confined at an AlGaN/GaN heterointerface. CBM and VBM denote the conduction band minimum and the valence band maximum, respectively. Thermoelectric properties can be modulated by applying a gate voltage (<italic toggle="yes">V</italic>
+<sub>g</sub>). b) Schematic illustration of the AlGaN/GaN MOS‐HEMT. c) Photograph of the electric field thermopower modulation measurement of AlGaN/GaN‐MOSHEMT. MOSHEMT is placed between the gap (2 mm) of two Peltier devices. During a gate voltage application, temperature differences (Δ<italic toggle="yes">T</italic>) are introduced between both ends of the channel using the Peltier devices.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="ADVS-5-na-g002.jpg"><?image-name ADVS-5-na-g002.jpg?><?image-size 77341?><?image-md5 a45b71165f95b9ba9d1cf56d7d8c73f8?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 825?><?image-original-width 360?><?image-scaled-height 825?><?image-scaled-width 360?><?image-cloudpmc-urn urn:cdn:blobs/6960/5770668/a45b71165f95/ADVS-5-na-g002.jpg?><?thumb-name ADVS-5-na-g002.gif?><?thumb-size 14924?><?thumb-md5 616840158f8c395d97f83662b2a5b51b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 229?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6960/5770668/616840158f8c/ADVS-5-na-g002.gif?></graphic></fig><p>Figure <xref rid="advs484-fig-0002" ref-type="fig">2</xref>c shows the carrier transport properties at room temperature. The transistor characteristics were measured using a semiconductor device analyzer (B1500A, Agilent). For the <italic toggle="yes">S</italic> measurements, we used two Peltier devices placed under the MOS‐HEMT with a 2 mm gap to induce a temperature difference between the source and drain electrodes (Δ<italic toggle="yes">T</italic>, 0–1 K), which was monitored via two thermocouples (K‐type, 150 µm diameter, SHINNETSU Co.) mechanically attached at both edges of the 2DEG channel. The thermo‐electromotive force (Δ<italic toggle="yes">V</italic>) and Δ<italic toggle="yes">T</italic> were simultaneously measured at room temperature. Then the slope of the Δ<italic toggle="yes">V</italic>–Δ<italic toggle="yes">T</italic> plots yielded the <italic toggle="yes">S</italic>‐values. Details of our electric field modulated <italic toggle="yes">S</italic> measurement are described elsewhere.[[qv: 14b–d]]</p><p>
+<bold>Figure</bold>
+<xref rid="advs484-fig-0003" ref-type="fig">
+<bold>3</bold>
+</xref> summarizes the carrier transport properties of the MOS‐HEMT at room temperature. Applying a gate voltage (<italic toggle="yes">V</italic>
+<sub>g</sub>) from −9 to +4 V at a constant drain voltage (<italic toggle="yes">V</italic>
+<sub>d</sub>) of +10 V dramatically modulates the drain current (<italic toggle="yes">I</italic>
+<sub>d</sub>) from 7 nA to 7 mA (≡on‐to‐off current ratio ≈10<sup>6</sup>) (Figure <xref rid="advs484-fig-0003" ref-type="fig">3</xref>a). The gate leakage current (<italic toggle="yes">I</italic>
+<sub>g</sub>) is ≈300 pA when <italic toggle="yes">V</italic>
+<sub>g</sub> is less than +2 V, while the <italic toggle="yes">I</italic>
+<sub>d</sub>
+<sup>0.5</sup> versus <italic toggle="yes">V</italic>
+<sub>g</sub> plot indicates that the threshold gate voltage (<italic toggle="yes">V</italic>
+<sub>th</sub>) is −7.98 V. The gate capacitance per unit area (<italic toggle="yes">C</italic>
+<sub>i</sub>) is 166.3 nF cm<sup>−2</sup> (Figure <xref rid="advs484-fig-0003" ref-type="fig">3</xref>a, inset). The output characteristic curves clearly show the pinch‐off behavior and the current saturation of <italic toggle="yes">I</italic>
+<sub>d</sub> (Figure <xref rid="advs484-fig-0003" ref-type="fig">3</xref>b), indicating that the characteristic of the MOS‐HEMT obeys the standard transistor theory.</p><fig fig-type="Figure" xml:lang="en" id="advs484-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>Carrier transport properties of 2DEG in AlGaN/GaN MOS‐HEMT at room temperature. a) Transfer <italic toggle="yes">I</italic>
+<sub>d</sub>–<italic toggle="yes">V</italic>
+<sub>g</sub> characteristic at <italic toggle="yes">V</italic>
+<sub>d</sub> = 10 V. <italic toggle="yes">I</italic>
+<sub>g</sub>–<italic toggle="yes">V</italic>
+<sub>g</sub> characteristic is also plotted. Inset shows the <italic toggle="yes">C</italic>
+<sub>i</sub>–<italic toggle="yes">V</italic>
+<sub>g</sub> characteristic. b) Output <italic toggle="yes">I</italic>
+<sub>d</sub>–<italic toggle="yes">V</italic>
+<sub>d</sub> characteristics (−6 V ≤ <italic toggle="yes">V</italic>
+<sub>g</sub> ≤ + 4 V). Pinch‐off and current saturation behaviors are clearly observed. c) Changes in the field effect mobility (μ<sub>FE</sub>) and the sheet carrier concentration (<italic toggle="yes">n</italic>
+<sub>s</sub>) as functions of <italic toggle="yes">V</italic>
+<sub>g</sub>. d) Change in the thermopower (<italic toggle="yes">S</italic>) as a function of <italic toggle="yes">V</italic>
+<sub>g</sub>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-7" position="float" orientation="portrait" xlink:href="ADVS-5-na-g003.jpg"><?image-name ADVS-5-na-g003.jpg?><?image-size 83106?><?image-md5 15c388373f6abbc90300f67963ac3af4?><?image-image-server-status NEVER_LOAD?><?image-original-height 613?><?image-original-width 600?><?image-scaled-height 613?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/6960/5770668/15c388373f6a/ADVS-5-na-g003.jpg?><?thumb-name ADVS-5-na-g003.gif?><?thumb-size 3270?><?thumb-md5 2008e7467429b502d3f0aaecb69a026f?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 102?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6960/5770668/2008e7467429/ADVS-5-na-g003.gif?></graphic></fig><p>The <italic toggle="yes">n</italic>
+<sub>s</sub> value was calculated as <italic toggle="yes">n</italic>
+<sub>s</sub> = <italic toggle="yes">C</italic>
+<sub>i</sub>·(<italic toggle="yes">V</italic>
+<sub>g</sub>−<italic toggle="yes">V</italic>
+<sub>th</sub>)·<italic toggle="yes">e</italic>
+<sup>−1</sup>. At <italic toggle="yes">V</italic>
+<sub>g</sub> = 0 V, its value is 8.32 × 10<sup>12</sup> cm<sup>−2</sup>, which agrees well with that obtained from the Hall measurement (<italic toggle="yes">n</italic>
+<sub>s</sub> = 8.53 × 10<sup>12</sup> cm<sup>−2</sup>) (Figure <xref rid="advs484-fig-0003" ref-type="fig">3</xref>c). In the present MOS‐HEMT, <italic toggle="yes">n</italic>
+<sub>s</sub> can be modulated from ≈10<sup>11</sup> cm<sup>−2</sup> up to 1.25 × 10<sup>13</sup> cm<sup>−2</sup>. The field effect mobility (μ<sub>FE</sub>) was calculated as<disp-formula id="advs484-disp-0001"><label>(1)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-1" overflow="scroll"><mml:mrow><mml:msub><mml:mi>μ</mml:mi><mml:mrow><mml:mi mathvariant="normal">FE</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>g</mml:mi><mml:mi mathvariant="normal">m</mml:mi></mml:msub><mml:mo>⋅</mml:mo><mml:mi>L</mml:mi></mml:mrow><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:msub><mml:mo>⋅</mml:mo><mml:mo stretchy="false">(</mml:mo><mml:msub><mml:mi>V</mml:mi><mml:mi mathvariant="normal">g</mml:mi></mml:msub><mml:mo>−</mml:mo><mml:mo> </mml:mo><mml:msub><mml:mi>V</mml:mi><mml:mrow><mml:mi mathvariant="normal">th</mml:mi></mml:mrow></mml:msub><mml:mo stretchy="false">)</mml:mo><mml:mo>⋅</mml:mo><mml:mi>W</mml:mi></mml:mrow></mml:mfrac></mml:mrow></mml:math></disp-formula>where <italic toggle="yes">g</italic>
+<sub>m</sub> is the transconductance, d<italic toggle="yes">I</italic>
+<sub>d</sub>/d<italic toggle="yes">V</italic>
+<sub>g</sub>. μ<sub>FE</sub> drastically increases from ≈10<sup>−1</sup> to ≈10<sup>3</sup> cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup> around <italic toggle="yes">V</italic>
+<sub>g</sub> ≈ −7 V, and is almost saturated at ≈1500 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup> when −7 V &lt; <italic toggle="yes">V</italic>
+<sub>g</sub> &lt; +2 V, similar to that of the original value (1730 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>) obtained from the Hall measurement (Figure <xref rid="advs484-fig-0003" ref-type="fig">3</xref>c). These results clearly demonstrate that the 2D carrier concentration can be modulated without suppressing the mobility in the MOS‐HEMT.</p><p>Next, we measured <italic toggle="yes">S</italic> of the MOS‐HEMT as a function of <italic toggle="yes">V</italic>
+<sub>g</sub> (Figure <xref rid="advs484-fig-0003" ref-type="fig">3</xref>d). The observed <italic toggle="yes">S</italic> values are always negative, indicating that the channel is an n‐type semiconductor. As <italic toggle="yes">V</italic>
+<sub>g</sub> increases, |<italic toggle="yes">S</italic>| monotonically decreases from 490 to 90 µV K<sup>−1</sup>. The observed <italic toggle="yes">S</italic> values reflect a bulk‐like energy derivation of the parabolic shaped density of states (DOS) of the conduction band near the Fermi energy. The observable <italic toggle="yes">S</italic> is roughly expressed as <italic toggle="yes">S</italic>
+<sub>obs</sub> = (σ<sub>s2DEG</sub>·<italic toggle="yes">S</italic>
+<sub>2DEG</sub> + σ<sub>sBulk</sub>·<italic toggle="yes">S</italic>
+<sub>Bulk</sub>)/(σ<sub>s2DEG</sub> + σ<sub>sBulk</sub>), where σ<sub>s</sub> is the sheet conductance of each layer. In the present case, <italic toggle="yes">S</italic>
+<sub>2DEG</sub> dominates <italic toggle="yes">S</italic>
+<sub>obs</sub> due to the relation of σ<sub>s2DEG</sub> ≫ σ<sub>sBulk</sub>.</p><p>Since the energy dependence of the DOS near the conduction band bottom for GaN is parabolic, the <italic toggle="yes">n</italic> dependence of <italic toggle="yes">S</italic> for electron‐doped GaN bulk can be theoretically calculated using the following equations <xref rid="advs484-disp-0002" ref-type="disp-formula">(2)</xref>–<xref rid="advs484-disp-0004" ref-type="disp-formula">(4)</xref>, <xref rid="advs484-bib-0016" ref-type="ref">16</xref>
+<disp-formula id="advs484-disp-0002"><label>(2)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-2" overflow="scroll"><mml:mrow><mml:msub><mml:mi>n</mml:mi><mml:mo>−</mml:mo></mml:msub><mml:mo>=</mml:mo><mml:mn>4</mml:mn><mml:mi>π</mml:mi><mml:msup><mml:mrow><mml:mrow><mml:mfenced><mml:mrow><mml:mfrac><mml:mrow><mml:mn>2</mml:mn><mml:mi>m</mml:mi><mml:mo>∗</mml:mo><mml:msub><mml:mi>k</mml:mi><mml:mi mathvariant="normal">B</mml:mi></mml:msub><mml:mi>T</mml:mi></mml:mrow><mml:mrow><mml:msup><mml:mi>h</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:mfrac></mml:mrow></mml:mfenced></mml:mrow></mml:mrow><mml:mrow><mml:mn>3</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:msup><mml:msub><mml:mi>F</mml:mi><mml:mrow><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:msub><mml:mrow><mml:mfenced><mml:mi>ξ</mml:mi></mml:mfenced></mml:mrow></mml:mrow></mml:math></disp-formula>
+<disp-formula id="advs484-disp-0003"><label>(3)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-3" overflow="scroll"><mml:mrow><mml:msub><mml:mi>F</mml:mi><mml:mi>r</mml:mi></mml:msub><mml:mrow><mml:mfenced><mml:mi>ξ</mml:mi></mml:mfenced></mml:mrow><mml:mo>=</mml:mo><mml:mstyle displaystyle="true"><mml:mrow><mml:munderover><mml:mo>∫</mml:mo><mml:mn>0</mml:mn><mml:mi>∞</mml:mi></mml:munderover><mml:mrow><mml:mfrac><mml:mrow><mml:msup><mml:mi>x</mml:mi><mml:mi>r</mml:mi></mml:msup></mml:mrow><mml:mrow><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:msup><mml:mi>e</mml:mi><mml:mrow><mml:mi>x</mml:mi><mml:mo>−</mml:mo><mml:mi>ξ</mml:mi></mml:mrow></mml:msup></mml:mrow></mml:mfrac><mml:mi mathvariant="normal">d</mml:mi><mml:mi>x</mml:mi></mml:mrow></mml:mrow></mml:mstyle></mml:mrow></mml:math></disp-formula>
+<disp-formula id="advs484-disp-0004"><label>(4)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-4" overflow="scroll"><mml:mrow><mml:mi>S</mml:mi><mml:mo>=</mml:mo><mml:mo>−</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>k</mml:mi><mml:mi mathvariant="normal">B</mml:mi></mml:msub></mml:mrow><mml:mi>e</mml:mi></mml:mfrac><mml:mrow><mml:mfenced><mml:mrow><mml:mfrac><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>r</mml:mi><mml:mo>+</mml:mo><mml:mn>2</mml:mn><mml:mo stretchy="false">)</mml:mo><mml:msub><mml:mi>F</mml:mi><mml:mrow><mml:mi>r</mml:mi><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:mi>ξ</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>r</mml:mi><mml:mo>+</mml:mo><mml:mn>1</mml:mn><mml:mo stretchy="false">)</mml:mo><mml:msub><mml:mi>F</mml:mi><mml:mi>r</mml:mi></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:mi>ξ</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mfrac><mml:mo>−</mml:mo><mml:mi>ξ</mml:mi></mml:mrow></mml:mfenced></mml:mrow></mml:mrow></mml:math></disp-formula>where <italic toggle="yes">m</italic>*, <italic toggle="yes">k</italic>
+<sub>B</sub>, <italic toggle="yes">T</italic>, <italic toggle="yes">h</italic>, ξ, <italic toggle="yes">F<sub>r</sub></italic>, and <italic toggle="yes">r</italic> are the DOS effective mass, Boltzmann constant, absolute temperature, Planck constant, chemical potential, Fermi integral, and scattering parameter of relaxation time, respectively. We used 0.19 <italic toggle="yes">m</italic>
+<sub>0</sub>
+<xref rid="advs484-bib-0017" ref-type="ref">17</xref> as <italic toggle="yes">m</italic>* of GaN, where <italic toggle="yes">m</italic>
+<sub>0</sub> is the free electron mass. <bold>Figure</bold>
+<xref rid="advs484-fig-0004" ref-type="fig">
+<bold>4</bold>
+</xref> shows the calculated <italic toggle="yes">S</italic> of bulk GaN as a function of the volume carrier concentration (<italic toggle="yes">n</italic>
+<sub>v</sub>) at 300 K. For comparison, several reported <italic toggle="yes">S</italic> values of electron‐doped GaN are also plotted (Brandt,<xref rid="advs484-bib-0018" ref-type="ref">18</xref> Sztein,<xref rid="advs484-bib-0019" ref-type="ref">19</xref> Nagase<xref rid="advs484-bib-0020" ref-type="ref">20</xref>). The calculated line completely reproduces these reported values. Thus, we used this <italic toggle="yes">S</italic>–<italic toggle="yes">n</italic>
+<sub>v</sub> relationship to calculate the PF of the 2DEG layer.</p><fig fig-type="Figure" xml:lang="en" id="advs484-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>Relationship between thermopower and volume carrier concentration (logarithmic scaled) of bulk GaN. Theoretically calculated <italic toggle="yes">S</italic> of electron‐doped GaN with a parabolic‐shaped energy dependence of DOS around the conduction band bottom (<italic toggle="yes">T</italic> = 300 K). Experimentally obtained values, which are reported by Sztein et al.,<xref rid="advs484-bib-0019" ref-type="ref">19</xref> Brandt et al.,<xref rid="advs484-bib-0018" ref-type="ref">18</xref> and Nagase et al.,<xref rid="advs484-bib-0020" ref-type="ref">20</xref> are plotted for comparison. Calculated line completely reproduces these reported values.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-9" position="float" orientation="portrait" xlink:href="ADVS-5-na-g004.jpg"><?image-name ADVS-5-na-g004.jpg?><?image-size 33746?><?image-md5 1b1f74f3addf15848f4e91026c0258d9?><?image-image-server-status NEVER_LOAD?><?image-original-height 375?><?image-original-width 360?><?image-scaled-height 375?><?image-scaled-width 360?><?image-cloudpmc-urn urn:cdn:blobs/6960/5770668/1b1f74f3addf/ADVS-5-na-g004.jpg?><?thumb-name ADVS-5-na-g004.gif?><?thumb-size 3489?><?thumb-md5 6906e1c85de672a60aa9fd7e603cf8be?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 104?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6960/5770668/6906e1c85de6/ADVS-5-na-g004.gif?></graphic></fig><p>The PF of the AlGaN/GaN 2DEG was calculated using the observed <italic toggle="yes">S</italic>, <italic toggle="yes">n</italic>
+<sub>v</sub> obtained from Figure <xref rid="advs484-fig-0004" ref-type="fig">4</xref>, and the observed μ<sub>FE</sub> (<bold>Figure</bold>
+<xref rid="advs484-fig-0005" ref-type="fig">
+<bold>5</bold>
+</xref>a). A high PF of ≈9 mW m<sup>−1</sup> K<sup>−2</sup> with <italic toggle="yes">n</italic>
+<sub>v</sub> ≈ 2.5 × 10<sup>19</sup> cm<sup>−3</sup> is calculated in high‐mobility 2DEG at the AlGaN/GaN interface at room temperature, which is an order magnitude greater than that of doped GaN bulk<xref rid="advs484-bib-0019" ref-type="ref">19</xref> and a two‐ to sixfold increase compared to those of state‐of‐the‐art practical thermoelectric materials (1.5–4 mW m<sup>−1</sup> K<sup>−2</sup>). The carrier mobility of AlGaN‐GaN 2DEG at <italic toggle="yes">n</italic>
+<sub>v</sub> ≈ 2.5 × 10<sup>19</sup> cm<sup>−3</sup> is ≈1500 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>, which is an order magnitude larger than that of conventional impurity doped bulk GaN (≈125 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>).</p><fig fig-type="Figure" xml:lang="en" id="advs484-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><p>High thermoelectric power factor of high‐mobility 2DEG at AlGaN/GaN interface. Carrier concentration dependence of a) PF and b) carrier mobility (μ) for 2DEG GaN and conventional impurity doped n‐type GaN. Maximized PF of the 2DEG with <italic toggle="yes">n</italic>
+<sub>v</sub> ≈ 2.5 × 10<sup>19</sup> cm<sup>−3</sup> is ≈9 mW m<sup>−1</sup> K<sup>−2</sup> at room temperature, which is an order magnitude greater than that of doped GaN bulk<xref rid="advs484-bib-0019" ref-type="ref">19</xref> and a factor of 2–6 greater than that state‐of‐the‐art practical thermoelectric materials (1.5–4 mW m<sup>−1</sup> K<sup>−2</sup>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-11" position="float" orientation="portrait" xlink:href="ADVS-5-na-g005.jpg"><?image-name ADVS-5-na-g005.jpg?><?image-size 51732?><?image-md5 e5316233a6ea075cda40aa1cc18598e6?><?image-image-server-status NEVER_LOAD?><?image-original-height 622?><?image-original-width 400?><?image-scaled-height 622?><?image-scaled-width 400?><?image-cloudpmc-urn urn:cdn:blobs/6960/5770668/e5316233a6ea/ADVS-5-na-g005.jpg?><?thumb-name ADVS-5-na-g005.gif?><?thumb-size 5147?><?thumb-md5 fa431922db71c6712111db4b085b8dbd?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 156?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6960/5770668/fa431922db71/ADVS-5-na-g005.gif?></graphic></fig><p>Finally, we would like to discuss the effective thickness (<italic toggle="yes">t</italic>
+<sub>eff</sub>) of 2DEG at AlGaN/GaN. <bold>Figure</bold>
+<xref rid="advs484-fig-0006" ref-type="fig">
+<bold>6</bold>
+</xref>a shows <italic toggle="yes">n</italic>
+<sub>v</sub> as a function of <italic toggle="yes">V</italic>
+<sub>g</sub>. We defined <italic toggle="yes">t</italic>
+<sub>eff</sub> as <italic toggle="yes">n</italic>
+<sub>s</sub>/<italic toggle="yes">n</italic>
+<sub>v</sub> as shown in the inset. <italic toggle="yes">t</italic>
+<sub>eff</sub> dramatically decreases from 20 to ≈2 nm with <italic toggle="yes">V</italic>
+<sub>g</sub> when <italic toggle="yes">V</italic>
+<sub>g</sub> &lt; −6 V (subthreshold region), whereas it is almost saturated at a constant value (≈2 nm), which agrees well with the previously reported 2DEG thickness,<xref rid="advs484-bib-0021" ref-type="ref">21</xref> when <italic toggle="yes">V</italic>
+<sub>g</sub> &gt; −6 V (Figure <xref rid="advs484-fig-0006" ref-type="fig">6</xref>b). The thermal de Broglie wavelength (λ<sub>D</sub>) of GaN is ≈10 nm, which can be calculated by the following equation<disp-formula id="advs484-disp-0005"><label>(5)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-5" overflow="scroll"><mml:mrow><mml:msub><mml:mi>λ</mml:mi><mml:mi mathvariant="normal">D</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mfrac><mml:mi>h</mml:mi><mml:mrow><mml:msqrt><mml:mrow><mml:mn>3</mml:mn><mml:mo>⋅</mml:mo><mml:mi>m</mml:mi><mml:mo>∗</mml:mo><mml:mo>⋅</mml:mo><mml:msub><mml:mi>k</mml:mi><mml:mi mathvariant="normal">B</mml:mi></mml:msub><mml:mo>⋅</mml:mo><mml:mi>T</mml:mi></mml:mrow></mml:msqrt></mml:mrow></mml:mfrac></mml:mrow></mml:math></disp-formula>
+</p><fig fig-type="Figure" xml:lang="en" id="advs484-fig-0006" orientation="portrait" position="float"><label>Figure 6</label><caption><p>Effective thickness of 2DEG at the AlGaN/GaN interface. Changes in a) the volume carrier concentration (<italic toggle="yes">n</italic>
+<sub>v</sub>) and b) the effective thickness, which is defined as <italic toggle="yes">n</italic>
+<sub>s</sub>/<italic toggle="yes">n</italic>
+<sub>v</sub>, as a function of <italic toggle="yes">V</italic>
+<sub>g</sub>. <italic toggle="yes">n</italic>
+<sub>v</sub> means the average volume carrier concentration of 2DEG as schematically shown in the inset of (a). Definition of the effective thickness is shown in the inset of (b).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-13" position="float" orientation="portrait" xlink:href="ADVS-5-na-g006.jpg"><?image-name ADVS-5-na-g006.jpg?><?image-size 36454?><?image-md5 b7b7d924b2509df99c2bb221047eac9d?><?image-image-server-status NEVER_LOAD?><?image-original-height 620?><?image-original-width 300?><?image-scaled-height 620?><?image-scaled-width 300?><?image-cloudpmc-urn urn:cdn:blobs/6960/5770668/b7b7d924b250/ADVS-5-na-g006.jpg?><?thumb-name ADVS-5-na-g006.gif?><?thumb-size 5707?><?thumb-md5 6a6801602eddc8e823d37dbcccd817e1?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 207?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6960/5770668/6a6801602edd/ADVS-5-na-g006.gif?></graphic></fig><p>In our result, <italic toggle="yes">t</italic>
+<sub>eff</sub> strides over λ<sub>D</sub>. Thus, an enhanced <italic toggle="yes">S</italic> can be expected because it is theoretically predicted that a quantum well narrower than λ<sub>D</sub> will exhibit an enhanced <italic toggle="yes">S</italic>.<xref rid="advs484-bib-0022" ref-type="ref">22</xref> In the case of SrTiO<sub>3</sub>‐based 2DEG, a V‐shaped upturn of <italic toggle="yes">S</italic> is observed when the 2DEG thickness is narrower than ≈2 nm, clearly demonstrating the theory. However, such an <italic toggle="yes">S</italic> behavior is not observed in the present AlGaN/GaN 2DEG, indicating that any special effect of 2DEG does not contribute to the observed <italic toggle="yes">S</italic>.</p><p>In summary, we experimentally clarified that the high‐mobility 2D electron gas induced at an AlGaN/GaN heterointerface exhibits a high thermoelectric power factor PF of ≈9 mW m<sup>−1</sup> K<sup>−2</sup> at room temperature, which is an order magnitude greater than that of doped GaN bulk and a factor of 2–6 compared to those of state‐of‐the‐art practical thermoelectric materials (1.5–4 mW m<sup>−1</sup> K<sup>−2</sup>). Although the present AlGaN/GaN cannot be used as the thermoelectric generator because of its narrow thickness, the present high‐mobility electron gas approach should open an avenue to further improve the thermoelectric performance of state‐of‐the‐art thermoelectric materials.</p><sec id="advs484-sec-0020"><title>Experimental Section</title><p>
+<italic toggle="yes">Preparation of Al<sub>2</sub>O<sub>3</sub>/AlGaN/GaN MOS‐HEMT</italic>: An Al<sub>0.24</sub>Ga<sub>0.76</sub>N (20 nm)/GaN (900 nm)/Fe‐doped GaN (300 nm) heterostructure film grown on a semi‐insulating (0001) SiC substrate via metal organic chemical vapor deposition was used. The sheet resistance, Hall mobility, and sheet carrier concentration were 423 Ω sq<sup>−1</sup>, 1730 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>, and 8.53 × 10<sup>12</sup> cm<sup>−2</sup>, respectively, at room temperature. As an ohmic electrode, a multilayer consisting of Ti/Al/Ti/Au was deposited on the AlGaN surface and subsequently annealed at 830 °C for 1 min in N<sub>2</sub> ambient. A 20 nm thick SiN<italic toggle="yes"><sub>x</sub></italic> film was used as a surface protection layer to mitigate damage to the AlGaN surface during ohmic annealing.<xref rid="advs484-bib-0015" ref-type="ref">15</xref>, <xref rid="advs484-bib-0023" ref-type="ref">23</xref> After forming the ohmic electrode, the SiN<italic toggle="yes"><sub>x</sub></italic> layer was removed in a buffered HF solution. An Al<sub>2</sub>O<sub>3</sub> layer with a nominal thickness of 30 nm was then deposited on the AlGaN surface at 300 °C using an atomic layer deposition (ALD) system. Trimethylaluminum and water vapor were introduced into an ALD reactor in alternate pulse form as the aluminum and oxygen precursors, respectively. The deposition rate was 0.11 nm cycle<sup>−1</sup>. Finally, a Ni/Au (20/50 nm) gate electrode was formed on the Al<sub>2</sub>O<sub>3</sub> layer. To improve the Al<sub>2</sub>O<sub>3</sub>/AlGaN interface properties, the sample was annealed at 300 °C for 3 h in air under a reverse bias of −10 V.<xref rid="advs484-bib-0024" ref-type="ref">24</xref> The gate length (<italic toggle="yes">L</italic>) and width (<italic toggle="yes">W</italic>) of the MOS‐HEMTs were 800 µm and 400 µm, respectively.</p><p>
+<italic toggle="yes">Measurements</italic>: The transistor characteristics of the AlGaN/GaN MOS‐HEMT were measured using a semiconductor device analyzer (B1500A, Agilent) at room temperature in air. For the <italic toggle="yes">S</italic> measurements, two Peltier devices were used, which were placed under the MOS‐HEMT, to generate a temperature difference between the source and the drain electrodes. Two thermocouples (K‐type, 150 µm diameter, SHINNETSU Co.), which were mechanically attached at both edges of the 2DEG channel, monitored the temperature difference (Δ<italic toggle="yes">T</italic>, 0–1 K). The thermo‐electromotive force (Δ<italic toggle="yes">V</italic>) and Δ<italic toggle="yes">T</italic> values were simultaneously measured at room temperature, and the slope of the Δ<italic toggle="yes">V</italic>–Δ<italic toggle="yes">T</italic> plots yielded the <italic toggle="yes">S</italic>‐values. The error of <italic toggle="yes">S</italic> should be less than 5%. Details of electric field modulated <italic toggle="yes">S</italic> measurement are described elsewhere.[[qv: 14b–d]]</p></sec><sec id="advs484-sec-0040"><title>Conflict of Interest</title><p>The authors declare no conflict of interest.</p></sec></body><back><ack id="advs484-sec-0030"><title>Acknowledgements</title><p>H.O., S.W.K., and T.H. contributed equally to this work. H.O. was supported by Grants‐in‐Aid for Scientific Research on Innovative Areas “Nano Informatics” (25106007), Scientific Research A (17H01314) and B (26287064) from the Japan Society for the Promotion of Science (JSPS) and the Asahi Glass Foundation. T.H. was supported by Grants‐in‐Aid for Scientific Research on Innovative Areas (16H06421) and Council for Science, Technology and Innovation (CSTI), Cross‐ministerial Strategic Innovation Promotion Program (SIP), “Next‐generation power electronics” (funding agency: NEDO). S.W.K. was supported by the National Research Foundation of Korea Grant funded by the Korean Government (MSIP) (NRF‐2015R1A5A1036133) and by Creative Materials Discovery Program through the National Research Foundation of Korea (NRF) funded by the Ministry of Science and ICT (NRF‐2015M3D1A1070639).</p></ack><ref-list id="advs484-bibl-0001"><ref id="advs484-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="advs484-cit-0001">a) <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Bell</surname>
+</string-name>, <source>Science</source>
+<year>2008</year>, <volume>321</volume>, <fpage>1457</fpage>;<pub-id pub-id-type="pmid">18787160</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1158899</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0002">b) <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Toberer</surname>
+</string-name>, <source>Nat. Mater.</source>
+<year>2008</year>, <volume>7</volume>, <fpage>105</fpage>;<pub-id pub-id-type="pmid">18219332</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmat2090</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0003">c) <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Vining</surname>
+</string-name>, <source>Nat. Mater.</source>
+<year>2009</year>, <volume>8</volume>, <fpage>83</fpage>;<pub-id pub-id-type="pmid">19165205</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmat2361</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0004">d) <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Tritt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Subramanian</surname>
+</string-name>, <source>MRS Bull.</source>
+<year>2006</year>, <volume>31</volume>, <fpage>188</fpage>.</mixed-citation></ref><ref id="advs484-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="advs484-cit-0005">a) <string-name name-style="western">
+<given-names>K. F.</given-names>
+<surname>Hsu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Loo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Dyck</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hogan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. K.</given-names>
+<surname>Polychroniadis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Science</source>
+<year>2004</year>, <volume>303</volume>, <fpage>818</fpage>;<pub-id pub-id-type="pmid">14764873</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1092963</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0006">b) <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Poudel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Minnich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. A.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Muto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Vashaee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Dresselhaus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. F.</given-names>
+<surname>Ren</surname>
+</string-name>, <source>Science</source>
+<year>2008</year>, <volume>320</volume>, <fpage>634</fpage>;<pub-id pub-id-type="pmid">18356488</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1156446</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0007">c) <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Il Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Mun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Roh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. H.</given-names>
+<surname>Shin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Kim</surname>
+</string-name>, <source>Science</source>
+<year>2015</year>, <volume>348</volume>, <fpage>109</fpage>.<pub-id pub-id-type="pmid">25838382</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aaa4166</pub-id></mixed-citation></ref><ref id="advs484-bib-0003"><label>3</label><mixed-citation publication-type="book" id="advs484-cit-0008">
+<string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Goldsmid</surname>
+</string-name>, <source>Electronic Refrigeration</source>, <publisher-name>Pion Limited</publisher-name>, <publisher-loc>London, UK</publisher-loc>
+<year>1986</year>.</mixed-citation></ref><ref id="advs484-bib-0004"><label>4</label><mixed-citation publication-type="book" id="advs484-cit-0009">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yamamoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Noguchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Obara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ueno</surname>
+</string-name>, in <source>Proc. 23rd Int. Conf. Thermoelectrics</source>, <publisher-loc>Adelaide, Australia</publisher-loc>
+<year>2005</year>, <fpage>39</fpage>.</mixed-citation></ref><ref id="advs484-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="advs484-cit-0010">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hea</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kraemer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zeng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Jie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shuai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Broido</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ren</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA</source>
+<year>2016</year>, <volume>113</volume>, <fpage>13576</fpage>.<pub-id pub-id-type="pmid">27856743</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1617663113</pub-id><pub-id pub-id-type="pmcid">PMC5137697</pub-id></mixed-citation></ref><ref id="advs484-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="advs484-cit-0011">
+<string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Q.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Chi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Gong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. B.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Dravid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wolverton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Science</source>
+<year>2016</year>, <volume>351</volume>, <fpage>141</fpage>.<pub-id pub-id-type="pmid">26612831</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aad3749</pub-id></mixed-citation></ref><ref id="advs484-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="advs484-cit-0012">
+<string-name name-style="western">
+<given-names>D. Y.</given-names>
+<surname>Chung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hogan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Brazis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rocci‐Lane</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Kannewurf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bastea</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Science</source>
+<year>2000</year>, <volume>287</volume>, <fpage>1024</fpage>.<pub-id pub-id-type="pmid">10669411</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.287.5455.1024</pub-id></mixed-citation></ref><ref id="advs484-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="advs484-cit-0013">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Rowe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. S.</given-names>
+<surname>Shukla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Savvides</surname>
+</string-name>, <source>Nature</source>
+<year>1981</year>, <volume>290</volume>, <fpage>765</fpage>.</mixed-citation></ref><ref id="advs484-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="advs484-cit-0014">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Viciu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Foo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Watauchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Pascal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Cava</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. P.</given-names>
+<surname>Ong</surname>
+</string-name>, <source>Nat. Mater.</source>
+<year>2006</year>, <volume>5</volume>, <fpage>537</fpage>.<pub-id pub-id-type="pmid">16767094</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmat1669</pub-id></mixed-citation></ref><ref id="advs484-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="advs484-cit-0015">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ohta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Mune</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mizoguchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nomura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ohta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nomura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Nakanishi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ikuhara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hirano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hosono</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Koumoto</surname>
+</string-name>, <source>Nat. Mater.</source>
+<year>2007</year>, <volume>6</volume>, <fpage>129</fpage>.<pub-id pub-id-type="pmid">17237790</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmat1821</pub-id></mixed-citation></ref><ref id="advs484-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="advs484-cit-0016">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Biswas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. D.</given-names>
+<surname>Blum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. I.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. P.</given-names>
+<surname>Hogan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. N.</given-names>
+<surname>Seidman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Dravid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Nature</source>
+<year>2012</year>, <volume>489</volume>, <fpage>414</fpage>.<pub-id pub-id-type="pmid">22996556</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature11439</pub-id></mixed-citation></ref><ref id="advs484-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="advs484-cit-0017">
+<string-name name-style="western">
+<given-names>A. I.</given-names>
+<surname>Hochbaum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. K.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. D.</given-names>
+<surname>Delgado</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. C.</given-names>
+<surname>Garnett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Najarian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Majumdar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Yang</surname>
+</string-name>, <source>Nature</source>
+<year>2008</year>, <volume>451</volume>, <fpage>163</fpage>.<pub-id pub-id-type="pmid">18185582</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature06381</pub-id></mixed-citation></ref><ref id="advs484-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="advs484-cit-0018">
+<string-name name-style="western">
+<given-names>V. W. L.</given-names>
+<surname>Chin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. L.</given-names>
+<surname>Tansley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ostochan</surname>
+</string-name>, <source>J. Appl. Phys.</source>
+<year>1994</year>, <volume>75</volume>, <fpage>7365</fpage>.</mixed-citation></ref><ref id="advs484-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="advs484-cit-0019">a) <string-name name-style="western">
+<given-names>K. P.</given-names>
+<surname>Pernstich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rossner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Batlogg</surname>
+</string-name>, <source>Nat. Mater.</source>
+<year>2008</year>, <volume>7</volume>, <fpage>321</fpage>;<pub-id pub-id-type="pmid">18297079</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmat2120</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0020">b) <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ohta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mizuno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ikuhara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Abe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kumomi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nomura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hosono</surname>
+</string-name>, <source>Adv. Mater.</source>
+<year>2012</year>, <volume>24</volume>, <fpage>740</fpage>;<pub-id pub-id-type="pmid">22290617</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/adma.201103809</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0021">c) <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ohta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nomura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ikuhara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hosono</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2010</year>, <volume>1</volume>, <fpage>118</fpage>;<pub-id pub-id-type="pmid">21081916</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms1112</pub-id><pub-id pub-id-type="pmcid">PMC3060624</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0022">d) <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ohta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Masuoka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Asahi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ikuhara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nomura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hosono</surname>
+</string-name>, <source>Appl. Phys. Lett.</source>
+<year>2009</year>, <volume>95</volume>, <fpage>113505</fpage>.</mixed-citation></ref><ref id="advs484-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="advs484-cit-0023">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hori</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yatabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hashizume</surname>
+</string-name>, <source>J. Appl. Phys.</source>
+<year>2013</year>, <volume>114</volume>, <fpage>244503</fpage>.</mixed-citation></ref><ref id="advs484-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="advs484-cit-0024">
+<string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Vining</surname>
+</string-name>, <source>J. Appl. Phys.</source>
+<year>1991</year>, <volume>69</volume>, <fpage>331</fpage>.</mixed-citation></ref><ref id="advs484-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="advs484-cit-0025">
+<string-name name-style="western">
+<given-names>V. W. L.</given-names>
+<surname>Chin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. L.</given-names>
+<surname>Tansley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <source>J. Appl. Phys.</source>
+<year>1995</year>, <volume>77</volume>, <fpage>6064</fpage>.</mixed-citation></ref><ref id="advs484-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="advs484-cit-0026">
+<string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Brandt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Herbst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Angerer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Ambacher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Stutzmann</surname>
+</string-name>, <source>Phys. Rev. B</source>
+<year>1998</year>, <volume>58</volume>, <fpage>7786</fpage>.</mixed-citation></ref><ref id="advs484-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="advs484-cit-0027">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sztein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ohta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Bowers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>DenBaars</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nakamura</surname>
+</string-name>, <source>J. Appl. Phys.</source>
+<year>2011</year>, <volume>110</volume>, <fpage>123709</fpage>.</mixed-citation></ref><ref id="advs484-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="advs484-cit-0028">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nagase</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Takado</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nakahara</surname>
+</string-name>, <source>Phys. Status Solidi A</source>
+<year>2016</year>, <volume>213</volume>, <fpage>1088</fpage>.</mixed-citation></ref><ref id="advs484-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="advs484-cit-0029">
+<string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Kong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. D.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Z.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Gu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Han</surname>
+</string-name>, <source>Phys. Status Solidi B</source>
+<year>2004</year>, <volume>241</volume>, <fpage>840</fpage>.</mixed-citation></ref><ref id="advs484-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="advs484-cit-0030">a) <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Hung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. H.</given-names>
+<surname>Hasdeo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R. T.</given-names>
+<surname>Nugraha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Dresselhaus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Saito</surname>
+</string-name>, <source>Phys. Rev. Lett.</source>
+<year>2016</year>, <volume>117</volume>, <fpage>036602</fpage>;<pub-id pub-id-type="pmid">27472126</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1103/PhysRevLett.117.036602</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0031">b) <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Hicks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Dresselhaus</surname>
+</string-name>, <source>Phys. Rev. B</source>
+<year>1993</year>, <volume>47</volume>, <fpage>12727</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1103/physrevb.47.12727</pub-id><pub-id pub-id-type="pmid">10005469</pub-id></mixed-citation></ref><ref id="advs484-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="advs484-cit-0032">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hori</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Mizue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hashizume</surname>
+</string-name>, <source>Jpn. J. Appl. Phys.</source>
+<year>2010</year>, <volume>49</volume>, <fpage>080201</fpage>.</mixed-citation></ref><ref id="advs484-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="advs484-cit-0033">a) <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yatabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Asubar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hashizume</surname>
+</string-name>, <source>J. Phys. D: Appl. Phys.</source>
+<year>2016</year>, <volume>49</volume>, <fpage>3933001</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs484-cit-0034">b) <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kaneki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ohira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Toiya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yatabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Asubar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hashizume</surname>
+</string-name>, <source>Appl. Phys. Lett.</source>
+<year>2016</year>, <volume>109</volume>, <fpage>162104</fpage>.</mixed-citation></ref></ref-list></back></article>

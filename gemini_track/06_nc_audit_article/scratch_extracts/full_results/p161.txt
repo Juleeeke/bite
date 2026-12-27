@@ -1,0 +1,198 @@
+=== PID 161 | 2025 | Adil Mansoor | 10.1039/d4ee04930f | BST_2025_10.1039_d4ee04930f.pdf (14 pp) ===
+--- [Page 1] ---
+aches available for decoupling the carrier and phonon transport. Herein, a unique and novel feature of
+ments with an elevated carrier concentration and maintained the Seebeck coeﬃcient, which led to an
+improved power factor of E49 mW cm1 K2. Besides, the atomistic surface reconstruction/defects
+caused a reduction in the thermal conductivity to E0.97 W m1 K1, which led to an ultra-high figure of
+merit (ZTmax) of E1.54 at B373 K. Thus, the present work provides a generic and practical strategy via
+Bi0.4Sb1.6Te3 achieved through complex structural evolutions that optimized electronic and chemical environments to decoupling of carrier and phonon
+transport led to an ultra-high ZTmax of E1.54 at 373 K. Thus, this work opens a unique pathway for the doping-dependent atomistic engineering strategy that
+--- [Page 2] ---
+(TE) device is demonstrated by the figure of merit (ZT = sS2T/k),
+where s, S, k and T are electrical conductivity, Seebeck coeﬃcient,
+thermal conductivity, and temperature, respectively. The full poten-
+s, S and k.2 Despite the interdependence relationship, a high ZT
+to suppress thermal transport.3–5
+mainly activated via thermal annealing,18 fast crystallization,8,19
+beam irradiation, and external/pressure eﬀects.20,21 However, the
+under a doping-designed environment (Fig. 1a and Fig. S1, ESI†).
+host (Fig. 1b–d). The detected local structural distortions
+to the bonding reordering accompanying the layer inversion
+(Fig. 1e and f). Herein, the optimized electronic states with
+Fermi energy decouple the carrier and phonon transport, where
+the charge carriers can perfectly transmit, but the phonons are
+with improved carrier concentration (p) and Seebeck coefficient
+thermoelectric performance (Fig. 1g–i). The maximum figure-
+of-merit ZTmax in our material is among the highest compared
+based polycrystalline TE materials (Fig. 1j).27–53 Furthermore,
+(Fig. 2 and 3 and Fig. S6 and S7, ESI†). The presence of an
+present in the form of a pure C phase (Fig. S2, ESI†). Further,
+matrix upon N–C doping (Fig. 2q). Herein, C atoms below the
+--- [Page 3] ---
+(rN = 0.071 nm), in comparison to other atoms (rSb = 0.141 nm,
+(about r20 nm) is observed in the doped system (Fig. 2 and
+interfaces (Fig. 2). The matrix grains exhibit a strong polycrys-
+and matrix indicates the highly strained GBs (Fig. 2f, g and
+0.64% at x = 0.25 (Fig. 2q). The reason behind the AGBs is that
+C molecular clusters (Fig. 2r).
+regions with slightly stronger contrasts (Fig. 2h–i and 3e, f and
+Fig. 1
+decoupling carrier and phonon transport; (i) doping-dependent electrical conductivity (s) and Peierls distortion parameter (lPD); and (j) ZTmax of the
+present N–C doped BixSb2xTe3-based material compared with those of the previously reported ones for high-performance BixSb2xTe3-based
+--- [Page 4] ---
+(Fig. 2h–j). For detailed lattice structure variations, the con-
+sites near the Sb atoms in vdW intralayers (Fig. 2 and 3 and
+Fig. S6 and S7, ESI†). The atomic distribution (Fig. 2m),
+N K-edge and C K-edge spectrum (Fig. 2n) analysis from
+Fig. 2
+corrected HAADF-STEM image of a distorted N–C doped area in Bi0.4Sb1.6Te3 observed from the [100] direction; (k) an enlarged micrograph depicting
+--- [Page 5] ---
+within the quintuple layers (Fig. 2j–n). The detection of C (at
+Fig. 3
+Atomic-scale surface reconstruction in vdW layers: (a) and (b) typical atomic arrangements in pristine and N–C doped Bi0.4Sb1.6Te3 system; (c) top
+view of the pristine crystal with standard stacking sequence and the hypothetical model structures under C intercalation and N interstitial doping;
+(d) a standard sequence for pristine (unoccupied: without any interstitial doping) and with an inverse block (occupied: with N at interstitial sites) inside one
+--- [Page 6] ---
+the C 1s  p*CQC transition (Fig. 2n). Conversely, a broader
+(Fig. 2o–p). The Sb–N/N-centre bonds demonstrate that N
+is successfully incorporated into the lattice (Fig. 2p), while
+thermal reactions during the high heating/melting process.
+Te(1)), shows expansion in N and C doped layers (Fig. 3a–d and
+boundaries along the inverse blocks (Fig. 3e–i and Fig. S6 and
+size (B2.85 Å) are observed after N–C doping (Fig. 3b–d and j).
+layer atomic block, as given in Fig. 3b–d. The magnified and
+simulated STEM images (Fig. 3g–i and Fig. S7, ESI†) indicate
+the chemical interaction at the gaps is unlike in ‘‘pure’’ vdW,
+the inversion of vdW layers (Fig. 3 and Fig. S6 and S7, ESI†).
+tively (Fig. 3j and l). A distinct Peierls distortion (PD)-like motif
+distortion (as shown in Fig. 3j). To distinguish the impact of intra-
+extended/weak Sb(Bi)–Te1 and Sb(Bi)–Te2 bond lengths (Fig. 3l).
+(Fig. 3k). Moreover, an enhancement in the peak intensity ratios
+ples (see Fig. 3m). The DFT-driven formation energy calculations
+environment (Fig. 3n). Hence, the interlayer-induced disparity and
+--- [Page 7] ---
+Impact of atomistic dynamics on electronic transport and
+system, a variation in p values from 0.90  1019 cm3 (at a = 0)
+to 0.84  1019 cm3 (at a = 0.20) shows the minor effect of C
+(due to the high vapor pressure of Te B71) and (Bi/Sb)Te,
+carriers (Fig. S8, ESI†).
+increasing s (0.05 r x r 0.10) where the carrier-dependent
+mobility m(p) reduces sharply (Fig. 4a, red-shaded region)
+(at 0.10 r x r 0.25) where m(p) decreases moderately (Fig. 4a,
+to an enhanced p-value from 0.90  1019 to 3.06  1019 cm3
+Fig. 4
+driven doping dependent s(p) behaviour; (d) calculated weighted mobility (mw) and DFT driven s/t values for pristine and N–C doped systems at different
+p values as a function of T; (e) DOS profile for pristine and N–C doped Bi0.4Sb1.6Te3 systems (with vdW layer inversion); (f) comparative density of the state
+profile of pristine and N and C doped Bi0.4Sb1.6Te3 systems; (g) band gap profile and realization of impurity states under doping; (h) comparative multiple
+valence band (VB) convergence of pristine and N–C doped Bi0.4Sb1.6Te3 systems; and (i) schematic of variations in VBM and CBM profile for doped
+--- [Page 8] ---
+(Fig. 4c and Fig. S8a, ESI†). At high N–C content (at 0.10 r x r
+described in Fig. 4c and Fig. S8b and c (ESI†). The reduction in
+enhanced point defect scattering and carrier–carrier scattering.
+by the carrier mobility and the grain boundary scattering.
+increasing doping content (Fig. 4b) indicates the effect of
+doping (inset in Fig. 4b) indicates weak translational symmetry
+mainly ascribed to the elevated Edef causing selective carrier
+the weighted mobility (mW) curve as a function of T and x
+(Fig. 4d and Fig. S9b, ESI†) prominently elucidate an enhance-
+ment in carrier scattering. Yet, the role of excessive AGBs as
+defective regions impedes the carrier transport (Fig. S8a, ESI†).
+The suppressed m mainly arises from built-in electrical resis-
+conductivity scaled by the relaxation time (s/t) for the N–C
+doped system shows a direct dependence of s/t on T (Fig. 4d).
+play an essential role in enhancing the carrier scattering.
+hole-carrier concentration along with the introduced vdW
+can be ascribed to the additional carrier transfer channels
+carrier transport by diverse imperfections (Fig. S2d, ESI†).
+free path difference between the phonons and carriers. The
+defects (see thermal transport section). However, the carrier
+effectively scatter phonons and transmit the carriers simulta-
+in Fig. 4e. Furthermore, the increased s and effective mass m
+impurity/resonance state compared to the pristine one, and the
+(Fig. 4f). Accordingly, the localized/impurity state induces a
+charge and scatter carriers in a resonant manner. The effec-
+resonant carrier scattering, the s and p states (orbitals) of the
+ing the carrier transport through the interlayers. The energy
+(Fig. 4g and Fig. S10, ESI†). The sharp impurity peaks reflected
+character (Fig. 4g). This work shows two-fold band structure
+the G–B direction as a prominent change in the energy differ-
+for pristine VBMG–B, and DE01 and DE02 for N–C doped VBMG–B)
+upon doping (Fig. 4g). Heavy hole VBMG–B and light-hole
+Fig. 4h) move closer in energy, and the convergence of these
+itates large effective mass, which is the origin of enhanced mw
+and S (see Fig. 4d). In addition, EF-induced contribution from
+edges cause to increase in the effective mass of the minority
+carrier m
+, thereby effectively suppressing kb.42 Hereafter, the
+m* without significantly affecting the carrier transport in the
+parameters, as depicted by Fig. 5 and Fig. S11a (ESI†). In
+--- [Page 9] ---
+thermal interface resistance at GBs can be inferred as energy
+thermal resistance. This increases the proportion of the inter-
+facial Seebeck coefficient (Sgb) from the induced GBs (Fig. 5a).
+(Fig. 5b and c). The S values of the N–C doped samples
+improved p where the weak carrier scattering (precisely due to
+moderate m), as shown in Fig. S8h and S11a (ESI†), and Fig. 5c.
+(BT = 550 K) in the pristine sample (Fig. 5c). In actuality,
+and effective carrier scattering. Furthermore, the DFT-driven S(T)
+doping (Fig. 5c). The S(T) curve shows doping-dependent electro-
+Fig. 5
+Interfacial grain boundary and inherit modulation in TE properties: (a) illustration of the interfacial Seebeck coeﬃcient (Sgb) due the C-rich grain
+boundaries compared to the Seebeck coeﬃcient in grain phase (Sg) (where |Sgb| 4 |Sg|) based on energy filtering eﬀect in the present system;
+(b) comparison of the calculated Sgb and experimental S values (for x = 0.15); (c) experimental S(T) values for doped samples (x = 0, 0.05, 0.10, 0.15, 0.20,
+and 0.25), and DFT based calculated S values for pristine and N–C doped Bi0.4Sb1.6Te3 systems over a specific range of p; (d) dependency of S over p (at
+300 K) derived by the SPB model; (e) Seebeck coefficient dependent effective masses m
+--- [Page 10] ---
+temperatures (at T 4 400 K), as shown in Fig. 5c. On the one side,
+(Fig. 5d and Fig. S11b, ESI†). It is likely related to the increase in
+interband carrier scattering in the overlapping energy range,
+dependent Seebeck effective mass
+values (Fig. 5e) indicate
+related to the activation of the effective mass of carriers at elevated
+temperatures. The thermal excitation between the light hole band
+and the heavy hole valence band initiates additional carriers with
+greater effective mass. However, a higher m
+and therefore higher s, at the same Seebeck (Fermi Level) (see Fig.
+vides more paths to scatter carriers and therefore reduces m. This
+doping (Fig. 5f). The highest PF of B49 mW cm1 K2 at B300 K
+nicity of the lattice vibration and thermal transport. In terms of
+thermal transport, it is anticipated that the atomistic dynamic-
+cally suppress total thermal conductivity (kT) due to three main
+scattering centers and reduce the lattice thermal conductivity
+total thermal conductivity (kT) shows an apparent decrease
+(Fig. 6a). To obtain deeper insights, individual contributions
+of the electronic (ke), lattice (kL) as well as the bipolar con-
+show a prominent reduction from 0.92 Wm1 K1 (for x = 0)
+to 0.56 Wm1 K1 (for x = 0.20) due to the strong phonon
+(Fig. 6b–d and Fig. S12, ESI†). The high doping content (x =
+reduction in kL compared to the pristine one due to the reduced
+between the calculated kL and the experimental data (Fig. 6b) is
+reduction in kb upon doping (at high T) depicts a suppression
+of bipolar transport. Fig. 6c and d shows the computed spectral
+lattice thermal conductivity (ks) as a function of phonon
+kT obtained by adjusting the carrier concentration depicts a
+prominent carrier scattering effect. Likewise, all doped samples
+variations in transport properties as well as thermal transport
+--- [Page 11] ---
+1 B g2e2) (Fig. 6e and Fig. S13, ESI†). In short,
+transport of carriers and phonons. A reduction in kL is directly
+city [va p (F/M)1/2] (Fig. 6d, e, h and Fig. S13, ESI†). The unique
+impact works reported in p-type Bi0.4Sb1.6Te3 alloy. The out-
+comes show a high ZTmax = 1.54 at B373 K upon doping (Fig. 6f
+and g). Furthermore, to confirm the repeatability and reprodu-
+The repeatability and external validation of our findings show
+high standards of reproducibility in the present work.
+Fig. 6
+Structural distortions and thermal transport behavior: (a) total thermal conductivity kT; (b) a comparison plot of the experimental data set kTke
+Gru¨neisen parameter (g) values; (f) temperature-dependent ZTmax values; (g) a comparison for ZTmax enhancement under reduction in kT and distortion
+variations and induced charge and phonon transportation, (i) compared energy conversion efficiency of the present reported TE module and previously
+--- [Page 12] ---
+among the best in comparison with the previously reported
+BixSb1xTe3-based modules (Fig. 6i).36,39,46,50–54
+electronic structure and thermal transport behavior of the p-type
+phonon propagation through the inverted vdW sheets. In parallel,
+to an ultra-high ZTmax of E1.54 at 373 K, achieving a high
+robust selective carrier filtering, (ii) control of electron–phonon
+distortion due to in-built heterostructure of pure and inverted
+--- [Page 13] ---
+24 H. K. Ng, D. Xiang, A. Suwardi, G. Hu, K. Yang, Y. Zhao,

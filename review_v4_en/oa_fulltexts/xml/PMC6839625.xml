@@ -1,0 +1,1438 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="research-article" xml:lang="en" dtd-version="1.4"><?da-xref-anchor-style superscripted?><front><journal-meta><journal-id journal-id-type="nlm-ta">Adv Sci (Weinh)</journal-id><journal-id journal-id-type="iso-abbrev">Adv Sci (Weinh)</journal-id><journal-id journal-id-type="pmc-domain-id">2933</journal-id><journal-id journal-id-type="pmc-domain">advsci</journal-id><journal-id journal-id-type="nlm-id">101664569</journal-id><journal-id journal-id-type="publisher-id">ADVS</journal-id><journal-title-group><journal-title>Advanced Science</journal-title></journal-title-group><issn pub-type="epub">2198-3844</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6839625</article-id><article-id pub-id-type="pmcid-ver">PMC6839625.1</article-id><article-id pub-id-type="pmcaid">6839625</article-id><article-id pub-id-type="pmcaiid">6839625</article-id><article-id pub-id-type="pmid">31728293</article-id><article-id pub-id-type="doi">10.1002/advs.201901702</article-id><article-id pub-id-type="publisher-id">ADVS1358</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Full Paper</subject></subj-group><subj-group subj-group-type="heading"><subject>Full Papers</subject></subj-group></article-categories><title-group><article-title>Liquid‐Phase Hot Deformation to Enhance Thermoelectric Performance of n‐type Bismuth‐Telluride‐Based Solid Solutions</article-title></title-group><contrib-group><contrib id="advs1358-cr-0001" contrib-type="author"><name name-style="western"><surname>Wu</surname><given-names initials="Y">Yehao</given-names></name><xref ref-type="aff" rid="advs1358-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="advs1358-cr-0002" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="Y">Yuan</given-names></name><xref ref-type="aff" rid="advs1358-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="advs1358-cr-0003" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="Q">Qi</given-names></name><xref ref-type="aff" rid="advs1358-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="advs1358-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Zhu</surname><given-names initials="T">Tiejun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3868-0633</contrib-id><xref ref-type="aff" rid="advs1358-aff-0001">
+<sup>1</sup>
+</xref><address><email>zhutj@zju.edu.cn</email></address></contrib><contrib id="advs1358-cr-0005" contrib-type="author"><name name-style="western"><surname>Zhai</surname><given-names initials="R">Renshuang</given-names></name><xref ref-type="aff" rid="advs1358-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="advs1358-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Zhao</surname><given-names initials="X">Xinbing</given-names></name><xref ref-type="aff" rid="advs1358-aff-0001">
+<sup>1</sup>
+</xref><address><email>zhaoxb@zju.edu.cn</email></address></contrib></contrib-group><aff id="advs1358-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">State Key Laboratory of Silicon Materials and School of Materials Science and Engineering</named-content>
+<institution>Zhejiang University</institution>
+<city>Hangzhou</city>
+<postal-code>310027</postal-code>
+<country country="CN">China</country>
+</aff><aff id="advs1358-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">I. Physikalisches Institut (IA)</named-content>
+<institution>RWTH Aachen University</institution>
+<postal-code>52074</postal-code>
+<city>Aachen</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label>E‐mail: <email>zhaoxb@zju.edu.cn</email>, <email>zhutj@zju.edu.cn</email></corresp></author-notes><pub-date pub-type="epub"><day>14</day><month>9</month><year>2019</year></pub-date><pub-date pub-type="collection"><day>06</day><month>11</month><year>2019</year></pub-date><volume>6</volume><issue>21</issue><issue-id pub-id-type="pmc-issue-id">345364</issue-id><issue-id pub-id-type="doi">10.1002/advs.v6.21</issue-id><elocation-id>1901702</elocation-id><history><date date-type="received"><day>06</day><month>7</month><year>2019</year></date><date date-type="rev-recd"><day>16</day><month>8</month><year>2019</year></date></history><pub-history><event event-type="pmc-release"><date><day>14</day><month>09</month><year>2019</year></date></event><event event-type="pmc-live"><date><day>14</day><month>11</month><year>2019</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-07-21 12:25:13.920"><day>21</day><month>07</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2019 The Authors. Published by WILEY‐VCH Verlag GmbH &amp; Co. KGaA, Weinheim</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ADVS-6-1901702.pdf"><?pdf-name ADVS-6-1901702.pdf?><?pdf-size 4825121?><?pdf-md5 6d958624da952affb4516c39b4214ae2?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:015f/6839625/6d958624da95/ADVS-6-1901702.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ADVS-6-1901702.pdf"/><abstract><title>Abstract</title><p>Bismuth‐telluride‐based solid solutions are the best commercial thermoelectric materials near room temperature. For their n‐type polycrystalline compounds, the maximum figures of merit (<italic toggle="yes">zT</italic>s) are often less than 1.0 due to the degraded carrier mobility resulting from the loss of texture. Herein, a liquid‐phase hot deformation procedure, during which the Bi<sub>2</sub>(Te,Se)<sub>3</sub> ingots are directly hot deformed with the extrusion of liquid eutectic phase, is performed to enhance the thermoelectric performance of n‐type Bi<sub>2</sub>(Te,Se)<sub>3</sub> alloys. The deformation‐induced dynamic recrystallization is remarkably suppressed due to the reduction of nucleation sites and the release of deformation stress by liquid phase, contributing to a weakened carrier scattering and enhanced carrier mobility. The liquid eutectic phase also facilitates the rotation of grains and enhanced (000<italic toggle="yes">l</italic>) texture, further improving carrier mobility. In addition, the dense dislocations and lattice distortion introduced into the matrix reduce the lattice thermal conductivity. As a result, a high <italic toggle="yes">zT</italic> value of 1.1 at 400 K is obtained, about 75% increment over the normal one‐step hot deformed alloys. This work not only demonstrates a simple and efficient technique for achieving superior n‐type Bi<sub>2</sub>Te<sub>3</sub>‐based materials, but also elucidates the important role of liquid eutectic phase in hot deformation.</p></abstract><abstract id="advs1358-abs-0001" abstract-type="graphical"><p>Here, liquid‐phase hot deformation is introduced to n‐type polycrystalline Bi<sub>2</sub>Te<sub>3</sub>‐based alloys. Benefitting from the suppression of recrystallization, improvement of texture, and enhancement of phonon scattering, contributing to boosted carrier mobility and reduced lattice thermal conductivity, a peak <italic toggle="yes">zT</italic> ≈ 1.1 at 400 K is successfully obtained for Bi<sub>2</sub>(Te,Se)<sub>3</sub>.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="nlm-graphic-1" orientation="portrait" xlink:href="ADVS-6-1901702-g013.jpg"><?image-name ADVS-6-1901702-g013.jpg?><?image-size 19284?><?image-md5 09d14c766641a5f3c8c93bfa96054c99?><?image-image-server-status NEVER_LOAD?><?image-original-height 165?><?image-original-width 180?><?image-scaled-height 165?><?image-scaled-width 180?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/09d14c766641/ADVS-6-1901702-g013.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="advs1358-kwd-0001">bismuth tellurides</kwd><kwd id="advs1358-kwd-0002">hot deformation</kwd><kwd id="advs1358-kwd-0003">thermoelectric materials</kwd><kwd id="advs1358-kwd-0004">thermoelectric properties</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>National Key Research and Development Program of China </institution><institution-id institution-id-type="open-funder-registry">10.13039/501100012166</institution-id></institution-wrap></funding-source><award-id>2018YFB0703600</award-id></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>National Natural Science Foundation of China </institution><institution-id institution-id-type="open-funder-registry">10.13039/501100001809</institution-id></institution-wrap></funding-source><award-id>11574267</award-id><award-id>51571177</award-id><award-id>61534001</award-id></award-group><award-group id="funding-0003"><funding-source>National Natural Science Fund for Distinguished Young Scholars</funding-source><award-id>51725102</award-id></award-group></funding-group><counts><fig-count count="13"/><table-count count="1"/><page-count count="12"/><word-count count="7100"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 6, 2019</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.7.1 mode:remove_FC converted:08.11.2019</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="advs1358-cit-0063">
+<string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Zhai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <article-title>Liquid‐Phase Hot Deformation to Enhance Thermoelectric Performance of n‐type Bismuth‐Telluride‐Based Solid Solutions</article-title>. <source xml:lang="en">Adv. Sci.</source>
+<year>2019</year>, <volume>6</volume>, <elocation-id>1901702</elocation-id>
+<pub-id pub-id-type="doi">10.1002/advs.201901702</pub-id>
+<pub-id pub-id-type="pmcid">PMC6839625</pub-id><pub-id pub-id-type="pmid">31728293</pub-id></mixed-citation>
+</p></notes></front><body id="advs1358-body-0001"><sec id="advs1358-sec-0010"><label>1</label><title>Introduction</title><p>Thermoelectric (TE) materials, which enable direct conversion between heat and electrical energy, have drawn much attention in the past decades. Their conversion efficiency is governed by the dimensionless figure of merit <italic toggle="yes">zT</italic> = α<sup>2</sup>
+<italic toggle="yes">σT</italic>/(κ<sub>e</sub> + κ<sub>L</sub>), where α, σ, <italic toggle="yes">T</italic>, κ<sub>e</sub>, and κ<sub>L</sub> are the Seebeck coefficient, electrical conductivity, absolute temperature, electronic thermal conductivity, and lattice thermal conductivity, respectively.<xref rid="advs1358-bib-0001" ref-type="ref">1</xref> Several effective strategies such as carrier concentration optimization,[qv: 1b,2] band engineering,<xref rid="advs1358-bib-0003" ref-type="ref">3</xref> and phonon engineering<xref rid="advs1358-bib-0004" ref-type="ref">4</xref> have been widely utilized to boost the material's electrical properties or to reduce κ<sub>L</sub>, resulting in a remarkable improvement of <italic toggle="yes">zT</italic>.<xref rid="advs1358-bib-0005" ref-type="ref">5</xref>
+</p><p>As the state‐of‐the‐art TE materials, bismuth‐telluride‐based solid solutions have been the best commercial materials for solid‐state cooling near room temperature. Both p‐ and n‐type zone‐melted (ZM) Bi<sub>2</sub>Te<sub>3</sub>‐based alloys exhibit <italic toggle="yes">zT</italic> ≈ 1 around room temperature.<xref rid="advs1358-bib-0005" ref-type="ref">5</xref> Nevertheless, their easy‐cleavage behavior increases the cost of device fabrication. In the past decade, powder metallurgical processes, in which the samples are prepared by mechanical alloying, ball milling (BM), melt spinning, or solvothermal synthesis followed by hot pressing (HP) or spark plasma sintering (SPS), have been widely used to improve the TE performance as well as the mechanical properties for Bi<sub>2</sub>Te<sub>3</sub>‐based alloys. For p‐type (Bi,Sb)<sub>2</sub>Te<sub>3</sub> materials, a peak <italic toggle="yes">zT</italic> &gt; 1.2 can be readily realized by nanostructuring.[qv: 4d,i,6] Recently, the liquid‐phase sintering (LPS) process, which involves sintering under conditions where solid grains are surrounded by the wetting liquid,<xref rid="advs1358-bib-0007" ref-type="ref">7</xref> is also successfully applied to enhance the TE properties of p‐type Bi<sub>2</sub>Te<sub>3</sub>‐based alloys.[qv: 2a,4e,8] Nanoscale defects such as dense dislocations[qv: 4e] or Sb‐rich region[qv: 8b] could be introduced during LPS and play important roles in reducing κ<sub>L</sub>. In addition, the texture could be enhanced after LPS,[qv: 8a] which is beneficial for the improvement of carrier mobility <italic toggle="yes">µ</italic>
+<sub>H</sub>.</p><p>For n‐type Bi<sub>2</sub>(Te,Se)<sub>3</sub> alloys, the LPS process has also been employed to reduce κ<sub>L</sub> via introducing nanostructures into the matrix. Through LPS, a peak <italic toggle="yes">zT</italic> ≈ 0.98 at 370 K and a peak <italic toggle="yes">zT</italic> ≈ 0.7 at 398 K have been obtained by Zhang et al. and Ge et al., respectively.[qv: 8b,9] However, compared to the p‐type counterparts, <italic toggle="yes">zT</italic>s in n‐type polycrystalline Bi<sub>2</sub>(Te,Se)<sub>3</sub> alloys are usually less than 1.0 due to the deteriorated texture and the deviation from the optimal carrier concentration resulting from the pulverization of ingots and donor‐like effect.<xref rid="advs1358-bib-0010" ref-type="ref">10</xref> Recently, Park et al. prepared phase‐pure n‐type K<sub>0.06</sub>Bi<sub>2</sub>Te<sub>3.18</sub> alloys via the hydrothermal method combined with SPS and a high <italic toggle="yes">zT</italic> &gt; 1.1 at 323 K was achieved.<xref rid="advs1358-bib-0011" ref-type="ref">11</xref> Hong et al. performed a microwave‐assisted solvothermal method to get high‐quality Bi<sub>2</sub>Te<sub>3−</sub>
+<italic toggle="yes"><sub>x</sub></italic>Se<italic toggle="yes"><sub>x</sub></italic> nanoplates and obtained a <italic toggle="yes">zT</italic> of 1.23 at 480 K for the sintered sample.<xref rid="advs1358-bib-0012" ref-type="ref">12</xref> However, these two methods are too complicated to be competitive for a large‐scale production.</p><p>In recent years, the hot deformation (HD) process has been successfully applied to enhance texture as well as reduce κ<sub>L</sub> in n‐type Bi<sub>2</sub>Te<sub>3</sub>‐based materials. By applying a twice HD on n‐type ZM Bi<sub>2</sub>Te<sub>2.79</sub>Se<sub>0.21</sub> ingot, Hu et al. induced multiscale microstructures into the matrix to strongly scatter phonons and obtained a peak <italic toggle="yes">zT</italic> ≈ 1.2 at 357 K.<xref rid="advs1358-bib-0013" ref-type="ref">13</xref> Similarly, Li et al. reduced room temperature κ<sub>L</sub> from 1.2 to 0.8 W m<sup>−1</sup> K<sup>−1</sup> and reported on a peak <italic toggle="yes">zT</italic> ≈ 1.1 at 625 K in the hot deformed Bi<sub>1.85</sub>In<sub>0.15</sub>Te<sub>2</sub>Se alloys.<xref rid="advs1358-bib-0014" ref-type="ref">14</xref> Resulting from the increased <italic toggle="yes">µ</italic>
+<sub>H</sub> by texturing in the HD process, peak <italic toggle="yes">zTs</italic> varying from 1.04 to 1.3 can be realized in different n‐type HD Bi<sub>2</sub>Te<sub>3</sub>‐based materials.[qv: 2b,15] Note that, most of them with peak <italic toggle="yes">zT</italic> ≥ 1.1 were obtained by multiple HD. Nevertheless, such an HD procedure is complicated, which includes ingot pulverization by BM, powder sintering by HP or SPS, and repeated hot deformation (up to three times), leads to considerable energy consumption. Meanwhile, the uncontrollable volatilization of Te or Se during multiple high‐temperature processing and the severely increased <italic toggle="yes">n</italic>
+<sub>H</sub> caused by the donor‐like effects during ingot pulverization[qv: 2b,10f,15b] could also result in poor repeatability in the HD Bi<sub>2</sub>Te<sub>3</sub>‐based alloys. Hence, it is necessary to develop a new technique with a simpler and milder process to prepare superior n‐type Bi<sub>2</sub>(Te,Se)<sub>3</sub> materials.</p><p>Herein, we report a novel liquid‐phase hot deformation (LPHD) technique to enhance the TE properties of n‐type Bi<sub>2</sub>(Te,Se)<sub>3</sub> alloys. The lamellate Te‐rich eutectic phase is introduced into the Bi<sub>2</sub>(Te,Se)<sub>3</sub>‐melted ingot. This ingot is then directly hot‐deformed in a larger graphite die at a temperature above the eutectic point. In this case, the Bi<sub>2</sub>(Te,Se)<sub>3</sub> solid grains are initially surrounded by the liquid eutectic phase and then gradually deformed with the extrusion of liquid. Compared to the multiple HD procedure, the process flow in LPHD technique is much shortened. During one‐step LPHD, the deformation‐induced dynamic recrystallization is remarkably suppressed due to the reduction of nucleation sites at interfaces and the release of deformation stress in the matrix, contributing to a weakened electron scattering and hence an enhanced carrier mobility <italic toggle="yes">µ</italic>
+<sub>H</sub>. In addition, the <italic toggle="yes">µ</italic>
+<sub>H</sub> is further improved by texturing during LPHD. Meanwhile, a significant reduction of the lattice thermal conductivity is also realized in the LPHD sample as a result of the enhanced phonon scattering by dense dislocations as well as lattice distortion. Finally, a high <italic toggle="yes">zT</italic> value of 1.1 at 400 K is obtained in the n‐type LPHD Bi<sub>2</sub>(Te,Se)<sub>3</sub> alloys. These results not only demonstrate a simple and energy‐saving technique for synthesizing high‐performance n‐type Bi<sub>2</sub>Te<sub>3</sub>‐based materials, but also emphasize the significance of liquid eutectic phase in tuning materials' microstructures.</p></sec><sec id="advs1358-sec-0020"><label>2</label><title>Results and Discussion</title><p>The X‐ray diffraction (XRD) patterns in <bold>Figure</bold>
+<xref rid="advs1358-fig-0001" ref-type="fig">
+<bold>1</bold>
+</xref>a indicate that the Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> melted ingot (named as M‐0Te) has a pure rhombohedral <italic toggle="yes">R3m</italic> phase, while the Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + 16 wt% Te‐melted ingot (named as M‐16Te) has a little Te second phase remaining in the Bi<sub>2</sub>Te<sub>3</sub> matrix. The Te peaks (indicated by the red arrows) are hard to be recognized from the normal XRD patterns but can be clearly identified in the logarithmic XRD intensity versus 2θ patterns.</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>a) XRD patterns of Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + <italic toggle="yes">x</italic> wt% Te melted ingot. Inset is the enlarged XRD pattern with a logarithmic intensity axis. The red arrows indicate the peaks from elemental Te. b) Phase diagram of Bi<sub>2</sub>Te<sub>3</sub>–Te system with an eutectic composition at ≈92 at% Te.[qv: 4e,16] The red arrow indicates the nominal composition of Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + 16 wt% Te melted ingot.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g001.jpg"><?image-name ADVS-6-1901702-g001.jpg?><?image-size 51588?><?image-md5 4473beaea4a7192971cfe9e7c358291b?><?image-image-server-status NEVER_LOAD?><?image-original-height 280?><?image-original-width 600?><?image-scaled-height 280?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/4473beaea4a7/ADVS-6-1901702-g001.jpg?><?thumb-name ADVS-6-1901702-g001.gif?><?thumb-size 6567?><?thumb-md5 4ddc5409ce89eac8040453730c8114e8?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 171?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/4ddc5409ce89/ADVS-6-1901702-g001.gif?></graphic></fig><p>The scanning electron microscopy (SEM) backscattered electron (BSE) image (<bold>Figure</bold>
+<xref rid="advs1358-fig-0002" ref-type="fig">
+<bold>2</bold>
+</xref>a) and its corresponding elemental distribution mapping results (see Figure <xref rid="advs1358-fig-0002" ref-type="fig">2</xref>c,e,g) also reveal the existence of Te‐rich phase in the M‐16Te. The brighter phase in Figure <xref rid="advs1358-fig-0002" ref-type="fig">2</xref>a is roughly identified as Bi<sub>2</sub>Te<sub>2.55</sub>Se<sub>0.33</sub> by energy‐dispersive spectrometer (EDS; Table S1, Supporting Information) and then corrected to be Bi<sub>2</sub>Te<sub>2.66</sub>Se<sub>0.26</sub> by electron probe microanalysis (EPMA; Table S2, Supporting Information), while the darker phase (with more Te) in Figure <xref rid="advs1358-fig-0002" ref-type="fig">2</xref>a exhibits a lamellar structure composed of two phases with different Te contents, as shown in Figure <xref rid="advs1358-fig-0002" ref-type="fig">2</xref>b and Figure S1 (Supporting Information). Further analysis on the lamellar structure (Figure <xref rid="advs1358-fig-0002" ref-type="fig">2</xref>d,f,h; Tables S1 and S2, Supporting Information) indicates that the darker region is pure Te, while the composition of brighter region is variable because the grain size is too small (≤1 µm) to be explicitly examined by EDS and EPMA. Based on the Bi<sub>2</sub>Te<sub>3</sub>–Te phase diagram in Figure <xref rid="advs1358-fig-0001" ref-type="fig">1</xref>b,[qv: 4e,16] this lamellar structure might be the eutectic phase of Bi<sub>2</sub>Te<sub>3</sub>–Te. To verify it, a differential scanning calorimetry (DSC)– thermogravimetric analysis (TGA) test is performed on the M‐16Te, and a distinct endothermic peak at 692.3 K is detected (see Figure S3 in the Supporting Information), very close to the eutectic temperature (686 K) in Figure <xref rid="advs1358-fig-0001" ref-type="fig">1</xref>b. Therefore, the microstructure of M‐16Te is concluded to be a mixture of Bi<sub>2</sub>Te<sub>2.66</sub>Se<sub>0.26</sub> alloys and eutectic phase of Bi<sub>2</sub>(Te,Se)<sub>3</sub>–Te. Undoubtedly, the Bi<sub>2</sub>(Te,Se)<sub>3</sub>–Te eutectic phase would also exist in our other Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + <italic toggle="yes">x</italic> wt% Te‐melted ingots (<italic toggle="yes">x</italic> from 1 to 32) according to Figure <xref rid="advs1358-fig-0001" ref-type="fig">1</xref>b.</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>a) SEM backscattered electron images for Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + 16 wt% Te melted ingot. b) Enlarged view of boxed region in panel (a). c) Bi, e) Te, and g) Se elemental distribution in panel (a). d) Bi, f) Te, and h) Se elemental distribution in panel (b).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g002.jpg"><?image-name ADVS-6-1901702-g002.jpg?><?image-size 130355?><?image-md5 25fbaa9184961a0dec8f77e69b51ef49?><?image-image-server-status NEVER_LOAD?><?image-original-height 587?><?image-original-width 400?><?image-scaled-height 587?><?image-scaled-width 400?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/25fbaa918496/ADVS-6-1901702-g002.jpg?><?thumb-name ADVS-6-1901702-g002.gif?><?thumb-size 13572?><?thumb-md5 ff6de071cc23c25f329e8b10788c2124?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 147?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/ff6de071cc23/ADVS-6-1901702-g002.gif?></graphic></fig><p>Since the HD temperature is above the eutectic point, the deformation of Bi<sub>2</sub>(Te,Se)<sub>3</sub> bulk is accompanied by the extrusion of liquid eutectic phase. Hence, this procedure is named as liquid‐phase hot deformation and the picture of extruded eutectic phase is shown in Figure S3 (Supporting Information). For simplicity, the HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> sample is named as HD‐0Te and other HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + <italic toggle="yes">x</italic> wt% Te (<italic toggle="yes">x</italic> ≥ 1) samples are named as LPHD‐<italic toggle="yes">x</italic>Te, respectively. The XRD patterns in <bold>Figure</bold>
+<xref rid="advs1358-fig-0003" ref-type="fig">
+<bold>3</bold>
+</xref>a,b show that all HD‐0Te or LPHD‐<italic toggle="yes">x</italic>Te samples are pure Bi<sub>2</sub>Te<sub>3</sub> phase without any detectable Te second phase remaining. The compositional homogeneity in all samples is confirmed by EDS mapping and a typical result of LPHD‐16Te is shown in Figure S4 (Supporting Information). The real composition of LPHD‐16Te is identified as Bi<sub>2</sub>Te<sub>2.70</sub>Se<sub>0.27</sub> by EPMA, which has a slightly higher Te and Se contents compared to the Bi<sub>2</sub>Te<sub>2.66</sub>Se<sub>0.26</sub> melted precursor ingot.</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>a) In‐plane XRD patterns of the HD‐0Te and LPHD‐<italic toggle="yes">x</italic>Te bulk samples. b) Enlarged XRD patterns with a logarithmic intensity axis. Compared to the inset in Figure <xref rid="advs1358-fig-0001" ref-type="fig">1</xref>a, no peaks from elemental Te are detected in the red box range.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-7" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g003.jpg"><?image-name ADVS-6-1901702-g003.jpg?><?image-size 69871?><?image-md5 252869994d3a4d47042b28d421e593a3?><?image-image-server-status NEVER_LOAD?><?image-original-height 244?><?image-original-width 600?><?image-scaled-height 244?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/252869994d3a/ADVS-6-1901702-g003.jpg?><?thumb-name ADVS-6-1901702-g003.gif?><?thumb-size 10264?><?thumb-md5 e5bc5ad3b63dc5cf76ba1f6b01f6b581?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 196?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/e5bc5ad3b63d/ADVS-6-1901702-g003.gif?></graphic></fig><p>To evaluate the texture degree, orientation factor <italic toggle="yes">F</italic> of (000<italic toggle="yes">l</italic>) plane was calculated using the Lotgering method,<xref rid="advs1358-bib-0017" ref-type="ref">17</xref> and the results are summarized in <bold>Table</bold>
+<xref rid="advs1358-tbl-0001" ref-type="table">
+<bold>1</bold>
+</xref>. It could be seen that with the increase of <italic toggle="yes">x</italic> in LPHD‐<italic toggle="yes">x</italic>Te, <italic toggle="yes">F</italic> first increases from 0.09 to 0.20 and then slightly decreases to 0.17, indicating an initially enhanced and then weakened texture in the LPHD samples (the nonmonotonic variation of <italic toggle="yes">F</italic> will be discussed later). A comparison of SEM microstructure between HD‐0Te and LPHD‐16Te is also presented in <bold>Figure</bold>
+<xref rid="advs1358-fig-0004" ref-type="fig">
+<bold>4</bold>
+</xref>; the coarse grains with random distribution are exhibited in HD‐0Te, while the grains are refined and highly oriented in the LPHD‐16Te, consistent with the <italic toggle="yes">F</italic> results.</p><table-wrap id="advs1358-tbl-0001" xml:lang="en" orientation="portrait" position="float"><label>Table 1</label><caption><p>The orientation factor <italic toggle="yes">F</italic> of (000<italic toggle="yes">l</italic>) plane for the HD‐0Te and LPHD‐<italic toggle="yes">x</italic>Te bulk samples</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">x</italic> content</th><th align="center" rowspan="1" colspan="1">0</th><th align="center" rowspan="1" colspan="1">1</th><th align="center" rowspan="1" colspan="1">2</th><th align="center" rowspan="1" colspan="1">4</th><th align="center" rowspan="1" colspan="1">8</th><th align="center" rowspan="1" colspan="1">12</th><th align="center" rowspan="1" colspan="1">16</th><th align="center" rowspan="1" colspan="1">24</th><th align="center" rowspan="1" colspan="1">32</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">F</italic> value</td><td align="center" rowspan="1" colspan="1">0.09</td><td align="center" rowspan="1" colspan="1">0.12</td><td align="center" rowspan="1" colspan="1">0.14</td><td align="center" rowspan="1" colspan="1">0.17</td><td align="center" rowspan="1" colspan="1">0.17</td><td align="center" rowspan="1" colspan="1">0.18</td><td align="center" rowspan="1" colspan="1">0.20</td><td align="center" rowspan="1" colspan="1">0.17</td><td align="center" rowspan="1" colspan="1">0.17</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>SEM images of the cross sections parallel to the pressing direction for the a) HD‐0Te sample and b) LPHD‐16Te sample.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-9" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g004.jpg"><?image-name ADVS-6-1901702-g004.jpg?><?image-size 53877?><?image-md5 81da2460fc8b7fc0a1a19e8ffcaf5720?><?image-image-server-status NEVER_LOAD?><?image-original-height 210?><?image-original-width 600?><?image-scaled-height 210?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/81da2460fc8b/ADVS-6-1901702-g004.jpg?><?thumb-name ADVS-6-1901702-g004.gif?><?thumb-size 8961?><?thumb-md5 8c2951b6bd904e78aed2c78305a92d9a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 70?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/8c2951b6bd90/ADVS-6-1901702-g004.gif?></graphic></fig><p>An increase of <italic toggle="yes">n</italic>
+<sub>H</sub> from 4.1 × 10<sup>19</sup> to 5.0–6.4 × 10<sup>19</sup> cm<sup>−3</sup> after LPHD is shown in <bold>Figure</bold>
+<xref rid="advs1358-fig-0005" ref-type="fig">
+<bold>5</bold>
+</xref>a, indicating that excess Te acts as electron donor during the LPHD process, similar to the case in the n‐type Te‐doped Bi<sub>2</sub>Te<sub>2.4</sub>Se<sub>0.6</sub> alloys.<xref rid="advs1358-bib-0018" ref-type="ref">18</xref> The compositional variation in the LPHD‐16Te sample (from Bi<sub>2</sub>Te<sub>2.66</sub>Se<sub>0.26</sub> to Bi<sub>2</sub>Te<sub>2.70</sub>Se<sub>0.27</sub>) indicates that a small number of Te and Se atoms in the liquid eutectic phase may diffuse into the Bi<sub>2</sub>(Te,Se)<sub>3</sub> grains during LPHD and provide electrons (in the formation of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-1"><mml:mrow><mml:msubsup><mml:mrow><mml:mi mathvariant="normal">Te</mml:mi></mml:mrow><mml:mrow><mml:mi mathvariant="normal">Bi</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> antisite defects). Nevertheless, when increasing <italic toggle="yes">x</italic> from 1 to 32, <italic toggle="yes">n</italic>
+<sub>H</sub> has little change, which may be caused by the relatively small equilibrium concentration of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-2"><mml:mrow><mml:msubsup><mml:mrow><mml:mi mathvariant="normal">Te</mml:mi></mml:mrow><mml:mrow><mml:mi mathvariant="normal">Bi</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> in n‐type Bi<sub>2</sub>(Te,Se)<sub>3</sub> alloys. The variation of room temperature carrier mobility <italic toggle="yes">µ</italic>
+<sub>H</sub> with <italic toggle="yes">x</italic> is also presented in Figure <xref rid="advs1358-fig-0005" ref-type="fig">5</xref>a. As one can see, <italic toggle="yes">µ</italic>
+<sub>H</sub> first increases and then decreases with <italic toggle="yes">x</italic>, reaching <italic toggle="yes">µ</italic>
+<sub>H</sub> ≈ 196 cm<sup>−2</sup> V<sup>−1</sup> s<sup>−1</sup> for the LPHD‐16Te sample (the nonmonotonic variation of <italic toggle="yes">µ</italic>
+<sub>H</sub> will be discussed later). Low‐temperature Hall measurement (Figure S5a, Supporting Information) shows that the intrinsic conduction near room temperature is obvious in the HD‐0Te sample, which will result in an incorrectly calculated <italic toggle="yes">µ</italic>
+<sub>H</sub>. Even so, the enhanced <italic toggle="yes">µ</italic>
+<sub>H</sub> by LPHD could be verified from the <italic toggle="yes">µ</italic>
+<sub>H</sub> data in the extrinsic region (<italic toggle="yes">T</italic> &lt; 150 K), consistent with the <italic toggle="yes">F</italic> results in Table <xref rid="advs1358-tbl-0001" ref-type="table">1</xref>. To eliminate the influence of intrinsic conduction and make a better comparison between the normal HD sample and LPHD samples, a heavy SbI<sub>3</sub>‐doped Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> HD sample was also prepared, and its carrier transport properties are labeled in Figure <xref rid="advs1358-fig-0005" ref-type="fig">5</xref>a. Apparently, the <italic toggle="yes">µ</italic>
+<sub>H</sub> of LPHD samples is still higher than the HD sample, demonstrating the importance of liquid eutectic phase for enhancing <italic toggle="yes">µ</italic>
+<sub>H</sub> during the LPHD process.</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><p>a) Room temperature carrier concentration and mobility as a function of excess Te content <italic toggle="yes">x</italic> in the HD‐0Te and LPHD‐<italic toggle="yes">x</italic>Te samples. The green spots are the HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> sample with SbI<sub>3</sub> doping. b) Nondegenerated mobility <italic toggle="yes">µ</italic>
+<sub>0</sub> as a function of orientation factor <italic toggle="yes">F</italic> in LPHD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> samples and other reported HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> and HD Bi<sub>2</sub>Te<sub>2.79</sub>Se<sub>0.21</sub> samples.[qv: 2b,13,19]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-11" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g005.jpg"><?image-name ADVS-6-1901702-g005.jpg?><?image-size 46364?><?image-md5 95913a3c6023485593b855b6c5b98157?><?image-image-server-status NEVER_LOAD?><?image-original-height 249?><?image-original-width 700?><?image-scaled-height 249?><?image-scaled-width 700?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/95913a3c6023/ADVS-6-1901702-g005.jpg?><?thumb-name ADVS-6-1901702-g005.gif?><?thumb-size 5672?><?thumb-md5 1ea66613d597cb12ab7409a42c75a285?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 71?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/1ea66613d597/ADVS-6-1901702-g005.gif?></graphic></fig><p>A comparison of Hall mobility <italic toggle="yes">µ</italic>
+<sub>H</sub> and orientation factor <italic toggle="yes">F</italic> between LPHD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> samples and other reported HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> or Bi<sub>2</sub>Te<sub>2.79</sub>Se<sub>0.21</sub> samples are summarized in Figure S5b (Supporting Information). In the single parabolic band (SPB) model, <italic toggle="yes">µ</italic>
+<sub>H</sub> is readily influenced by the reduced Fermi energy η according to the following equation<xref rid="advs1358-bib-0020" ref-type="ref">20</xref>
+<disp-formula id="advs1358-disp-0001"><label>(1)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-3"><mml:mrow><mml:msub><mml:mi>μ</mml:mi><mml:mi mathvariant="normal">H</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:msub><mml:mi>μ</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mfrac><mml:mrow><mml:mrow><mml:mfenced><mml:mrow><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn><mml:mo>+</mml:mo><mml:mn>2</mml:mn><mml:mi>λ</mml:mi></mml:mrow></mml:mfenced></mml:mrow><mml:msub><mml:mi>F</mml:mi><mml:mrow><mml:mn>2</mml:mn><mml:mi>λ</mml:mi><mml:mo>−</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:mrow><mml:mfenced><mml:mrow><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:mi>λ</mml:mi></mml:mrow></mml:mfenced></mml:mrow><mml:msub><mml:mi>F</mml:mi><mml:mi>λ</mml:mi></mml:msub></mml:mrow></mml:mfrac></mml:mrow></mml:math></disp-formula>
+<disp-formula id="advs1358-disp-0002"><label>(2)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-4"><mml:mrow><mml:msub><mml:mi>F</mml:mi><mml:mi>j</mml:mi></mml:msub><mml:mrow><mml:mfenced><mml:mi>η</mml:mi></mml:mfenced></mml:mrow><mml:mo>=</mml:mo><mml:mstyle displaystyle="true"><mml:mrow><mml:msubsup><mml:mo>∫</mml:mo><mml:mn>0</mml:mn><mml:mi>∞</mml:mi></mml:msubsup><mml:mrow><mml:mfrac><mml:mrow><mml:msup><mml:mi>x</mml:mi><mml:mi>j</mml:mi></mml:msup></mml:mrow><mml:mrow><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:msup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi>x</mml:mi><mml:mo>−</mml:mo><mml:mi>η</mml:mi></mml:mrow></mml:msup></mml:mrow></mml:mfrac><mml:mi mathvariant="normal">d</mml:mi><mml:mi>x</mml:mi></mml:mrow></mml:mrow></mml:mstyle></mml:mrow></mml:math></disp-formula>
+where λ is the scattering parameter and is equal to 0 for acoustic phonon scattering, <italic toggle="yes">F<sub>j</sub></italic>(η) is the Fermi integral of order <italic toggle="yes">j</italic>, <italic toggle="yes">µ</italic>
+<sub>0</sub> is the nondegenerate mobility and related to the carrier relation time τ<sub>0</sub> (affected by the carrier scattering), transport effective mass <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-5"><mml:mrow><mml:msubsup><mml:mi>m</mml:mi><mml:mi mathvariant="normal">I</mml:mi><mml:mo>∗</mml:mo></mml:msubsup></mml:mrow></mml:math>, and electron charge <italic toggle="yes">e</italic> as following<xref rid="advs1358-bib-0020" ref-type="ref">20</xref>
+<disp-formula id="advs1358-disp-0003"><label>(3)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-6"><mml:mrow><mml:msub><mml:mi>μ</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mi>e</mml:mi><mml:msub><mml:mi>τ</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mi mathvariant="normal">/</mml:mi><mml:msubsup><mml:mi>m</mml:mi><mml:mi mathvariant="normal">I</mml:mi><mml:mo>∗</mml:mo></mml:msubsup></mml:mrow></mml:math></disp-formula>
+</p><p>In the SPB model, η could be calculated by α according to the following equation<xref rid="advs1358-bib-0020" ref-type="ref">20</xref>
+<disp-formula id="advs1358-disp-0004"><label>(4)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-7"><mml:mrow><mml:mi>α</mml:mi><mml:mo>=</mml:mo><mml:mo>±</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>k</mml:mi><mml:mi mathvariant="normal">B</mml:mi></mml:msub></mml:mrow><mml:mi>e</mml:mi></mml:mfrac><mml:mrow><mml:mfenced><mml:mrow><mml:mfrac><mml:mrow><mml:mrow><mml:mfenced><mml:mrow><mml:mn>2</mml:mn><mml:mo>+</mml:mo><mml:mi>λ</mml:mi></mml:mrow></mml:mfenced></mml:mrow><mml:msub><mml:mi>F</mml:mi><mml:mrow><mml:mi>λ</mml:mi><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mrow><mml:mfenced><mml:mi>η</mml:mi></mml:mfenced></mml:mrow></mml:mrow><mml:mrow><mml:mrow><mml:mfenced><mml:mrow><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:mi>λ</mml:mi></mml:mrow></mml:mfenced></mml:mrow><mml:msub><mml:mi>F</mml:mi><mml:mi>λ</mml:mi></mml:msub><mml:mrow><mml:mfenced><mml:mi>η</mml:mi></mml:mfenced></mml:mrow></mml:mrow></mml:mfrac><mml:mo>−</mml:mo><mml:mi>η</mml:mi></mml:mrow></mml:mfenced></mml:mrow></mml:mrow></mml:math></disp-formula>
+</p><p>In order to exclude the effect of η on carrier mobility, the nondegenerate mobility <italic toggle="yes">µ</italic>
+<sub>0</sub> of all samples in Figure S5b (Supporting Information) was calculated according to Equations <xref rid="advs1358-disp-0001" ref-type="disp-formula">(1)</xref>–<xref rid="advs1358-disp-0003" ref-type="disp-formula">(3)</xref> with the assumption of acoustic phonon scattering dominating, and the results are presented in Figure <xref rid="advs1358-fig-0005" ref-type="fig">5</xref>b. Compared to the routine HD samples,[qv: 2b,19] our LPHD samples have higher <italic toggle="yes">µ</italic>
+<sub>0</sub> at a fixed <italic toggle="yes">F</italic>. Particularly, although the HD Bi<sub>2</sub>Te<sub>2.79</sub>Se<sub>0.21</sub> samples<xref rid="advs1358-bib-0013" ref-type="ref">13</xref> have weaker alloy scattering and larger <italic toggle="yes">F</italic> values, their <italic toggle="yes">µ</italic>
+<sub>0</sub> is still less than that of the LPHD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> alloys. It should be noted that at a constant <italic toggle="yes">F</italic> value, <italic toggle="yes">µ</italic>
+<sub>0</sub> is only related to τ<sub>0</sub> and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-8"><mml:mrow><mml:msubsup><mml:mi>m</mml:mi><mml:mi mathvariant="normal">I</mml:mi><mml:mo>∗</mml:mo></mml:msubsup></mml:mrow></mml:math>, which is described in Equation <xref rid="advs1358-disp-0003" ref-type="disp-formula">(3)</xref>. Since our LPHD samples have a similar composition with other reported HD samples, the variation of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-9"><mml:mrow><mml:msubsup><mml:mi>m</mml:mi><mml:mi mathvariant="normal">I</mml:mi><mml:mo>∗</mml:mo></mml:msubsup></mml:mrow></mml:math> among these samples could be ignored. Therefore, the remarkably enhanced <italic toggle="yes">µ</italic>
+<sub>0</sub> by LPHD should arise from the increased carrier relation time τ<sub>0</sub>, which indicates a reduced carrier scattering in the LPHD samples.</p><p>To verify this conjecture, further microstructural investigations on our HD‐0Te and LPHD‐16Te samples was carried out by electron backscattered diffraction (EBSD). The results are shown in <bold>Figure</bold>
+<xref rid="advs1358-fig-0006" ref-type="fig">
+<bold>6</bold>
+</xref>. Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>a shows that the HD‐0Te sample has the coarse grains with numerous fine grains in the vicinity of large grains. Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>b is a zoom‐up of the box region in Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>a, confirming that the dense dots around the coarse grain boundaries are fine equiaxed grains rather than other defects or holes. A highly inhomogeneous distribution of grain size in the HD‐0Te sample is presented in Figure S6a (Supporting Information); the coarsest grain size reaches ≈1 mm, while the finest grain size is only ≈4 µm and could be smaller due to the limited scanning step size of 2.5 µm. The coarse grains are considered to be generated at the melting–cooling stage and be elongated during hot deformation, while the fine equiaxed grains should be the hot deformation‐induced dynamic recrystallized grains by comparing the typical dynamic recrystallization microstructures in the plastic deformed metals.<xref rid="advs1358-bib-0021" ref-type="ref">21</xref>
+</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0006" orientation="portrait" position="float"><label>Figure 6</label><caption><p>Orientation imaging microscopy maps for the a) HD‐0Te sample and c) LPHD‐16Te sample. b) The enlarged view of the box region in panel (a), and d) the enlarged view of box region in panel (c).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-13" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g006.jpg"><?image-name ADVS-6-1901702-g006.jpg?><?image-size 243784?><?image-md5 a77e29f6ebc56b472e6133f6e5c4071c?><?image-image-server-status NEVER_LOAD?><?image-original-height 691?><?image-original-width 600?><?image-scaled-height 691?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/a77e29f6ebc5/ADVS-6-1901702-g006.jpg?><?thumb-name ADVS-6-1901702-g006.gif?><?thumb-size 13288?><?thumb-md5 e63c4e63f2bf2b9b249c98aad870aeb7?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 115?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/e63c4e63f2bf/ADVS-6-1901702-g006.gif?></graphic></fig><p>In contrast, the LPHD‐16Te sample has more bar‐shaped grains with a relatively homogeneous distribution of grain size, as shown in Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>c and Figure S6 (Supporting Information). Note that, compared to the HD‐0Te sample, the number of recrystallized grains is significantly decreased in the LPHD sample (see Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>d and Figure S6 in the Supporting Information) combined with a reduction of total boundary length from 2.15 m (Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>a) to 1.58 m (Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>c) in an area of 4 mm by 6 mm, which is beneficial for the reduction of carrier scattering and enhancement of <italic toggle="yes">µ</italic>
+<sub>H</sub>. The improved <italic toggle="yes">µ</italic>
+<sub>H</sub> also results from strongly texturing during LPHD. In Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>, a larger regime of red color represents a stronger (000<italic toggle="yes">l</italic>) preferred orientation, and it is easy to find that the LPHD sample has more enhanced (000<italic toggle="yes">l</italic>) texture. This is further demonstrated by the pole figure (POF) and inverse pole figure (IPF) results in <bold>Figure</bold>
+<xref rid="advs1358-fig-0007" ref-type="fig">
+<bold>7</bold>
+</xref>, since a higher polar density in the center of (0001) POF and near the (0001) point in IPF indicates a stronger (000<italic toggle="yes">l</italic>) texture.<xref rid="advs1358-bib-0022" ref-type="ref">22</xref> Furthermore, enhanced texture in the LPHD sample is also double‐checked by part of the orientation distribution function (ODF) results in <bold>Figure</bold>
+<xref rid="advs1358-fig-0008" ref-type="fig">
+<bold>8</bold>
+</xref>. For Bi<sub>2</sub>Te<sub>3</sub> alloys, more highlighted regions located at the top of ODF sections (Φ = 0) indicate stronger texture along the (000<italic toggle="yes">l</italic>) direction. More detailed ODF analysis can be found in Figure S7 (Supporting Information).</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0007" orientation="portrait" position="float"><label>Figure 7</label><caption><p>a) Pole figure of (0001) plane and b) inverse pole figure for the HD‐0Te sample. c) Pole figure of (0001) plane and d) inverse pole figure for the LPHD‐16Te sample.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-15" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g007.jpg"><?image-name ADVS-6-1901702-g007.jpg?><?image-size 74721?><?image-md5 d9c3dd8a59e7934a208ec3d7793d0711?><?image-image-server-status NEVER_LOAD?><?image-original-height 470?><?image-original-width 700?><?image-scaled-height 470?><?image-scaled-width 700?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/d9c3dd8a59e7/ADVS-6-1901702-g007.jpg?><?thumb-name ADVS-6-1901702-g007.gif?><?thumb-size 5344?><?thumb-md5 eb2e62f6be4cd9d89ab24f91e8fd2388?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 119?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/eb2e62f6be4c/ADVS-6-1901702-g007.gif?></graphic></fig><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0008" orientation="portrait" position="float"><label>Figure 8</label><caption><p>Partial ODF patterns for the a) HD‐0Te sample and b) LPHD‐16Te sample.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-17" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g008.jpg"><?image-name ADVS-6-1901702-g008.jpg?><?image-size 106824?><?image-md5 37de4ed3b5b5c50d03029a8a8b15f4b0?><?image-image-server-status NEVER_LOAD?><?image-original-height 722?><?image-original-width 700?><?image-scaled-height 722?><?image-scaled-width 700?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/37de4ed3b5b5/ADVS-6-1901702-g008.jpg?><?thumb-name ADVS-6-1901702-g008.gif?><?thumb-size 6445?><?thumb-md5 5e1415de2144b52d149718210fd43e14?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 103?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/5e1415de2144/ADVS-6-1901702-g008.gif?></graphic></fig><p>As mentioned above, both the diminution of recrystallized grains and enhancement of texture during the LPHD process are beneficial for the increase in <italic toggle="yes">µ</italic>
+<sub>H</sub>. The former could be well illustrated based on the dynamic recrystallization theory.[qv: 21b,23] In a normal hot deformation process, dynamic recrystallization takes place during straining as long as the temperature is heated above half of the melting point of samples. The recrystallized grains are produced by nucleation and growth of crystallites in the vicinity of grain boundaries and the driving force is the stored energy induced by the plastic deformation. Hence, HD‐induced recrystallized grains could be readily found in the HD‐0Te sample (see Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>a,b) and these grains also exist in normal hot‐deformed Bi<sub>2</sub>Te<sub>3</sub> materials.[qv: 4c] However, during the LPHD process, most of the grains are surrounded by liquid eutectic phase until the liquid is completely extruded, resulting in a decreased nucleation sites at grain boundaries. In addition, the stress induced by deformation is timely released by the extrusion of liquid, hence the stored energy in grains maintains on a relatively low level, further inhibiting nucleation. Therefore, the dynamic crystallization is well suppressed in the LPHD‐16Te sample (see Figure <xref rid="advs1358-fig-0006" ref-type="fig">6</xref>c,d).</p><p>The enhanced texture during LPHD is also related to the eutectic phase. For HD Bi<sub>2</sub>Te<sub>3</sub> alloys, grain rotation along the basal plane is demonstrated to be the main mechanism for texturing.<xref rid="advs1358-bib-0013" ref-type="ref">13</xref>, <xref rid="advs1358-bib-0024" ref-type="ref">24</xref> Coarse grains are quite difficult to rotate and hence the texture is relatively low in the HD‐0Te sample. Comparatively, for the LPHD sample, grains are refined by the constraint of eutectic phase at the melting–cooling stage and the rotation resistance at the HD stage is also reduced by the wetting of liquid phase, both contributing to an easier grain rotation and stronger texture during the LPHD process. Compared to the normal HD process, in which <italic toggle="yes">µ</italic>
+<sub>H</sub> could be deteriorated by recrystallization, the LPHD procedure can simultaneously enhance the texture and suppress the dynamic recrystallization, resulting in a much higher carrier mobility in the LPHD samples (see Figure <xref rid="advs1358-fig-0005" ref-type="fig">5</xref>b).</p><p>The electrical properties of HD‐0Te and LPHD‐<italic toggle="yes">x</italic>Te samples are displayed in <bold>Figure</bold>
+<xref rid="advs1358-fig-0009" ref-type="fig">
+<bold>9</bold>
+</xref>. The remarkable intrinsic conduction near room temperature results in a relatively low α in the HD‐0Te sample (see Figure <xref rid="advs1358-fig-0009" ref-type="fig">9</xref>a). For the SbI<sub>3</sub>‐doped HD and LPHD samples, bipolar effect is suppressed by the increased <italic toggle="yes">n</italic>
+<sub>H</sub> and hence α is improved. In addition, the slight fluctuation of α with <italic toggle="yes">x</italic> corresponds well to the variation of <italic toggle="yes">n</italic>
+<sub>H</sub> in Figure <xref rid="advs1358-fig-0005" ref-type="fig">5</xref>a, suggesting that the different Te contents in LPHD‐<italic toggle="yes">x</italic>Te samples and SbI<sub>3</sub>‐doped HD sample do not cause noticeable change in effective mass <italic toggle="yes">m</italic>*. This is verified by the Pisarenko plots in Figure <xref rid="advs1358-fig-0009" ref-type="fig">9</xref>d, and the <italic toggle="yes">m</italic>* for LPHD and SbI<sub>3</sub>‐doped HD samples is calculated to be ≈1.2 <italic toggle="yes">m</italic>
+<sub>e</sub> at 300 K, consistent well with the results reported by others.[qv: 2b,10c,25]</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0009" orientation="portrait" position="float"><label>Figure 9</label><caption><p>Temperature dependences of a) Seebeck coefficient, b) electrical conductivity, and c) power factor for the HD‐0Te and LPHD‐<italic toggle="yes">x</italic>Te samples. The green curve is the HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> sample with SbI<sub>3</sub> doping. d) Room‐temperature Pisarenko plots of the LPHD‐<italic toggle="yes">x</italic>Te samples and SbI<sub>3</sub>‐dope HD sample with other Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> literature data.[qv: 2b,10c,25]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-19" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g009.jpg"><?image-name ADVS-6-1901702-g009.jpg?><?image-size 97188?><?image-md5 ab96824a9e9fd224707d77531c54a57d?><?image-image-server-status NEVER_LOAD?><?image-original-height 444?><?image-original-width 600?><?image-scaled-height 444?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/ab96824a9e9f/ADVS-6-1901702-g009.jpg?><?thumb-name ADVS-6-1901702-g009.gif?><?thumb-size 5868?><?thumb-md5 30114dc9ab13d1dce483458cf2e2a80b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 108?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/30114dc9ab13/ADVS-6-1901702-g009.gif?></graphic></fig><p>Attributed to the enhanced <italic toggle="yes">µ</italic>
+<sub>H</sub> at <italic toggle="yes">x</italic> ≤ 16 or slightly increased <italic toggle="yes">n</italic>
+<sub>H</sub> at <italic toggle="yes">x</italic> ≥ 24 (see Figure <xref rid="advs1358-fig-0005" ref-type="fig">5</xref>a), σ roughly increases with <italic toggle="yes">x</italic> in the LPHD‐<italic toggle="yes">x</italic>Te samples, as shown in Figure <xref rid="advs1358-fig-0009" ref-type="fig">9</xref>b. By tracing the degree of recrystallization and evolution of grains in LPHD samples, the nonmonotonic variation of <italic toggle="yes">µ</italic>
+<sub>H</sub> with <italic toggle="yes">x</italic> (in Figure <xref rid="advs1358-fig-0005" ref-type="fig">5</xref>a) can be interpreted as follows: in an ideal condition, the number of recrystallized grains in LPHD samples should continuously decrease with the increase of eutectic phase. However, in a certain HD process, during which the HD temperature, HD pressure and HD degree of sample are all constant, the total number of produced recrystallized grains in the matrix is limited. With the increase of eutectic phase content during LPHD, less recrystallized grains are reduced in the matrix, thus leading to less improvement of <italic toggle="yes">µ</italic>
+<sub>H</sub>. On the other hand, as mentioned above, during the melting–cooling stage, the grains are refined by the constraint of eutectic phase, hence grain size should monotonously decrease with the increase of eutectic content. Although eutectic phase is beneficial for texturing through facilitating grain rotation, it also causes significant reduction of grain size and increase of grain boundaries, which could lead to weaker texture<xref rid="advs1358-bib-0026" ref-type="ref">26</xref> (see the <italic toggle="yes">F</italic> values in Table <xref rid="advs1358-tbl-0001" ref-type="table">1</xref>) and enhanced carrier scattering. As a result, the gain from suppressed dynamic recrystallization is offset by the degraded texture and increased grain boundaries, leading to a compromise at <italic toggle="yes">x</italic> = 16 with a maximal <italic toggle="yes">µ</italic>
+<sub>H</sub> ≈ 196 cm<sup>−2</sup> V<sup>−1</sup> s<sup>−1</sup>. The PFs for all samples are plotted in Figure <xref rid="advs1358-fig-0009" ref-type="fig">9</xref>d. Compared to the HD‐0Te sample, PF in LPHD samples is significantly boosted by the simultaneous optimization of α and σ. The maximal PF ≈ 3.6 × 10<sup>−3</sup> W m<sup>−1</sup> K<sup>−2</sup> is obtained at <italic toggle="yes">x</italic> = 16, about 60% increment over the HD SbI<sub>3</sub>‐doped sample.</p><p>The total thermal conductivity κ of HD‐0Te and LPHD‐<italic toggle="yes">x</italic>Te samples is presented in <bold>Figure</bold>
+<xref rid="advs1358-fig-0010" ref-type="fig">
+<bold>10</bold>
+</xref>a. Due to the increased <italic toggle="yes">n</italic>
+<sub>H</sub> by Te doping, bipolar conduction is suppressed at room temperature in the LPHD samples. The electronic thermal conductivity κ<sub>e</sub> of all samples is calculated according to κ<sub>e</sub> = <italic toggle="yes">LσT</italic>, where <italic toggle="yes">L</italic> is the Lorenz number and estimated by the SPB model. The results are shown in Figure S8 (Supporting Information). Due to the enhanced σ, κ<sub>e</sub> roughly increases with <italic toggle="yes">x</italic> in the LPHD‐<italic toggle="yes">x</italic>Te samples. Figure <xref rid="advs1358-fig-0010" ref-type="fig">10</xref>b shows the temperature dependence of lattice thermal conductivity κ<sub>L</sub> calculated by κ – κ<sub>e</sub>. An obvious decrease of room temperature κ<sub>L</sub> is observed in the LPHD samples. In particular, the minimal room temperature κ<sub>L</sub> ≈ 0.43 W m<sup>−1</sup> K<sup>−1</sup> is achieved at <italic toggle="yes">x</italic> = 24, almost 50% reduction than that of HD SbI<sub>3</sub>‐doped sample. As mentioned above, compared to the HD‐0Te sample, although coarse grains are refined in the LPHD‐16Te sample, the number of fine recrystallized grains is also remarkably decreased, contributing to a reduced total grain boundary length in the LPHD‐16Te sample. In this case, low‐frequency phonon scattering by grain boundary should be weakened in the LPHD sample. Therefore, the reduction of κ<sub>L</sub> by LPHD must come from other reasons.</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0010" orientation="portrait" position="float"><label>Figure 10</label><caption><p>Temperature dependences of in‐plane a) thermal conductivity and b) lattice thermal conductivity for the HD‐0Te and LPHD‐<italic toggle="yes">x</italic>Te samples. The green curve is the HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> sample with SbI<sub>3</sub> doping.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-21" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g010.jpg"><?image-name ADVS-6-1901702-g010.jpg?><?image-size 51826?><?image-md5 9e6970e5dbae83eae28c88db71b6b6dc?><?image-image-server-status NEVER_LOAD?><?image-original-height 226?><?image-original-width 600?><?image-scaled-height 226?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/9e6970e5dbae/ADVS-6-1901702-g010.jpg?><?thumb-name ADVS-6-1901702-g010.gif?><?thumb-size 8089?><?thumb-md5 96feba4d440de496537143db5c3b0b80?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 75?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/96feba4d440d/ADVS-6-1901702-g010.gif?></graphic></fig><p>In order to clearly illustrate the influence of LPHD on the κ<sub>L</sub> in Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> alloys, further microstructure observation is conducted by a transmission electron microscope (TEM), and the results are shown in <bold>Figure</bold>
+<xref rid="advs1358-fig-0011" ref-type="fig">
+<bold>11</bold>
+</xref>. It can be clearly seen that compared to the HD‐0Te sample (Figure <xref rid="advs1358-fig-0011" ref-type="fig">11</xref>a), the LPHD‐16Te sample possesses more strain‐field domains (Figure <xref rid="advs1358-fig-0011" ref-type="fig">11</xref>b, marked with blue dashed curves), which are ascribed to dislocation effect in previous report.<xref rid="advs1358-bib-0027" ref-type="ref">27</xref> The bright straight line in Figure <xref rid="advs1358-fig-0011" ref-type="fig">11</xref>b is identified as a low‐angle grain boundary by the high‐resolution TEM (HRTEM) image in Figure <xref rid="advs1358-fig-0011" ref-type="fig">11</xref>c, in which two quite similar fast Fourier transform (FFT) images of adjacent grains are also displayed. More grain boundary images observed along different TEM zone axis are presented in Figure S9 (Supporting Information). To further investigate the strain‐field domains in the LPHD sample, inverse Fourier transformation is performed on the blue box region in Figure <xref rid="advs1358-fig-0011" ref-type="fig">11</xref>c, and the obtained inverse FFT (IFFT) pictures along (006) and (015) reflections are shown in Figure <xref rid="advs1358-fig-0011" ref-type="fig">11</xref>d and Figure S10 (Supporting Information), respectively. Large‐scale lattice distortion and dense dislocations (marked by red symbol) can be readily found in the IFFT, which should play important roles in scattering high‐ and medium‐frequency phonons. For HD‐0Te sample, a large number of defects are first induced by plastic deformation and then readily diminished by recrystallization, hence resulting in a relatively high κ<sub>L</sub>. In contrast, for LPHD sample, although the deformation‐induced dislocations and lattice distortion are considerably decreased by the extrusion of liquid eutectic phase, these defects can always remain in the matrix due to the remarkable suppression of recrystallization. As a result, strong scattering of phonons is realized in the LPHD samples, contributing to a remarkable reduction of κ<sub>L</sub>.</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0011" orientation="portrait" position="float"><label>Figure 11</label><caption><p>a) Low‐magnification TEM image of the HD‐0Te sample with its electron diffraction pattern (inset). b) Low‐magnification TEM image of LPHD‐16Te sample with its electron diffraction pattern (inset). c) HRTEM image from panel (b) with two FFT images of different positions. d) Inverse FFT image of the blue box in panel (c) obtained from (006) reflection.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-23" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g011.jpg"><?image-name ADVS-6-1901702-g011.jpg?><?image-size 151448?><?image-md5 6ff70848417a198b87a833ef76451a6b?><?image-image-server-status NEVER_LOAD?><?image-original-height 586?><?image-original-width 700?><?image-scaled-height 586?><?image-scaled-width 700?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/6ff70848417a/ADVS-6-1901702-g011.jpg?><?thumb-name ADVS-6-1901702-g011.gif?><?thumb-size 8715?><?thumb-md5 63d88aafe3bec8e35b6b2951f5a19121?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 84?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/63d88aafe3be/ADVS-6-1901702-g011.gif?></graphic></fig><p>The dimensionless figures of merit, <italic toggle="yes">zTs</italic>, for all HD and LPHD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> samples are presented in <bold>Figure</bold>
+<xref rid="advs1358-fig-0012" ref-type="fig">
+<bold>12</bold>
+</xref>a. With varying <italic toggle="yes">x</italic> from 0 to 32, the maximum <italic toggle="yes">zT</italic> first increases and then decreases. The highest <italic toggle="yes">zT</italic> value around 1.1 at 400 K is obtained for the LPHD‐16Te sample, about 75% increment over the HD SbI<sub>3</sub>‐doped one, even though both of them have the same <italic toggle="yes">n</italic>
+<sub>H</sub> ≈ 5.0 × 10<sup>19</sup> cm<sup>−3</sup>. As aforementioned, liquid‐phase hot deformation could effectively suppress the dynamic recrystallization and enhance the texture, both resulting in a remarkable enhancement of carrier mobility. Meanwhile, dense dislocations and lattice distortion are also introduced into the LPHD samples, contributing to an obvious reduction of κ<sub>L</sub> and further enhancement of <italic toggle="yes">zT</italic>. A comparison of maximum <italic toggle="yes">zT</italic> values among LPHD‐16Te sample and other reported Bi<sub>2</sub>Te<sub>3−</sub>
+<italic toggle="yes"><sub>x</sub></italic>Se<italic toggle="yes"><sub>x</sub></italic> alloys[qv: 2b,10b,c,13,15a,b,d,19,24b] is presented in Figure <xref rid="advs1358-fig-0012" ref-type="fig">12</xref>b. Comparing with the normal powder metallurgical process and single HD process, higher <italic toggle="yes">zT</italic> could be obtained by LPHD technique. Although <italic toggle="yes">zTs</italic> in some multiple HD alloys are slightly higher than <italic toggle="yes">zT</italic> in the LPHD sample, the process flow of one‐step LPHD technique is much shorter, which makes it a more efficient and energy‐saving route for large‐scale production of superior n‐type Bi<sub>2</sub>(Te,Se)<sub>3</sub> materials.</p><fig fig-type="Figure" xml:lang="en" id="advs1358-fig-0012" orientation="portrait" position="float"><label>Figure 12</label><caption><p>a) Temperature dependences of <italic toggle="yes">zT</italic> for the HD‐0Te sample and LPHD‐<italic toggle="yes">x</italic>Te samples. The green curve is the HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> sample with SbI<sub>3</sub> doping. b) Maximum <italic toggle="yes">zT</italic> values for the LPHD sample and other reported Bi<sub>2</sub>Te<sub>3−</sub>
+<italic toggle="yes"><sub>x</sub></italic>Se<italic toggle="yes"><sub>x</sub></italic> alloys (0.21 ≤ <italic toggle="yes">x</italic> ≤ 0.8).[qv: 2b,10b,c,13,15a,b,d,19,24b]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-25" position="float" orientation="portrait" xlink:href="ADVS-6-1901702-g012.jpg"><?image-name ADVS-6-1901702-g012.jpg?><?image-size 48551?><?image-md5 6790671631bd4544ac1037f623042df2?><?image-image-server-status NEVER_LOAD?><?image-original-height 226?><?image-original-width 600?><?image-scaled-height 226?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/015f/6839625/6790671631bd/ADVS-6-1901702-g012.jpg?><?thumb-name ADVS-6-1901702-g012.gif?><?thumb-size 7757?><?thumb-md5 d601672df959950d78f9a4c5b60e51fb?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 75?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/015f/6839625/d601672df959/ADVS-6-1901702-g012.gif?></graphic></fig></sec><sec id="advs1358-sec-0030"><label>3</label><title>Conclusion</title><p>Here, a liquid‐phase hot deformation procedure is successfully performed to enhance the thermoelectric performance of n‐type Bi<sub>2</sub>(Te,Se)<sub>3</sub> alloys. The Te‐rich eutectic phase is introduced into the Bi<sub>2</sub>(Te,Se)<sub>3</sub> ingot at the melting stage and plays important roles in subsequent hot deformation stage. First, the nucleation sites and stored energy for dynamic recrystallization are both reduced due to the wetting and extrusion of liquid eutectic phase, leading to a decrease of recrystallized grains and hence weakened carrier scattering, which is beneficial for an enhanced carrier mobility. Second, grain rotation along the (000<italic toggle="yes">l</italic>) plane becomes easier with the help of liquid phase, contributing to a stronger texture and further boosted <italic toggle="yes">µ</italic>
+<sub>H</sub>. Third, lattice thermal conductivity is also simultaneously decreased by the dense dislocations and lattice distortion introduced during LPHD. All these effects contribute to a high <italic toggle="yes">zT</italic> ≈ 1.1 at 400 K in the n‐type LPHD Bi<sub>2</sub>(Te,Se)<sub>3</sub> alloys. This work demonstrates a simple technique for achieving superior n‐type Bi<sub>2</sub>Te<sub>3</sub>‐based materials, which is much more efficient and energy saving compared to the multiple HD process.</p></sec><sec id="advs1358-sec-0040"><label>4</label><title>Experimental Section</title><p>Bi (5 N), Te (5 N), Se (5 N) element chunks were weighted according to the stoichiometric Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + <italic toggle="yes">x</italic> wt% Te (<italic toggle="yes">x</italic> = 0, 1, 2, 4, 8, 12, 16, 24, 32) and sealed into φ 12.7 mm quartz tubes evacuated to 10<sup>−3</sup> Pa. The mixtures were subsequently melted at 1173 K for 10 h in a furnace and rocked every 2 h to ensure the composition homogeneity. The quartz tubes were sufficiently rocked before taken out from the furnace and then cooled in the air. The conical bottom part of the obtained ingot was cut off and the remained φ 12.7 mm cylindrical ingot was directly hot‐deformed in a larger φ 20 mm graphite die at 773 K for 30 min with 80 MPa uniaxial pressure. The HD direction was parallel to the axial direction of the cylinder. Finally, disk‐shaped HD samples with high densities (&gt;97% of theoretical density) were required.</p><p>The phase structures of all samples were evaluated by the XRD on a Rigaku D/MAX‐2550P diffractometer. The freshly fractured surfaces of bulk samples and the microstructure of melted ingots were observed by SEM (Hitachi S‐3700N) equipped with an EDS. The chemical compositions were investigated by EDS and checked by EPMA (JEOL, JXA‐8100) using a wavelength dispersive spectroscope (WDS). The TEM observation was performed on FEI TF20 microscopes, and the TEM samples were prepared by the dual‐beam FIB equipment (Quanta 3D FEG, FEI). The samples for EBSD measurement were first grinded and then mechanically polished by diamond paste (3 in roughness) for about 15 min and finally fine polished by oxide polishing suspension solution for 30 min with an applied load of 60 N. The EBSD analysis was performed on a dual‐beam focused ion beam (FIB, Helios NanoLab 600i, FEI) using a Hikari S/N 1040 camera (TSL/EDAX). EBSD data acquisition and analysis were performed by the OIM Data Collection software and OIM Analysis 7 software, respectively. The DSC and TGA analyses were simultaneously carried out on a TA Instrument SDT Q600 thermal analyzer with a heating rate of 10 K min<sup>−1</sup> under Ar atmosphere.</p><p>The electrical conductivity σ and Seebeck coefficient α were measured on a commercial Linseis LSR‐3 system using a differential voltage/temperature technique and a DC four‐probe method. The thermal conductivity κ was calculated by using κ = <italic toggle="yes">DρC</italic>
+<sub>P</sub>, where ρ is the density estimated by an ordinary dimension‐and‐weight method, <italic toggle="yes">C</italic>
+<sub>P</sub> is the specific heat calculated by the Dulong–Petit law, and <italic toggle="yes">D</italic> is the thermal diffusivity measured by a laser flash method on a Netzsch LFA 467 instrument with a Pyroceram standard. The samples for <italic toggle="yes">D</italic> measurement were prepared using the same method with Xie et al.<xref rid="advs1358-bib-0028" ref-type="ref">28</xref> The low‐temperature electrical conductivity σ and Hall coefficient <italic toggle="yes">R</italic>
+<sub>H</sub> from 10 to 300 K were measured on a Mini Cryogen Free Measurement System (Cryogenic Limited, UK). Then the Hall carrier concentration <italic toggle="yes">n</italic>
+<sub>H</sub> and Hall mobility <italic toggle="yes">µ</italic>
+<sub>H</sub> were calculated via <italic toggle="yes">n</italic>
+<sub>H</sub> = 1/<italic toggle="yes">eR</italic>
+<sub>H</sub> and <italic toggle="yes">µ</italic>
+<sub>H</sub> = <italic toggle="yes">σR</italic>
+<sub>H</sub>, respectively. In particular, all thermoelectric properties were measured along the in‐plane direction of samples.</p></sec><sec sec-type="COI-statement" id="advs1358-sec-0060"><title>Conflict of Interest</title><p>The authors declare no conflict of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material content-type="local-data" position="float" orientation="portrait"><caption><p>Supplementary</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADVS-6-1901702-s001.pdf" position="float" orientation="portrait"><?suppdata-name ADVS-6-1901702-s001.pdf?><?suppdata-size 1271225?><?suppdata-md5 0e72775774328808060ed6cbc099311b?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:015f/6839625/0e7277577432/ADVS-6-1901702-s001.pdf?><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="advs1358-sec-0050"><title>Acknowledgements</title><p>This work was supported by the National Key Research and Development Program of China (2018YFB0703600), National Natural Science Foundation of China (Grant Nos. 11574267, 51571177, and No. 61534001), and the National Natural Science Fund for Distinguished Young Scholars (Grant No. 51725102).</p></ack><ref-list id="advs1358-bibl-0001"><ref id="advs1358-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="advs1358-cit-0001">a) <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Tritt</surname>
+</string-name>, <source xml:lang="en">Science</source>
+<year>2017</year>, <volume>357</volume>, <fpage>eaak9997</fpage>;<pub-id pub-id-type="pmid">28963228</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aak9997</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0002">b) <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Heremans</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source xml:lang="en">Adv. Mater.</source>
+<year>2017</year>, <volume>29</volume>, <elocation-id>1605884</elocation-id>.</mixed-citation></ref><ref id="advs1358-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="advs1358-cit-0003">a) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Witting</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. H.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Felser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Li</surname>
+</string-name>, <source xml:lang="en">Energy Environ. Sci.</source>
+<year>2019</year>, <volume>12</volume>, <fpage>624</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0004">b) <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Zhai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source xml:lang="en">Mater. Today Phys.</source>
+<year>2017</year>, <volume>2</volume>, <fpage>62</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0005">c) <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Xi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Tseng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source xml:lang="en">Energy Environ. Sci.</source>
+<year>2014</year>, <volume>7</volume>, <fpage>812</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0006">d) <string-name name-style="western">
+<given-names>Y. Z.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lensch‐Falk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Toberer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Medlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source xml:lang="en">Adv. Funct. Mater.</source>
+<year>2011</year>, <volume>21</volume>, <elocation-id>1000878</elocation-id>.</mixed-citation></ref><ref id="advs1358-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="advs1358-cit-0007">a) <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. X.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Duan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Yang</surname>
+</string-name>, <source xml:lang="en">Energy Environ. Sci.</source>
+<year>2016</year>, <volume>9</volume>, <fpage>3436</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0008">b) <string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source xml:lang="en">Energy Environ. Sci.</source>
+<year>2015</year>, <volume>8</volume>, <fpage>216</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0009">c) <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. J.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <source xml:lang="en">Phys. Rev. Lett.</source>
+<year>2012</year>, <volume>108</volume>, <elocation-id>166601</elocation-id>;<pub-id pub-id-type="pmid">22680741</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1103/PhysRevLett.108.166601</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0010">d) <string-name name-style="western">
+<given-names>Y. Z.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>LaLonde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source xml:lang="en">Nature</source>
+<year>2011</year>, <volume>473</volume>, <fpage>66</fpage>;<pub-id pub-id-type="pmid">21544143</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature09996</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0011">e) <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Jaworski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Kulbachinskii</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Heremans</surname>
+</string-name>, <source xml:lang="en">Phys. Rev. B</source>
+<year>2009</year>, <volume>80</volume>, <elocation-id>233201</elocation-id>.</mixed-citation></ref><ref id="advs1358-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="advs1358-cit-0012">a) <string-name name-style="western">
+<given-names>J. Z.</given-names>
+<surname>Xin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. H.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. T.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source xml:lang="en">Nano Energy</source>
+<year>2017</year>, <volume>34</volume>, <fpage>428</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0013">b) <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>He</surname>
+</string-name>, <source xml:lang="en">Nat. Commun.</source>
+<year>2014</year>, <volume>5</volume>, <fpage>4515</fpage>;<pub-id pub-id-type="pmid">25072798</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms5515</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0014">c) <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. N.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. Z.</given-names>
+<surname>Yin</surname>
+</string-name>, <source xml:lang="en">Energy Environ. Sci.</source>
+<year>2010</year>, <volume>3</volume>, <fpage>1519</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0015">d) <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Poudel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Minnich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Muto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Vashaee</surname>
+</string-name>, <source xml:lang="en">Science</source>
+<year>2008</year>, <volume>320</volume>, <fpage>634</fpage>;<pub-id pub-id-type="pmid">18356488</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1156446</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0016">e) <string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Mun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Roh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. H.</given-names>
+<surname>Shin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Kim</surname>
+</string-name>, <source xml:lang="en">Science</source>
+<year>2015</year>, <volume>348</volume>, <fpage>109</fpage>;<pub-id pub-id-type="pmid">25838382</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aaa4166</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0017">f) <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Chi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Gong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source xml:lang="en">J. Am. Chem. Soc.</source>
+<year>2016</year>, <volume>138</volume>, <fpage>2366</fpage>;<pub-id pub-id-type="pmid">26871965</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.5b13276</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0018">g) <string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Q.</given-names>
+<surname>Bai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. S.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <source xml:lang="en">Nat. Commun.</source>
+<year>2015</year>, <volume>6</volume>, <fpage>8144</fpage>;<pub-id pub-id-type="pmid">26330371</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms9144</pub-id><pub-id pub-id-type="pmcid">PMC4569725</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0019">h) <string-name name-style="western">
+<given-names>Z. Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. H.</given-names>
+<surname>Ge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Q.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. J.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hanus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Z.</given-names>
+<surname>Pei</surname>
+</string-name>, <source xml:lang="en">Nat. Commun.</source>
+<year>2017</year>, <volume>8</volume>, <elocation-id>13828</elocation-id>;<pub-id pub-id-type="pmid">28051063</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms13828</pub-id><pub-id pub-id-type="pmcid">PMC5216132</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0020">i) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cojocaru‐Mirédin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Schwarz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Stoffers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Q.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Scheu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wuttig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. Y.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. Q.</given-names>
+<surname>Zu</surname>
+</string-name>, <source xml:lang="en">Nano Energy</source>
+<year>2017</year>, <volume>37</volume>, <fpage>203</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0005"><label>5</label><mixed-citation publication-type="book" id="advs1358-cit-0021">
+<string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Slack</surname>
+</string-name>, in <source xml:lang="en">CRC Handbook of Thermoelectrics</source> (Ed: <person-group person-group-type="editor"><name name-style="western"><surname>Rowe</surname><given-names>D. M.</given-names></name></person-group>), <publisher-name>CRC press</publisher-name>, <publisher-loc>Boca Raton, FL, USA</publisher-loc>
+<year>1995</year>, pp. <fpage>407</fpage>–<lpage>440</lpage>.</mixed-citation></ref><ref id="advs1358-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="advs1358-cit-0022">a) <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Laver</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R. D.</given-names>
+<surname>Copley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Tritt</surname>
+</string-name>, <source xml:lang="en">Nano Lett.</source>
+<year>2010</year>, <volume>10</volume>, <fpage>3283</fpage>;<pub-id pub-id-type="pmid">20687520</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/nl100804a</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0023">b) <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Mehta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Karthik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>Siegel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Borca‐Tasciuc</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Ramanath</surname>
+</string-name>, <source xml:lang="en">Nat. Mater.</source>
+<year>2012</year>, <volume>11</volume>, <fpage>233</fpage>;<pub-id pub-id-type="pmid">22231596</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmat3213</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0024">c) <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. L.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. Y.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. J.</given-names>
+<surname>Shu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>She</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <source xml:lang="en">Energy Environ. Sci.</source>
+<year>2017</year>, <volume>10</volume>, <fpage>2638</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0025">d) <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. J.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source xml:lang="en">NPG Asia Mater.</source>
+<year>2014</year>, <volume>6</volume>, <fpage>e88</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="advs1358-cit-0026">
+<string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>German</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Suri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Park</surname>
+</string-name>, <source xml:lang="en">J. Mater. Sci.</source>
+<year>2009</year>, <volume>44</volume>, <fpage>1</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="advs1358-cit-0027">a) <string-name name-style="western">
+<given-names>Y. M.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lydia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ahn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Rhyee</surname>
+</string-name>, <source xml:lang="en">Acta Mater.</source>
+<year>2017</year>, <volume>135</volume>, <fpage>297</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0028">b) <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>de la Mata</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. J.</given-names>
+<surname>Belarre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Khor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Poletti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. B.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. Y.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. H.</given-names>
+<surname>Xiong</surname>
+</string-name>, <source xml:lang="en">Nano Energy</source>
+<year>2016</year>, <volume>30</volume>, <fpage>630</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="advs1358-cit-0029">
+<string-name name-style="western">
+<given-names>Z. H.</given-names>
+<surname>Ge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Ji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Chong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>He</surname>
+</string-name>, <source xml:lang="en">Scr. Mater.</source>
+<year>2018</year>, <volume>143</volume>, <fpage>90</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="advs1358-cit-0030">a) <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. F.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. X.</given-names>
+<surname>Xin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. M.</given-names>
+<surname>Wang</surname>
+</string-name>, <source xml:lang="en">RSC Adv.</source>
+<year>2015</year>, <volume>5</volume>, <elocation-id>43717</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0031">b) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Li</surname>
+</string-name>, <source xml:lang="en">J. Mater. Chem. C</source>
+<year>2015</year>, <volume>3</volume>, <elocation-id>10583</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0032">c) <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. L.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. B.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <source xml:lang="en">J. Mater. Chem. A</source>
+<year>2015</year>, <volume>3</volume>, <fpage>6603</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0033">d) <string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. S.</given-names>
+<surname>Lim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Seo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Hwang</surname>
+</string-name>, <source xml:lang="en">J. Korean Phys. Soc.</source>
+<year>2014</year>, <volume>64</volume>, <fpage>1416</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0034">e) <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Soni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Q.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Y.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. L.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Khor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Dresselhaus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. H.</given-names>
+<surname>Xiong</surname>
+</string-name>, <source xml:lang="en">Nano Lett.</source>
+<year>2012</year>, <volume>12</volume>, <fpage>4305</fpage>;<pub-id pub-id-type="pmid">22823516</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/nl302017w</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0035">f) <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Navratil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Starý</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Plechacek</surname>
+</string-name>, <source xml:lang="en">Mater. Res. Bull.</source>
+<year>1996</year>, <volume>31</volume>, <fpage>1559</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="advs1358-cit-0036">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ahn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Chae</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ryee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Im</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Chung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hyeon</surname>
+</string-name>, <source xml:lang="en">J. Am. Chem. Soc.</source>
+<year>2016</year>, <volume>138</volume>, <elocation-id>14458</elocation-id>.<pub-id pub-id-type="pmid">27763764</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.6b09222</pub-id></mixed-citation></ref><ref id="advs1358-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="advs1358-cit-0037">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. C.</given-names>
+<surname>Chasapis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <source xml:lang="en">ACS Nano</source>
+<year>2016</year>, <volume>10</volume>, <fpage>4719</fpage>.<pub-id pub-id-type="pmid">27058746</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsnano.6b01156</pub-id></mixed-citation></ref><ref id="advs1358-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="advs1358-cit-0038">
+<string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Ying</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source xml:lang="en">Adv. Energy Mater.</source>
+<year>2015</year>, <volume>5</volume>, <elocation-id>1500411</elocation-id>.</mixed-citation></ref><ref id="advs1358-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="advs1358-cit-0039">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Zhai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. J.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <source xml:lang="en">J. Materiomics</source>
+<year>2018</year>, <volume>4</volume>, <fpage>208</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="advs1358-cit-0040">a) <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Poudel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Joshi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. F.</given-names>
+<surname>Ren</surname>
+</string-name>, <source xml:lang="en">Nano Lett.</source>
+<year>2010</year>, <volume>10</volume>, <fpage>3373</fpage>;<pub-id pub-id-type="pmid">20672824</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/nl101156v</pub-id></mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0041">b) <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. H.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source xml:lang="en">Adv. Funct. Mater.</source>
+<year>2014</year>, <volume>24</volume>, <elocation-id>1400474</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0042">c) <string-name name-style="western">
+<given-names>Z. L.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. H.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source xml:lang="en">J. Mater. Chem. C</source>
+<year>2015</year>, <volume>3</volume>, <elocation-id>10597</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0043">d) <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Li</surname>
+</string-name>, <source xml:lang="en">NPG Asia Mater.</source>
+<year>2016</year>, <volume>8</volume>, <fpage>e275</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/am.2016.9</pub-id><pub-id pub-id-type="pmcid">PMC5091659</pub-id><pub-id pub-id-type="pmid">27818718</pub-id></mixed-citation></ref><ref id="advs1358-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="advs1358-cit-0044">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Caillat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Carle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Perrin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Scherrer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Scherrer</surname>
+</string-name>, <source xml:lang="en">J. Phys. Chem. Solids</source>
+<year>1992</year>, <volume>53</volume>, <fpage>227</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="advs1358-cit-0045">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Lotgering</surname>
+</string-name>, <source xml:lang="en">J. Inorg. Nucl. Chem.</source>
+<year>1959</year>, <volume>9</volume>, <fpage>113</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="advs1358-cit-0046">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Xing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. D.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Chen</surname>
+</string-name>, <source xml:lang="en">ACS Appl. Mater. Interfaces</source>
+<year>2018</year>, <volume>10</volume>, <elocation-id>21372</elocation-id>.<pub-id pub-id-type="pmid">29874028</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.8b06533</pub-id></mixed-citation></ref><ref id="advs1358-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="advs1358-cit-0047">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Back</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ahn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Rhyee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Park</surname>
+</string-name>, <source xml:lang="en">J. Alloys Compd.</source>
+<year>2018</year>, <volume>731</volume>, <fpage>531</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0020"><label>20</label><mixed-citation publication-type="book" id="advs1358-cit-0048">
+<string-name name-style="western">
+<given-names>A. F.</given-names>
+<surname>May</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, in <source xml:lang="en">Materials, Preparation, and Characterization in Thermoelectrics</source> (Ed: <person-group person-group-type="editor"><name name-style="western"><surname>Rowe</surname><given-names>D. M.</given-names></name></person-group>), <publisher-name>CRC Press</publisher-name>, <publisher-loc>Boca Raton, FL, USA</publisher-loc>
+<year>2017</year>, p. <fpage>11</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="advs1358-cit-0049">a) <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hirsch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Al‐Samman</surname>
+</string-name>, <source xml:lang="en">Acta Mater.</source>
+<year>2013</year>, <volume>61</volume>, <fpage>818</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0050">b) <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sakai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Belyakov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kaibyshev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Miura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Jonas</surname>
+</string-name>, <source xml:lang="en">Prog. Mater. Sci.</source>
+<year>2014</year>, <volume>60</volume>, <fpage>130</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="advs1358-cit-0051">
+<string-name name-style="western">
+<given-names>Y. N.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Huang</surname>
+</string-name>, <source xml:lang="en">Mater. Chem. Phys.</source>
+<year>2003</year>, <volume>81</volume>, <fpage>11</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0023"><label>23</label><mixed-citation publication-type="book" id="advs1358-cit-0052">a) <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>McQueen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Jonas</surname>
+</string-name>, in <source xml:lang="en">Treatise on Materials Science and Technology</source> (Ed: <person-group person-group-type="editor"><name name-style="western"><surname>Arsenault</surname><given-names>R. J.</given-names></name></person-group>), Vol. <volume>6</volume>, <publisher-name>Elsevier</publisher-name>, <publisher-loc>Amsterdam, Netherlands</publisher-loc>
+<year>1975</year>, pp. <fpage>393</fpage>–<lpage>493</lpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0053">b) <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Sellars</surname>
+</string-name>, <source xml:lang="en">Philos. Trans. R. Soc., A</source>
+<year>1978</year>, <volume>288</volume>, <fpage>147</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="advs1358-cit-0054">a) <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Gonzalez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Blendell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Cline</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Ritter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Maruthamuthu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. H.</given-names>
+<surname>Nelson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Horn</surname>
+</string-name>, <source xml:lang="en">J. Mater. Res.</source>
+<year>1998</year>, <volume>13</volume>, <fpage>766</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0055">b) <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. M.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. Q.</given-names>
+<surname>Ao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Pennycook</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. R.</given-names>
+<surname>Zeng</surname>
+</string-name>, <source xml:lang="en">Adv. Funct. Mater.</source>
+<year>2018</year>, <volume>28</volume>, <elocation-id>1803617</elocation-id>.</mixed-citation></ref><ref id="advs1358-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="advs1358-cit-0056">a) <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <source xml:lang="en">J. Mater. Chem.</source>
+<year>2012</year>, <volume>22</volume>, <elocation-id>20943</elocation-id>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0057">b) <string-name name-style="western">
+<given-names>A. Y.</given-names>
+<surname>Eum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. S.</given-names>
+<surname>Lim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Seo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Yang</surname>
+</string-name>, <source xml:lang="en">J. Korean Phys. Soc.</source>
+<year>2015</year>, <volume>66</volume>, <fpage>1726</fpage>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0058">c) <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ryu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Kim</surname>
+</string-name>, <source xml:lang="en">J. Mater. Chem. C</source>
+<year>2015</year>, <volume>3</volume>, <elocation-id>10604</elocation-id>.</mixed-citation></ref><ref id="advs1358-bib-0026"><label>26</label><mixed-citation publication-type="book" id="advs1358-cit-0059">a) <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Fukuda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Imaizumi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ishii</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Toyoda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yamanashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kibayashi</surname>
+</string-name>, presented at <source xml:lang="en">Fifteenth International Conference on Thermoelectrics</source>, <publisher-loc>Pasadena, CA</publisher-loc>, March <year>1996</year>;</mixed-citation><mixed-citation publication-type="journal" id="advs1358-cit-0060">b) <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Q.</given-names>
+<surname>Bai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Yao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, <source xml:lang="en">Mater. Sci. Eng., B</source>
+<year>2005</year>, <volume>117</volume>, <fpage>334</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="advs1358-cit-0061">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Maier</surname>
+</string-name>, <source xml:lang="en">Solid State Commun.</source>
+<year>2002</year>, <volume>122</volume>, <fpage>565</fpage>.</mixed-citation></ref><ref id="advs1358-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="advs1358-cit-0062">
+<string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Holgate</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Tritt</surname>
+</string-name>, <source xml:lang="en">J. Mater. Res.</source>
+<year>2011</year>, <volume>26</volume>, <fpage>1791</fpage>.</mixed-citation></ref></ref-list></back></article>

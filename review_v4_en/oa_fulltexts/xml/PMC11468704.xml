@@ -1,0 +1,3066 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="adma202106858" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Adv Mater</journal-id><journal-id journal-id-type="iso-abbrev">Adv Mater</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9885358</journal-id><journal-id journal-id-type="publisher-id">ADMA</journal-id><journal-title-group><journal-title>Advanced Materials (Deerfield Beach, Fla.)</journal-title></journal-title-group><issn pub-type="ppub">0935-9648</issn><issn pub-type="epub">1521-4095</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11468704</article-id><article-id pub-id-type="pmcid-ver">PMC11468704.1</article-id><article-id pub-id-type="pmcaid">11468704</article-id><article-id pub-id-type="pmcaiid">11468704</article-id><article-id pub-id-type="pmid">34626034</article-id><article-id pub-id-type="doi">10.1002/adma.202106858</article-id><article-id pub-id-type="publisher-id">ADMA202106858</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Articles</subject><subj-group subj-group-type="heading"><subject>Rising Stars</subject></subj-group></subj-group></article-categories><title-group><article-title>The Importance of Surface Adsorbates in Solution‐Processed Thermoelectric Materials: The Case of SnSe</article-title></title-group><contrib-group><contrib id="adma202106858-cr-0001" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="Y">Yu</given-names></name><xref rid="adma202106858-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="adma202106858-cr-0002" contrib-type="author"><name name-style="western"><surname>Calcabrini</surname><given-names initials="M">Mariano</given-names></name><xref rid="adma202106858-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="adma202106858-cr-0003" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="Y">Yuan</given-names></name><xref rid="adma202106858-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="adma202106858-cr-0004" contrib-type="author"><name name-style="western"><surname>Genç</surname><given-names initials="A">Aziz</given-names></name><xref rid="adma202106858-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="adma202106858-cr-0005" contrib-type="author"><name name-style="western"><surname>Chang</surname><given-names initials="C">Cheng</given-names></name><xref rid="adma202106858-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="adma202106858-cr-0006" contrib-type="author"><name name-style="western"><surname>Costanzo</surname><given-names initials="T">Tommaso</given-names></name><xref rid="adma202106858-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="adma202106858-cr-0007" contrib-type="author"><name name-style="western"><surname>Kleinhanns</surname><given-names initials="T">Tobias</given-names></name><xref rid="adma202106858-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="adma202106858-cr-0008" contrib-type="author"><name name-style="western"><surname>Lee</surname><given-names initials="S">Seungho</given-names></name><xref rid="adma202106858-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="adma202106858-cr-0009" contrib-type="author"><name name-style="western"><surname>Llorca</surname><given-names initials="J">Jordi</given-names></name><xref rid="adma202106858-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="adma202106858-cr-0010" contrib-type="author"><name name-style="western"><surname>Cojocaru‐Mirédin</surname><given-names initials="O">Oana</given-names></name><xref rid="adma202106858-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="adma202106858-cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ibáñez</surname><given-names initials="M">Maria</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5013-2843</contrib-id><xref rid="adma202106858-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>mibanez@ist.ac.at</email></address></contrib></contrib-group><aff id="adma202106858-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>IST Austria</institution>
+<named-content content-type="street">Am Campus 1</named-content>
+<city>Klosterneuburg</city>
+<postal-code>3400</postal-code>
+<country country="AT">Austria</country>
+</aff><aff id="adma202106858-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">RWTH Aachen</named-content>
+<institution>I. Physikalisches Institut (IA)</institution>
+<named-content content-type="street">Sommerfeldstraße 14</named-content>
+<postal-code>52074</postal-code>
+<city>Aachen</city>
+<country country="DE">Germany</country>
+</aff><aff id="adma202106858-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Materials Science and Engineering</named-content>
+<named-content content-type="organisation-division">Faculty of Engineering</named-content>
+<institution>İzmir Institute of Technology</institution>
+<city>İzmir</city>
+<postal-code>35430</postal-code>
+<country country="TR">Turkey</country>
+</aff><aff id="adma202106858-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Energy Technologies</named-content>
+<named-content content-type="organisation-division">Department of Chemical Engineering and Barcelona Research Center in Multiscale Science and Engineering</named-content>
+<institution>Universitat Politècnica de Catalunya</institution>
+<city>Barcelona</city>
+<postal-code>08019</postal-code>
+<country country="ES">Spain</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+E‐mail: <email>mibanez@ist.ac.at</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>10</month><year>2021</year></pub-date><pub-date pub-type="ppub"><day>29</day><month>12</month><year>2021</year></pub-date><volume>33</volume><issue seq="220">52</issue><issue-id pub-id-type="pmc-issue-id">472616</issue-id><issue-id pub-id-type="doi">10.1002/adma.v33.52</issue-id><elocation-id>2106858</elocation-id><history>
+<date date-type="rev-recd"><day>04</day><month>10</month><year>2021</year></date>
+<date date-type="received"><day>30</day><month>8</month><year>2021</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>11</day><month>10</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>12</day><month>10</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-10-12 10:25:38.053"><day>12</day><month>10</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2021 The Authors. Advanced Materials published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ADMA-33-2106858.pdf"><?pdf-name ADMA-33-2106858.pdf?><?pdf-size 5608668?><?pdf-md5 dd843195822b3872d146fbb8ec9ad52f?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:2fa9/11468704/dd843195822b/ADMA-33-2106858.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ADMA-33-2106858.pdf"/><abstract><title>Abstract</title><p>Solution synthesis of particles emerges as an alternative to prepare thermoelectric materials with less demanding processing conditions than conventional solid‐state synthetic methods. However, solution synthesis generally involves the presence of additional molecules or ions belonging to the precursors or added to enable solubility and/or regulate nucleation and growth. These molecules or ions can end up in the particles as surface adsorbates and interfere in the material properties. This work demonstrates that ionic adsorbates, in particular Na<sup>+</sup> ions, are electrostatically adsorbed in SnSe particles synthesized in water and play a crucial role not only in directing the material nano/microstructure but also in determining the transport properties of the consolidated material. In dense pellets prepared by sintering SnSe particles, Na remains within the crystal lattice as dopant, in dislocations, precipitates, and forming grain boundary complexions. These results highlight the importance of considering all the possible unintentional impurities to establish proper structure–property relationships and control material properties in solution‐processed thermoelectric materials.</p></abstract><abstract id="adma202106858-abs-0001" abstract-type="graphical"><p>Polycrystalline SnSe is prepared from surfactant‐free particles prepared in solution. Ionic species adsorbed on the surface compensate for the particles′ charge and remain during processing. The adsorbates affect the nano/microstructure of the final material and its transport properties. In the case of sodium, it remains as a dopant and forms secondary phases that induce energy‐filtering effects.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ADMA-33-2106858-g004.jpg"><?image-name ADMA-33-2106858-g004.jpg?><?image-size 13765?><?image-md5 06f84285d034832216c57070e361c46d?><?image-image-server-status NEVER_LOAD?><?image-original-height 161?><?image-original-width 180?><?image-scaled-height 161?><?image-scaled-width 180?><?image-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/06f84285d034/ADMA-33-2106858-g004.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="adma202106858-kwd-0001">grain boundaries</kwd><kwd id="adma202106858-kwd-0002">liquid sintering</kwd><kwd id="adma202106858-kwd-0003">SnSe</kwd><kwd id="adma202106858-kwd-0004">solution processing</kwd><kwd id="adma202106858-kwd-0005">surface chemistry</kwd><kwd id="adma202106858-kwd-0006">thermoelectricity</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>IST Austria</funding-source></award-group><award-group id="funding-0002"><funding-source>Werner Siemens Foundation</funding-source></award-group><award-group id="funding-0003"><funding-source>European Union's Horizon 2020 research and innovation program</funding-source><award-id>754411</award-id></award-group><award-group id="funding-0004"><funding-source>European Union's Horizon 2020 research and innovation program</funding-source><award-id>665385</award-id></award-group><award-group id="funding-0005"><funding-source>ICREA Academia program</funding-source></award-group><award-group id="funding-0006"><funding-source>FWF “Lise Meitner Fellowship”</funding-source><award-id>M 2889‐N</award-id></award-group><award-group id="funding-0007"><funding-source><institution-wrap><institution>DFG
+</institution><institution-id institution-id-type="doi">10.13039/501100001659</institution-id></institution-wrap></funding-source><award-id>SFB 917</award-id></award-group></funding-group><counts><fig-count count="6"/><table-count count="1"/><page-count count="11"/><word-count count="7807"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 29, 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.4.9 mode:remove_FC converted:11.10.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="adma202106858-cit-0097">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Calcabrini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Genç</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Costanzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kleinhanns</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Llorca</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cojocaru‐Mirédin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <article-title>The Importance of Surface Adsorbates in Solution‐Processed Thermoelectric Materials: The Case of SnSe</article-title>. <source>Adv. Mater.</source>
+<year>2021</year>, <volume>33</volume>, <elocation-id>2106858</elocation-id>. <pub-id pub-id-type="doi">10.1002/adma.202106858</pub-id>
+<pub-id pub-id-type="pmcid">PMC11468704</pub-id><pub-id pub-id-type="pmid">34626034</pub-id></mixed-citation>
+</p></notes></front><body id="adma202106858-body-0001"><sec id="adma202106858-sec-0010"><label>1</label><title>Introduction</title><p>Thermoelectric devices reversibly convert heat into electricity both for power harvesting and for active cooling and heating. The efficiency of a thermoelectric device is determined by the temperature‐dependent properties of the materials that constitute it. These are summarized in the thermoelectric figure of merit of the material, <italic toggle="yes">zT</italic> = <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σκ</italic>
+<sup>–1</sup>
+<italic toggle="yes">T</italic>, that combines Seebeck coefficient (<italic toggle="yes">S</italic>), electrical conductivity (σ), thermal conductivity (κ), and absolute temperature (<italic toggle="yes">T</italic>).<sup>[</sup>
+<xref rid="adma202106858-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="adma202106858-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup>
+</p><p>Thermoelectric materials are often dense, polycrystalline inorganic semiconductors. Usually, the processing of such materials has two steps: preparation of the semiconductor in powder form and the consolidation of the powder into a dense sample. The most common route to prepare powders among the thermoelectric community is through high‐temperature reactions and ball milling.<sup>[</sup>
+<xref rid="adma202106858-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>]</sup> Alternatively, solution methods to produce powders with much less demanding conditions (e.g., lower reagent purity, lower temperatures, and shorter reaction times) have been explored to reduce the production costs.<sup>[</sup>
+<xref rid="adma202106858-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="adma202106858-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>]</sup> These methods also provide opportunities to produce particles with better‐controlled features, such as crystallite size, shape, composition, and crystal phase, which allow modifying the properties of the consolidated material.<sup>[</sup>
+<xref rid="adma202106858-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="adma202106858-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="adma202106858-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup> Lastly, solution processing facilitates device fabrication versatility, including flexible, conformable, and rigid modules with customized geometries.<sup>[</sup>
+<xref rid="adma202106858-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="adma202106858-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+<sup>]</sup> To date, solution synthesis has enabled the production of several materials with state‐of‐the‐art performances, as is the case of PbS,<sup>[</sup>
+<xref rid="adma202106858-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>,<sup>[</sup>
+<xref rid="adma202106858-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+<sup>]</sup> Bi<sub>2</sub>Te<sub>3−</sub>
+<italic toggle="yes">
+<sub>x</sub>
+</italic>Se<italic toggle="yes">
+<sub>x</sub>
+</italic>,<sup>[</sup>
+<xref rid="adma202106858-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>]</sup> and SnTe,<sup>[</sup>
+<xref rid="adma202106858-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>]</sup> demonstrating the potential of this strategy.</p><p>However, when dealing with powders produced in solution, one should pay special attention to potential undesired elements coming from the reactants. Those elements may not affect the crystal structure and bulk composition of the powder but can be present as surface adsorbates.<sup>[</sup>
+<xref rid="adma202106858-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>]</sup> The composition, chemical stability, and bonding nature of surface species can influence the sintering process, and reaction byproducts can determine the final properties of the consolidated material. Surface species have been carefully considered in surfactant‐assisted colloidal synthesis because of the insulating nature of the long‐chain aliphatic surfactants generally used<sup>[</sup>
+<xref rid="adma202106858-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>]</sup> and the consequent detrimental effects on thermoelectric performance.<sup>[</sup>
+<xref rid="adma202106858-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+<sup>]</sup> In such cases, the surfactants have to be removed to enhance the electrical conductivity. The most common strategy to do so is thermal decomposition.<sup>[</sup>
+<xref rid="adma202106858-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="adma202106858-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="adma202106858-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>]</sup> Alternatively, surfactants can be exchanged with volatile compounds<sup>[</sup>
+<xref rid="adma202106858-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>]</sup> or even inorganic species<sup>[</sup>
+<xref rid="adma202106858-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> that can further tune material properties.<sup>[</sup>
+<xref rid="adma202106858-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="adma202106858-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="adma202106858-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>]</sup> Conversely, the presence of surface adsorbates is usually neglected in the case of the so‐called surfactant‐free methods,<sup>[</sup>
+<xref rid="adma202106858-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="adma202106858-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="adma202106858-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="adma202106858-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="adma202106858-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="adma202106858-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="adma202106858-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="adma202106858-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="adma202106858-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="adma202106858-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="adma202106858-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="adma202106858-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="adma202106858-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="adma202106858-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+<sup>]</sup> the most widely used to produce thermoelectric powders in solution. The vast majority of reports dealing with surfactant‐free synthesis do not perform any surface treatments since the particles are considered “naked”.<sup>[</sup>
+<xref rid="adma202106858-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="adma202106858-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="adma202106858-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+<sup>]</sup> This is a misconception since different species might be adsorbed on the particle surface, depending on the particle composition and surface termination.<sup>[</sup>
+<xref rid="adma202106858-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="adma202106858-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="adma202106858-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="adma202106858-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+<sup>]</sup> Such adsorbates need to be identified to unveil if they have a role in the thermoelectric properties.</p><p>In this work, we identify the surface species resulting from the aqueous synthesis of SnSe particles and demonstrate their effects on the microstructure and thermoelectric properties of the final material. While this work focuses on SnSe, one of the most studied thermoelectric materials due to its high performance, the presence of surface species in solution‐processed materials goes beyond the specific material system and needs to be carefully evaluated to understand the material properties correctly.</p></sec><sec id="adma202106858-sec-0020"><label>2</label><title>Results and Discussion</title><sec id="adma202106858-sec-0030"><label>2.1</label><title>Material Processing: From Particle Synthesis to Pellet Formation</title><p>The table below shows the most common reactants to synthesize SnSe powders in solution that lead to state‐of‐the‐art performances (<bold>Table</bold>
+<xref rid="adma202106858-tbl-0001" ref-type="table">
+<bold>1</bold>
+</xref>). SnSe particles are usually prepared in polar media (water or ethylene glycol, EG) using SnCl<sub>2</sub> and Se, SeO<sub>2</sub>, or Na<sub>2</sub>SeO<sub>3</sub> as precursors. Additionally, redox agents and acids or bases are used. Generally, these chemicals are Na salts, as highlighted in bold in Table <xref rid="adma202106858-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="adma202106858-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Summary of the state‐of‐art thermoelectric performance of p‐type doped polycrystalline SnSe prepared by consolidating solution‐processed particles. The table includes the reported composition of the consolidated material, the reactants used for the synthesis, and peak <italic toggle="yes">zT</italic> values (<italic toggle="yes">zT</italic>
+<sub>max</sub>) at the corresponding temperature. “||” and “⊥” denote the direction in which those results were obtained; “||” refers to the direction parallel to the pressing axis and “⊥” refers to the perpendicular one</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Material</th><th align="center" rowspan="1" colspan="1">Precursors, solvent</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">zT</italic>
+<sub>max</sub>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">SnSe‐3%CdSe<sup>[</sup>
+<xref rid="adma202106858-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, <bold>NaBH<sub>4</sub>
+</bold>, <bold>NaOH</bold>, Se, CdO, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">2.2 (786 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.96</sub>Ga<sub>0.04</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, GaCl<sub>3</sub>, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">2.2 (873 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.98</sub>Pb<sub>0.01</sub>Zn<sub>0.01</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, PbCl<sub>2</sub>, ZnCl<sub>2</sub>, <bold>NaOH,</bold> Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">2.2 (873 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.95</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">2.1 (873 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.97</sub>Ge<sub>0.03</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, GeI<sub>4</sub>, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">2.1 (873 K, ⊥)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.99</sub>Pb<sub>0.01</sub>Se–Se QDs<sup>[</sup>
+<xref rid="adma202106858-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, PbCl<sub>2</sub>, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">2.0 (873 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.96</sub>Pb<sub>0.01</sub>Cd<sub>0.03</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, PbCl<sub>2</sub>, CdCl<sub>2</sub>, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">1.9 (873 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.948</sub>Cd<sub>0.023</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, CdCl<sub>2</sub>, <bold>Na<sub>2</sub>SeO<sub>3</sub>
+</bold>, <bold>NaOH</bold>, EG</td><td align="center" rowspan="1" colspan="1">1.7 (823 K, ⊥)</td></tr><tr><td align="left" rowspan="1" colspan="1">SnSe‐4%InSe<sub>y</sub>
+<sup>[</sup>
+<xref rid="adma202106858-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, InCl<sub>3</sub>·4H<sub>2</sub>O, <bold>Na<sub>2</sub>SeO<sub>3</sub>
+</bold>, <bold>NaOH</bold>, EG</td><td align="center" rowspan="1" colspan="1">1.7 (823 K, ⊥)</td></tr><tr><td align="left" rowspan="1" colspan="1">SnSe‐1%PbSe<sup>[</sup>
+<xref rid="adma202106858-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, PbCl<sub>2</sub>, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">1.7 (873 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">NaOH‐Sn<sub>1−</sub>
+<italic toggle="yes">
+<sub>x</sub>
+</italic>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>, <bold>Na<sub>2</sub>SeO<sub>3</sub>
+</bold>, <bold>NaOH</bold>, EG</td><td align="center" rowspan="1" colspan="1">1.5 (823 K, ⊥)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.882</sub>Cu<sub>0.118</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, CuCl<sub>2</sub>, <bold>Na<sub>2</sub>SeO<sub>3</sub>
+</bold>, <bold>NaOH</bold>, EG</td><td align="center" rowspan="1" colspan="1">1.41 (823 K, ⊥)</td></tr><tr><td align="left" rowspan="1" colspan="1">SnSe‐15%Te NWs<sup>[</sup>
+<xref rid="adma202106858-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, <bold>NaBH<sub>4</sub>
+</bold>, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">1.4 (790 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.98</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, <bold>Na<sub>2</sub>SeO<sub>3</sub>
+</bold>, <bold>NaOH</bold>, EG</td><td align="center" rowspan="1" colspan="1">1.36 (823 K, ⊥)</td></tr><tr><td align="left" rowspan="1" colspan="1">SnSe<sub>0.90</sub>Te<sub>0.1</sub>
+<sup>[</sup>
+<xref rid="adma202106858-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, <bold>Na<sub>2</sub>SeO<sub>3</sub>
+</bold>, <bold>Na<sub>2</sub>TeO<sub>3</sub>
+</bold>, <bold>NaOH</bold>, EG</td><td align="center" rowspan="1" colspan="1">1.1 (800 K, ⊥)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sn<sub>0.99</sub>Cu<sub>0.01</sub>Se<sup>[</sup>
+<xref rid="adma202106858-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, CuCl, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">1.2 (873 K, ||)</td></tr><tr><td align="left" rowspan="1" colspan="1">SnSe<sub>0.9</sub>S<sub>0.1</sub>
+<sup>[</sup>
+<xref rid="adma202106858-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup>
+</td><td align="center" rowspan="1" colspan="1">SnCl<sub>2</sub>·2H<sub>2</sub>O, <bold>Na<sub>2</sub>S</bold>, <bold>NaBH<sub>4</sub>
+</bold>, <bold>NaOH</bold>, Se, H<sub>2</sub>O</td><td align="center" rowspan="1" colspan="1">1.16 (923 K, ⊥)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Herein, we selected the simplest and most cost‐effective synthetic method, which uses ambient pressure and water as the solvent,<sup>[</sup>
+<xref rid="adma202106858-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+<sup>]</sup> as a prototypical reaction. In the chosen procedure, NaBH<sub>4</sub> is first dissolved in water, and Se powder is slowly added to form HSe<sup>−</sup>. In parallel, NaOH and SnCl<sub>2</sub>·2H<sub>2</sub>O are dissolved in water, and the solution is heated to its boiling point. At this temperature, the freshly prepared Se‐solution is rapidly injected. Upon injection, the reaction mixture turns black, indicating particle formation, and is kept under reflux for an additional 2 h. The as‐synthetized particles are purified by precipitation/redispersion with water and ethanol and then dried under vacuum overnight at room temperature. Afterward, the powder is annealed in forming gas (95% N<sub>2</sub> + 5% H<sub>2</sub>) to remove oxide species.<sup>[</sup>
+<xref rid="adma202106858-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>
+<sup>]</sup> Finally, the annealed powders are consolidated into cylindrical pellets using spark plasma sintering (SPS). Throughout the process, X‐ray diffraction (XRD) is used to verify that the product is pure phase orthorhombic SnSe (PDF 00‐048‐1224) and scanning electron microscopy (SEM) is used to evaluate the material morphology (<bold>Figure</bold>
+<xref rid="adma202106858-fig-0001" ref-type="fig">
+<bold>1</bold>
+</xref>). The experimental details, from particle synthesis to pellet formation, can be found in the Experimental Section.</p><fig position="float" fig-type="Figure" id="adma202106858-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>A) Scheme of the processing steps of SnSe pellets. B) XRD patterns and C) the corresponding representative SEM micrographs of the initial SnSe particles, the annealed powder, and the sintered pellet along the out‐of‐plane direction. The inset in figure (C) shows a picture of a dense SnSe cylindrical pellet.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ADMA-33-2106858-g005.jpg"><?image-name ADMA-33-2106858-g005.jpg?><?image-size 54263?><?image-md5 27b8e3c2680e8ee91cb3f8103a31e85b?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 349?><?image-original-width 820?><?image-scaled-height 232?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/27b8e3c2680e/ADMA-33-2106858-g005.jpg?><?thumb-name ADMA-33-2106858-g005.gif?><?thumb-size 8948?><?thumb-md5 96cb7094cfaf55f0dca580140f6df9ff?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 187?><?thumb-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/96cb7094cfaf/ADMA-33-2106858-g005.gif?></graphic></fig></sec><sec id="adma202106858-sec-0040"><label>2.2</label><title>Particle Properties</title><p>SEM and transmission electron microscopy (TEM) images show that the particles have a rectangular shape with an average lateral size of ≈150 ± 50 nm (Figures <xref rid="adma202106858-fig-0001" ref-type="fig">1C</xref> and <xref rid="adma202106858-fig-0002" ref-type="fig">
+<bold>2</bold>A</xref>). High‐resolution TEM (HRTEM) analysis confirmed the SnSe orthorhombic structure (space group <italic toggle="yes">Pnma</italic>) with lattice parameters <italic toggle="yes">a</italic> = 11.5156 Å, <italic toggle="yes">b</italic> = 4.1571 Å, and <italic toggle="yes">c</italic> = 4.4302 Å. Elemental analysis with energy‐dispersive X‐ray spectroscopy (EDS) in SEM and scanning transmission electron microscopy (STEM) indicated that the particles are slightly Se‐rich (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information) and revealed the presence of Na (<bold>Figure</bold> <xref rid="adma202106858-fig-0002" ref-type="fig">
+<bold>2</bold>B</xref>). The Na to Sn ratio determined by X‐ray photoemission spectroscopy (XPS, Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S2</xref>, Supporting Information) is five times larger than that obtained from EDS (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information), suggesting that Na is mainly at the particle surface, yet we cannot discard its presence within the SnSe particles. In the Se 3d XPS region, four peaks can be deconvoluted. These correspond to the 3d<sub>3/2</sub> and 3d<sub>5/2</sub> emission peaks of Se in two different oxidation states. Se<sup>2−</sup>, from SnSe, is observed at low binding energies, while at higher energies, more oxidized Se species are present, with an oxidation state closer to 0.<sup>[</sup>
+<xref rid="adma202106858-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>
+<sup>]</sup> We speculate that these species are polyselenides (Se<italic toggle="yes">
+<sub>x</sub>
+</italic>
+<sup>2−</sup>), formed by partial oxidation of the particle surface during washing, as observed for Cu<sub>2</sub>Se nanoparticles.<sup>[</sup>
+<xref rid="adma202106858-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="adma202106858-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="adma202106858-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>
+<sup>]</sup> During the synthesis, Na<sup>+</sup> ions compensate the charge of the negative ions (OH<sup>−</sup>, BH<sub>4</sub>
+<sup>−</sup>, HSe<sup>−</sup>, etc.) but should not react based on the chemical equation.<sup>[</sup>
+<xref rid="adma202106858-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+<sup>]</sup> Therefore, we propose that Na<sup>+</sup> ions are adsorbed on the surface, explaining their presence in the particles. To verify this hypothesis and disclose the nature of the adsorption, we performed electrophoretic mobility measurements and determined that SnSe particles are negatively charged (zeta potential = −22 ± 5 mV, Figure <xref rid="adma202106858-fig-0002" ref-type="fig">2C</xref>) consistent with their Se‐rich surface. Based on the electric double layer description, the negatively charged SnSe particles are surrounded by an immobile layer, the Stern layer, of cations (Na<sup>+</sup>) and a second layer of loosely bound ions, the diffuse layer, composed mostly of cations (Na<sup>+</sup>) and some anions (OHˉ, HSeˉ).<sup>[</sup>
+<xref rid="adma202106858-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>
+<sup>]</sup> Due to the electrostatic force, cations remain on the particle surface during washing, explaining the presence of Na once the particles are removed from the solution (Figure <xref rid="adma202106858-fig-0002" ref-type="fig">2D</xref>).</p><fig position="float" fig-type="Figure" id="adma202106858-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>A) Bright‐field TEM micrograph of several SnSe particles, HRTEM micrograph of the region marked with a blue square, and its corresponding power spectrum; B) STEM–EDS elemental mapping of Sn (blue), Se (red), and Na (green) for SnSe particles; C) Schematic representation of the electrical double layer of a SnSe particle in solution based on the Stern model; D) Schematic representation of a precipitated particle with Na<sup>+</sup> ions adsorbed to ensure charge neutrality.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ADMA-33-2106858-g001.jpg"><?image-name ADMA-33-2106858-g001.jpg?><?image-size 143550?><?image-md5 1d322b07939801f22d1c413ac02205fe?><?image-image-server-status NEVER_LOAD?><?image-original-height 632?><?image-original-width 600?><?image-scaled-height 632?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/1d322b079398/ADMA-33-2106858-g001.jpg?><?thumb-name ADMA-33-2106858-g001.gif?><?thumb-size 6869?><?thumb-md5 0f8eaafcc4563897847dda03a98950d6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 105?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/0f8eaafcc456/ADMA-33-2106858-g001.gif?></graphic></fig></sec><sec id="adma202106858-sec-0050"><label>2.3</label><title>Pellets Microstructure</title><p>Compositional analysis with inductively coupled plasma – optical emission spectroscopy (ICP‐OES) and EDS revealed that the pellets have ≈1.6 at% Na content (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S1,</xref> Supporting Information). Such large Na content, beyond its solubility limit,<sup>[</sup>
+<xref rid="adma202106858-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>
+<sup>]</sup> confirms that Na<sup>+</sup> ions are adsorbed on the particle surface.</p><p>We studied the pellet's microstructure using atom probe tomography<sup>[</sup>
+<xref rid="adma202106858-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref>, <xref rid="adma202106858-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref>
+<sup>]</sup> (APT, <bold>Figure</bold>
+<xref rid="adma202106858-fig-0003" ref-type="fig">
+<bold>3</bold>
+</xref>; Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S3</xref>, Supporting Information) and STEM (<bold>Figure</bold>
+<xref rid="adma202106858-fig-0004" ref-type="fig">
+<bold>4</bold>
+</xref>) to determine the distribution of Na in the sintered material. Figure <xref rid="adma202106858-fig-0003" ref-type="fig">3</xref> shows the 3D distribution of Na in the pellet illustrated by the 2.0 at% Na isocomposition surfaces. These contour plots delimit the areas where the concentration of Na is ≥2 at%.<sup>[</sup>
+<xref rid="adma202106858-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref>
+<sup>]</sup> We observe that in the pellet, Na is distributed in four different environments: i) within the crystal lattice; ii) at dislocations; iii) forming grain boundary complexions;<sup>[</sup>
+<xref rid="adma202106858-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref>
+<sup>]</sup> and iv) in nanoprecipitates<sup>[</sup>
+<xref rid="adma202106858-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+<sup>]</sup> (Figure <xref rid="adma202106858-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="Figure" id="adma202106858-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>APT of a Na‐containing SnSe pellet. A) 3D distribution of Na showing multiple dislocations highlighted by the Na‐2.0 at% isocomposition surface and indicated by rectangles; B) composition profile along a dislocation showing the presence of Na at dislocation cores; C) 3D distribution of Na in the same pellet showing Na‐rich precipitates, a larger precipitate is observed at the grain boundary;<sup>[</sup>
+<xref rid="adma202106858-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+<sup>]</sup> D) composition profile across a precipitate.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ADMA-33-2106858-g003.jpg"><?image-name ADMA-33-2106858-g003.jpg?><?image-size 117477?><?image-md5 655945612a20a930ec0aca3f87738465?><?image-image-server-status NEVER_LOAD?><?image-original-height 395?><?image-original-width 600?><?image-scaled-height 395?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/655945612a20/ADMA-33-2106858-g003.jpg?><?thumb-name ADMA-33-2106858-g003.gif?><?thumb-size 6374?><?thumb-md5 54df71efd19c3b97128fc0398dc89fda?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 121?><?thumb-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/54df71efd19c/ADMA-33-2106858-g003.gif?></graphic></fig><fig position="float" fig-type="Figure" id="adma202106858-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>TEM images representing cross‐sections of SnSe pellets. General view (top), together with the corresponding STEM–EDS elemental mapping of a grain boundary (middle), and a scheme of the grain boundary interface (bottom) resulting for the two different cations: A) Na<sup>+</sup>; and B) Me<sub>4</sub>N<sup>+</sup>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ADMA-33-2106858-g006.jpg"><?image-name ADMA-33-2106858-g006.jpg?><?image-size 170040?><?image-md5 f466165c2a87f3493e6b90c7f7da0b37?><?image-image-server-status NEVER_LOAD?><?image-original-height 725?><?image-original-width 600?><?image-scaled-height 725?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/f466165c2a87/ADMA-33-2106858-g006.jpg?><?thumb-name ADMA-33-2106858-g006.gif?><?thumb-size 8523?><?thumb-md5 417ff2b32f3e7b8e6424614f075ee56a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 121?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/417ff2b32f3e/ADMA-33-2106858-g006.gif?></graphic></fig><p>The large number of dislocations (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S9</xref>, Supporting Information) can be correlated to the large amount of Sn vacancies in the particles and the annealed powder.<sup>[</sup>
+<xref rid="adma202106858-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref>
+<sup>]</sup> Upon annealing, these vacancies diffuse, creating vacancy aggregates of lower energy that collapse into dislocations.<sup>[</sup>
+<xref rid="adma202106858-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>, <xref rid="adma202106858-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref>, <xref rid="adma202106858-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref>
+<sup>]</sup> The composition profile along a dislocation line in Figure <xref rid="adma202106858-fig-0003" ref-type="fig">3A</xref> shows a periodic fluctuation of Na concentration, suggesting that the formation of these dislocations is not only an efficient pathway to relax epitaxial strain but also triggers Na segregation.<sup>[</sup>
+<xref rid="adma202106858-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref>, <xref rid="adma202106858-bib-0063" ref-type="bibr">
+<sup>63</sup>
+</xref>
+<sup>]</sup> Moreover, the large number of defects in polycrystalline SnSe provides heterogeneous nucleation sites for precipitation,<sup>[</sup>
+<xref rid="adma202106858-bib-0064" ref-type="bibr">
+<sup>64</sup>
+</xref>, <xref rid="adma202106858-bib-0065" ref-type="bibr">
+<sup>65</sup>
+</xref>, <xref rid="adma202106858-bib-0066" ref-type="bibr">
+<sup>66</sup>
+</xref>
+<sup>]</sup> explaining the presence of Na‐rich precipitates within the grains, at the dislocations, and in grain boundaries (Figure <xref rid="adma202106858-fig-0003" ref-type="fig">3</xref>).<sup>[</sup>
+<xref rid="adma202106858-bib-0067" ref-type="bibr">
+<sup>67</sup>
+</xref>
+<sup>]</sup> However, we could not identify the exact composition nor crystal structure of the Na‐rich phase due to its high air sensitivity, ease of oxidation, and instability under the electron beam.</p><p>When present in the reaction mixture, Na<sup>+</sup> ions end up on the particle surface and become an involuntary impurity of the consolidated material, referred to as Na–SnSe from now on. To evaluate the effect of Na in the material's microstructure and transport properties, we developed a new synthetic route to obtain Na‐free SnSe particles. In this synthesis, we replaced Na<sup>+</sup> for a cation that decomposes during the annealing step. In particular, we used tetramethylammonium salts: Me<sub>4</sub>NBH<sub>4</sub> and Me<sub>4</sub>NOH, instead of NaBH<sub>4</sub> and NaOH. Following the same synthetic and purification processes, we obtained pure phase SnSe particles (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S4</xref>, Supporting Information), referred to as Me<sub>4</sub>N–SnSe. XPS analysis of Me<sub>4</sub>N–SnSe particles revealed N 1s emission peaks which can be assigned to tetramethylammonium (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S2</xref>, Supporting Information).<sup>[</sup>
+<xref rid="adma202106858-bib-0068" ref-type="bibr">
+<sup>68</sup>
+</xref>
+<sup>]</sup> None of the elemental analysis techniques used detected Na (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S1</xref>, Supporting Information). Similar to Na–SnSe, Me<sub>4</sub>N–SnSe particles show a negative surface charge (zeta potential = −23 ± 5 mV). Based on the above, we conclude that the charge balancing ions are Me<sub>4</sub>N<sup>+</sup> as depicted in the scheme in Figure <xref rid="adma202106858-fig-0004" ref-type="fig">4B</xref>. We verified the decomposition of adsorbed Me<sub>4</sub>N<sup>+</sup> by in situ mass spectrometry analysis (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S5</xref>, Supporting Information), which confirmed the desorption of the organic species at the annealing temperature used, 500 °C, in accordance with previous works.<sup>[</sup>
+<xref rid="adma202106858-bib-0069" ref-type="bibr">
+<sup>69</sup>
+</xref>
+<sup>]</sup> However, by APT and Raman spectroscopy, we detected minor traces of N and C in the final pellet (Figures <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S6</xref> and <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S7</xref>, Supporting Information). XRD patterns of the Me<sub>4</sub>N–SnSe particles, annealed powder, and final pellet show the same diffraction peaks as Na–SnSe (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S4</xref>, Supporting Information).</p><p>Although both synthetic strategies yield SnSe particles with analogous structural properties, the average grain size of the final pellet is much smaller for Me<sub>4</sub>N–SnSe than for Na–SnSe (Figure <xref rid="adma202106858-fig-0004" ref-type="fig">4</xref>) despite both having the same density. These results show that the adsorbed ions strongly influence the microstructure of the samples. We propose different reasons for the distinct microstructure. First, the aqueous synthesis with Me<sub>4</sub>N<sup>+</sup> already yields smaller SnSe particles. While Me<sub>4</sub>N<sup>+</sup> and Na<sup>+</sup> have the same charge, they differ significantly in size, Me<sub>4</sub>N<sup>+</sup> having a radius of 322 pm and Na<sup>+</sup>, 98 pm. The larger size of Me<sub>4</sub>N<sup>+</sup> allows a smaller number of Me<sub>4</sub>N<sup>+</sup> to fit in the Stern layer, increasing the electrostatic repulsion between the particles and therefore yielding smaller particles.<sup>[</sup>
+<xref rid="adma202106858-bib-0070" ref-type="bibr">
+<sup>70</sup>
+</xref>
+<sup>]</sup> Moreover, during the thermal processing, the Se‐rich surface reacts with Na producing sodium polyselenides (Na<sub>2</sub>Se<italic toggle="yes">
+<sub>x</sub>
+</italic>), which through melting provide a capillary force that pulls the grains together (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S10</xref>, Supporting Information).<sup>[</sup>
+<xref rid="adma202106858-bib-0071" ref-type="bibr">
+<sup>71</sup>
+</xref>, <xref rid="adma202106858-bib-0072" ref-type="bibr">
+<sup>72</sup>
+</xref>
+<sup>]</sup> Finally, the liquid phase facilitates atomic diffusion between the grains and promotes grain growth.<sup>[</sup>
+<xref rid="adma202106858-bib-0072" ref-type="bibr">
+<sup>72</sup>
+</xref>
+<sup>]</sup> The presence of low melting point Na<sub>2</sub>Se<italic toggle="yes">
+<sub>x</sub>
+</italic> phases as grain growth promoters has been previously reported in chalcogenide solar cell absorbers.<sup>[</sup>
+<xref rid="adma202106858-bib-0073" ref-type="bibr">
+<sup>73</sup>
+</xref>, <xref rid="adma202106858-bib-0074" ref-type="bibr">
+<sup>74</sup>
+</xref>, <xref rid="adma202106858-bib-0075" ref-type="bibr">
+<sup>75</sup>
+</xref>
+<sup>]</sup> In the case of Me<sub>4</sub>N–SnSe, Me<sub>4</sub>N<sup>+</sup> decomposes into volatile species,<sup>[</sup>
+<xref rid="adma202106858-bib-0076" ref-type="bibr">
+<sup>76</sup>
+</xref>
+<sup>]</sup> circumventing the formation of Na<sub>2</sub>Se<italic toggle="yes">
+<sub>x</sub>
+</italic> and its effects in grain growth during the thermal processing.</p><p>The presence of different cations during the material processing also influences the nature of the grain boundaries. STEM‐EDS analysis across grain boundaries (Figure <xref rid="adma202106858-fig-0004" ref-type="fig">4</xref>) shows Na‐rich grain boundary complexions in Na–SnSe while Me<sub>4</sub>N–SnSe has clean interfaces.</p></sec><sec id="adma202106858-sec-0060"><label>2.4</label><title>Transport Properties</title><p>To evaluate the effects of the Na–SnSe and Me<sub>4</sub>N–SnSe distinct microstructure and composition in the transport properties, we measured the electrical conductivity, Seebeck coefficient, and thermal conductivity of the respective pellets from room temperature until 833 K (<bold>Figure</bold>
+<xref rid="adma202106858-fig-0005" ref-type="fig">
+<bold>5</bold>
+</xref>). The measurements were performed both in the direction parallel and perpendicular to the pressing axis. Here, we exclusively discuss the properties in the parallel direction. Measurements in the perpendicular direction show the same trends and can be found in the Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S11</xref>, Supporting Information.</p><fig position="float" fig-type="Figure" id="adma202106858-fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>A) Electrical conductivity, σ; B) Seebeck coefficient, <italic toggle="yes">S</italic>; C) power factor, <italic toggle="yes">PF</italic>; D) thermal conductivity, κ; Na–SnSe, Me<sub>4</sub>N–SnSe, and Me<sub>4</sub>N–SnSe + Na samples measured in the direction parallel to the pressing axis. E) Pisarenko plot at 300 K. Green dots are references from solution‐processed materials<sup>[</sup>
+<xref rid="adma202106858-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="adma202106858-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="adma202106858-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="adma202106858-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="adma202106858-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="adma202106858-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="adma202106858-bib-0085" ref-type="bibr">
+<sup>85</sup>
+</xref>
+<sup>]</sup> and black dots from solid‐state synthetic methods,<sup>[</sup>
+<xref rid="adma202106858-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="adma202106858-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>, <xref rid="adma202106858-bib-0077" ref-type="bibr">
+<sup>77</sup>
+</xref>, <xref rid="adma202106858-bib-0078" ref-type="bibr">
+<sup>78</sup>
+</xref>, <xref rid="adma202106858-bib-0086" ref-type="bibr">
+<sup>86</sup>
+</xref>
+<sup>]</sup> including single crystals.<sup>[</sup>
+<xref rid="adma202106858-bib-0087" ref-type="bibr">
+<sup>87</sup>
+</xref>, <xref rid="adma202106858-bib-0088" ref-type="bibr">
+<sup>88</sup>
+</xref>
+<sup>]</sup> The dashed line was calculated using a multiple band model.<sup>[</sup>
+<xref rid="adma202106858-bib-0084" ref-type="bibr">
+<sup>84</sup>
+</xref>
+<sup>]</sup> F) STEM image, atom probe microscopy (AFM) topology maps, KPFM potential profiles across the lines indicated in the AFM topology map, and scheme showing the band bending at the grain boundary in Na–SnSe. CBM, VBM, and <italic toggle="yes">E</italic>
+<sub>F</sub> indicate the conduction band minimum, valence band maximum, and Fermi level, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ADMA-33-2106858-g002.jpg"><?image-name ADMA-33-2106858-g002.jpg?><?image-size 77459?><?image-md5 5361bf6796a15ec3338d74d17957beaa?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 578?><?image-original-width 820?><?image-scaled-height 385?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/5361bf6796a1/ADMA-33-2106858-g002.jpg?><?thumb-name ADMA-33-2106858-g002.gif?><?thumb-size 5360?><?thumb-md5 be759a6c3bd0d485ef49a8cffc801ccf?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 113?><?thumb-cloudpmc-urn urn:cdn:blobs/2fa9/11468704/be759a6c3bd0/ADMA-33-2106858-g002.gif?></graphic></fig><p>Na–SnSe has higher electrical conductivity than Me<sub>4</sub>N–SnSe over the whole temperature range. Hall effect measurements revealed that this difference is caused by the three orders of magnitude higher hole concentration of Na–SnSe, ≈2.3 × 10<sup>19</sup> cm<sup>−3</sup>, than Me<sub>4</sub>N–SnSe, ≈2.8 × 10<sup>16</sup> cm<sup>−3</sup>. Na is frequently used as a p‐type dopant in SnSe due to its tendency to replace lattice Sn<sup>2</sup>
+<sup>+</sup>.<sup>[</sup>
+<xref rid="adma202106858-bib-0077" ref-type="bibr">
+<sup>77</sup>
+</xref>, <xref rid="adma202106858-bib-0078" ref-type="bibr">
+<sup>78</sup>
+</xref>, <xref rid="adma202106858-bib-0079" ref-type="bibr">
+<sup>79</sup>
+</xref>
+<sup>]</sup> In Na–SnSe samples, part of the Na diffused into the crystal lattice (Figure <xref rid="adma202106858-fig-0003" ref-type="fig">3</xref>), either during the particle synthesis or through the consecutive thermal processes to produce the pellet, thus explaining the high carrier concentration measured.</p><p>The electrical conductivities of both Na–SnSe and Me<sub>4</sub>N–SnSe show a thermally activated behavior, typical of polycrystalline SnSe.<sup>[</sup>
+<xref rid="adma202106858-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="adma202106858-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="adma202106858-bib-0077" ref-type="bibr">
+<sup>77</sup>
+</xref>, <xref rid="adma202106858-bib-0080" ref-type="bibr">
+<sup>80</sup>
+</xref>
+<sup>]</sup> We calculated the weighted mobilities (<italic toggle="yes">µ</italic>
+<sub>W</sub>) from the Seebeck coefficients and electrical conductivities<sup>[</sup>
+<xref rid="adma202106858-bib-0081" ref-type="bibr">
+<sup>81</sup>
+</xref>
+<sup>]</sup> to understand the underlying transport phenomenon (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S13</xref>, Supporting Information). In the low‐temperature range, the increase of mobility with temperature indicates the presence of energy barriers at the grain boundaries.<sup>[</sup>
+<xref rid="adma202106858-bib-0082" ref-type="bibr">
+<sup>82</sup>
+</xref>, <xref rid="adma202106858-bib-0083" ref-type="bibr">
+<sup>83</sup>
+</xref>
+<sup>]</sup> The barrier height (<italic toggle="yes">E</italic>
+<sub>b</sub>; σ ∝ <italic toggle="yes">T</italic>
+<sup>−1/2</sup> exp(−<italic toggle="yes">E</italic>
+<sub>b</sub>/k<sub>B</sub>
+<italic toggle="yes">T</italic>)) for the Na–SnSe sample (≈172 meV) is more than double that for the Me<sub>4</sub>N–SnSe (≈75 meV). This is also consistent with Na–SnSe lower hall mobility at room temperature, ≈2.3 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup> versus 21.2 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup> for Me<sub>4</sub>N–SnSe. As the temperature increases, the effect of the potential barriers diminishes due to thermal carrier excitations.</p><p>We observed that the Seebeck coefficient of the Na–SnSe samples is higher than those previously reported for polycrystalline samples obtained through melting and annealing, despite the similar charge carrier densities. To illustrate this, we plotted the Seebeck coefficient as a function of charge carrier concentration (Pisarenko plot) at 300 K and compared it with reported experimental data and first‐principles calculations using a multiple band model<sup>[</sup>
+<xref rid="adma202106858-bib-0084" ref-type="bibr">
+<sup>84</sup>
+</xref>
+<sup>]</sup> in Figure <xref rid="adma202106858-fig-0005" ref-type="fig">5E</xref>. The plot reveals that not only our Na–SnSe sample but also many other solution‐processed SnSe (half‐filled green symbols)<sup>[</sup>
+<xref rid="adma202106858-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="adma202106858-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="adma202106858-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="adma202106858-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="adma202106858-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="adma202106858-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="adma202106858-bib-0085" ref-type="bibr">
+<sup>85</sup>
+</xref>
+<sup>]</sup> have Seebeck coefficients exceeding the expected value, a tendency not observed in Na‐doped solid‐state synthesized SnSe (black open symbols,<sup>[</sup>
+<xref rid="adma202106858-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="adma202106858-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>, <xref rid="adma202106858-bib-0077" ref-type="bibr">
+<sup>77</sup>
+</xref>, <xref rid="adma202106858-bib-0078" ref-type="bibr">
+<sup>78</sup>
+</xref>, <xref rid="adma202106858-bib-0086" ref-type="bibr">
+<sup>86</sup>
+</xref>
+<sup>]</sup> including single crystals<sup>[</sup>
+<xref rid="adma202106858-bib-0087" ref-type="bibr">
+<sup>87</sup>
+</xref>, <xref rid="adma202106858-bib-0088" ref-type="bibr">
+<sup>88</sup>
+</xref>
+<sup>]</sup>).</p><p>The high carrier concentration in the Na–SnSe samples comes from the partial diffusion of ionically adsorbed Na into the SnSe crystal lattice during the thermal processing (annealing + spark plasma sintering). However, the amount of Na in the final material cannot be precisely controlled when using Na salts during the particle synthesis, as the Na content is determined by the electrostatic adsorption of Na<sup>+</sup> ions at the particle surface. The amount of Na introduced through surface adsorbates in Na–SnSe exceeds its solubility limit,<sup>[</sup>
+<xref rid="adma202106858-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>
+<sup>]</sup> resulting in partial segregation of Na forming Na‐rich dislocations, grain boundaries, and nanoprecipitates (Figures <xref rid="adma202106858-fig-0003" ref-type="fig">3</xref> and <xref rid="adma202106858-fig-0004" ref-type="fig">4</xref>). Kelvin probe force microscopy (KPFM) measurements of the surface potential across Na‐rich grain boundaries in the Na–SnSe sample revealed charge accumulation and downward band bending at the grains interface (Figure <xref rid="adma202106858-fig-0005" ref-type="fig">5F</xref>).<sup>[</sup>
+<xref rid="adma202106858-bib-0089" ref-type="bibr">
+<sup>89</sup>
+</xref>, <xref rid="adma202106858-bib-0090" ref-type="bibr">
+<sup>90</sup>
+</xref>
+<sup>]</sup> These results suggest that the Na‐rich interfaces act as potential barriers,<sup>[</sup>
+<xref rid="adma202106858-bib-0089" ref-type="bibr">
+<sup>89</sup>
+</xref>, <xref rid="adma202106858-bib-0090" ref-type="bibr">
+<sup>90</sup>
+</xref>, <xref rid="adma202106858-bib-0091" ref-type="bibr">
+<sup>91</sup>
+</xref>
+<sup>]</sup> filtering low energy holes and enhancing the Seebeck coefficient.<sup>[</sup>
+<xref rid="adma202106858-bib-0092" ref-type="bibr">
+<sup>92</sup>
+</xref>, <xref rid="adma202106858-bib-0093" ref-type="bibr">
+<sup>93</sup>
+</xref>
+<sup>]</sup> In contrast, for Me<sub>4</sub>N–SnSe, which has no detectable secondary phases at the grain boundaries (Figure <xref rid="adma202106858-fig-0004" ref-type="fig">4B</xref>; Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S8</xref>, Supporting Information), the Seebeck coefficient fits the value expected by the calculated Pisarenko relation (Figure <xref rid="adma202106858-fig-0005" ref-type="fig">5E</xref>).</p><p>To better understand the role of excess Na, we developed a doping strategy using Me<sub>4</sub>N–SnSe particles and adding Na after particle purification (details can be found in the Experimental Section). This strategy allows us to control the Na concentration in the final material. We adjusted the content of Na to have carrier concentrations comparable to those obtained for Na–SnSe, but significantly lower content of Na, ≈1% (Figures <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S14–S16</xref>, Supporting Information). The Na‐doped Me<sub>4</sub>N–SnSe sample, named Me<sub>4</sub>N–SnSe + Na shows a trend for the electrical conductivity similar to Na–SnSe, with carrier concentration of ≈10<sup>19</sup> cm<sup>−3</sup>, yet lower Seebeck coefficient (Figure <xref rid="adma202106858-fig-0005" ref-type="fig">5B</xref>) at low temperatures. The room temperature Seebeck coefficient of Me<sub>4</sub>N–SnSe +Na fits perfectly with the values expected from the Pisarenko relation calculated using a multiband model (Figure <xref rid="adma202106858-fig-0005" ref-type="fig">5E</xref>, red rhombus), indicating no energy filtering effects in this sample.</p><p>Despite the significant difference in the microstructures, the three samples (Na–SnSe, Me<sub>4</sub>N–SnSe, and Me<sub>4</sub>N–SnSe + Na) have very similar lattice thermal conductivity (Figures <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S11</xref> and <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S12</xref>, Supporting Information). We attribute this to the strong lattice anharmonicity in SnSe as the dominant effect contributing to the thermal conductivity.<sup>[</sup>
+<xref rid="adma202106858-bib-0088" ref-type="bibr">
+<sup>88</sup>
+</xref>
+<sup>]</sup> Overall, we find that the calculated <italic toggle="yes">zT</italic> is doubled for Na–SnSe compared to Me<sub>4</sub>N–SnSe (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S12</xref>, Supporting Information). By increasing the carrier concentration by carefully adding Na after the Me<sub>4</sub>N–SnSe particle synthesis, the resulting Me<sub>4</sub>N–SnSe + Na sample shows slightly inferior <italic toggle="yes">zT</italic> than Na–SnSe (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S12</xref>, Supporting Information). We attribute this to a favorable energy filtering effect in Na–SnSe compared to Me<sub>4</sub>N–SnSe + Na (Figure <xref rid="adma202106858-supitem-0001" ref-type="supplementary-material">S17</xref>, Supporting Information). However, to estimate the ideal degree of filtering, further work is necessary.</p></sec></sec><sec id="adma202106858-sec-0070"><label>3</label><title>Conclusion</title><p>We investigated the role of surface ion adsorbates in polycrystalline SnSe produced from surfactant‐free SnSe particles. We found that when incorporating Na salts in the reaction mixture, Na<sup>+</sup> ions are electrostatically adsorbed on the particle surface and remain there after the particles are removed from the solution. Moreover, Na remains in the material during the annealing and sintering steps, playing an important role in the microstructure evolution and the final material functional properties. In the sintered pellets, Na is present within the matrix, in dislocations, precipitates, and forming grain boundary complexions. Due to the tendency of Na<sup>+</sup> to occupy Sn<sup>2+</sup> sites, Na–SnSe samples exhibit high carrier concentrations. Moreover, the interface between Na‐rich segregates and SnSe grains induces energy barriers, leading to charge carrier energy filtering and enhancing the Seebeck coefficient.</p><p>This work reveals the presence of surface adsorbates in solution‐processed surfactant‐free methods and their effect on the transport properties. Furthermore, we explain the rationale behind their presence based on the fundamentals of colloidal science. These findings are relevant because they go beyond the specific system studied. They highlight the importance of evaluating possible unintentional impurities and their origin to i) establish the proper structure–property relationships and ii) redefine synthetic protocols to tune material properties controllably.</p><p>An example where the lack of impurity awareness has limited our capability to optimize material properties is n‐type SnSe. Contrary to p‐type, where solution methods have reached state‐of‐the‐art thermoelectric performance at high temperature, for n‐type SnSe, <italic toggle="yes">zT</italic> is much lower than half of the highest reported value (<italic toggle="yes">zT</italic> of 1.1 for solution‐processed material compared to 2.8 for single crystal).<sup>[</sup>
+<xref rid="adma202106858-bib-0094" ref-type="bibr">
+<sup>94</sup>
+</xref>, <xref rid="adma202106858-bib-0095" ref-type="bibr">
+<sup>95</sup>
+</xref>
+<sup>]</sup> We believe this is correlated to the fact that all synthetic methods use Na salts to produce SnSe particles. Hence, when n‐type dopants are introduced, the presence of Na can establish a pinning problem.</p></sec><sec id="adma202106858-sec-0080"><label>4</label><title>Experimental Section</title><sec id="adma202106858-sec-0110"><title>SnSe Particle Synthesis</title><p>SnSe particles were prepared following a procedure previously reported by Han et al.<sup>[</sup>
+<xref rid="adma202106858-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+<sup>]</sup> with slight modifications. In a typical synthesis, NaBH<sub>4</sub> (160 mmol, 98%, Fisher Scientific) was first dissolved in 400 mL deionized water, and then Se powder (80 mmol, 100 mesh, ≥99.5%, Sigma–Aldrich) was slowly added into the solution. Stirring should be avoided during this step due to the strong evolution of hydrogen gas. Once the bubbling finished, stirring was resumed under Ar flow until the solution became transparent indicating the complete reduction of Se. In parallel, NaOH (750 mmol, 98% Fisher Scientific) and SnCl<sub>2</sub>
+<bold>·</bold>2H<sub>2</sub>O (72 mmol, 98%, Fisher Scientific) were mixed with 360 mL of deionized water. The mixture was stirred at room temperature under Ar flow until complete dissolution. At this point, the solution was heated under reflux to its boiling point (≈101.3 °C). The freshly prepared selenide solution was rapidly injected into the boiling tin solution, and the temperature dropped to ≈70 °C. Upon injection, the reaction mixture turned black indicating the particle formation. The temperature was allowed to recover to 101.3 °C and this temperature was maintained for 2 h. To purify the as‐synthetized particles, the mixture was decanted, and the transparent supernatant was carefully discarded. The remaining crude mixture (≈120 mL) was transferred into centrifuge tubes. The particles were purified by three precipitation/re‐dispersion cycles with ≈100 mL of deionized water and ethanol alternatively. In the first cycle, the fresh deionized water was added into the crude solution by centrifugation at 6000 rpm for 1 min. Then, ethanol was used to redisperse the particles and the solution was centrifuged at 8000 rpm for 5 min. In the second cycle, deionized water was added to solubilize the remaining impurities and particles were precipitated by centrifugation at 9000 rpm for 5 min. Afterward, ethanol was employed to re‐disperse and precipitate the particles by centrifugation at 8000 rpm for 5 min. These same steps were repeated for a third purification cycle. Washed particles were dried under vacuum overnight at room temperature and kept in the glovebox for further use.</p></sec><sec id="adma202106858-sec-0120"><title>Me<sub>4</sub>N–SnSe Particle Synthesis</title><p>SnSe particles without Na were produced following the above procedure keeping the molar ratios and using (CH<sub>3</sub>)<sub>4</sub>NOH<bold>·</bold>5H<sub>2</sub>O (tetramethylammonium hydroxide pentahydrate, 98%, Sigma‐Aldrich) and (CH<sub>3</sub>)<sub>4</sub>NBH<sub>4</sub> (tetramethylammonium borohydride, 95%, Sigma–Aldrich) instead of the corresponding Na‐reagents.</p></sec><sec id="adma202106858-sec-0130"><title>Me<sub>4</sub>N–SnSe + Na Sample Preparation</title><p>As‐synthesized Me<sub>4</sub>N–SnSe particles were first annealed at 550 °C for 1 h under a forming gas (95% N<sub>2</sub> + 5% H<sub>2</sub>) flow inside a tube furnace with the heating rate of ≈10 °C min<sup>−1</sup>. Subsequently, the annealed powder was finely ground with an agate mortar in a glovebox. Afterward, 4 g of annealed Me<sub>4</sub>N–SnSe powder was mixed with 5.5 mL CH<sub>3</sub>COONa (99%, Sigma–Aldrich) solution (3 mg mL<sup>−1</sup> in methanol) and vigorously stirred overnight at room temperature, and then dried under vacuum.</p></sec><sec id="adma202106858-sec-0140"><title>Thermal Processing</title><p>Dried SnSe particles (both of Na–SnSe and Me<sub>4</sub>N–SnSe) were annealed at 500 <sup>°</sup>C for 1 h under a forming gas (95% N<sub>2</sub> + 5% H<sub>2</sub>) flow inside a tube furnace with the heating rate of ≈10 °C min<sup>−1</sup>. Then, the annealed was powder finely ground with an agate mortar and loaded into a graphite die in a glovebox before being pressed into cylinders (Ø 8.6 mm × 12 mm). The process was carried out under vacuum, in an AGUS PECS Spark Plasma Sintering (SPS) System – Model SPS 210S× applying a pressure of 45 MPa and at temperature of 500 °C for 5 min. For preparation of Me<sub>4</sub>N–SnSe + Na pellet: dried Me<sub>4</sub>N–SnSe + Na composites were annealed at 550 °C for 3 h under a forming gas flow. Then, the powder was consolidated into a cylinder under an axial pressure of 45 MPa at temperature of 550 °C for 10 min. The relative densities of the compacted pellets were measured by the Archimedes′ method and found to be ≈92–95% of the theoretical value in all samples. From these cylinders, round shaped pellets and rectangular bars were cut in two normal directions, that is, parallel to the pressing direction and within the cylinder plane.</p></sec><sec id="adma202106858-sec-0150"><title>Structural and Chemical Characterization</title><p>X‐ray diffraction (XRD, 2θ: 20° to 60°; scanning rate: 5° min<sup>−1</sup>) analyses were carried out on a AXS D8 ADVANCE (Bruker) X‐ray diffractometer with Cu K<sub>α</sub> radiation (λ = 1.5406 Å). Size and morphology of initial particles, annealed nanopowders, and sintered pellets were examined by field‐emission scanning electron microscopy (SEM) on a Merlin VP Compact (Zeiss) operated at 5.0 kV. Composition was investigated by using a EDAX Octane Elite energy dispersive X‐ray spectrometer (EDS) attached to the Merlin VP Compact and operated at 15.0 kV. The material composition was also analyzed by means of ICP‐OES on an ICPE‐9820 (Shimadzu) system, and samples were prepared by the digestion of ground powder in aqua regia overnight followed by dilution in MQ‐Water (Milipore). Zeta potential and Zeta deviations were measured with a Malvern Panalytical Zetasizer Nano (λ = 633 nm) in samples diluted in water (≈0.1 mg mL<sup>−1</sup>, pH = 6.5–7.0). The results are the average of four measurements with standard deviation &lt;1 and were determined using the Smoluchowski approximation.</p><p>HRTEM and STEM studies were conducted using a JEM‐2800 (JEOL Ltd.) field emission gun microscope operated at 200 kV equipped with a XF416ES (TVIPS GmbH) for HRTEM images and Centurio large solid angle silicon drift detector (JEOL Ltd.) with 100 mm<sup>2</sup> active area for STEM–EDS analysis. The lamellae for TEM and STEM studies were prepared by standard “lift‐out” procedure directly from the sintered pellet. The lamella was attached to a gold grid instead of a standard Cu half‐moon grid to avoid overlapping the Na K<sub>α</sub> line (1.041 keV) and the Cu L<sub>α</sub> line (0.930 keV). The lamella lift‐out and thinning was carried out on an Aquilos 2 dual beam system (Thermo Fisher Scientific).</p><p>XPS was carried out on a Specs system equipped with a Mg anode XR50 source operating at 250 W and a Phoibos 150 MCD‐9 detector (Specs GmbH). The pressure in the analysis chamber was kept below 10<sup>−7</sup> Pa. Data processing was performed with the CasaXPS program (Casa Software Ltd.). Needle‐shaped APT specimens were prepared by a standard “lift‐out” method in a SEM/FIB dual‐beam focused ion beam microscope (Helios NanoLab 650, FEI).<sup>[</sup>
+<xref rid="adma202106858-bib-0096" ref-type="bibr">
+<sup>96</sup>
+</xref>
+<sup>]</sup> APT measurements were performed on a local electrode atom probe (LEAP4000X Si, Cameca) by applying 10‐ps, 5‐pJ ultraviolet (λ = 355 nm) laser pulses at 30 K to minimize surface migration. The pulse repetition rate was 200 kHz, and the detection rate was 1 ion per 100 pulses, and the flight path 160 mm. APT data were processed with the commercial software package IVAS 3.8.0. Samples were polished with a vibratory polishing tool (VibroMet 2). AFM and KPFM measurements were performed in a Park NX20 atomic force microscope equipped with a multiE75_g Tip and operated with a sample bias of 80 mV.</p></sec><sec id="adma202106858-sec-0160"><title>Thermoelectric Characterization</title><p>Seebeck coefficients were measured by using a static DC method. Electrical resistivity data was obtained by a standard four‐probe method. Seebeck coefficient and electrical resistivity were measured simultaneously in an LSR‐3 (Linseis) system between room temperature and 833 K, under Helium atmosphere. Three up and down measurements were performed. Taking into account the system accuracy and the measurement precision, an error of ≈4% in the measurement of both the electrical conductivity and Seebeck coefficient was estimated. The thermal conductivity was calculated by <italic toggle="yes">κ = λ C</italic>
+<sub>p</sub> ρ, where λ is the thermal diffusivity, <italic toggle="yes">C</italic>
+<sub>p</sub> is the heat capacity, and ρ is the mass density of the specimen. An LFA 1000 (Linseis) was used to determine the thermal diffusivities (λ) of the samples by the Laser Flash method with an estimated error of ≈2.4%. The constant pressure heat capacity (<italic toggle="yes">C</italic>
+<sub>p</sub>) was estimated from empirical formula by the Dulong–Petit limit (3R law), and the density (ρ) values were measured using the Archimedes′ method. To avoid cluttering the plots, error bars were not included in the figures. Room temperature Hall charge carrier concentrations (<italic toggle="yes">n</italic>
+<sub>H</sub>) were measured with the Van der Pauw method using a magnetic field of 0.6 T (ezHEMS, NanoMagnetics). Values provided correspond to the average of six measurements, from which an error of ≈15% was estimated.</p></sec></sec><sec sec-type="COI-statement" id="adma202106858-sec-0180"><title>Conflict of Interest</title><p>The authors declare no conflict of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="adma202106858-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ADMA-33-2106858-s001.pdf" position="float" orientation="portrait"><?suppdata-name ADMA-33-2106858-s001.pdf?><?suppdata-size 3131766?><?suppdata-md5 ad5d36b1cbd9b99057a983bfc22692d5?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:2fa9/11468704/ad5d36b1cbd9/ADMA-33-2106858-s001.pdf?></media></supplementary-material></sec></body><back><ack id="adma202106858-sec-0170"><title>Acknowledgements</title><p>Y.L. and M.C. contributed equally to this work. This research was supported by the Scientific Service Units (SSU) of IST Austria through resources provided by Electron Microscopy Facility (EMF) and the Nanofabrication Facility (NNF). This work was financially supported by IST Austria and the Werner Siemens Foundation. Y.L. acknowledges funding from the European Union's Horizon 2020 research and innovation program under the Marie Sklodowska‐Curie grant agreement No. 754411. M.C. has received funding from the European Union's Horizon 2020 research and innovation program under the Marie Skłodowska‐Curie Grant Agreement No. 665385. Y.Y. and O.C.‐M. acknowledge the financial support from DFG within the project SFB 917: Nanoswitches. J.L. is a Serra Húnter Fellow and is grateful to ICREA Academia program. C.C. acknowledges funding from the FWF “Lise Meitner Fellowship” grant agreement M 2889‐N.</p></ack><sec sec-type="data-availability" id="adma202106858-sec-0200"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="adma202106858-bibl-0001"><ref id="adma202106858-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="adma202106858-cit-0001">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ortega</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Kovalenko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <source>Chem. Soc. Rev.</source>
+<year>2017</year>, <volume>46</volume>, <fpage>3510</fpage>.<pub-id pub-id-type="pmid">28470243</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c6cs00567e</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="adma202106858-cit-0002">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <source>Science</source>
+<year>2021</year>, <volume>371</volume>, <fpage>678</fpage>.<pub-id pub-id-type="pmid">33574201</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.abg0886</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="adma202106858-cit-0003">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zevalkink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Smiadak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Blackburn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Ferguson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Chabinyc</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Delaire</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kovnir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. T.</given-names>
+<surname>Schelhas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. D.</given-names>
+<surname>Sparks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Dylla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. R.</given-names>
+<surname>Ortiz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Toberer</surname>
+</string-name>, <source>Appl. Phys. Rev.</source>
+<year>2018</year>, <volume>5</volume>, <elocation-id>021303</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="adma202106858-cit-0004">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chandra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Biswas</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2019</year>, <volume>141</volume>, <fpage>6141</fpage>.<pub-id pub-id-type="pmid">30946576</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.9b01396</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="adma202106858-cit-0005">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Zamani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gorsse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Katcho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shavel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>López</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Morante</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <source>Chem. Mater.</source>
+<year>2012</year>, <volume>24</volume>, <fpage>4615</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="adma202106858-cit-0006">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Genç</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Piveteau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ortega</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Dobrozhan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nachtegaal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zebarjadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Kovalenko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2016</year>, <volume>7</volume>, <elocation-id>10766</elocation-id>.<pub-id pub-id-type="pmid">26948987</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms10766</pub-id><pub-id pub-id-type="pmcid">PMC4786643</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="adma202106858-cit-0007">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Hens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>De Roo</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2020</year>, <volume>142</volume>, <elocation-id>15627</elocation-id>.<pub-id pub-id-type="pmid">32804488</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.0c05082</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="adma202106858-cit-0008">
+<string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Jo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kwon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. W.</given-names>
+<surname>Ban</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Gu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bin Hyun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Jo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Son</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2016</year>, <volume>7</volume>, <elocation-id>13403</elocation-id>.<pub-id pub-id-type="pmid">27834369</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms13403</pub-id><pub-id pub-id-type="pmcid">PMC5114615</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="adma202106858-cit-0009">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Jo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Choo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Heo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Son</surname>
+</string-name>, <source>Adv. Mater.</source>
+<year>2019</year>, <volume>31</volume>, <elocation-id>1804930</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/adma.201804930</pub-id><pub-id pub-id-type="pmid">30592334</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="adma202106858-cit-0010">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ortega</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ho Lim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Grau‐Carbonell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Martí‐Sánchez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ming Ng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Kovalenko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <source>Nano Lett.</source>
+<year>2018</year>, <volume>18</volume>, <fpage>2557</fpage>.<pub-id pub-id-type="pmid">29546994</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.nanolett.8b00263</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="adma202106858-cit-0011">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Lim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ortega</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>David</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Martí‐Sánchez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Ng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Kovalenko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <source>ACS Nano</source>
+<year>2018</year>, <volume>12</volume>, <fpage>7174</fpage>.<pub-id pub-id-type="pmid">29966413</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsnano.8b03099</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="adma202106858-cit-0012">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hasler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Genç</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kuster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Schuster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Dobrozhan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Kovalenko</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2019</year>, <volume>141</volume>, <fpage>8025</fpage>.<pub-id pub-id-type="pmid">31017419</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.9b01394</pub-id><pub-id pub-id-type="pmcid">PMC6588270</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0013"><label>13</label><mixed-citation publication-type="book" id="adma202106858-cit-0013">In <source>Surface Chemistry of Colloidal Nanocrystals</source>, <publisher-name>The Royal Society of Chemistry</publisher-name>, <series>RSC Nanosci. Nanotechnol.</series>, <publisher-loc>London</publisher-loc>
+<year>2021</year>, pp. <fpage>1</fpage>–<lpage>46</lpage>.</mixed-citation></ref><ref id="adma202106858-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="adma202106858-cit-0014">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Heuer‐Jungemann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Feliu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Bakaimi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hamaly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alkilany</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Chakraborty</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Masood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Casula</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kostopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Oh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Susumu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Stewart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. L.</given-names>
+<surname>Medintz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Stratakis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Parak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Kanaras</surname>
+</string-name>, <source>Chem. Rev.</source>
+<year>2019</year>, <volume>119</volume>, <fpage>4819</fpage>.<pub-id pub-id-type="pmid">30920815</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.chemrev.8b00733</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="adma202106858-cit-0015">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Zamani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gorsse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ortega</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ramon Morante</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <source>ACS Nano</source>
+<year>2013</year>, <volume>7</volume>, <fpage>2573</fpage>.<pub-id pub-id-type="pmid">23448184</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/nn305971v</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="adma202106858-cit-0016">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cargnello</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. T.</given-names>
+<surname>Diroll</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. V. T.</given-names>
+<surname>Doan‐Nguyen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Gorte</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Murray</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2015</year>, <volume>137</volume>, <fpage>6906</fpage>.<pub-id pub-id-type="pmid">25961673</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.5b03333</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="adma202106858-cit-0017">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Mohapatra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Mendivelso‐Perez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Bobbitt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. F.</given-names>
+<surname>Silva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Naab</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Cademartiri</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2017</year>, <volume>8</volume>, <fpage>2038</fpage>.<pub-id pub-id-type="pmid">29229916</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-017-02267-9</pub-id><pub-id pub-id-type="pmcid">PMC5725572</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="adma202106858-cit-0018">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Korkosz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Riba</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ortega</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2015</year>, <volume>137</volume>, <fpage>4046</fpage>.<pub-id pub-id-type="pmid">25762361</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.5b00091</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="adma202106858-cit-0019">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Scheele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Oeschler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Meier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kornowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Klinke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Weller</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2009</year>, <volume>19</volume>, <fpage>3476</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="adma202106858-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Genç</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hasler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Dobrozhan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Nazarenko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>De La Mata</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Kovalenko</surname>
+</string-name>, <source>ACS Nano</source>
+<year>2019</year>, <volume>13</volume>, <fpage>6572</fpage>.<pub-id pub-id-type="pmid">31185159</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsnano.9b00346</pub-id><pub-id pub-id-type="pmcid">PMC6595432</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="adma202106858-cit-0021">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Son</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Poudel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Waring</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Nally</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. V.</given-names>
+<surname>Talapin</surname>
+</string-name>, <source>Angew. Chem., Int. Ed.</source>
+<year>2014</year>, <volume>53</volume>, <fpage>7466</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/anie.201402026</pub-id><pub-id pub-id-type="pmid">24852900</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="adma202106858-cit-0022">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Lou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zeng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>ACS Nano</source>
+<year>2021</year>, <volume>15</volume>, <fpage>8204</fpage>.<pub-id pub-id-type="pmid">33852270</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsnano.1c01469</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="adma202106858-cit-0023">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Popuri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. F.</given-names>
+<surname>Greer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ferre‐Llin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W. G.</given-names>
+<surname>Bos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Reece</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Paul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Knox</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Gregory</surname>
+</string-name>, <source>Chem. Sci.</source>
+<year>2018</year>, <volume>9</volume>, <fpage>3828</fpage>.<pub-id pub-id-type="pmid">29780515</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c7sc05190e</pub-id><pub-id pub-id-type="pmcid">PMC5939836</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="adma202106858-cit-0024">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Lou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>Chem. Mater.</source>
+<year>2020</year>, <volume>32</volume>, <fpage>9761</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="adma202106858-cit-0025">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Du</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.‐D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2016</year>, <volume>138</volume>, <elocation-id>13647</elocation-id>.<pub-id pub-id-type="pmid">27709927</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.6b07010</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="adma202106858-cit-0026">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zuo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Llorca</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <source>ACS Nano</source>
+<year>2021</year>, <volume>15</volume>, <fpage>4967</fpage>.<pub-id pub-id-type="pmid">33645986</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsnano.0c09866</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="adma202106858-cit-0027">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2018</year>, <volume>140</volume>, <fpage>499</fpage>.<pub-id pub-id-type="pmid">29243922</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.7b11875</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="adma202106858-cit-0028">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Gong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xiong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>Scr. Mater.</source>
+<year>2018</year>, <volume>147</volume>, <fpage>74</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="adma202106858-cit-0029">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Du</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>Nano Energy</source>
+<year>2018</year>, <volume>53</volume>, <fpage>683</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="adma202106858-cit-0030">
+<string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐D.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. T.</given-names>
+<surname>Nguyen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moshwan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>InfoMat</source>
+<year>2020</year>, <volume>2</volume>, <fpage>1201</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="adma202106858-cit-0031">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moshwan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <source>Energy Storage Mater.</source>
+<year>2018</year>, <volume>10</volume>, <fpage>130</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="adma202106858-cit-0032">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Min</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Roh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Il Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Jeong</surname>
+</string-name>, <source>Adv. Mater.</source>
+<year>2013</year>, <volume>25</volume>, <fpage>1425</fpage>.<pub-id pub-id-type="pmid">23161759</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/adma.201203764</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="adma202106858-cit-0033">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Popuri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. F.</given-names>
+<surname>Greer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐W. G.</given-names>
+<surname>Bos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Knox</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Montecucco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Siviter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Man</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Macauley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Paul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. G.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Paul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sweet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Freer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Azough</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Baig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Sellami</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. K.</given-names>
+<surname>Mallick</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Gregory</surname>
+</string-name>, <source>Angew. Chem., Int. Ed.</source>
+<year>2016</year>, <volume>55</volume>, <fpage>6433</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/anie.201601420</pub-id><pub-id pub-id-type="pmcid">PMC5074331</pub-id><pub-id pub-id-type="pmid">27094703</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="adma202106858-cit-0034">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moshwan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Qu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <source>Chem. Sci.</source>
+<year>2018</year>, <volume>9</volume>, <fpage>7376</fpage>.<pub-id pub-id-type="pmid">30542541</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c8sc02397b</pub-id><pub-id pub-id-type="pmcid">PMC6237129</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="adma202106858-cit-0035">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Han</surname>
+</string-name>, <source>Chem. Eng. J.</source>
+<year>2020</year>, <volume>393</volume>, <elocation-id>124763</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="adma202106858-cit-0036">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. Q.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. X.</given-names>
+<surname>Dou</surname>
+</string-name>, <source>Nano Energy</source>
+<year>2015</year>, <volume>15</volume>, <fpage>193</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="adma202106858-cit-0037">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Boles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ling</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hyeon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. V.</given-names>
+<surname>Talapin</surname>
+</string-name>, <source>Nat. Mater.</source>
+<year>2016</year>, <volume>15</volume>, <fpage>141</fpage>.<pub-id pub-id-type="pmid">26796733</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmat4526</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="adma202106858-cit-0038">
+<string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>Rosen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Sawvel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Milliron</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Helms</surname>
+</string-name>, <source>Chem. Mater.</source>
+<year>2014</year>, <volume>26</volume>, <fpage>2214</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="adma202106858-cit-0039">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Niu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <source>Chem. Mater.</source>
+<year>2014</year>, <volume>26</volume>, <fpage>72</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="adma202106858-cit-0040">
+<string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Doris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Lynch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Wills</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Urban</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Helms</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2014</year>, <volume>136</volume>, <elocation-id>15702</elocation-id>.<pub-id pub-id-type="pmid">25302526</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ja508675t</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="adma202106858-cit-0041">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Calcabrini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>David</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ghosh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Spadaro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cojocaru‐Mirédin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arbiol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, <source>ACS Nano</source>
+<year>2021</year>, <pub-id pub-id-type="doi">10.1021/acsnano.1c06720</pub-id>.<pub-id pub-id-type="pmcid">PMC8793148</pub-id><pub-id pub-id-type="pmid">34549956</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="adma202106858-cit-0042">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Fang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>J. Mater. Chem. A</source>
+<year>2019</year>, <volume>7</volume>, <elocation-id>15757</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="adma202106858-cit-0043">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. T.</given-names>
+<surname>Pantelides</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2019</year>, <volume>9</volume>, <elocation-id>1803242</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="adma202106858-cit-0044">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moshwan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <source>ACS Nano</source>
+<year>2018</year>, <volume>12</volume>, <elocation-id>11417</elocation-id>.<pub-id pub-id-type="pmid">30335955</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsnano.8b06387</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="adma202106858-cit-0045">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zuo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Lim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cadavid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Ng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cabot</surname>
+</string-name>, <source>Dalton Trans.</source>
+<year>2019</year>, <volume>48</volume>, <fpage>3641</fpage>.<pub-id pub-id-type="pmid">30758366</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c8dt04414g</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="adma202106858-cit-0046">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. C.</given-names>
+<surname>Chasapis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Auchterlonie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <source>J. Mater. Chem. A</source>
+<year>2017</year>, <volume>5</volume>, <elocation-id>10713</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="adma202106858-cit-0047">
+<string-name name-style="western">
+<given-names>Y. K.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Chung</surname>
+</string-name>, <source>Joule</source>
+<year>2019</year>, <volume>3</volume>, <fpage>719</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="adma202106858-cit-0048">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nakano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tazaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Takagi</surname>
+</string-name>, <source>Langmuir</source>
+<year>2000</year>, <volume>16</volume>, <fpage>2225</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="adma202106858-cit-0049">
+<string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Riha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Prieto</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2011</year>, <volume>133</volume>, <fpage>1383</fpage>.<pub-id pub-id-type="pmid">21033686</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ja106254h</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="adma202106858-cit-0050">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Kong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zeng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Teng</surname>
+</string-name>, <source>J. Phys. Chem. C</source>
+<year>2017</year>, <volume>121</volume>, <elocation-id>15922</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="adma202106858-cit-0051">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>Appl. Surf. Sci.</source>
+<year>2020</year>, <volume>509</volume>, <elocation-id>145327</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="adma202106858-cit-0052">
+<string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Stern</surname>
+</string-name>, <source>Z. Elektrochem. Angew. Phys. Chem.</source>
+<year>1924</year>, <volume>30</volume>, <fpage>508</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="adma202106858-cit-0053">
+<string-name name-style="western">
+<given-names>Z.‐H.</given-names>
+<surname>Ge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Qian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Dunin‐Borkowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.‐D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2017</year>, <volume>139</volume>, <fpage>9714</fpage>.<pub-id pub-id-type="pmid">28635266</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.7b05339</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="adma202106858-cit-0054">
+<string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cojocaru‐Mirédin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Abdellaoui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nagli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Scheu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Raabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wuttig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Amouyal</surname>
+</string-name>, <source>ACS Appl. Mater. Interfaces</source>
+<year>2017</year>, <volume>9</volume>, <elocation-id>14779</elocation-id>.<pub-id pub-id-type="pmid">28357869</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.7b00689</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="adma202106858-cit-0055">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wuttig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Scheu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Raabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gault</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cojocaru‐Mirédin</surname>
+</string-name>, <source>Mater. Today</source>
+<year>2020</year>, <volume>32</volume>, <fpage>260</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="adma202106858-cit-0056">
+<string-name name-style="western">
+<given-names>O. C.</given-names>
+<surname>Hellman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Vandenbroucke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rüsing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Isheim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. N.</given-names>
+<surname>Seidman</surname>
+</string-name>, <source>Microsc. Microanal.</source>
+<year>2000</year>, <volume>6</volume>, <fpage>437</fpage>.<pub-id pub-id-type="pmid">11003678</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/S100050010051</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="adma202106858-cit-0057">
+<string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Cantwell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Dillon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Rohrer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Harmer</surname>
+</string-name>, <source>Acta Mater.</source>
+<year>2014</year>, <volume>62</volume>, <fpage>1</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0058"><label>58</label><mixed-citation publication-type="book" id="adma202106858-cit-0058">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Anderson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Hirth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lothe</surname>
+</string-name>, <source>Theory of Dislocations</source>, <publisher-name>Cambridge University Press</publisher-name>, <publisher-loc>Cambridge</publisher-loc>
+<year>2017</year>.</mixed-citation></ref><ref id="adma202106858-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="adma202106858-cit-0059">
+<string-name name-style="western">
+<given-names>K. V.</given-names>
+<surname>Ravi</surname>
+</string-name>, <source>Metall. Trans.</source>
+<year>1972</year>, <volume>3</volume>, <fpage>1311</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="adma202106858-cit-0060">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hanus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2017</year>, <volume>8</volume>, <elocation-id>13828</elocation-id>.<pub-id pub-id-type="pmid">28051063</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms13828</pub-id><pub-id pub-id-type="pmcid">PMC5216132</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="adma202106858-cit-0061">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Jian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hanus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <source>Adv. Mater.</source>
+<year>2017</year>, <volume>29</volume>, <elocation-id>1606768</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/adma.201606768</pub-id><pub-id pub-id-type="pmid">28397364</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="adma202106858-cit-0062">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Legros</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Dehm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Arzt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Balk</surname>
+</string-name>, <source>Science</source>
+<year>2008</year>, <volume>319</volume>, <fpage>1646</fpage>.<pub-id pub-id-type="pmid">18356520</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1151771</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="adma202106858-cit-0063">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Mio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gault</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sheskin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Scheu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Raabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wuttig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Amouyal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cojocaru‐Mirédin</surname>
+</string-name>, <source>ACS Appl. Mater. Interfaces</source>
+<year>2018</year>, <volume>10</volume>, <fpage>3609</fpage>.<pub-id pub-id-type="pmid">29309116</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.7b17142</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="adma202106858-cit-0064">
+<string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Yamini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ikeda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lalonde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. X.</given-names>
+<surname>Dou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source>J. Mater. Chem. A</source>
+<year>2013</year>, <volume>1</volume>, <fpage>8725</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0065"><label>65</label><mixed-citation publication-type="journal" id="adma202106858-cit-0065">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. D.</given-names>
+<surname>Blum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐Q.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. N.</given-names>
+<surname>Girard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Doak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐C.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Casillas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wolverton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Jose‐Yacaman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. N.</given-names>
+<surname>Seidman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Dravid</surname>
+</string-name>, <source>Nano Lett.</source>
+<year>2012</year>, <volume>12</volume>, <fpage>5979</fpage>.<pub-id pub-id-type="pmid">23072307</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/nl303449x</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0066"><label>66</label><mixed-citation publication-type="journal" id="adma202106858-cit-0066">
+<string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Yamini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R. G.</given-names>
+<surname>Mitchell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. M.</given-names>
+<surname>Gibbs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Santos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Patterson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Z.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. X.</given-names>
+<surname>Dou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2015</year>, <volume>5</volume>, <elocation-id>1501047</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0067"><label>67</label><mixed-citation publication-type="journal" id="adma202106858-cit-0067">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Biswas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. D.</given-names>
+<surname>Blum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐I.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. P.</given-names>
+<surname>Hogan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. N.</given-names>
+<surname>Seidman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Dravid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Nature</source>
+<year>2012</year>, <volume>489</volume>, <fpage>414</fpage>.<pub-id pub-id-type="pmid">22996556</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature11439</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0068"><label>68</label><mixed-citation publication-type="journal" id="adma202106858-cit-0068">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Konno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yamamoto</surname>
+</string-name>, <source>Bull. Chem. Soc. Jpn.</source>
+<year>1987</year>, <volume>60</volume>, <fpage>2561</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0069"><label>69</label><mixed-citation publication-type="journal" id="adma202106858-cit-0069">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bourgeat‐Lami</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Di Renzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Fajula</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>Mutin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Des Courieres</surname>
+</string-name>, <source>J. Phys. Chem.</source>
+<year>1992</year>, <volume>96</volume>, <fpage>3807</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0070"><label>70</label><mixed-citation publication-type="journal" id="adma202106858-cit-0070">
+<string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Berr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Coleman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. R. M.</given-names>
+<surname>Jones</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Johnson</surname>
+</string-name>, <source>J. Phys. Chem.</source>
+<year>1986</year>, <volume>90</volume>, <fpage>6492</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0071"><label>71</label><mixed-citation publication-type="journal" id="adma202106858-cit-0071">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sangster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Pelton</surname>
+</string-name>, <source>J. Phase Equilib.</source>
+<year>1997</year>, <volume>18</volume>, <fpage>185</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0072"><label>72</label><mixed-citation publication-type="book" id="adma202106858-cit-0072">
+<string-name name-style="western">
+<given-names>S.‐J. L.</given-names>
+<surname>Kang</surname>
+</string-name>, <source>Sintering: Densification, Grain Growth, and Microstructure</source>, <publisher-name>Butterworth–Heinemann</publisher-name>, <publisher-loc>Oxford</publisher-loc>
+<year>2005</year>.</mixed-citation></ref><ref id="adma202106858-bib-0073"><label>73</label><mixed-citation publication-type="journal" id="adma202106858-cit-0073">
+<string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Sutter‐Fella</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Stückelberger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hagendorfer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. La</given-names>
+<surname>Mattina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Kranz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nishiwaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Uhl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. E.</given-names>
+<surname>Romanyuk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Tiwari</surname>
+</string-name>, <source>Chem. Mater.</source>
+<year>2014</year>, <volume>26</volume>, <fpage>1420</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0074"><label>74</label><mixed-citation publication-type="journal" id="adma202106858-cit-0074">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Braunger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hariskos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bilger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Rau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. W.</given-names>
+<surname>Schock</surname>
+</string-name>, <source>Thin Solid Films</source>
+<year>2000</year>, <volume>361</volume>, <fpage>161</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0075"><label>75</label><mixed-citation publication-type="journal" id="adma202106858-cit-0075">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. V.</given-names>
+<surname>Baryshev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Thimsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Manno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. V.</given-names>
+<surname>Veryovkin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Leighton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Aydil</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2014</year>, <volume>7</volume>, <fpage>1931</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0076"><label>76</label><mixed-citation publication-type="journal" id="adma202106858-cit-0076">
+<string-name name-style="western">
+<given-names>W. K.</given-names>
+<surname>Musker</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>1964</year>, <volume>86</volume>, <fpage>960</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0077"><label>77</label><mixed-citation publication-type="journal" id="adma202106858-cit-0077">
+<string-name name-style="western">
+<given-names>T.‐R.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Dravid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2016</year>, <volume>138</volume>, <fpage>8875</fpage>.<pub-id pub-id-type="pmid">27348333</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.6b04181</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0078"><label>78</label><mixed-citation publication-type="journal" id="adma202106858-cit-0078">
+<string-name name-style="western">
+<given-names>E. K.</given-names>
+<surname>Chere</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dahal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ren</surname>
+</string-name>, <source>J. Mater. Chem. A</source>
+<year>2016</year>, <volume>4</volume>, <fpage>1848</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0079"><label>79</label><mixed-citation publication-type="journal" id="adma202106858-cit-0079">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐H.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Huang</surname>
+</string-name>, <source>Phys. Rev. B</source>
+<year>2018</year>, <volume>97</volume>, <elocation-id>245202</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0080"><label>80</label><mixed-citation publication-type="journal" id="adma202106858-cit-0080">
+<string-name name-style="western">
+<given-names>Y. K.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ahn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Chae</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. E.</given-names>
+<surname>Sung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hyeon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Chung</surname>
+</string-name>, <source>J. Am. Chem. Soc.</source>
+<year>2017</year>, <volume>139</volume>, <elocation-id>10887</elocation-id>.<pub-id pub-id-type="pmid">28708407</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.7b05881</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0081"><label>81</label><mixed-citation publication-type="journal" id="adma202106858-cit-0081">
+<string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gurunathan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. H.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Niu</surname>
+</string-name>, <source>Adv. Mater.</source>
+<year>2020</year>, <volume>32</volume>, <elocation-id>2001537</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/adma.202001537</pub-id><pub-id pub-id-type="pmid">32410214</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0082"><label>82</label><mixed-citation publication-type="journal" id="adma202106858-cit-0082">
+<string-name name-style="western">
+<given-names>J. Y. W.</given-names>
+<surname>Seto</surname>
+</string-name>, <source>J. Appl. Phys.</source>
+<year>1975</year>, <volume>46</volume>, <fpage>5247</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0083"><label>83</label><mixed-citation publication-type="journal" id="adma202106858-cit-0083">
+<string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Kuo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Imasato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tamaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ohno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kanno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2018</year>, <volume>11</volume>, <fpage>429</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0084"><label>84</label><mixed-citation publication-type="journal" id="adma202106858-cit-0084">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kioupakis</surname>
+</string-name>, <source>J. Appl. Phys.</source>
+<year>2015</year>, <volume>117</volume>, <elocation-id>065103</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0085"><label>85</label><mixed-citation publication-type="journal" id="adma202106858-cit-0085">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Gregory</surname>
+</string-name>, <source>J. Mater. Chem. C</source>
+<year>2019</year>, <volume>7</volume>, <fpage>7572</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0086"><label>86</label><mixed-citation publication-type="journal" id="adma202106858-cit-0086">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Hua</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Du</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wolverton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Dravid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2019</year>, <volume>9</volume>, <elocation-id>1803072</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0087"><label>87</label><mixed-citation publication-type="journal" id="adma202106858-cit-0087">
+<string-name name-style="western">
+<given-names>L.‐D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Chi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Dravid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wolverton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Science</source>
+<year>2016</year>, <volume>351</volume>, <fpage>141</fpage>.<pub-id pub-id-type="pmid">26612831</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aad3749</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0088"><label>88</label><mixed-citation publication-type="journal" id="adma202106858-cit-0088">
+<string-name name-style="western">
+<given-names>L.‐D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐H.</given-names>
+<surname>Lo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wolverton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Dravid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <source>Nature</source>
+<year>2014</year>, <volume>508</volume>, <fpage>373</fpage>.<pub-id pub-id-type="pmid">24740068</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature13184</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0089"><label>89</label><mixed-citation publication-type="journal" id="adma202106858-cit-0089">
+<string-name name-style="western">
+<given-names>C.‐S.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Noufi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>AbuShama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ramanathan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. R.</given-names>
+<surname>Moutinho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pankow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Al‐Jassim</surname>
+</string-name>, <source>Appl. Phys. Lett.</source>
+<year>2004</year>, <volume>84</volume>, <fpage>3477</fpage>.</mixed-citation></ref><ref id="adma202106858-bib-0090"><label>90</label><mixed-citation publication-type="journal" id="adma202106858-cit-0090">
+<string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Chawla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Clemens</surname>
+</string-name>, <source>Adv. Mater.</source>
+<year>2012</year>, <volume>24</volume>, <fpage>720</fpage>.<pub-id pub-id-type="pmid">22228331</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/adma.201103470</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0091"><label>91</label><mixed-citation publication-type="journal" id="adma202106858-cit-0091">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐S.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Noufi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐H.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. R.</given-names>
+<surname>Moutinho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Al‐Jassim</surname>
+</string-name>, <source>Phys. Rev. Lett.</source>
+<year>2007</year>, <volume>99</volume>, <elocation-id>235504</elocation-id>.<pub-id pub-id-type="pmid">18233382</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1103/PhysRevLett.99.235504</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0092"><label>92</label><mixed-citation publication-type="journal" id="adma202106858-cit-0092">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Gayner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Amouyal</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2020</year>, <volume>30</volume>, <elocation-id>1901789</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0093"><label>93</label><mixed-citation publication-type="journal" id="adma202106858-cit-0093">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Nolas</surname>
+</string-name>, <source>Phys. Rev. B: Condens. Matter Mater. Phys.</source>
+<year>2009</year>, <volume>79</volume>, <elocation-id>115311</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0094"><label>94</label><mixed-citation publication-type="journal" id="adma202106858-cit-0094">
+<string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐D.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐Z.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zou</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2018</year>, <volume>8</volume>, <elocation-id>1800775</elocation-id>.</mixed-citation></ref><ref id="adma202106858-bib-0095"><label>95</label><mixed-citation publication-type="journal" id="adma202106858-cit-0095">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐F.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. W. u.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.‐D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Science</source>
+<year>2018</year>, <volume>360</volume>, <fpage>778</fpage>.<pub-id pub-id-type="pmid">29773748</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aaq1479</pub-id></mixed-citation></ref><ref id="adma202106858-bib-0096"><label>96</label><mixed-citation publication-type="journal" id="adma202106858-cit-0096">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Lawrence</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Larson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Olson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. F.</given-names>
+<surname>Kelly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gorman</surname>
+</string-name>, <source>Ultramicroscopy</source>
+<year>2007</year>, <volume>107</volume>, <fpage>131</fpage>.<pub-id pub-id-type="pmid">16938398</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ultramic.2006.06.008</pub-id></mixed-citation></ref></ref-list></back></article>

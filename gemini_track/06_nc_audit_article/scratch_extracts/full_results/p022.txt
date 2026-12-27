@@ -1,0 +1,102 @@
+=== PID 22 | 2009 | Yucheng Lan | 10.1021/nl803235n | BST_2009_10.1021_nl803235n.pdf (4 pp) ===
+--- [Page 1] ---
+The microstructures of bulk nanograined p-type bismuth antimony telluride with a thermoelectric dimensionless ﬁgure-of-merit ZT ) 1.4 are
+also found to be embedded in the nanograins. The high ZT is attributed to the slight increase in the electrical conductivity, and to the large
+decrease of the thermal conductivity.
+electrical energy into thermal energy or vice versa have been
+dimensionless thermoelectric ﬁgure-of-merit ZT ) (S2σ/k)T,
+where S, σ, k, and T are the Seebeck coefﬁcient, electrical
+conductivity, thermal conductivity, and absolute temperature,
+respectively.1 Up to now, reasonably high ZT values have
+been achieved in either single crystalline bulk ingots4,5 or
+signiﬁcant enhancement of ZT from 1 in the commercial
+ingot to 1.4 in the nanograined bulk bismuth antimony
+in thermal conductivity and the increase in electrical
+conductivity, is closely related to the unique microstructures
+mining the calculation of the thermal conductivity of
+nanocomposites and leading to further increases in ZT.
+was prepared by a ball milling and hot-press method.10,11
+200 kV. The microstructures of the crystalline ingot were
+also studied for comparison. For the statistics of grain and
+Results and Discussion. Figure 1a is a typical bright-ﬁeld
+with random orientations. Figure 1b shows a high-resolution
+--- [Page 2] ---
+promotes phonon scattering signiﬁcantly. Figure 1c shows
+bigger grains shown in Figure 1a.
+Figure 1d shows the grain size distribution. Clearly, the
+inset of Figure 1d shows that 12% of the grains have a
+mean free paths comparable to the grain size, thereby
+reducing the thermal conductivity. The wide grain size
+distribution shown in Figure 1d is responsible for scattering
+shown in Figure 1a-c, about 50% of the grains in the
+interface regions. Figure 2 shows images of such an interface
+region, 4 nm thick, in high resolution (Figure 2a) and in the
+lattice image mode (Figure 2b), respectively. The energy
+creates a hole carrier.12 Meanwhile, the excess Bi at the
+crystalline ingot material, which could be due to the Bi
+concentration increases the electrical conductivity, while at
+the same time reducing the bipolar contribution to the
+electronic thermal conductivity at high temperatures. Our
+preferentially scatters electrons that further reduce the bipolar
+thermal conductivity, hence leading to a higher electronic
+power factor at higher temperatures, while at the same time
+in Figure 3a-d, respectively. One kind is a nanoprecipitate
+without boundaries (Figure 3a). No obvious lattice distortion
+in Figure 3b, is a nanodot with twisted boundaries relative
+third type of nanoprecipitate, as shown in Figure 3c, also
+Figure 3e. Because Sb has similar chemical characteristics
+Birich grain boundary region in terms of carrier transport.
+The fourth type of nanoprecipitate is a pure tellurium
+nanodot, shown in Figure 3d. The EDS of such a precipitate
+is plotted as curve d in Figure 3e. The pure tellurium
+Figure 1. (a) BF-TEM image of multigrains, (b) HRTEM of grain
+Figure 2. (a) TEM and (b) HRTEM image of a bismuth-rich
+--- [Page 3] ---
+Hall effect measurements at room temperature conﬁrm the
+fact that the hole carrier concentration (n ) 2.5 × 1019/cm3)
+that of the ingot (n ) 1.8 × 1019/cm3). According to the
+equation σ ) neµ, where µ is the carrier mobility measured
+from the Hall effect, the 39% higher carrier concentration
+increases the electrical conductivity of the nanograined bulk
+material by 27% due to a decrease of the mobility from 298
+cm2/Vsec to 264 cm2/Vsec, in good agreement with the four-
+probe measurements of the electrical conductivity (25%
+ingot10).
+Figure 3f is a diameter distribution histogram for all of
+wavelength phonons. Besides increasing the carrier concen-
+to the lattice thermal conductivity over the wide range of
+the nanograins of the bulk material. Figure 4a is an HRTEM
+image showing lattice stripes of various widths. Figure 4b
+also scatter phonons and decrease the thermal conductivity.
+Figure 4c shows threading dislocations in the precipitate-
+is ∼1011/cm2, at least ten times higher than ∼5 × 109/cm2
+found in the crystalline ingot. Numerous point defects are
+shown in Figure 4d. The point defect concentration is 2-3
+orders of magnitude higher than that of the ingot. Figure 4e
+nanograined bulk material and the ingot. All these low-
+bulk material and the ingot, as observed in both undoped-
+Figure 3. HRTEM images of nanoprecipitates embedded in the
+Figure 4. HRTEM images of precipitate-free regions in grains (a)
+--- [Page 4] ---
+higher than those in the ingot. The defects with higher
+further decrease the thermal conductivity of the nanograined
+the thermal conductivity. Bismuth-rich interface regions and
+electrons, both effects leading to a reduction in the bipolar
+electronic thermal conductivity. As a result, compared with
+the ingot, the thermal conductivity at room temperature of
+electrical conductivity at room temperature increases by 25%.
+The peak ZT is increased by 40% at 100 °C. However, at
+250 °C the improvement in ZT compared to bulk crystalline
+material is about 200%, due to a reduced bipolar contribution
+to both the electronic thermal conductivity and the Seebeck
+coefﬁcient, as well as reduced phonon thermal conductivity.
+conductivity while their volume only accounts for about 6.3%
+bismuth antimony telluride with a peak ZT of 1.4 at 100
+those of the ingot. These unique microstructures enhance the
+conductivity and a reduced bipolar contribution to the
+electronic thermal conductivity and the Seebeck coefﬁcient,
+while simultaneously decreasing the phonon thermal con-
+ductivity efﬁciently, resulting in a higher ZT overall of the
+enter into the calculation of the thermal conductivity of
+ZT.
+(1) Goldsmid, H. J. Thermoelectric Refrigeration; Plenum Press, New

@@ -1,0 +1,19 @@
+Issue_ID,Severity,Codex进度,相关目录
+EXT-01,CRITICAL,低温磁场与外推分列，六情景已复算,04_transport_physics_reassessment
+EXT-02,CRITICAL,五组曲线保留，正文电导率和图例冲突待确认,09_revised_manuscript
+EXT-03,CRITICAL,四组样品分开，补图 S6 待核,09_revised_manuscript
+EXT-04,CRITICAL,四组身份分开，记录图间换色,09_revised_manuscript
+EXT-05,MAJOR,双定义积分已复算，原文分组与旧积分冲突保留,09_revised_manuscript
+EXT-06,MAJOR,预印本热方向降级，待出版版,03_reconstructed_database
+EXT-07,CRITICAL,主配对字段账本已建，55 项冲突及次配对待审,03_reconstructed_database
+EXT-08,CRITICAL,主次终点、峰温差已分列，跨文献统一温窗不足,05_statistical_reanalysis
+EXT-09,MAJOR,两条嵌套筛选及三种分母已测试,05_statistical_reanalysis
+EXT-10,MAJOR,六情景及八组分母已重建,04_transport_physics_reassessment
+EXT-11,MAJOR,三组检验及逐篇剔除已复算，平均温窗异质,05_statistical_reanalysis
+EXT-12,MAJOR,BCa、等方差恒等式及阈值网格已计算,05_statistical_reanalysis
+EXT-13,MAJOR,共享对照概率已验证，九组剂量范围待审,05_statistical_reanalysis
+EXT-14,MAJOR,同文九项矩阵已算，分级待人工复判,07_mechanism_evidence
+EXT-15,MAJOR,沿用 300 条处置表并核对配对集合,06_prisma_and_reference_audit
+EXT-16,CRITICAL,沿用 68 条元数据，论断级引文仍需核对,06_prisma_and_reference_audit
+EXT-17,CRITICAL,英文稿已披露回顾性和 AI 用途，作者声明待补,09_revised_manuscript
+EXT-18,MAJOR,干净目录重建记录见 clean_rebuild.json,08_reproducibility

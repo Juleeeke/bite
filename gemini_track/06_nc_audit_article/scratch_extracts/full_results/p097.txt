@@ -1,0 +1,106 @@
+=== PID 97 | 2012 | Kyu-Hyoung Lee | 10.1007/s11664-012-1913-0 | BST_2012_10.1007_s11664-012-1913-0.pdf (5 pp) ===
+--- [Page 1] ---
+lower the lattice thermal conductivity by intensifying the phonon scattering
+effect, thus enhancing their TE ﬁgure of merit ZT. We report a novel method
+nanoparticles reduce the lattice thermal conductivity extensively, while
+enhancing the power factor. Consequently, ZT was enhanced by more than
+25% near room temperature and by more than 300% at 520 K compared with a
+Bi0.5Sb1.5Te3 reference sample. The peak ZT of 1.35 was achieved at 400 K for
+Key words: Nanoinclusions, thermoelectric, lattice thermal conductivity,
+evaluated using a dimensionless ﬁgure of merit (ZT)
+that can be expressed as
+ZT ¼ S2rT=j;
+absolute temperature, Seebeck coefﬁcient, electrical
+conductivity,
+thermal
+conductivity,
+respectively. The total thermal conductivity (j or
+large Seebeck coefﬁcient to induce a high voltage, (ii)
+a high electrical conductivity to reduce the internal
+resistance, and (iii) a low thermal conductivity to
+Among the aforementioned routes to high ZT, the
+low thermal conductivity approach was realized in
+Bi2Te3/Sb2Te3 superlattice thin ﬁlm, enabling a ZT
+ticle dispersion into the TE matrix. A high ZT value
+--- [Page 2] ---
+(Ag1xPbm+ySb1+zTe2+m, m = 18 to 22) by approach
+(i),4,5 and a peak ZT of 1.4 at 373 K, which is
+without increasing charge carrier scattering. Hence,
+maintaining a high power factor (S2r). However, the
+raised ZT by only 20% so far.8,9 This is because the
+accompanied by r reduction due to charge carrier
+observed a signiﬁcant improvement in ZT, espe-
+ZT of 1.35 was achieved at 400 K. The nanoscale
+ingots were crushed into powder at 200 rpm for 10 h
+by spark plasma sintering (SPS, under 70 MPa and
+thermal
+(2 mm by 2 mm by 8 mm height) for carrier trans-
+plane parallel and perpendicular to the press direc-
+tion, respectively. In this manner, the thermal dif-
+fusivity and the carrier transport properties can be
+measured in the same direction.
+Japan). The Hall resistivity qxy was measured in van
+der Pauw conﬁguration under vacuum. The Hall
+mobility (lHall) and effective carrier concentration
+neff = 1/(RHe) and r = neffelHall, where RH and e are
+the Hall coefﬁcient (RH = qxy/B) and elementary
+and heat capacity (Cp, inset of Fig. 3c) were calcu-
+lated via thermal relaxation method, and thermal
+Thermal decomposition of metal acetate (e.g.,
+time of SPS prevents grain growth between the
+--- [Page 3] ---
+0.2 wt.% Ag is shown in Fig. 1a. The average size of
+(Fig. 1b)
+(CH3COO)2Cu also. Figure 1c, d shows the surface
+Bi0.5Sb1.5Te3 bulk sample are shown in Fig. 1e, f. Ag
+was successfully synthesized. The carrier transport
+Figure 2a shows the temperature dependence of
+evaluated the effective carrier concentration (neff)
+and the Hall mobility (lHall), as shown in Fig. 2b.
+remain at the grain boundaries, as seen in Fig. 1e, f.
+lHall values at room temperature did not change
+signiﬁcantly with the decoration; however, lHall
+perature, presumably due to carrier scattering at
+suggest that control of the size and dispersion of the
+Figure 3a, b shows the temperature dependence
+of S and the power factor (PF, S2r) for Ag- and
+Fig. 1. SEM images of (a) CH3COOAg and Bi0.5Sb1.5Te3 mixed
+Fig. 2. Temperature dependence of (a) the electrical conductivity (r)
+and (b) the effective carrier concentration (neff) and Hall mobility
+(lHall) of 0.1 wt.%, 0.15 wt.%, 0.2 wt.% Ag- and Cu-decorated
+--- [Page 4] ---
+this, we calculated the effective mass of the carrier
+Cu-decorated Bi0.5Sb1.5Te3. In comparison with its
+carrier energy ﬁltering effect of the nanoparticles
+Figure 3c shows the temperature dependence of j
+the Wiedemann–Franz law, jele = L0 rT, and the
+Lorenz number L0 = 2 9 108 W X K2; these cal-
+0.32 W m1 K1 to 0.45 W m1 K1 at 320 K, were
+comparison
+jlat also includes the contribution from bipolar
+thermal conduction,13 and may not represent the
+true value of jlat.16 This shows that well-controlled
+tion: size control of the metal nanoparticles, inter-
+face reaction control to form coherent interfaces
+and composition control of nanoinclusions; For
+example, metal nanoparticles with low melting
+Figure 4 presents the temperature dependence of
+ZT for Ag- and Cu-decorated Bi0.5Sb1.5Te3. The peak
+ZT value of 0.1 wt.% Cu-decorated Bi0.5Sb1.5Te3 is
+about 1.35 at 400 K, and the ZT value is signiﬁ-
+350 K. In comparison with Bi0.5Sb1.5Te3, ZT was
+Fig. 3. Temperature dependence of (a) the Seebeck coefﬁcient (S),
+(b) the power factor, and (c) the thermal conductivity (j) of 0.1 wt.%,
+Bi0.5Sb1.5Te3 bulk samples. Plots of heat capacity (Cp) values are
+Fig. 4. Temperature dependence of dimensionless ﬁgure of merit ZT
+--- [Page 5] ---
+ZT of Ag- and Cu-decorated Bi0.5Sb1.5Te3 can be
+materials with high ZT in this temperature range
+persed metal nanoparticles with high ZT were fab-
+thermal conductivities were greatly reduced by
+phonon scattering, and the power factors were
+enhanced due to electrical conductivity increase and
+Seebeck
+Thus, the ZT of Bi0.5Sb1.5Te3-based TE materials
+range (320 K< T< 500 K). The peak ZT value
+Bi0.5Sb1.5Te3. Compared with other complex nano-

@@ -1,0 +1,278 @@
+=== PID 205 | 2024 | Xian Yi Tan | 10.1002/advs.202400870 | BST_2024_10.1002_advs.202400870.pdf (11 pp) ===
+--- [Page 1] ---
+www.advancedscience.com
+Enhanced Average ZT and Single-Leg Device Eﬃciency of
+Jing-Feng Li, Ady Suwardi, Qiang Zhu, Jianwei Xu,* and Qingyu Yan*
+applications. In this work, a ≈38% enhancement of the average ZT
+transport of charge carriers with minimal scattering, overcoming a common
+factor that is limiting ZT enhancement in such composites. At the same time,
+pristine sample to 0.64 for the composite sample. A single-leg device is
+X. Wang, D. X. Y. Soo, R. Ji, K. C. H. Goh, A. Suwardi, Q. Zhu, J. Xu
+Attribution License, which permits use, distribution and reproduction in
+tric ﬁgure of merit, ZT = S2·𝜎·T/𝜅. From
+electric material requires a high Seebeck
+tial diﬀerence across an applied thermal
+gradient; a high electrical conductivity (𝜎)
+total thermal conductivity (𝜅) to minimize
+thermal shorting. The numerator S2·𝜎
+in the ZT equation is also known as the
+thermoelectric power factor (PF), while the
+denominator can be further expressed as
+NUS High School of Mathematics andScience
+--- [Page 2] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+tributions. However, improving the ZT is not as straightforward
+straints on the maximum achievable ZT.
+uating their mechanical performance and thermal stability
+niques have been used to improve the ZT of polycrystalline
+A. Suwardi
+sintering,[12] controlled porosity,[13] swapped bilayer defects,[14]
+These additives typically enhance the ZT of BiySb2−yTe3-based
+materials by reducing the lattice thermal conductivity and tuning
+the charge carrier concentration, even serving to improve the
+However, for most of these composites, the lattice thermal
+conductivity reduction is also accompanied by a signiﬁcant de-
+terioration of their carrier mobilities,[17b,18,19,21,22] which is usu-
+ter charge carriers. Given the relatively high mobility of pris-
+tine BiySb2−yTe3 alloys (192 – 340 cm2 V−1 s−1),[23] the detrimen-
+tal eﬀect of charge carrier scattering is especially pronounced in
+BiySb2−yTe3-based composites. Since the degree of ZT enhance-
+the charge carrier scattering eﬀects, there is a clear demand for
+with a low room-temperature thermal conductivity of 1.2 – 1.4 W
+mal conductivity, it also has a valence band energy level of
+coming the ZT enhancement limits caused by detrimental charge
+carrier scattering. Coupled with phonon scattering at the inter-
+ZT.
+ing new materials that fulﬁll the general selection rules for high
+ZTs over a wide temperature range.[26] Some of its key promis-
+a low intrinsic lattice thermal conductivity (𝜅L) due to its high
+--- [Page 3] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 1. Powder X-ray diﬀractograms of Bi0.4Sb1.6Te3 + x mol% Sb2Si2Te6 pellet samples for varying amounts of x, scanned at a) 2𝜃= 10 – 80° and b)
+microstructural defects. Combined with a decent PF, pristine
+Sb2Si2Te6 can achieve a high ZT of 1.08 at 550 °C.[24] While there
+Pristine Bi0.4Sb1.6Te3 and Sb2Si2Te6 ingots were ﬁrst synthe-
+of carrier transport. Such a decoupled modulation of carrier and
+thermal transport led to an enhanced power factor, reduced lat-
+tice thermal conductivity, and an improved average ZT of 1.21
+ysis, with their diﬀractograms plotted as shown in Figure 1a.
+scan range of 2𝜃= 43.3 – 44.2° in Figure 1b. These secondary
+Figure 1d was found to have a size of ≈1 μm. Upon analysis by
+as shown in Figure 1e–h, the particle (Zone 1) was found to be
+much richer in Si and slightly more deﬁcient in Sb as compared
+the ball milling process used to pulverize the ingots and homog-
+croscopy (STEM) image (Figure 2a). Based on the EDS elemental
+composition from the inset table in Figure 2c, together with the
+elemental maps shown in Figure 2b, the nanoprecipitate is most
+due to their lower average molecular weights, as compared to
+the surrounding Bi0.4Sb1.6Te3 matrix. Comparing the elemental
+--- [Page 4] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 2. a) Low magniﬁcation dark-ﬁeld STEM image of the x = 1% pel-
+croscopy (HRTEM) image was captured (Figure 2d). As labeled
+in Figure 2d, HRTEM images with high magniﬁcations were
+in Figure 2e – h, respectively. The diﬀraction pattern of the
+nanoprecipitate (Figure 2e) can be indexed to the rhombohedral
+pattern of the matrix (Figure 2h) can be indexed to the rhom-
+nanoprecipitate (Figure 2e). Such similar crystal structures of
+separately as Figure 2g,h, respectively. Interface Regions 1 and
+carrier mobility. For a fair comparison, a circled point on a
+Figure 2e – h was then used to generate the Inverse FFT images.
+arrangement with little dislocations (Figure 2h), the inverse FFT
+high carrier mobility as discussed later. At the same time, the
+region, would scatter phonons to decrease the lattice thermal
+--- [Page 5] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 3. Temperature-dependent a) electrical conductivities (𝜎), b) Seebeck coeﬃcients (S), and c) thermoelectric Power Factors (PF) of the composite
+samples, for various Sb2Si2Te6 contents. d) Composition (x)-dependent hole concentrations (nH) and hole mobilities (𝜇H) obtained by Hall eﬀect
+From Figure 3a,b, increasing the Sb2Si2Te6 ratio “x” from 0 to
+1% resulted in an increasing trend in electrical conductivity and
+a decreasing trend in the Seebeck coeﬃcient. The trends can
+Figure 3d with increasing Sb2Si2Te6 content. This doping eﬀect
+is expected considering the higher hole concentration of pristine
+Sb2Si2Te6 (5.6 × 1019 – 7.1 × 1019 cm−3),[24,27b] as compared to
+that of pristine Bi0.4Sb1.6Te3 (1.26 × 1019 −2.7 × 1019 cm−3).[23]
+Besides direct carrier injection from the nanoprecipitates, the
+(Figure 2c; Figure S3, Supporting Information), as reducing
+bulk hole mobility of Sb2Si2Te6 (30 – 58 cm2 V−1s−1),[24,27b] as
+compared to Bi0.4Sb1.6Te3 (192 – 340 cm2 V−1s−1),[23] a reduction
+in hole mobility was expected. However, the reduction in hole
+mobility from x = 0 to 1% is relatively small, maintaining a high
+value of >280 cm2 V−1s−1. This can be attributed to the ordered
+atomic arrangement of the interface region observed in Figure 2e
+carriers. Furthermore, the energy diﬀerence of the valence
+temperature power factors of the composites from 3580 μW m−1
+K−2 for x = 0%, to 4207 and 4109 μW m−1 K−2 for x = 0.5 and
+1% respectively, as shown in Figure 3c.
+from x = 1% to x = 4%, as well as the relatively similar Seebeck
+the Seebeck coeﬃcients and hole concentrations did not change
+signiﬁcantly, as shown in Figure 3b,d. On the other hand, there
+factors of the composites from 4109 μW m−1 K−2 for x = 1% to
+3584 μW m−1 K−2 for x = 4%, as shown in Figure 3c.
+2.3. Thermal Transport Properties
+A slight increase in room temperature total thermal conductivi-
+ties (𝜅) was observed from 1.03 W m−1K−1 in the pristine x = 0%
+--- [Page 6] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 4. Temperature-dependent a) total thermal conductivities (𝜅), b) electronic contributions of thermal conductivities (𝜅e), c) lattice and bipolar
+thermal conductivities (𝜅−𝜅e). From c), the calculated minimum lattice thermal conductivity (𝜅L,min), as well as the calculated lattice thermal conduc-
+core and strain (DCS) phonon scattering processes are plotted as dashed lines. d) Phonon frequency (𝜔)-dependent spectral thermal conductivities (𝜅S)
+sample, to 1.05 – 1.08 W m−1 K−1 for the x = 0.5 −4% samples,
+as shown in Figure 4a. This can be attributed to the signiﬁcantly
+increased electronic contributions to the thermal conductivities
+(𝜅e) for the x = 0.5 −4% samples, as shown in Figure 4b. By sub-
+tracting the electronic contribution, the resulting thermal con-
+lar thermal conductivities, were plotted as shown in Figure 4c.
+The 𝜅- 𝜅e values decreased from 0.73 W m−1K−1 in the pristine
+x = 0% sample, to 0.66 W m−1K−1 for the x = 0.5% sample and
+0.58 – 0.62 W m−1 K−1 for the x = 1 −4% samples at room tem-
+Using the Debye-Callaway model, the lattice thermal con-
+(𝜅L, U+GB+PD) was plotted as a black dashed line in comparison
+with the experimental 𝜅- 𝜅e values of the pristine x = 0% sam-
+ple in Figure 4c, since the pristine Bi0.4Sb1.6Te3 contains grain
+and the Inverse FFT images from Figure 2. Therefore, a blue
+cesses (𝜅L, U+GB+PD+NP+DCS) was also plotted in comparison with
+temperature until the onset of bipolar conduction, which demon-
+their reduced lattice thermal conductivities, the spectral thermal
+plotted against phonon frequency in Figure 4d. While zero-
+can suppress phonon transport in the high and low phonon fre-
+range, which led to an eﬀective reduction in the lattice thermal
+the theoretical minimum lattice thermal conductivity (𝜅L,min)
+--- [Page 7] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 5. a) Temperature-dependent thermoelectric Figures of Merit (ZT)
+of the composite samples, for various Sb2Si2Te6 contents. b) Average ZTs
+between T = 300 – 473 K (ZTavg, 300 – 473 K) of the other reported p-type
+terials, in comparison with the x = 1% (BST +1% Sb2Si2Te6) composite
+pink dashed line in Figure 4c. Since the room-temperature 𝜅- 𝜅e
+value of the best-performing x = 1% sample (≈0.59 W m−1 K−1)
+In general, an overall increase in the ZT values of Bi0.4Sb1.6Te3
+temperature range, as shown in Figure 5a. At a temperature of
+373 K, the ZT increases from 1.04 to 1.35 from the pristine x
+= 0% to x = 1% samples. With the very similar total thermal
+signiﬁcant decreasing trend of power factors from x = 1% to
+x = 4%, the peak ZT at 373 K decreases from 1.35 for x = 1%,
+the highest peak ZT was determined to be the x = 1% sample,
+where the ZT of the x = 0.5 and 2% samples have very close
+values of ≈1.30 at 373 K. A progressive increase in peak ZT
+the increasing hole concentration and suppression of bipolar
+conduction at higher temperatures. All these ZTs that are >1.3
+from x = 0.5 – 2% demonstrate good reproducibility of the
+the peak ZT. In addition, these samples are stable up to 483
+S7, Supporting Information). Overall, the peak ZTs obtained
+higher than that of the pristine x = 0%, which has a ZT of 1.04 at
+Moreover, the average ZT over a temperature range of 300 to
+473 K (ZTavg, 300 – 473 K) was also enhanced from 0.88 for the pris-
+Besides having high peak ZTs, the high ZTs at lower tempera-
+mobilities,[31] leading to overall high ZTavg, 300 – 473 K values, and
+better eﬃciency for generator or cooler. As shown in Figure 5b,
+this is higher as compared to the ZTavg, 300 – 473 K values of many
+sured ZT values at 373 K of the Bi0.4Sb1.6Te3-Sb2Si2Te6 compos-
+in Figure 5c, where the lines of various BTE values were calcu-
+pristine x = 0% sample already seems to have an almost fully
+optimized 𝜂and reached its theoretical maximum ZT, the x =
+1% sample was still able to achieve a much higher ZT due to its
+signiﬁcantly larger BTE of 0.64, as compared to that of the pris-
+the impact on the hole mobility, while the increased dislocation
+lattice thermal conductivity. Since 𝜂of the x = 1% sample was
+to the ZT can be expected from carrier concentration optimiza-
+tion alone. To explore the potential for maximizing ZT, by us-
+ing the theoretical minimum lattice thermal conductivity (𝜅L,min),
+𝜂of the x = 1% sample, this would correspond to a high ZT
+value of 1.71. Such a high ZT may be achievable if this Sb2Si2Te6
+thermal conductivity phases,[34a,35] to further reduce 𝜅L to ap-
+from low thermal gradient waste heat sources, a single-leg de-
+the electrical resistivity and Seebeck coeﬃcient measurements.
+From Figure 6a, a maximum output power of 6.96 mW, which
+tion of ΔT in Figure 6b. A peak 𝜂TE of ≈5.4% was realized by the x
+--- [Page 8] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 6. a) Current-dependent output voltages and power of the x = 1% sample at various temperature gradients. b) Thermoelectric power conversion
+eﬃciencies (𝜂TE) of the other reported BiySb2−yTe3 (BST)-based devices,[12b,21,36 – 37] in comparison with the x = 1% (BST +1% Sb2Si2Te6) composite
+compared to the other reported BST-based single-leg devices.
+1% has an improved electrical conductivity and reduced lattice
+thermal conductivity as compared to that of pristine Bi0.4Sb1.6Te3.
+scattered to a much greater degree than charge carriers, result-
+ing in a successful enhancement of the peak ZT from 1.04 for
+the pristine sample to 1.35 for the x = 1% sample, at a tempera-
+ering that pristine Sb2Si2Te6 has a reported ZT of 0.25 – 0.3 at
+of pristine Bi0.4Sb1.6Te3. Moreover, the average ZT over a temper-
+pristine sample to a rather high value of 1.21 for the x = 1% sam-
+range as compared to the other reported BiySb2−yTe3-based de-
+vice modules to harvest energy from low thermal gradient waste
+sis of pristine Bi0.4Sb1.6Te3, raw elements were weighed out according to
+12 h, and quenched in an ice bath. The resulting Bi0.4Sb1.6Te3 ingots were
+material weight ratio of 2:1. For the synthesis of pristine Sb2Si2Te6, the raw
+ingots were ground into powder by ball milling (SPEX 8000D) for 1 h.
+For XRD analysis of the pristine Sb2Si2Te6 pellet, the ball-milled Sb2Si2Te6
+pressure of 60 MPa. The resulting composite pellets were all >97% of the
+All electrical and thermal transport
+measurements of the pellet samples were performed in the direction
+perpendicular to the pressing direction (in-plane). A four-point probe
+resistivities and Seebeck coeﬃcients of bar-shaped samples (11 × 2 ×
+to obtain thermal diﬀusivity (𝜆) values from square-shaped samples (10
+× 10 × 1 mm3). Total thermal conductivity (𝜅) values were calculated
+Archimedes method. Since other reported works on pristine Bi0.4Sb1.6Te3
+and pristine Sb2Si2Te6 show that neither material has any phase transition
+in the temperature range of 300 to 473 K, the speciﬁc heat capacity (Cp)
+was calculated by the Dulong-Petit limit, taking into account the precise
+were derived from the Wiedemann–Franz relation 𝜅e = L·𝜎·T, where
+L is the Lorenz number calculated by the Single Parabolic Band (SPB)
+--- [Page 9] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+errors of ±5% for electrical conductivity (𝜎), ±3% for Seebeck coeﬃcient
+(S), and ±7% for thermal conductivity (𝜅).[34a] The propagated percent
+error for power factor (PF) was determined to be ±7%, from the formula
+2 , while the propagated percent error for ZT
+d(ZT)
+ZT
+tions of thermal conductivities (𝜅e) were calculated from the Lorenz num-
+bers (L), which were derived from the Seebeck coeﬃcients, the propa-
+lar thermal conductivities (𝜅−𝜅e) was determined from the formula
+trical resistivity and Seebeck coeﬃcient measurements, the same bar-
+2𝜃= 10° to 80° with a time per step of 0.17s was used for Figure 1a,
+1.5s was used for Figure 1b. Microstructural and elemental analyses were
+To ascertain the thermal stability of the composite samples, Diﬀerential
+Scanning Calorimetry (Mettler Toledo DSC 1) and Thermogravimetric
+ing Research Council Sustainable Hybrid Lighting System for Controlled
+the ideas, prepared the samples, performed thermal measurements using
+tronic and thermal transport analysis, oversaw and supervised all struc-
+thermal property measurements and other sample preparations. L.H., Y.L.,
+and Y.Z.: Advised on electronic and thermal transport analysis and shar-
+ation, experimental planning, thermal analysis, as well as both electronic
+and thermal transport analysis. J.X. and Q.Y.: Supervised and guided the
+A. Suwardi, Front. Mater. 2021, 8; b) S. Han, S. Dai, J. Ma, Q. Ren, C.
+J. Wu, A. Suwardi, Adv. Mater. 2022, 34, 2110518; b) S. S. Duran, D.
+Suwardi, Crystals 2022, 12, 307; c) S. F. D. Solco, X. Y. Tan, D. Zhang,
+Wu, D. C. C. Tan, J. Xu, A. Suwardi, J. Mater. Sci. 2022, 57, 20299.
+[5] a) X. Wang, Y. Zheng, A. Suwardi, J. Wu, S. L. Teo, Q. Zhu, G. Wu,
+M. Wong, A. Suwardi, Y. Zheng, F. Wei, S. Wang, T. L. Tan, G. Wu, Q.
+--- [Page 10] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+J. W. J. You, H. Liu, Q. Zhu, J. Xu, J. Wu, F. Wei, Q. Yan, A. Suwardi,
+H. Hu, A. Suwardi, N. Jia, C. Liu, Q. Zhu, Q. Yan, J. F. Li, Nano Energy
+H. Liu, C. K. I. Tan, Q. Zhu, J. Xu, Q. Yan, A. Suwardi, Nanoscale 2022,
+[8] a) D. Zhang, W. Y. S. Lim, S. S. F. Duran, X. J. Loh, A. Suwardi, ACS
+F. D. Solco, X. Y. Tan, Y. Leow, W. Zhai, C. K. I. Tan, J. Xu, A. Suwardi,
+Z. Li, G. Zhang, J. Wu, L. Zhang, J. Xu, A. Suwardi, Mater. Tod. Energy
+Wang, A. Suwardi, Q. Zhu, J. Xu, in Materials for Devices, CRC Press,
+[10] a) J. Dong, A. Suwardi, X. Y. Tan, N. Jia, K. Saglik, R. Ji, X. Wang, Q.
+2023, 14, 5597; c) F. Yang, J. Wu, A. Suwardi, Y. Zhao, B. Liang, J.
+33, 2004786; d) H. K. Ng, D. Xiang, A. Suwardi, G. Hu, K. Yang, Y.
+Suwardi, Mater. Tod. Physics 2023, 34, 101071.
+Zhang, A. Suwardi, Y. Zheng, ACS Appl. Energy Mater. 2022, 5, 2002.
+Y. Zheng, H. Xie, Q. Zhang, A. Suwardi, X. Cheng, Y. Zhang, W. Shu,
+Luo, H. Wu, D. Sun, L. Liu, S. Shu, Z. Z. Luo, Q. Zhang, A. Suwardi,
+--- [Page 11] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+F. Dong, N. Jia, H. X. Zhang, R. Ji, A. Suwardi, Z. L. Li, Q. Zhu,

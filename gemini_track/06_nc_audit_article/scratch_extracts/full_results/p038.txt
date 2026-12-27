@@ -1,0 +1,241 @@
+=== PID 38 | 2020 | Zichen Wei | 10.1021/acsami.0c02408 | BST_2020_10.1021_acsami.0c02408.pdf (11 pp) ===
+--- [Page 1] ---
+Precise Regulation of Carrier Concentration in Thermoelectric
+comparison with diamagnetic Pb, which can be understood by the “like dissolves
+carriers than Pb due to their larger carrier thermal activation energies, indicating
+that Fe and Co as dopants are very applicable for the ﬁne regulation of the carrier
+concentration. The Fe/Co-doped samples have higher Seebeck coeﬃcients but
+less carrier mobilities than the Pb-doped sample since the doped magnetic atoms
+induce additional carrier scattering. Beyond the solid solubility limit, excess Fe/
+Co represents as the impurity, which can maintain a high carrier concentration
+due to the metal−semiconductor contact. Finally, the zT values of ∼1.05 and 1.15 near room temperature have been achieved for
+KEYWORDS: thermoelectric performance, Bi0.5Sb1.5Te3, solid solution, magnetic doping, carrier concentration
+material’s dimensionless ﬁgure of merit zT = S2σT/κtot, where
+S, σ, T, and κtot are the Seebeck coeﬃcient, electrical
+conductivity, absolute temperature, and total thermal con-
+ductivity, respectively.6 TE materials with high zT values are
+greatly desired in practical applications, while improving zT of
+a given TE material is challenging because of the strong
+correlation among S, σ, and κtot.7−9
+increasing the carrier concentrations of BiSbTe alloys, but this
+method normally results in shifting of the maximum zT to
+higher temperatures. The carrier concentration of p-type
+carrier concentration is quite diﬃcult in this system. In this
+elements, which can precisely regulate the carrier concen-
+and thermal transport properties of BiSbTe has been
+disclosed.24,25 In addition, compared to the commonplace
+the appropriate dopants to delicately tune the carrier
+--- [Page 2] ---
+thermal transport performance of Bi0.48Sb1.52Te3 compounds,
+investigation, especially, the comparison between magnetic and
+been systematically analyzed and compared with those of
+eﬀective as DM Pb in increasing the carrier concentration, but
+Fe and Co are very suitable for the ﬁne regulation of the carrier
+concentration. Moreover, compared with Pb-doped samples,
+the FM Fe/Co-doped samples have larger Seebeck coeﬃcients
+and lower lattice thermal conductivities. Beyond the solid
+The raw materials of Bi, Sb, Te, Pb, Co, and Fe with the purity higher
+room temperature. The as-prepared ingots were ground into ﬁne
+the powder sample was weighed out for subsequent hot-press
+sintering under vacuum. The temperature, time, and pressure for hot-
+press sintering are 350 °C, 30 min, and 75 MPa, respectively. The
+cylindrical block samples made by hot pressing were cut along the
+desired direction to perform the performance test.
+The electrical transport properties including Seebeck coeﬃcients and
+Thermal conductivity was calculated by multiplying the thermal
+diﬀusivity, volumetric speciﬁc heat capacity (Cp), and mass density.
+The thermal diﬀusivity of the sample was measured using a laser ﬂash
+diﬀusivity method (Netzsch, LFA 457). The Cp value of the pristine
+sample was measured by diﬀerential scanning calorimetry (DSC;
+Archimedes method. Carrier concentrations and mobilities were
+collected from a Hall eﬀect measurement system (Lake Shore 8400
+Figure 1. (a, c, e) XRD patterns and (b, d, f) reﬁned lattice constants of the Pb/Co/Fe-doped samples.
+--- [Page 3] ---
+Microstructures. Figure 1a,c,e shows the XRD patterns of
+shown in Figure 1b,d,f, which are reﬁned by the Rietveld
+structural anisotropy should be taken into account when the
+measured parallel and perpendicular to the hot-pressing
+pressure direction, as shown in Figure S1. It is reasonable to
+neglect the anisotropy of the sample in our work since the
+electrical conductivities (or Seebeck coeﬃcients) along these
+two directions are almost identical, which is consistent with
+hot-pressed sample are still less than 1 μm, and the small
+Electrical Transport Properties. Figure 2 shows the
+temperature dependent electrical conductivities and Seebeck
+coeﬃcients for the pristine and Pb/Co/Fe-doped samples. The
+electrical conductivity. The appearance of the intrinsic
+Figure 2. Temperature dependences of (a, c, e) electrical conductivities and (b, d, f) Seebeck coeﬃcients for the Pb/Co/Fe-doped samples.
+--- [Page 4] ---
+electrical conductivity and Seebeck coeﬃcient. As shown in
+Figure 2b,d,f, the intrinsic excitation at high temperatures can
+be clearly observed on the temperature dependent Seebeck
+coeﬃcient curves. Compared with the pristine sample, the
+While for Co-doped samples, the electrical conductivity ﬁrst
+wherein the highest electrical conductivity value around 1 ×
+lattice constant) of Co-doped samples. As shown in Figure 2, it
+higher electrical conductivity than the doping of FM Fe/Co at
+As shown in Figure 2b,d,f, the positive Seebeck coeﬃcients
+With the raised temperature, for all the samples, the Seebeck
+variation trends of Seebeck coeﬃcients for the Pb-doped
+samples are diﬀerent from those of the pristine and Co/Fe-
+doped samples in the following aspects: (i) in comparison with
+the pristine sample, the Seebeck coeﬃcients at high temper-
+the Seebeck coeﬃcients below 150 °C decrease monotonously
+carrier concentration caused by Pb doping, while no such
+the Seebeck coeﬃcient of the 0.73 at. % Co-doped sample is
+larger than that of the pristine sample below 125 °C, which is
+inconsistent with the change of electrical conductivity. In order
+to clarify this, the band structures of pristine and Co-doped
+calculations). As shown in Figure 3, the density of states
+doping of Co, leading to the enhanced Seebeck coeﬃcient.
+This also agrees well with the heavier carrier eﬀective mass of
+value of the Seebeck coeﬃcient, and TSmax is the temperature
+values for pristine and Pb/Co/Fe-doped samples are shown in
+Figure 4. It is obvious that the band gap increases for Pb
+gap can eﬀectively suppress the bipolar diﬀusion; thus, the
+the electrical transport properties, the carrier concentrations
+(n) and mobilities (μ) at room temperature for the pristine
+listed in Table 1. The common features for samples with
+diﬀerent doping elements (Pb, Co, or Fe) are that the carrier
+Figure 3. Calculated band structures for the pristine and Co-doped Sb2Te3.
+Figure 4. (a) Calculated and (b) measured band gaps for the Pb/Co/Fe-doped samples.
+--- [Page 5] ---
+carrier mobilities decrease with a raised doping content. For
+1.30 at. %, n increases from 3.6 × 1019 to 9.2 × 1019 cm−3
+(∼156% higher), while μ decreases from 198 to 164 cm2·
+V−1s−1 (∼17% lower). Compared with the Pb doping, for Co-
+2.6 × 1019 to 5.6 × 1019 cm−3, ∼115% higher), and the
+decrease in μ is much sharper (from 201 to 103 cm2·V−1s−1,
+alloys, the DM Pb dopant can signiﬁcantly enhance the carrier
+concentration without compromising much of the carrier
+mobility. Relatively, for FM Co/Fe doped samples, the μ
+carrier concentration.
+carrier concentration, the nominal doping content dependence
+of room temperature carrier concentrations for all
+Bi0.5Sb1.5Te3-based samples are shown in Figure 5a. It shows
+hole carriers than Co/Fe, which can be explained from two
+signiﬁcant increase in the carrier concentration. Relatively, it is
+Bi0.5Sb1.5Te3 lattice.26 On the other hand, the thermal
+provide a much higher carrier concentration than FM Fe/Co.
+ﬁne regulation of the carrier concentration.
+Figure 5a shows that, with the same carrier concentration,
+the carrier mobilities degrade slightly from 201 to 192 cm2·
+leading to the signiﬁcantly increased electrical conductivity. It
+comparison with the DM Pb, leading to the lower solid
+much lower carrier mobility cannot be only ascribed to the
+tantly, the doped magnetic atoms induce additional carrier
+scattering mechanism, which can be expressed as μ =
+As shown in Figure 5, for the Pb-doped sample, the almost
+linear dependence of the carrier concentration on the doping
+carrier mobility on the carrier concentration indicate that the
+Table 1. Carrier Concentrations and Mobilities of the
+Pristine and Pb/Fe/Co-Doped Bi0.5Sb1.5Te3 Samples
+carrier concentration n (1019
+mobility μ (cm2·V−1·
+Figure 5. (a) Carrier concentrations of Pb/Co/Fe-doped samples in atomic percent of the dopants and (b) carrier concentrations dependent
+--- [Page 6] ---
+exceed the solid solubility limits. Figure 6 shows the
+Figure 6a,b, no impurities are observed in the pristine and 1.30
+atoms present as the dotted impurity in Figure 6c,d for the
+compositional dependence of lattice constants (Figure 1).
+As shown in Figure 5a, the Fe/Co-doped samples with a
+carrier concentrations than the solid solutions with a low
+conductor contact shown in Figure 7. The work functions of
+have been measured (Figure 8 and Figure S6). As shown in
+Figure 8a,b, the pristine and Pb-doped Bi0.5Sb1.5Te3 samples
+show mainly DM behavior, and a weak FM behavior can be
+Figure 8b, the Fe-doped sample shows the FM behavior.
+However, as shown in Figure 8c, only a weak ferromagnetism
+sharp contrast (Figure 8d), the remarkable FM coupling
+The calculated power factors (PF) from PF = σS2 as a
+function of temperature are shown in Figure 9. As shown in
+Figure 9a, the value of PF at 50 °C increases from ∼27 to 33
+μW cm−1K−2 by Pb doping, and the maximum PF value (∼33
+μW cm−1K−2) is obtained for a speciﬁc Pb content (0.97 at.
+%), which is about 22% higher than the pristine Bi0.5Sb1.5Te3
+sample. As shown in Figure 9b,c, the obtained maximum PF
+μW cm−1K−2 (0.73 at. % Co) and ∼29 μW cm−1K−2 (3.00 at.
+% Fe), which are 18.5% and 6.5% higher than the pristine
+Thermal Transport Properties. Figure 10 shows the
+temperature dependences of thermal transport properties for
+thermal conductivity (κtot = ∼0.77 W m−1K−1 at 50 °C) is
+of electronic thermal conductivity. In Pb-doped samples, the
+temperature, where the minimum κtot is located, shifts from
+% because the increase in the carrier concentration can
+eﬀectively suppress the bipolar diﬀusion, while this phenom-
+variation tendency of κtot at low temperatures is opposite to
+that at high temperatures (Figure 10a). Below 150 °C, κtot ﬁrst
+increases with the Pb content, while above 200 °C, κtot
+decreases with the increase in Pb content. The rise of κtot
+Figure 6. Backscattered electron images of (a) pristine Bi0.5Sb1.5Te3
+Figure 7. Scattering of carriers by magnetic doping elements and
+--- [Page 7] ---
+attributed to the increase in the electronic contribution κe,
+which is estimated by the Wiedemann−Franz relationship (κe
+temperature, the main contribution of κtot is originated from
+the lattice and bipolar thermal conductivities (κL + κb). The
+the reduction in κL + κb because of the diﬀerence in ionic
+For a semiconductor with a narrow band gap, the κb is
+expressed by49
+where A is a constant, Eg* is the band gap for bipolar diﬀusion,
+and kB the Boltzmann constant, respectively. κb can be
+decrease in κL + κb is the most obvious in the Pb-doped
+Figure 11 shows the ﬁtted κL + κb of Bi0.5Sb1.5Te3 by taking
+lattice thermal conductivity of the pristine Bi0.5Sb1.5Te3 can be
+well reproduced by this alloy model (blue curve). This
+indicates that, even for pristine Bi0.5Sb1.5Te3, other point
+measurement shown in Figure 8a. For the Pb/Co/Fe-doped
+samples, the measured κL + κb decreases further because of the
+Figure 12 presents the zT values of the pristine and Pb/Co/
+Fe-doped Bi0.5Sb1.5Te3 samples. For the pristine Bi0.5Sb1.5Te3
+sample, the zT value decreases sharply above 100 °C due to
+intrinsic excitation. It can be easily observed in Figure 12a that,
+as the Pb content increases, the peak zT shifts to a higher
+concentration and enlarges the band gap, the bipolar eﬀect is
+eﬀectively suppressed. With the increase in the Pb content
+Figure 8. Magnetic ﬁeld dependence of magnetization at 2 K for (a) pristine Bi0.5Sb1.5Te3 sample and Bi0.5Sb1.5Te3 samples doped with (b) 0.97 at.
+Figure 9. Power factors as a function of temperature for (a) Pb-
+--- [Page 8] ---
+from 0 to 0.97 at. %, both the peak and average zT values go
+%, the dramatically increased carrier concentration results in
+the obviously decreased Seebeck coeﬃcient and much higher
+thermal conductivity, leading to the degradation of the zT
+value. The maximum zT value about 1.2 is obtained at 150 °C
+that of the pristine Bi0.5Sb1.5Te3 sample, but the zT value is not
+optimized near room temperature. As shown in Figure 12b, a
+zT value of ∼1.05 near room temperature is achieved in the
+than that of the pristine Bi0.5Sb1.5Te3 sample. Figure 12c
+presents the zT value of 1.15 near room temperature that is
+which is ∼21% higher than that of the pristine Bi0.5Sb1.5Te3
+sample. Compared with the zT value of the 1.71 at. % Co-
+electrical and thermal transport properties. According to our
+comparison with the DM Pb, which can be well explained by
+carrier concentration because the thermal activation energies
+Figure 10. Temperature dependences of total thermal conductivity κtot and the sum of the lattice and bipolar thermal conductivity κL + κb for the
+Figure 11. Measured and calculated κL + κb of the pristine and Pb/
+--- [Page 9] ---
+carrier concentration. The Fe/Co-doped samples have also a
+much lower carrier mobility than that of Pb-doped samples
+because the doped magnetic atoms induce additional carrier
+high carrier concentration due to the metal−semiconductor
+contact. The zT values of 1.15 at 50 °C is achieved for
+higher than that of the pristine Bi0.5Sb1.5Te3 sample. This work
+Electrical properties in diﬀerent directions, Pisarenko
+Figure 12. zT values for (a) Pb-doped, (b) Co-doped, and (c) Fe-
+--- [Page 10] ---
+Thermal Transport in Thermoelectrics: an Integrated Theory-
+Fabricated via Hydrothermal Synthesis and Evacuated and Encapsu-
+Modulation of Electronic and Thermal Carrier Transport. Nano
+Unidirectionally Grown p-type (Bi,Sb)2Te3 Thermoelectric Materials.
+Reducing Carrier Concentration. RSC Adv. 2019, 9, 2252−2257.
+Cu-Doped p-type Bi0.5Sb1.5Te3 by a Hydrothermal Synthesis Method.
+B. K.; Lee, H. W.; Kim, M. H. Control of Thermoelectric Properties
+(x=0.05−0.4) alloys prepared by cold pressing. Mater. Lett. 2006, 60,
+Hydrothermal Synthesis and Thermoelectric Properties of Nano-
+Zou, G. Substitutional Alloy of Bi and Te at High Pressure. Phys. Rev.
+assisted solvothermal synthesis of single-crystalline ternary Bi−Sb−Te
+(38) Jiang, L.-N.; Zhang, Y.; Dong, S.-L. Effect of Bipolarons on Spin
+Carrier Energy Filtering in Solution-Processable Pt-Sb2Te3 Nano-
+--- [Page 11] ---
+in PbTe Facilitates Valence Band Convergence and Suppresses
+Bipolar Thermal Transport for High Performance. Energy Environ. Sci.

@@ -1,0 +1,986 @@
+=== BST_2025_10.1038_s41467-025-64749-5.pdf | 8 pages ===
+
+--- PAGE 1 ---
+Article
+https://doi.org/10.1038/s41467-025-64749-5
+Alignment of edge dislocations – the reason
+lying behind composition inhomogeneity
+induced low thermal conductivity
+Siqi Liu
+1,8, Wei-Di Liu
+1,8
+, Wanyu Lyu1,8, Liang-Cao Yin2, Yicheng Yue1,
+Han Gao
+1,3, Meng Li1, Xiao-Lei Shi
+1, Qingfeng Liu
+2, Ning Wang
+4
+,
+James D. Riches
+5, Dmitri V. Golberg
+6,7 & Zhi-Gang Chen
+1
+Compositional inhomogeneity in a material can result in low thermal con-
+ductivity, beneﬁting applications such as thermoelectric energy conversion,
+energy gas storage, and thermal barrier coating. However, current under-
+standing remains limited to effective thermal conductivity models, which
+largely overlook detailed structural features of the material. Here, taking
+Bi0.4Sb1.6Te3 compound as a proof-of-concept material, we reveal that the true
+reason for low thermal conductivity determined by compositional inhomo-
+geneity originates from randomly aligned edge dislocations. The random
+alignment of edge dislocations is consistent with the alignment of composition
+distribution. This is because these edge dislocations are primarily gathered at
+composition gradient domains between domains with different compositions,
+having preferential orientation along the composition gradient direction. This
+work offers a structural perspective on the mechanism underlying reduced
+thermal conductivity due to compositional inhomogeneity, providing valuable
+insights for designing materials with tailored thermal properties.
+Low thermal conductivity (κ) is crucial for applications in thermal
+barrier coating1,2, energy gas storage3,4, and thermoelectric energy
+conversion5–7, etc. Typically, reducing κ involves enhancing phonon
+and
+carrier
+scattering8–11
+through
+approaches
+like
+boundary
+engineering12,13, porosity design14,15, and composition tuning16. Among
+these, composition tuning is the most widely used17,18, as it can be
+directly implemented by adjusting material content19. This strategy is
+generally understood in terms of point defects, assuming a homo-
+geneous composition20.
+In addition to homogeneous compositions, inhomogeneous com-
+position distribution is also commonly observed in low κ materials21,22,
+affecting κ beyond the effects of point defects. Compositional inho-
+mogeneity is typically analyzed by effective κ models23–26, such as par-
+allel model27, series model27, effective medium theory model28, and
+Maxwell–Eucken model29. These models are based on the Fourier’s
+Law27–30, treating phases with varying volume fractions and the κ as
+individual components. However, this conventional approach neglects
+the impact of nanostructural features of the neighboring domains.
+Received: 5 February 2025
+Accepted: 24 September 2025
+Check for updates
+1School of Chemistry and Physics, ARC Research Hub in Zero-emission Power Generation for Carbon Neutrality, and Centre for Materials Science, Queensland
+University of Technology, Brisbane, QLD 4000, Australia. 2State Key Laboratory of Materials-Oriented Chemical Engineering, College of Chemical Engi-
+neering, Nanjing Tech University, Nanjing 211816, China. 3School of Physics, Zhengzhou University, Zhengzhou 450052, China. 4College of Chemical
+Engineering, Qingdao University of Science and Technology, Qingdao 266042, China. 5Central Analytical Research Facility (CARF), and Centre for Materials
+Science, Queensland University of Technology, Brisbane, QLD 4001, Australia. 6School of Chemistry and Physics, and Centre for Materials Science,
+Queensland University of Technology, Brisbane, QLD 4000, Australia. 7Research Centre for Materials Nanoarchitectonics (MANA), National Institute for
+Materials Science (NIMS), Tsukuba, Ibaraki 305, Japan. 8These authors contributed equally: Siqi Liu, Wei-Di Liu, Wanyu Lyu.
+e-mail: weidi.liu@qut.edu.au;
+04031@qust.edu.cn; zhigang.chen@qut.edu.au
+Nature Communications|  (2025) 16:9775 
+1
+1234567890():,;
+1234567890():,;
+
+--- PAGE 2 ---
+In this work, by taking Bi0.4Sb1.6Te3 as a case study, we demon-
+strated thatcompositionalinhomogeneity with randomly aligned edge
+dislocations enhances phonon scattering, leading to a lower κ. Com-
+pared to a directional composition distribution, a random composi-
+tion distribution results in lower κ due to a higher density of randomly
+aligned edge dislocations. These dislocations arise from the lattice
+misﬁt due to composition gradient domains between Bi-rich and Sb-
+rich domains, featuring by a preferential orientation along the com-
+position gradient direction (dCG).
+Results and discussion
+Composition distribution inﬂuences thermal conductivity
+To explore the relationship between compositional inhomogeneity
+and the κ in the as-prepared Bi0.4Sb1.6Te3 pellet, scanning electron
+microscopy (SEM), energy-dispersive X-ray spectroscopy (EDS) and
+scanning thermal probe micro-image (STPM) measurements were
+performed on the same area from a well-polished ﬂat surface, as shown
+in Fig. 1. The backscattered electron (BSE) image (Fig. 1a) reveals a
+scattered distribution of bright and dark areas, indicating the inho-
+mogeneous composition31. The bright areas, identiﬁed as Bi-rich ones
+due to Bi higher atomic number, and the dark areas, Sb-rich with a
+lower atomic number, are corroborated by the EDS maps of Bi, Sb and
+Te (Fig. 1b, c and Supplementary Fig. 5).
+Distinguished by the composition distribution pattern, only ran-
+dom composition distribution and directional composition distribu-
+tion are detected. Bule and orange rectangular areas as shown in Fig. 1a
+are selected as representatives for random and directional composi-
+tion gradient areas respectively. Notably, since our sample is prepared
+by melting method, which can be regarded as a quasi-steady-state
+process, the compositions of Bi-rich, composition gradient and Sb-rich
+domains, and the size of composition gradient domains (indicated by
+average width) can be considered consistent throughout the sample.
+As a result, magnitude difference between random and directional
+composition distribution areas are minimal. And the directional fea-
+ture in composition gradient domains is more dominant than magni-
+tude of variation. The STPM image (Fig. 1d) shows the κ distribution in
+the same area as in Fig. 1a. To ensure comparability of the result, the κ
+in random and directional composition distribution areas are mea-
+sured along the same direction by same method under same condition
+in different areas. Areas with random composition distribution exhibit
+lower κ, this is attributed to randomly aligned edge dislocations that
+enhance phonon scattering (schematically shown in Fig. 1e). Con-
+versely, areas with directional composition distribution display higher
+κ due to directionally aligned edge dislocations with relatively weaker
+phonon scattering (schematically shown in Fig. 1f). The correlation
+between composition distribution and κ difference is observed
+throughout the bulk sample, which is evidenced by SEM-EDS and
+a                                                    b                                                    c
+d                                                    e     
+                               f
+g
+Te
+Bi/Sb
+⊥
+Dislocation
+Phonon
+Composition gradient
+(Grey: Bi-rich; white: Sb-rich)
+nia
+m
+o
+d
+h
+cir-
+b
+S
+nia
+m
+o
+d
+h
+cir-i
+B
+Composition gradient domain
+⊥
+⊥
+⊥
+⊥
+⊥
+⊥
+e
+s
+a
+e
+r
+c
+e
+d
+i
+B
+e
+s
+a
+e
+r
+c
+e
+d
+i
+B
+Nearly perfect
+lattice
+Preferential orientation 
+of edge dislocation
+Nearly perfect
+lattice
+Directionally aligned 
+edge dislocations
+Randomly aligned
+edge dislocations
+9
+4
+.
+3
+4
+4
+.
+1
+ñ (W m-1K-1)
+STPM
+Bi
+20
+m
+Bi
+20
+m
+b
+c
+BSE
+Random 
+composition 
+distribution 
+area
+Directional
+composition 
+distribution 
+area
+50
+m
+Fig. 1 | Inﬂuence of composition distribution on thermal conductivity.
+a, Backscattered electron (BSE) image showing the composition distribution of
+Bi0.4Sb1.6Te3 pellet. Energy-dispersive X-ray spectroscopy (EDS) maps of Bi, illus-
+trating areas with random (b) and uniform (c) composition distribution. d Scanning
+thermal probe micro-image (STPM) depicting the thermal conductivity (κ)
+distribution corresponding to the area in (a). Schematic illustrations on the inﬂu-
+ence of edge dislocations with different alignment types in areas exhibiting random
+(e) and directional composition distribution (f), respectively. g A schematic
+representation of the preferential orientation of edge dislocations along the
+composition gradient direction (dCG).
+Article
+https://doi.org/10.1038/s41467-025-64749-5
+Nature Communications|  (2025) 16:9775 
+2
+
+--- PAGE 3 ---
+STPM characterizations on areas at different depths, obtained by
+sequentially polishing off surface parts (Supplementary Figs. 6–8).
+Considering that composition inhomogeneity has minor inﬂuence on
+carrier
+concentration
+and
+corresponding
+electrical
+thermal
+conductivity32, the low κ is mainly contributed by phonon transpor-
+tation inﬂuenced by the random alignment of edge dislocations. This
+behavior is caused by preferential orientation of edge dislocations
+along the dCG, as illustrated schematically in Fig. 1g. Notably, these
+edge dislocations are largely gathered at the composition gradient
+domains between Bi-rich and Sb-rich domains, being aligned with the
+macroscale composition gradient distribution. As shown in Supple-
+mentary Fig. 5, EDS quantitative analyses on random and directional
+composition distribution areas show similar compositions, indicating
+similar density of point defects in these areas. We have excluded the
+inﬂuence of density of point defect on κ from both thermodynamic
+and kinetic perspectives. From the thermodynamic perspective,
+composition is a dominant factor inﬂuencing the likelihood for point
+defect formation. According to EDS analysis shown in Supplementary
+Fig. 5, similar compositions have been observed in random composi-
+tion distribution area (Bi0.405Sb1.645Te2.95) and directional composition
+distribution area (Bi0.405Sb1.640Te2.955), implying similar thermo-
+dynamic factors. From the kinetic perspective, synthesis conditions
+(e.g. sintering temperature33, annealing temperature34, cooling rate35)
+dominate the evolution of point defects. Since both random and
+directional composition distribution areas are observed in the same
+sample without special treatment in different areas, the synthesis
+conditions for them are the same (Supplementary Fig. 3). Therefore,
+the kinetic factors inﬂuencing point defect formation and corre-
+sponding density are also the same. Moreover, electron backscatter
+diffraction (EBSD) analysis is conducted on the same area of STPM
+measurement. As shown in Supplementary Fig. 9, crystallographic
+orientations of random and directional composition distribution areas
+are highly consistent, which can exclude the inﬂuence of texture on κ
+difference. Further details and implications of this alignment will be
+discussed in subsequent sections.
+Composition gradient characterization
+To investigate the composition and structure characteristics of the as-
+prepared Bi0.4Sb1.6Te3 pellet, X-ray diffraction (XRD) and SEM-EDS
+analyses were performed (Fig. 2). The XRD pattern (Fig. 2a) matches
+well with the PDF#01-072-1836, with no additional peaks, conﬁrming
+that sample solely consists of hexagonal Bi0.4Sb1.6Te3 without any
+secondary phases.
+Figure 2b compares the secondary electron (SE) and BSE images
+of the sample. While the SE image shows a ﬂat surface without
+revealing grain boundaries, the BSE image of the same region reveals
+obvious contrast difference, indicating inhomogeneous composition
+where the bright areas have higher atomic number than the dark areas.
+To further analyze the composition distribution, Fig. 2c, d provide an
+enlarged BSE image of the area in Fig. 2b, along with the corresponding
+EDS maps and a line scan proﬁle. These results conﬁrm that the bright
+areas are Bi-rich, while the dark areas are Sb-rich. In contrast, Te is
+evenly distributed throughout the Bi0.4Sb1.6Te3 pellet. As shown in
+Fig. 2d, the composition gradually changes from Sb-rich to Bi-rich and
+back to Bi-rich again. The domain with ~4.5 μm width between Bi-rich
+and Sb-rich domain is noted as composition gradient domain, which
+will be further characterized and discussed in subsequent sections.
+Notably, such composition distribution occurs throughout the sample
+rather than solely on the top surface as evidenced by additional EDS
+analysis from multiple perspectives (Supplementary Fig. 10). As shown
+in Supplementary Fig. 11c, the fracture SEM images indicate the aver-
+age grain size is >80 μm, which is much larger than the as-selected
+area. Therefore, grain boundaries are not the reason for the κ differ-
+ence in random and directional composition distribution areas. Also,
+according to the XRD and SEM-EDS analyses, the sample is solely
+composed of Bi0.4Sb1.6Te3 without secondary phases, which can
+exclude the inﬂuence of secondary phase on the κ difference.
+To quantitatively compare the composition between Bi-rich and
+Sb-rich domains, representative EDS point analyses were conducted,
+as shown in Fig. 2e (corresponding to points in Fig. 2c). The results
+reveal that the Bi-rich domain has signiﬁcantly higher Bi content
+(10.9 at.%) compared to Sb-rich domains (6.7 at.%). Figure 2f provides a
+statistical summary of the average elemental content in Bi and Sb in Bi-
+rich and Sb-rich domains. On average, Bi-rich domains contain
+10.4 at.% Bi, 30.1 at.% Sb, and 59.5 at.% Te, while Sb-rich domains con-
+tain 7.0 at.% Bi, 33.7 at.% Sb, and 59.3 at.% Te. This demonstrates the
+clear Bi and Sb composition differences in the neighboring areas, while
+Te content is similar in both areas.
+Overall, Fig. 2 conﬁrms the inhomogeneous Bi and Sb composi-
+tional distribution in the as-prepared Bi0.4Sb1.6Te3 pellet without any
+secondary phases seen. The compositionally distinct areas are visually
+apparent, with Bi-rich domains appearing bright, and Sb-rich domains
+dark in the BSE images. Since both random and directional composi-
+tion distribution areas contain widely distributed composition gra-
+dient domains, composition gradient domains are also not the reason
+for κ difference between random and directional composition
+distribution areas.
+Lattice misﬁt and strain analysis
+To examine the structural characteristics of the composition gradient
+domain between Bi-rich and Sb-rich domains, Fig. 3 presents the SE
+image of a focused ion beam (FIB) lamella cut off from the Bi0.4Sb1.6Te3
+pellet and corresponding transmission electron microscopy (TEM)
+analyses. Figure 3a provides an overview of the FIB lamella, spanning
+the Bi-rich and Sb-rich domains (cut-off location shown in Supple-
+mentary Fig. 12). A low-magniﬁcation TEM image (Fig. 3b) of the red
+rectangle area in Fig. 3a reveals a continuous, single grain structure
+without visible grain boundaries, nanoprecipitates or dislocation net-
+works. Also, the almost even contrast throughout the whole sample
+reﬂects closely consistent thickness as shown in Fig. 3a, b. Figure 3c
+displays a Bi-content contour map of the same area, showing a
+decrease in Bi content from approximately 18.0 to 11.6 at.% from bot-
+tom left to top right. Notably, a composition gradient domain,
+approximately 4.5 μm wide, was observed between the Bi-rich and Sb-
+rich domains. These domains have been speciﬁed in Fig. 3b, c.
+Figure 3d–f presents high-resolution TEM (HRTEM) images and cor-
+responding strain maps for the Bi-rich, composition gradient, and Sb-
+rich domains, respectively. Full strain maps with exx, exy, eyx and eyy for
+these areas are provided in Supplementary Fig. 13. Indicated by minor
+strain, the Bi-rich and Sb-rich domains exhibit nearly perfect lattice
+along the [10 5 1] zone axes (indicated by selected area electron dif-
+fraction (SAED) patterns shown in Supplementary Fig. 14a and c). In
+contrast, the composition gradient domain (Fig. 3e) shows sig-
+niﬁcantly larger lattice strain along the same zone axis (indicated by
+SAED patten shown in Supplementary Fig. 14b), compared with Bi-rich
+and Sb-rich domains.
+To further analyze lattice structural features, planar distances of
+(0 1 5) planes (d(0 1 5)) were examined in the Bi-rich, composition gra-
+dient, and Sb-rich domains (Fig. 3g–j). Enlarged HRTEM images
+(Fig. 3g–i) and typical line proﬁles (averaged over 10 consecutive
+planes) reveal d(0 1 5) values of 3.27 Å, 3.14 Å and 3.04 Å for the Bi-rich,
+composition gradient and Sb-rich domains, respectively. Figure 3j
+provides a statistical summary of d(0 1 5) measurements averaged over
+10 selected areas in the Bi-rich, composition gradient, and Sb-rich
+domains (locations shown in Supplementary Fig. 15). There is a clear
+trend of decreasing d(0 1 5) with lowering Bi content from the Bi-rich
+domain through the composition gradient domain to the Sb-rich
+domain, driven by the difference in atomic radius between Bi (1.56 Å)
+and Sb (1.40 Å). Additionally, the composition gradient domain exhi-
+bits stronger ﬂuctuations of d(0 1 5) (± 0.07 Å), compared to the Bi-rich
+Article
+https://doi.org/10.1038/s41467-025-64749-5
+Nature Communications|  (2025) 16:9775 
+3
+
+--- PAGE 4 ---
+(± 0.03 Å) and Sb-rich domains (± 0.03 Å), indicating denser lattice
+distortion. This is consistent with the denser lattice strain observed in
+the composition gradient domain.
+Dislocation characterization and formation mechanism
+To further elucidate the nanostructure characteristics of Bi-rich,
+composition gradient, and Sb-rich domains, additional HRTEM images
+and inverse fast Fourier transform (IFFT) images were analyzed, as
+shown in Fig. 4a–c. Edge dislocations are highlighted in the IFFT ima-
+ges. Both Bi-rich and Sb-rich domains exhibit nearly perfect lattice with
+a negligible amount of edge dislocations, whereas the composition
+gradient domain shows a signiﬁcant accumulation of edge disloca-
+tions, indicative of a large lattice misﬁt. As shown in Fig. 4b, disloca-
+tions in composition gradient domain are highlighted. Based on the
+direction of extra half-planes (EHPs), dislocations with EHPs parallel to
+dCG (dEHPs ∥dCG) are highlighted in red and dislocations with EHPs
+perpendicular to dCG (dEHPs ⊥dCG) are highlighted in blue. As can be
+calculated, the overall dislocation density of the composition gradient
+domain is ~1.6 × 1012cm-2. Among them, ~77% are dEHPs ∥dCG, the other ~
+23% are dEHPs ⊥dCG. Such preferential orientation of edge dislocation
+along the dCG can be attributed to the directional lattice distortion
+caused by the directional composition gradient, as illustrated in
+Fig. 4d. Considering dislocation density is concentrated in composi-
+tion gradient domains, which widely exist in both random and direc-
+tional composition distribution areas, dislocation density is also not
+the reason for the κ difference. Such preferential orientation of edge
+dislocation along the dCG can be attributed to the directional lattice
+misﬁt caused by the directional composition distribution, as illustrated
+20
+30
+40
+50
+60
+70
+(0 1 5)
+(1 0 10)
+(1 1 0)
+(0 0 15)
+(2 0 5)
+(0 2 10)
+(1 1 15)
+(0 0 21)
+(1 2 5)
+PDF #01-072-1836
+Intensity (arb. unit)
+a
+b                                c                                                            d
+e                                                                    f
+Bi
+Sb
+0
+4
+8
+12
+28
+32
+36
+Bi & Sb content (at.%)
+Bi-rich domain
+Average
+10.4 at.%
+Average
+30.1 at.%
+Average
+7.0 at.%
+Average
+33.7 at.%
+Bi
+Sb
+Sb-rich domain
+Bi
+Sb
+Te
+Te
+Sb
+2
+4
+6
+8
+10
+Content (at.%)
+Element
+6.7
+Bi
+33.8
+Sb
+59.5
+Te
+ Sb-rich domain
+Intensity (a.u.)
+Energy (keV)
+Bi
+Sb
+Te
+Te
+Sb
+Content (at.%)
+Element
+10.9
+Bi
+29.5
+Sb
+59.6
+Te
+ Bi-rich domain
+0
+5
+10
+15
+20
+25
+30
+Te
+Intensity (a.u.)
+Sb
+Bi
+Distance (μm)
+Bi
+Sb
+Te
+25 m
++
++
+Bi-rich domain
+Sb-rich domain
+100 m
+BSE
+100 m
+SE
+Fig. 2 | Structural and compositional characterization of the Bi0.4Sb1.6Te3 pel-
+let. a X-ray diffraction (XRD) pattern matching PDF #01-072-1836, conﬁrming the
+absence of secondary phases. b Secondary electron (SE) and Backscattered elec-
+tron (BSE) images highlighting compositional contrast, with Bi-rich domains
+appearing bright and Sb-rich domains dark. c BSE image of a selected region from
+(b) with corresponding energy-dispersive X-ray spectroscopy (EDS) maps for Bi, Sb,
+and Te distribution. d EDS line scan along the selected region in (c), showing
+compositional variation between Bi-rich and Sb-rich domains. e Representative EDS
+spectra from Bi-rich and Sb-rich domains in (c), with tables giving the elemental
+contents shown as insets. f Statistic summary of average atomic percentages of Bi
+and Sb in Bi-rich and Sb-rich domains.
+Article
+https://doi.org/10.1038/s41467-025-64749-5
+Nature Communications|  (2025) 16:9775 
+4
+
+--- PAGE 5 ---
+in Fig. 4d. To support this observation, density functional theory (DFT)
+calculations were conducted to evaluate the formation energy of edge
+dislocations (EDF) under different conditions. As shown in Fig. 4e, the
+EDF,∥(dEHPs ∥dCG) is much lower than EDF,⊥(dEHPs ⊥dCG), which
+accounts for the preferential orientation of edge dislocations along the
+dCG. Notably, when applying electron sectioning method on compo-
+sition gradient domain36, high-resolution scanning transmission elec-
+tron microscopy (HRSTEM) images with focal planes at different
+depths indicate that no screw dislocation is observed in the compo-
+sition gradient domain (Supplementary Fig. 16). Therefore, screw dis-
+locations or mixed-type dislocations are not the reason for the κ
+difference in random and directional composition distribution areas.
+In conclusion, as exempliﬁed by a Bi0.4Sb1.6Te3 compound, we
+identiﬁed the mechanism of low κ in materials with an inhomogeneous
+composition distribution. This can be explained by the randomly
+aligned edge dislocations at the composition gradient domains,
+between domains with different compositions. At the microscale, Bi-
+rich and Sb-rich domains exhibit nearly defect-free structures. How-
+ever, in the composition gradient domain between Bi-rich and Sb-rich
+domains, a signiﬁcant atomic radius difference between Bi and Sb
+results in a large lattice misﬁt. This misﬁt leads to the formation of a
+dense array of edge dislocations, which preferentially align along the
+composition gradient direction (dCG) due to a lower edge dislocation
+formation energy parallel to this orientation (EDF,∥) compared to that
+perpendicular to it (EDF,⊥). At the macroscale, random composition
+distribution can lead to randomly aligned edge dislocations, con-
+tributing to strengthened phonon scattering, and lower κ compared to
+areas with directional composition distribution. In our discussion,
+inﬂuences of nanostructures, point defects, screw dislocation, dis-
+location density, composition gradient domains, grain boundaries or
+phase boundaries have all been well excluded. Therefore, low κ in
+random composition distribution area should be dominated by the
+random alignment of edge dislocations induced by random alignment
+of composition gradients. This insight reveals the origin of low κ in
+compositional inhomogeneous materials from the microstructure
+viewpoint, which can provide valuable guidance for the design of
+future materials with optimized thermal properties.
+Methods
+Synthesis and characterization
+Polycrystalline Bi0.4Sb1.6Te3 samples were synthesized by melting
+stoichiometric ratios of Bi, Sb, Te (99.99%, Chengdu optoelectronic
+materials Co., Ltd.) in evacuated and carbon-coated silica tubes. The
+mixtures were heated up to 773 K at 2 K min−1, held for 2 h, then further
+heated to 1223 K at 1 K min−1, maintained for 5 h, and quenched in ice
+water. The acquired ingots were ground into powder using an agate
+a                            b                                                          c
+d                                                 e                                                 f
+g                                                 h                                                 i
+j
+1
+2
+3
+4
+5
+6
+7
+8
+9 10
+0.0
+2.8
+3.0
+3.2
+3.4
+d(0 1 5) (Å)
+Bi-rich domain
+3.31  ± 0.03 Å
+1
+2
+3
+4
+5
+6
+7
+8
+9 10
+Composition gradient domain
+3.14 ± 0.07 Å
+1
+2
+3
+4
+5
+6
+7
+8
+9 10
+Sb-rich domain
+3.04 ± 0.03 Å
+5 nm
+i
+eyx
+0
+5
+10 15 20 25 30
+Distance (Å)
+10 × d(0 1 5) ≈ 30.3 Å
+Sb-rich domain
+1 nm
+5 nm
+h
+eyx
+0
+5
+10 15 20 25 30
+Distance (Å)
+10 × d(0 1 5) ≈ 31.7 Å
+Composition gradient domain
+1 nm
+5 nm
+g
+eyx
+0
+5
+10 15 20 25 30 35
+Distance (Å)
+10 × d(0 1 5) ≈ 32.7 Å
+Bi-rich domain
+1 nm
+Bi content (at.%)
+11.6
+12.4
+13.2
+14.0
+14.8
+15.6
+16.4
+17.2
+18.0
+d
+e
+f
+Bi-rich
+domain
+Sb-rich 
+domain
+Composition 
+gradient 
+domain
+Bi-rich
+domain
+Sb-rich 
+domain
+Composition 
+gradient 
+domain
+d
+500 nm
+e
+f
+5 m
+b)
+Fig. 3 | Analysis of lattice misﬁt and strain. a Secondary electron (SE) image of a
+focused ion beam (FIB) lamella cut off from the Bi0.4Sb1.6Te3 pellet. b Low-
+magniﬁcation transmission electron microscopy (TEM) image of the selected area
+in (a), specifying Bi-rich, composition gradient and Sb-rich domains. c Contour map
+showing the distribution of Bi atomic content in the area shown in (b), specifying Bi-
+rich, composition gradient and Sb-rich domains. High-resolution TEM (HRTEM)
+images and strain maps of Bi-rich (d), composition gradient (e), and Sb-rich (f)
+domains, respectively, corresponding to the highlighted areas in (b) and (c).
+Enlarged HRTEM images and corresponding line proﬁles of selected areas in Bi-rich
+(g), composition gradient (h), and Sb-rich (i) domains, respectively. j Statistical
+comparison of planar distances of (0 1 5) plane (d(0 1 5)) among Bi-rich, composition
+gradient, and Sb-rich domains.
+Article
+https://doi.org/10.1038/s41467-025-64749-5
+Nature Communications|  (2025) 16:9775 
+5
+
+--- PAGE 6 ---
+mortar and sieved through a 50-mesh screen. The powders were
+consolidated by sparkplasmasintering (SPS; LABOX-110H, Sinter Land,
+Japan) at 723 K under 50 MPa in a Ø12.7 mm graphite mold for 5 min.
+(Supplementary Fig. 3)
+The phase composition of samples was inspected by X-ray dif-
+fraction (XRD) (SmartLab, Cu Kα line, Rigaku, Japan). The κ distribution
+was measured by calibrated Scanning Thermal Probe Micro-image
+(STPM-1000 Advance Riko, Japan). After calibration, thermal con-
+ductivities of standard materials are veriﬁed by Laser Flash Analysis
+(LFA 467 Hyperﬂash, Netzsch, German). Secondary electrons (SE) and
+backscatter electrons (BSE) images were taken by ﬁeld emission
+scanning electron microscopy (FESEM) (SU7000, Hitachi, Japan) with
+energy-dispersive X-ray spectroscopy (EDS) (Ultim Max 100, Oxford,
+British) and ﬁeld-free Ultra-High Resolution (UHR) FESEM (S8000X,
+TESCAN, Czech Republic). The characterization of the sample’s atomic
+structure was carried out using high-resolution transmission electron
+microscopy (HRTEM) (JEM-2100 and JEM-ARM200F, JEOL, Japan). The
+samples for TEM observations were prepared by focused ion beam
+(FIB) milling (S8000X, TESCAN, Czech Republic).
+DFT calculations
+DFT calculations were performed using a projector-augmented wave
+(PAW) method implemented in the Vienna Ab initio Simulation Pack-
+age (VASP). The fully relativistic Perdew–Burke–Ernzerh generalized
+gradient approximation functional (GGA-PBE) was employed to model
+exchange correlation interactions. A fundamental supercell compris-
+ing of 90 atoms without edge dislocation was constructed by cleaving
+six atomic layers in (0 1 5) planes from a 3 × 3 × 3 Bi0.4Sb1.6Te3 supercell,
+followed by the addition of a 15 Å vacuum slab37. Supercells with edge
+dislocation parallel and perpendicular to the composition gradient
+direction were constructed by slipping the (0 1 5) and (1 1 5) planes by
+50% of planar distance along respective directions38. The supercell
+a                                           b                                           c
+d
+e
+Bi
+Sb
+Te
+⊥
+Dislocation
+⊥
+[0 1 5]
+Bi content decrease
+[0 1 5]
+Bi content decrease
+⊥
+Bi content decrease
+Bi-rich domain
+d(0 1 5) ≈ 3.31 Å
+Nearly perfect lattice
+Sb-rich domain
+d(0 1 5) ≈ 3.04 Å
+Nearly perfect lattice
+Composition gradient domain
+d1 > d2
+Preferential orientation of dislocation
+d1
+⊥
+d2
+[0 0 1]
+[2 1 0]
+[0 0 1]
+[2 1 0]
+10 nm
+Sb-rich domain
+10 nm
+10 nm
+Composition gradient domain
+10 nm
+10 nm
+Bi-rich domain
+10 nm
+Fig. 4 | Edge dislocation characterization and analysis. High-resolution TEM
+(HRTEM) images and corresponding inverse fast Fourier transform (IFFT) images of
+Bi-rich (a), composition gradient (b), and Sb-rich (c) domains. d Schematic diagram
+illustrating the preferential orientation of edge dislocations along with
+composition gradient direction. e Density functional theory (DFT) calculated edge
+dislocation formation energy (EDF) for extra half-planes (EHPs) grown along and
+perpendicular to composition gradient direction (dCG), respectively.
+Article
+https://doi.org/10.1038/s41467-025-64749-5
+Nature Communications|  (2025) 16:9775 
+6
+
+--- PAGE 7 ---
+energy was calculated with a plane wave cut-off energy of 400 eV,
+based on which the dislocation formation energy of the two conﬁg-
+urations were further evaluated.
+STPM analysis
+The STPM measures the Seebeck coefﬁcient and thermal properties
+distribution at the sample surface by using a thermal probe and
+measuring the voltage and temperature of the probe. As can be seen in
+Supplementary Fig. 1, STPM measures κ along the out-of-plane direc-
+tion as the temperature gradient is applied perpendicular to the
+sample surface. The spatial resolution of the equipment is 20 μm. In
+order to improve the accuracy of STPM, 7 standard materials (Si, Ta,
+Ge, SUS304, SrTiO3, SiO2 glass and Vespel) are used to calibrate the
+equipment before sample measurement. After calibration, the κ of
+each standard materials are veriﬁed by Laser Flash Analysis (LFA). As a
+result, the accuracy of STPM can reach ~13%. More detailed discussions
+are available in Supplementary Note 1.
+Data availability
+The data generated in this study is provided in the Source Data
+ﬁle. Source data are provided with this paper.
+References
+1.
+Klemens, P. G. & Gell, M. Thermal Conductivity of Thermal barrier
+coatings. Mater. Sci. Eng. A-Struct. Mater. Prop. Microstruct. Pro-
+cess. 245, 143–149 (1998).
+2.
+Jackson, R. W. et al. Interaction of molten silicates with thermal
+barrier coatings under temperature gradients. Acta Mater. 89,
+396–407 (2015).
+3.
+Babaei, H. et al. Observation of reduced thermal conductivity in a
+metal-organic framework due to the presence of adsorbates. Nat.
+Commun. 11, 8 (2020).
+4.
+Wieme, J. et al. Thermal Engineering of Metal-Organic Frameworks
+for Adsorption Applications: A Molecular Simulation Perspective.
+ACS Appl. Mater. Interfaces 11, 38697–38707 (2019).
+5.
+Qin, B. C. et al. Power generation and thermoelectric cooling
+enabled by momentum and energy multiband alignments. Science
+373, 556–561 (2021).
+6.
+Wang, D. Z. et al. Decoupling Carrier-Phonon Scattering Boosts the
+Thermoelectric Performance of n-Type GeTe-Based Materials. J.
+Am. Chem. Soc. 146, 1681–1689 (2024).
+7.
+Liu, W. D. et al. Grain boundary re-crystallization and sub-nano
+regions leading to high plateau ﬁgure of merit for Bi2Te3 nanoﬂakes.
+Energy Environ. Sci. 16, 5123–5135 (2023).
+8.
+Yang, G. S. et al. Enhanced thermoelectric performance and
+mechanical strength of n-type BiTeSe materials produced via a
+composite strategy. Chem. Eng. J. 428, 9 (2022).
+9.
+Yan, Q. Y. & Kanatzidis, M. G. High-performance thermoelectrics
+and challenges for practical devices. Nat. Mater. 21, 503–513
+(2022).
+10.
+Wang, D. Y. et al. Multi-heterojunctioned plastics with high ther-
+moelectric ﬁgure of merit. Nature 632, 11 (2024).
+11.
+Jiang, Y. L. et al. Exceptional ﬁgure of merit achieved in boron-
+dispersed GeTe-based thermoelectric composites. Nat. Commun.
+15, 10 (2024).
+12.
+Dong, H. C., Wen, B. & Melnik, R. Relative importance of grain
+boundaries and size effects in thermal conductivity of nanocrys-
+talline materials. Sci. Rep. 4, 5 (2014).
+13.
+Fujii, S., Yokoi, T., Fisher, C. A. J., Moriwake, H. & Yoshiya, M.
+Quantitative prediction of grain boundary thermal conductivities
+from local atomic environments. Nat. Commun. 11, 10 (2020).
+14.
+Liu, H. & Zhao, X. P. Thermal Conductivity Analysis of High Porosity
+Structures with Open and Closed Pores. Int. J. Heat. Mass Transf.
+183, 11 (2022).
+15.
+Stallard, S., Jiang, H., Chen, Y. Y., Bergman, T. L. & Li, X. L. Exploring
+the design space of the effective thermal conductivity, perme-
+ability, and stiffness of high-porosity foams. Mater. Des. 231,
+10 (2023).
+16.
+Burlayenko, V. N., Altenbach, H., Sadowski, T., Dimitrova, S. D. &
+Bhaskar, A. Modelling functionally graded materials in heat transfer
+and thermal stress analysis by means of graded ﬁnite elements.
+Appl. Math. Model. 45, 422–438 (2017).
+17.
+Jung, Y. et al. Thermal Transport Properties of Phonons in Halide
+Perovskites. Adv. Mater. 35, 28 (2023).
+18.
+Wang, G. et al. Tuning Thermal Conductivity of Hybrid Perovskites
+through Halide Alloying. Adv. Sci. 11, 9 (2024).
+19.
+Chen, G. J. et al. A novel approach for the composition design of
+high-entropy ﬂuorite oxides with low thermal conductivity. J. Adv.
+Ceram. 13, 1369–1381 (2024).
+20. Shi, T. et al. Spatial inhomogeneity of point defect properties in
+refractory multi-principal element alloy with short-range order: A
+ﬁrst-principles study. J. Appl. Phys. 133, 075103 (2023).
+21.
+Zhao, M. et al. Defect engineering in development of low thermal
+conductivity materials: A review. J. Eur. Ceram. Soc. 37, 1–13 (2017).
+22. Lee, W. et al. Effect of inhomogeneous composition on the thermal
+conductivity of an Al alloy during the precipitation-hardening pro-
+cess. J. Mater. Res. Technol.-JMRT 9, 9 (2020).
+23. Cheng, S. C. & Vachon, R. I. Prediction of Thermal Conductivity of
+2-Phase and 3-Phase Solid Heterogeneous Mixtures. Int. J. Heat.
+Mass Transf. 12, 249–264 (1969).
+24. Progelhof, R. C., Throne, J. L. & Ruetsch, R. R. Methods for Predicting
+Thermal Conductivity of Composite Systems. Polym. Eng. Sci. 16,
+615–625 (1976).
+25. Carson, J. K., Lovatt, S. J., Tanner, D. J. & Cleland, A. C. An analysis of
+the inﬂuence of material structure on the effective thermal con-
+ductivity of theoretical porous materials using ﬁnite element
+simulations. Int. J. Refrig. -Rev. Int. Froid 26, 8 (2003).
+26. Floury, J., Carson, J. & Pham, Q. T. Modelling Thermal Conductivity
+in Heterogeneous Media with the Finite Element Method. Food
+Bioprocess Technol. 1, 10 (2008).
+27.
+Chu, Z. X., Zhou, G. Q., Wang, Y. J., Mo, P. Q. & Tang, R. Thermal-
+physical properties of selected geomaterials: coal, sandstone and
+concrete based on basic series and parallel models. Environ. Earth
+Sci. 77, 19 (2018).
+28. Davis, H. T., Valencourt, L. R. & Johnson, C. E. Transport Processes in
+Composite Media. J. Am. Ceram. Soc. 58, 446–452 (1975).
+29. Eucken, A. Allgemeine Gesetzmäßigkeiten für das Wärme-
+leitvermögen verschiedener Stoffarten und Aggregatzustände.
+Forsch. Auf Dem Geb. des. Ingenieurwesens A 11, 6–20 (1940).
+30. Noh, H. G., Kang, H. C., Kim, M. H. & Park, H. S. Estimation Model for
+Effective Thermal Conductivity of Reinforced Concrete Containing
+Multiple Round Rebars. Int. J. Concr. Struct. Mater. 12, 10 (2018).
+31.
+Liu, C. H., Wu, H. J. & Chen, S. W. Liquidus Projection of the Ternary
+Bi-Sb-Te Thermoelectric Material System. Metall. Mater. Trans. A
+44A, 10 (2013).
+32. Zheng, Y. et al. Mechanically Robust BiSbTe Alloys with Superior
+Thermoelectric Performance: A Case Study of Stable Hierarchical
+Nanostructured Thermoelectric Materials. Adv. Energy Mater. 5,
+11 (2015).
+33. Zhang, Q. et al. Evolution of the Intrinsic Point Defects in Bismuth
+Telluride-Based Thermoelectric Materials. ACS Appl. Mater. Inter-
+faces 11, 41424–41431 (2019).
+34. Kianwimol, S., Sakdanuphab, R., Chanlek, N., Harnwunggmoung, A.
+& Sakulkalavek, A. Effect of annealing temperature on thermo-
+electric properties of bismuth telluride thick ﬁlm deposited by DC
+magnetron sputtering. Surf. Coat. Technol. 393, 8 (2020).
+35. Wang, S. Y., Xie, W. J., Li, H., Tang, X. F. & Zhang, Q. J. Effects of
+Cooling Rate on Thermoelectric Properties of n-Type
+Article
+https://doi.org/10.1038/s41467-025-64749-5
+Nature Communications|  (2025) 16:9775 
+7
+
+--- PAGE 8 ---
+Bi2(Se0.4Te0.6)3 Compounds. J. Electron. Mater. 40, 1150–1157
+(2011).
+36. Yang, H. et al. Imaging screw dislocations at atomic resolution by
+aberration-corrected electron optical sectioning. Nat. Commun. 6,
+7 (2015).
+37. Momma, K. & Izumi, F. VESTA 3 for three-dimensional visualization
+of crystal, volumetric and morphology data. J. Appl. Crystallogr. 44,
+1272–1276 (2011).
+38. Lazewski, J. et al. DFT modelling of the edge dislocation in 4H-SiC. J.
+Mater. Sci. 54, 10737–10745 (2019).
+Acknowledgements
+This work was ﬁnancially supported by the Australian Research Council,
+HBIS-UQ Innovation Centre for Sustainable Steel project, and QUT
+Capacity Building Professor Program. The calculations were carried out
+in the National Computational Infrastructure, supported by the Aus-
+tralian government, for providing computational resources and service.
+The authors acknowledge Queensland Cyber Infrastructure Foundation
+Ltd (Project pe62) for providing computation allocation. This work was
+enabled using the Central Analytical Research Facility hosted at QUT.
+Author contributions
+Siqi Liu: Conceptualization, Methodology, Writing Original Draft. Wei-Di
+Liu: Conceptualization, Writing, Reviewing and Editing, Computation,
+Funding acquisition, Supervision. Wanyu Lyu: Methodology. Liang-Cao
+Yin: Methodology. Yicheng Yue: Methodology. Han Gao: Validation.
+Meng Li: Validation. Xiao-Lei Shi: Validation. Qingfeng Liu: Validation.
+Ning Wang: Validation. James D. Riches: Validation. Dmitri V. Golberg:
+Writing, Reviewing and Editing, Supervision. Zhi-Gang Chen: Writing,
+Reviewing and Editing, Funding acquisition, Supervision.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information The online version contains
+supplementary material available at
+https://doi.org/10.1038/s41467-025-64749-5.
+Correspondence and requests for materials should be addressed to
+Wei-Di Liu, Ning Wang or Zhi-Gang Chen.
+Peer review information Nature Communications thanks Yung-Kang
+Kuo and the other anonymous reviewer(s) for their contribution to the
+peer review of this work. A peer review ﬁle is available.
+Reprints and permissions information is available at
+http://www.nature.com/reprints
+Publisher’s note Springer Nature remains neutral with regard to
+jurisdictional claims in published maps and institutional afﬁliations.
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and
+reproduction in any medium or format, as long as you give appropriate
+credit to the original author(s) and the source, provide a link to the
+Creative Commons licence, and indicate if you modiﬁed the licensed
+material. You do not have permission under this licence toshare adapted
+material derived from this article or parts of it. The images or other third
+party material in this article are included in the article’s Creative
+Commons licence, unless indicated otherwise in a credit line to the
+material. If material is not included in the article’s Creative Commons
+licence and your intended use is not permitted by statutory regulation or
+exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by-nc-nd/4.0/.
+© The Author(s) 2025
+Article
+https://doi.org/10.1038/s41467-025-64749-5
+Nature Communications|  (2025) 16:9775 
+8

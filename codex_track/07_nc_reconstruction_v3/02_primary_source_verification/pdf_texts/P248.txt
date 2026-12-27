@@ -1,0 +1,1266 @@
+=== P248 | DOI: 10.1021/acsami.1c23736 | BST_2022_10.1021_acsami.1c23736.pdf | 13 pages ===
+
+--- PAGE 1 ---
+Synergistic Optimization of the Thermoelectric and Mechanical
+Properties of Large-Size Homogeneous Bi0.5Sb1.5Te3 Bulk Samples
+via Carrier Engineering for Eﬃcient Energy Harvesting
+Chul-hee Lee,⊥Peyala Dharmaiah,⊥Dong Hwan Kim, Duck Ki Yoon, Tae Hoon Kim, Sung Ho Song,
+and Soon-Jik Hong*
+Cite This: https://doi.org/10.1021/acsami.1c23736
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: Manufacturing an economically viable, eﬃcient commercial
+thermoelectric (TE) module is essential for power generation and
+refrigeration. However, mediocre TE properties, lack of good mechanical
+stability of the material, and signiﬁcant diﬃculties involved in the
+manufacturing of large-scale powder as well as bulk samples hinder the
+potential applications of the modules. Herein, an economically feasible
+single-step water atomization (WA) is employed to synthesize BST powder
+(2 kg) by Cu doping within a short time and consolidated into large-scale
+bulk samples (500 g) for the ﬁrst time with a diameter of 50 mm and a
+thickness of about 40 mm using spark plasma sintering (SPS). The
+incorporation of Cu into BST greatly boosts the carrier concentration,
+leading to a signiﬁcant increase in electrical conductivity, and inhibits the
+bipolar thermal conductivity by 73%. Synchronously, the lattice
+contribution (κL) is greatly reduced by the eﬀective scattering of phonons by comprising ﬁne-grain boundaries and point defects.
+Therefore, the peak ZT is shifted to the mid-temperature range and obtained a maximum of ∼1.31 at 425 K and a ZTave of 1.24 from
+300 to 500 K for the BSTCu0.05 sample, which are considerably greater than those of the bare BST sample. Moreover, the maximum
+compressive mechanical strength of large-size samples manufactured by the WA-SPS process is measured as 102 MPa, which is
+signiﬁcantly higher than commercial zone melting samples. The thermoelectric module assembled with WA-SPS-synthesized
+BSTCu0.05 and commercial n-type BTS material manifests an outstanding cooling performance (−19.4 °C), and a maximum output
+power of 6.91 W is generated at ΔT ∼200 K. These results prove that the BSTCux samples are eminently suitable for the fabrication
+of industrial thermoelectric modules.
+KEYWORDS: bismuth−antimony−telluride, thermoelectric materials, segmented module, bipolar eﬀect, water atomization
+1. INTRODUCTION
+Globally, thermoelectric (TE) energy conversion technology
+has drawn considerable interest recently in power generation
+via the Seebeck eﬀect and refrigeration via the Peltier eﬀect
+due to the excessive consumption of fossil fuels leads to energy
+crisis and environmental concerns such as global warming, loss
+of biodiversity, and exhaustion of ozone layer.1−3 The
+eﬃciency of the module is strongly restricted through a low
+ﬁgure of merit (ZT) of component materials, which is
+represented as ZT = S2σT/κtot, where S, σ, κtot, and T are
+the Seebeck coeﬃcient, electrical conductivity, total thermal
+conductivity (combining of electronic contribution κel and the
+lattice contribution κL), and the absolute temperature,
+respectively.4 Thus, a high ZT is required to achieve an
+excellent conversion eﬃciency of the device.5 Theoretically,
+the physical parameters S, σ, and κel are strongly
+interdependent through carrier concentration (nc), and it has
+been a critical challenge to determine the electrical and thermal
+properties.6 Several strategies have been adopted to enhance
+the ZT in the past decades. The most core approach is to
+improve the S2σ (power factor) by the optimization of nc via
+doping7,8 or to introduce resonant states9,10 and band
+convergence,11,12 as well as to reduce the lattice contribution
+by enhancing phonon scattering through magnetic moment
+ﬂuctuation and newly formed heterointerfaces by the
+incorporating superparamagnetic nanoparticles,13,14 creating
+point defects,15 incorporating nanoinclusions,3,16 and produc-
+ing all-scale hierarchical architectures.17,18 Using these
+Received:
+December 13, 2021
+Accepted:
+February 8, 2022
+Research Article
+www.acsami.org
+© XXXX American Chemical Society
+A
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 2 ---
+strategies, the ZT values have been much improved more than
+unity.
+Bismuth−antimony−telluride-based alloys are well-known
+candidates for excellent thermoelectric conversion at room
+temperature. Therefore, they have been materialized in
+refrigerators and power generators.19,20 Most of the
+commercial thermoelectric legs utilized for the module
+manufacturing are mainly fabricated by the zone melting
+(ZM) method,21,22 and they exhibited a ZT of around unity.
+Meanwhile, the mechanical strength of the single-crystalline
+materials is low due to their intrinsic brittleness,23 which makes
+it diﬃcult to cut with micron-sized legs and assemble TE
+modules.
+To simultaneously enhance the mechanical and thermo-
+electric properties of BiSbTe-based alloys, various powder
+metallurgical techniques have emerged over the last decades.
+For instance, ball milling,24,25 melt spinning,26−28 liquid-state
+manipulation,29 thermally induced ﬂash synthesis (TIFS),30
+and hot deformation22,31 yield exceptional ZT values with
+excellent mechanical properties due to grain reﬁnement.
+However, these methods are not amenable for commercializa-
+tion due to long time consumption, low productivity, and
+expensive process, thereby increasing the unit price of the
+module and limiting widespread applications. Thus, it is
+necessary to develop simple and inexpensive fabrication
+methods that are adaptable for large-scale commercial
+production with excellent thermoelectric and mechanical
+properties. Water atomization is a unique, single-step, short-
+period, inexpensive, rapid solidiﬁcation process used widely in
+the industries for the fabrication of metallic powder that can be
+easily adaptable for large-scale production. Recently, our group
+has been successfully utilized water atomization for the
+fabrication of thermoelectric materials.32 To the best of our
+knowledge, there are no reports on the large-scale (2−5 kg/
+min) fabrication of Bi0.5Sb1.5Te3 alloys using water atomization
+for the industrial applications of the TE module.
+The thermoelectric module generally consists of a repetitive
+serial connection between the legs of n-type and p-type
+materials, which necessarily requires a balance of thermal ﬂow
+and electric current in two diﬀerent materials during the
+operation.33 A stable and high-eﬃciency module necessitates a
+large temperature gradient across the thermoelectric materi-
+als.34 Most of the well-noted maximum ZT (1.0−1.86) of
+BiSbTe-based materials is exhibited in the temperature range
+of 300−375 K,24,27,29,35 which then critically deteriorated
+owing to increased κtot and rapidly decreased S by intrinsic
+excitation. Thus, it is a great challenge to utilize elevated
+temperatures, typically 400−600 K, for eﬃcient and large-scale
+practical applications. To achieve the aim of enhancing the TE
+performance at high temperatures, element doping is a valid
+route for improving and broadening the maximum ZT by
+suppression of the bipolar eﬀect. Recently, several attempts
+have been made by researchers through doping a small amount
+of Zn,5 Cd, Cu, Ag,7,8,36 Yb,37 Pb,38 Mn,39 and Na40 in the
+BST matrix to enhance the ZT between 1.0 and 1.4 at about
+453 K through reducing the κL by signiﬁcant scattering of
+phonons and optimizing the carrier concentration. Among
+them, Cu remains an active dopant for increasing the carrier
+density dominance to suppress the intrinsic excitation and peak
+widening ZT values in the BiSbTe matrix.
+To date, most of the researchers are mainly focused on
+improving the TE and mechanical properties of Bi−Sb−Te
+alloys with less attention being paid to the manufacturing of
+TE modules and investigation of their performance. In this
+work, we ﬁrst propose a single step with an economically viable
+method for the fabrication of Bi0.5Sb1.5Te3Cux (x = 0, 0.03,
+0.05, and 0.07) powders using water atomization and
+consolidated into large-diameter bulk (50 ϕ, 500 g) by SPS.
+It is found that the synergistic optimization of carrier and
+phonons realizes a maximum ZT of ∼1.31 at 425 K and ZTave
+of 1.24 from 300 to 500 K for the BSTCu0.05 sample.
+Moreover, the module assembled with the WA-SPS synthe-
+sized BSTCu sample as p-legs and commercial n-type
+Bi2Te2.5Se0.5 as n-legs. The module achieved an outstanding
+cooling performance (−19.4 °C) and generated a maximum
+output power of 6.91 W at ΔT ∼200 K.
+2. EXPERIMENTAL PROCEDURE
+2.1. Fabrication of Alloy Powder and Consolidation.
+Elemental chunks of Bi (99.99%), Te (99.99%), Sb (99.99%), and
+Cu (99.99%) with a total weight of 2 kg were weighed equivalent to
+the stoichiometric of Bi0.5Sb1.5Te3 alloy doped with x wt % Cu (x = 0,
+0.03, 0.05, and 0.07). The constituent elements were placed into a
+graphite container and melted at 650 °C by a high-frequency
+induction furnace. The molten alloy was streamed through a nozzle of
+5 mm diameter and disintegrated by high-velocity water jets, which
+instantly cool down to ambient temperature. Thereafter, collected wet
+powder from the bottom of the chamber was desiccated at 443 K for 5
+h for removing the moisture using a vacuum oven. The dried powder
+was mechanically sieved under 200 μm using an automatic sieve
+shaker. The sieved powder (520 g) was charged into the graphite
+mold of 50 mm diameter to perform plasma heat treatment at 743 K
+for 1 h under 2 MPa. Then, the heat treatment temperature decreased
+to 653 K and consolidated by applying an axial pressure of 40 MPa in
+vacuum (10−2 torr) for 10 min.
+2.2. Structural Characterization. The morphology of powder
+and texture analysis of the bulk samples were characterized by
+scanning electron microscopy (SEM-MIRA-LMH II (TESKAN)) and
+electron backscatter diﬀraction (EBSD-SU5000, HITACHI), respec-
+tively. The presence of Cu in the BST matrix and chemical
+composition was analyzed by atom probe tomography (APT-
+LLEAP4000X HR/CAMECA). The phase constituents of the alloys
+were examined by X-ray diﬀraction (XRD, MiniFlex-600, Rigaku,
+Japan) with Cu Kα (λ = 0.154056 nm) in the diﬀraction angle range
+of 20−70°.
+2.3. Measurement of Transport Coeﬃcients. The sintered
+samples were cut parallel to the pressing direction with dimensions of
+4 × 4 × 12 mm3 and used to measure S and σ simultaneously in the
+TEPF-800 system. The experimental errors of the S and σ
+measurements were ±3% and ±2% respectively. The total thermal
+conductivity (κtot) was calculated using actual bulk density (d),
+speciﬁc heat (Cp), and thermal diﬀusivity (λ) according to the
+equation κtot = λCpd, Cp and λ were measured using a PerkinElmer
+DSC-8000 and an LFA-457 (NETZCH), respectively. The Hall
+carrier concentration (nc) and mobility (μc) were measured on the
+specimen having dimensions of 6 × 6 × 0.2 mm3 using an HMS-3000.
+The electronic and thermal transport properties of the bulk samples
+were measured parallel to the pressing direction.
+2.4. Measurement of Mechanical Properties. The compressive
+strength of the bulk specimens was performed several times using a
+rectangular specimen with a length of 6 mm and a width of 4 mm and
+then averaged for better accuracy. The hardness of the bulk samples
+was measured at room temperature with an applied load of 50 gf
+maintained for 10 s using the micro-Vickers hardness system. The
+bending strength was performed on bar-shaped specimens with
+dimensions of 4 × 3 × 35 mm3 using Universal Testing Machine
+(UTM).
+2.5. Module Fabrication and Measurement. Thermoelectric
+modules were fabricated using Cu-doped BST bulk samples as p-legs
+and commercial Bi2Te2.5Se3 samples as n-legs from JK Thermoelectric
+Technology Co., Ltd. The assembled module has a total of 127 pairs
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+B
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 3 ---
+of p−n-type legs with dimensions of 1.73 × 1.73 × 1.0 mm3. The
+power generation was evaluated by a commercial thermoelectric
+conversion test system. The cooling performance was carried out by
+applying a current to the module in the range of 0−10 A and
+measuring the temperature at the cold side of the module.
+3. RESULTS AND DISCUSSION
+3.1. Powder Morphology, Bulk Texture, and Ele-
+mental Distributions by APT. For the production of large-
+scale TE modules, ﬁrst, we have fabricated BSTCux (x = 0,
+0.03, 0.05, and 0.07) powder by adopting single-step water
+atomization. The water-atomized BSTCu0.05 powder has an
+irregular shape due to its high rapid solidiﬁcation, as displayed
+in Figure 1a. The log-normal particle size distribution of
+BSTCu0.05 water-atomized powder before consolidation is
+shown in Figure 1b. The powder particles exhibited a wide
+range of size distribution with a median particle size of about
+∼30 μm.
+Thereafter, we successfully fabricated large-size bulk samples
+with a diameter of about 50 mm and a thickness of about 40
+mm. The weight of the bulk samples is about 500 g, and the
+photograph of the large bulk sample is presented in Figure 2a.
+The X-ray diﬀraction spectra of the sintered samples measured
+parallel to the pressing direction are shown in Figure 2b. All of
+Figure 1. SEM powder morphology of BSTCu0.05 alloy synthesized by water atomization. (a) Low-magniﬁcation image and high-magniﬁcation
+SEM images of large-size powder (top right) and ﬁne powder (bottom left). (b) Log-normal particle size distribution of BSTCu0.05 alloy powder.
+Figure 2. Photograph of large-size bulk sample (500 g) fabricated by combining water atomization and SPS. (b) X-ray diﬀraction pattern of
+BSTCux samples measured parallel to the pressing direction. (c) Reﬁned lattice parameters of BSTCux (x = 0, 0.03, 0.05, and 0.07) samples and
+(d) Rietveld reﬁnement pattern of a BSTCu0.05 sample. Black dots and the red line imply the experimental intensities and estimated results,
+respectively. The diﬀerence spectrum is displayed at the bottom along with reﬂection positions.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+C
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 4 ---
+the diﬀraction peaks well agreed with the standard diﬀraction
+database of the Bi0.5Sb1.5Te3 rhombohedral structure (JCPDS#
+49-1713), and there is no Cu peak identiﬁed due to the low
+concentration of Cu. In addition, the XRD results are further
+analyzed using the Rietveld reﬁnement method. The Rietveld
+reﬁnement pattern of the BSTCu0.05 sample is presented in
+Figure 2d. The experimental XRD pattern well coincided with
+the reﬁned pattern. The reﬁned lattice constants of the
+BSTCux samples are shown in Figure 2c. The lattice
+parameters a- and c-axis are decreased with the addition of
+Cu into BST. The diﬀerence in atomic radius between Cu
+(135 pm) and Sb (138 pm) is smaller than that between Cu
+and Bi (146 pm), which makes Cu atoms occupy Sb sites
+favorably. The reduction in a- and c-axes with the addition of
+Cu into BST suggests that the Sb sites are occupied by the Cu
+atoms in BSTCux samples.
+To quantitatively investigate the texture and microstructure
+of BSTCu samples, electron backscatter diﬀraction (EBSD) is
+utilized. Figure 3a−c shows the EBSD analysis including
+inverse pole ﬁgure (IPF) maps and subsequent (0001) pole
+ﬁgures along the normal direction, statistics of the average
+grain size, and misorientation angle distribution of the grain
+boundaries for the BSTCu0.05 bulk sample. It can be seen in
+Figure 3a that the microstructure of the BSTCu0.05 bulk sample
+exhibited a mixture of ﬁne and coarse grains oriented
+randomly, represented by diﬀerent color modes. The basal
+plane texture intensity is found to be 2.96. The grain size
+distribution varies in the range of 3−50 μm, with an average
+grain size of about 17 μm, as illustrated in Figure 3b. During
+the process of manufacturing large-scale bulk samples, a mixed
+microstructure is formed due to the plasma heat treatment and
+subsequent consolidation during SPS. Figure 3c shows the
+grain boundary misorientation angle distribution in the large-
+size bulks measured by EBSD. From the EBSD analysis, the
+grain boundary misorientation angle is lower than 15°,
+considered as low-angle boundaries (LABs), and greater than
+15°, considered as high-angle boundaries (HABs). High
+fractions of low-angle grain boundaries are dominated
+compared to HABs in large-scale BSTCu bulk samples.
+The distribution of low-concentration Cu in the BST
+materials is diﬃcult to observe using microanalysis such as
+electron probe microanalysis (EPMA) or TEM-EDX to
+investigate their chemical composition due to the limitation
+of the detection. Therefore, to determine the distribution of
+elements and chemical composition in the BSTCu samples at
+the atomic scale, atom probe tomography (APT) is performed.
+Figure 4a,b shows the mass-to-charge ratio spectrum and the
+high-resolution spectrum of the Cu-doped BST sample. The
+Cu peaks are detected in the spectrum as Cu+ at 63, 64, and 65
+Da. Figure 4c displays the 3D-reconstructed APT data
+containing more than 14 million atoms. The 3D atom maps
+clearly reveal that bismuth, antimony, tellurium, and copper
+atoms were distributed homogeneously in the BSTCu matrix
+without any segregations. Figure 4d shows a high resolution of
+Cu dispersion in the BST matrix. Most of the Cu atoms are
+distributed homogeneously, and a few of them irregularly
+diﬀused. In addition, we have analyzed the frequency
+distribution for a detailed observation of element dispersion,
+as shown in Figure 4e. It is observed in binomial distribution
+that Bi, Sb, and Te more deviated from random distribution,
+whereas the Cu is close to random distribution, which well
+agreed with the result of high-resolution Cu dispersion image
+(Figure 4d).
+3.2. Electronic and Thermal Transport Properties.
+Temperature-dependent electronic transport coeﬃcients of the
+BSTCux (x = 0, 0.03, 0.05, and 0.07) samples are
+demonstrated in Figure 5. Figure 5a indicates that the σ
+values of all of the samples decreased monotonously with
+Figure 3. (a) Inverse pole ﬁgure (IPF) and subsequent (0001) pole ﬁgures along the normal direction for the BSTCu0.05 sample; (b) statistics of
+the average grain size; and (c) misorientation angle distribution of grain boundaries.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+D
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 5 ---
+increasing temperature, which implies a heavily doped
+degenerate semiconductor behavior. On the whole measure-
+ment temperature range, σ increases with increasing Cu
+content. For instance, the σ value of the BST at 300 K is about
+792 Ω−1·cm−1, which is signiﬁcantly increased to 1110, 1193,
+and 1663 Ω−1·cm−1 for the BSTCu0.03, BSTCu0.05, and
+BSTCu0.07 samples, respectively. To understand the transport
+mechanism, Hall measurement is performed as a function of
+temperature, as presented in Figure 5b,c. The carrier
+concentration of all of the samples increased with increasing
+measurement temperature owing to the intrinsic excitation
+across the band gap. The inclusion of Cu into BST leads to a
+signiﬁcant increase of hole concentration mainly due to the
+doping eﬀect with a slight change in the Fermi level.41 It is also
+important to mention that the less rising behavior of nc at
+higher temperatures is observed with increasing Cu, which
+suggests that intrinsic excitation is inhibited by the addition of
+Cu into BST materials.8 The μc value decreases as a function of
+measurement temperature and follows the relationship μc ∝
+Τ−3/2, suggesting that the hole-acoustic phonon scattering
+dominates the charge transport in all of the samples. The
+carrier mobility is slightly reduced from 317 to 309 cm2/V s
+with the inclusion of Cu content from 0 to 0.07 wt % at room
+temperature due to the ionized impurity scattering. These
+results suggest that the signiﬁcant increase of nc and the slight
+reduction of μc lead to a remarkable improvement of σ with the
+addition of Cu.
+Figure 4. (a) Atom probe mass-to-charge ratio spectrum of Cu-doped BST bulk sample, (b) high-resolution mass-to-charge ratio spectrum
+designated by the red dotted line in (a), (c) elemental mapping obtained by three-dimensional (3D) atom probe tomography (APT) data, (d)
+high-resolution Cu dispersion in the BST, and (e) frequency distribution of Bi, Sb, Te, and Cu.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+E
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 6 ---
+Figure 5d displays the variation in Seebeck coeﬃcient (S) as
+a function of temperature for the BSTCux large-size bulk
+samples fabricated by WA-SPS. The S values in all samples
+remain positive on the whole measurement temperature range
+indicative of hole-dominant p-type conduction, which is
+reliable with the Hall coeﬃcients. The S value of the BST
+matrix increases with increasing temperature to reach peak
+value (Smax) and then decreases due to the bipolar conduction
+that provides excess electrons into the conduction band,7 but
+the Cu-incorporated samples Smax shifted to higher temper-
+atures owing to the suppression of mixed conduction by
+increasing hole concentration. The Seebeck coeﬃcient
+decreased from 210 to 149 μV/K with increasing Cu content
+from 0 to 0.07 wt % at 300 K due to a signiﬁcant increase in
+the hole concentration. To understand the underlying
+phenomenon of variation in S, the eﬀective mass is evaluated
+from the experimental S and nc by employing isotropic single
+parabolic band (SPB) model.42,43
+(
+)
+(
+)
+S
+k
+e
+F
+F
+( )
+( )
+B
+5
+2
+3/2
+3
+2
+1/2
+Ä
+Ç
+ÅÅÅÅÅÅÅÅÅÅÅÅÅ
+É
+Ö
+ÑÑÑÑÑÑÑÑÑÑÑÑÑ
+λ
+η
+λ
+η
+η
+=
++
++
+−
+λ
+λ
++
++
+(1)
+m
+h
+k T
+n
+F
+2
+4
+( )
+c
+2
+B
+1/2
+2/3
+i
+k
+jjjjj
+y
+{
+zzzzz
+π
+η
+* =
+(2)
+F
+x
+e
+x
+( )
+1
+d
+i
+i
+x
+0∫
+η =
++
+η
+∞
+−
+(3)
+E
+E
+k T
+v
+f
+B
+η =
+−
+(4)
+where e is the electron charge, kB is the Boltzmann constant, η
+is the simpliﬁed Fermi level, h is Planck’s constant, λ is the
+scattering factor assumed as −0.5 for acoustic phonon
+scattering dominated at 300 K, and m* is the eﬀective mass.
+The estimated Ev −EF (Ev is the valence bond top and EF is
+the Fermi level) of the BSTCux (x = 0, 0.03, 0.05, and 0.07)
+samples are found to be −0.0034, 0.0091, 0.014, and 0.0267
+eV, respectively. These results indicate that the incorporation
+of Cu into BST causes the EF to move below the valence band
+maxima, giving rise to the shifting of peak S to a high
+temperature. Figure 5e shows the Pisarenko plots (S vs nc) of
+the BSTCux samples. The eﬀective mass increased with the
+incorporation of Cu into bare BST, mainly owing to the
+Figure 5. Temperature-dependent electronic transport coeﬃcients of BSTCux (x = 0, 0.03, 0.05, and 0.07) samples: (a) σ, (b) nc, (c) μc, (d) S, (e)
+Pisarenko plots (S vs nc), and (f) S2σ.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+F
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 7 ---
+signiﬁcant increase of nc, although nonparabolic eﬀects are
+expected in BiSbTe compounds at high doping levels44 and
+change of electronic structure, as listed in Table 1. The actual
+Seebeck coeﬃcient is improved for the BSTCu0.05 and
+BSTCu0.07 samples compared with the theoretical Seebeck
+coeﬃcient of BST shown by the black dotted line (Figure 5e).
+The doping of Cu improves m*, which may possibly limit the
+loss of S.
+Figure 5f shows the temperature-dependent power factor
+(PF) of the BSTCux large-size bulk samples. The power factor
+is improved in the entire temperature range (300−500 K) by
+Cu doping to BST materials and reached a maximum of 3.79 ×
+10−3 W/m K2 at 350 K for BSTCu0.07. It is worth noting that
+the PF values are quickly decreased for the BST sample while
+the Cu-doped BST materials exhibited stable PF until 375 K
+and then gradually decreased with increasing temperature.
+These results encouraged that Cu doping is an eﬃcient way to
+obtain stable and high power factor in BST materials by
+controlling carrier transportation.
+To validate the reliability of the large-scale bulk sample, we
+made measurements at four diﬀerent places (top: center (A)
+and edge (B); bottom: center (C) and edge (D)), as shown in
+Figure S1. The ﬁndings imply that S and σ are similar at A, B,
+and D positions, while the C portion results showed slight
+deviation (Figure S1a,b). However, the ultimate power factor
+values measured at diﬀerent portions are approximately similar
+within an error range of ±5%, which encouraged that large-
+scale bulk samples robust at various places could be useful in
+commercial power generation and refrigeration.
+Figure 6a displays the total thermal conductivity (κtot) as a
+function of temperature for the BSTCux large-size bulk
+samples. The κtot values of all samples decrease ﬁrst followed
+by an increase with increasing temperature. Moreover, the κtot
+at 300 K increased with the addition of Cu but decreased at
+high temperatures compared with that of the BST. To
+understand the behavior of Cu doping eﬀect on BST, the
+electronic (κel), lattice (κL), and bipolar (κbi) contributions to
+κtot are estimated. The κel value is assessed by assuming the
+Wiedemann−Franz law (κel = LσT, where L is the Lorenz
+number). The Lorenz numbers are estimated based on the
+SPB model corresponding to the following equations42,43
+(
+)
+(
+)
+(
+)
+(
+)
+L
+k
+e
+F
+F
+F
+F
+( )
+( )
+( )
+( )
+B
+2
+7
+2
+5/2
+3
+2
+1/2
+5
+2
+3/2
+3
+2
+1/2
+2
+i
+k
+jjjj
+y
+{
+zzzz
+i
+k
+jjjjjjjjj
+y
+{
+zzzzzzzzz
+λ
+η
+λ
+η
+λ
+η
+λ
+η
+=
++
++
+−[
++
++
+]
+λ
+λ
+λ
+λ
++
++
++
++
+(5)
+The estimated Lorenz numbers are shown in Figure S2. The κel
+value largely increased on the entire temperature with
+increasing Cu content ascribed to the signiﬁcant increase of
+σ due to the increase of nc (Figure 6b).
+Table 1. Room-Temperature Relative Density, Carrier
+Concentration (nc), Mobility (μc), Reduced Fermi Energy,
+and Carrier Eﬀective Mass (m*) of the BSTCux (x = 0, 0.03,
+0.05, and 0.07) Samples
+sample
+relative density
+(%)
+nc
+(1019/cm3)
+μc
+(cm2/V s)
+η
+m*/m0
+BST
+99.22
+1.176
+317.35
+−0.13
+0.77
+BSTCu0.03
+99.07
+1.738
+317.29
+0.35
+0.78
+BSTCu0.05
+99.95
+2.502
+314.14
+0.54
+0.91
+BSTCu0.07
+99.72
+3.179
+309.54
+1.03
+0.85
+Figure 6. Temperature-dependent thermal transport parameters of BSTCux (x = 0, 0.03, 0.05, and 0.07 wt %) samples: (a) κtot, (b) κel, (c) κL, and
+(d) bipolar thermal conductivity (κbi).
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+G
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 8 ---
+The Umklapp phonon scattering is dominated above the
+Debye temperature (160 K) in BiSbTe-based materials and κL
+is inversely proportional to T according to κL = aT−1 + b.39
+The κL value is ﬁrst calculated by subtracting κel from κtot by
+neglecting the intrinsic excitation. Later, the absolute κL at
+above the intrinsic excitation is evaluated with extrapolating
+the calculated κL to higher temperatures using κL = aT−1 + b.
+As displayed in Figure 6c, the inclusion of Cu into BST leads
+to a signiﬁcant reduction in κL compared to BST, which is
+consistent with the literature.7,45 The reduction of κL is
+attributed to intensiﬁed phonon scattering by mixed grain
+structure and point defect scattering.8 The κbi value is
+calculated by the following expression: κbi = κtot −κel −κL.
+Figure 6d displays the temperature-dependent κbi of BSTCux
+bulk samples. The calculated κbi values at 300 K for all of the
+samples are small, indicating that the intrinsic excitation is
+weak, while increasing the temperature increased κbi, which is
+ascribed to thermal excitation of electron−hole pairs across the
+band gap, which induces extra heat. It can be observed that the
+κbi of the Cu-doped BST samples are signiﬁcantly lesser than
+that of undoped BST. For instance, the maximum κbi of 0.51 W
+m−1 K−1 at 500 K for BST is suppressed by 73% for the
+BSTCu0.07 sample (0.14 W m−1 K−1) because of the high nc.
+These outcomes reveal that thermal contribution occurring
+from the bipolar eﬀect is remarkably suppressed by the
+inclusion of Cu into BST. Therefore, the κtot for Cu-doped
+BST samples becomes larger at room temperature, but above
+400 K, it decreased.
+Figure 7a displays the ﬁgure of merit (ZT) of the BSTCux
+large-size bulk samples as a function of temperature. The
+undoped BST sample demonstrated a peak ZT of 1.02 at 300
+K and then quickly decreased with increasing temperature.
+However, Cu-doped samples showed higher values in the wide
+range of 350−500 K, which is appropriate for stable power
+generation. The enhanced S2σ and reduced minimum κtot at
+elevated temperature by eﬀective inhibition of κbi leads to a
+peak ZT of ∼1.31 at 425 K for BSTCu0.05, which is signiﬁcantly
+larger than the undoped BST sample. The achieved ZT values
+are signiﬁcantly higher or comparable with the previously
+reported Cd-doped BST samples fabricated by ingot + HP,45
+Ca-doped BST samples by ingot + SPS,46 Pb-doped
+Bi0.52Sb1.48Te3 fabricated by ingot + SPS,47 and Cu-doped
+BST samples by utilizing MS + SPS.8 However, the powder
+samples in the literature are compacted with a small diameter
+graphite molds in the range of 10−20 mm. In addition, the
+average ZT values are obtained by the following equation34
+ZT
+Z T
+T
+T
+T
+T
+( )d
+2
+T
+T
+ave
+c
+h
+c
+h
+∫
+=
+Δ
++
+(6)
+where ΔT is the temperature diﬀerence between Th and Tc, Th
+is the hot-side temperature, and Tc is the cold-side temper-
+ature. As presented in Figure 7b, the ZTave value of Cu-doped
+samples is more than unity in the range of 300−500 K, and a
+high ZTave of 1.24 was exhibited by the BSTCu0.03 sample,
+which is considerably greater than the bare BST and is also
+higher than previously reported results of other doped BST
+samples.8,37,39
+3.3. Mechanical Properties. For module fabrication,
+mechanical stability is also an important parameter for
+enduring the lifetime of modules. Generally, thermoelectric
+modules recover the waste heat under a cyclic temperature
+gradient, which severely undergoes thermal shock and stress.
+Thus, poor mechanical properties of the materials lead to crack
+Figure 7. Temperature-dependent (a) dimensionless ﬁgure of merit (ZT), (b) ZTave obtained in the range of 300−500 K, and (c) typical stress−
+strain curves for the BSTCux (x = 0, 0.03, 0.05, and 0.07 wt %) samples measured under uniaxial compressive loading. (d) Compressive strength of
+BSTCux samples compared with BiSbTe-based materials fabricated by diﬀerent processes.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+H
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 9 ---
+generation or failure of the device, which limits commercial
+applications.32,48 Figure 7c displays the stress−strain curves of
+BSTCux large-size bulk samples measured under uniaxial
+compressive loading. It can be observed that the curves for all
+of the samples exhibited a linear elastic regime indicating the
+brittle fracture features. The ultimate compressive strength
+slightly decreased with the addition of Cu into the BST sample
+compared with that of bare BST. The maximum compressive
+strength of large-size bulk samples manufactured by the WA-
+SPS process is measured as 102, 93, 90, and 98 MPa for BST,
+BSTCu0.03, BSTCu0.05, and BSTCu0.07, respectively. Figure 7d
+shows the compressive strength of BSTCux samples compared
+with BiSbTe-based materials fabricated by diﬀerent processes.
+It can be observed that the compressive strength of BSTCux
+samples is higher than the BST samples produced by casting,
+zone melting (ZM),49 gas atomization combined with SPS
+(GA-SPS),50 thermally induced ﬂash synthesis followed by
+plasma-activated sintering (TIFS-PAS),30 thermal explosion
+reaction with SPS (TER-SPS),51 and selective laser melting
+(SLM)2 but lower than the compressive strength of
+Bi0.5Sb1.5Te3 samples obtained using melt spinning combined
+with SPS (MS−SPS).48 The Vickers hardness values of BST,
+BSTCu0.03, BSTCu0.05, and BSTCu0.07 are about 65, 60, 61, and
+64 Hv, respectively, which are signiﬁcantly higher than zone-
+melted samples.22 Moreover, the bending strength of the bulk
+samples is slightly decreased from 49 MPa for BST to 48, 45,
+and 39 MPa for BSTCu0.03,BSTCu0.05, and BSTCu0.07,
+respectively. However, the achieved bending strength is higher
+than that of the samples synthesized by the ZM method.22
+These excellent mechanical properties of BSTCux alloys are
+due to the mixture of ﬁne and coarse grains. The outstanding
+mechanical and thermoelectric properties of large-size BSTCux
+bulk samples synthesized by WA-SPS are well adapted to the
+manufacture of thermoelectric modules for commercial
+applications.
+3.4. Module Performance. To take the unique advantage
+of the WA-SPS process, thermoelectric modules are manufac-
+tured using large-size homogeneous BSTCux bulk samples to
+Table 2. Room-Temperature Transport Coeﬃcients and Leg Sizes of n-Type and p-Type Materials for the Manufacture of
+Thermoelectric Modules
+sample
+composition
+S (μV/K)
+σ (Ω−1cm−1)
+S2σ (10−3 W/m K2)
+leg size (mm3)
+n-type
+commercial Bi2Te2.5Se0.5
+−180
+1180
+3.827
+1.73 × 1.73 × 1.0
+p-type
+BSTCu0.05
+174
+1191
+3.590
+BSTCu0.07
+149
+1783
+3.711
+Figure 8. (a) Manufacturing process of thermoelectric modules. (b, c) Current−voltage and output power curves obtained with various
+temperature diﬀerences across the modules of BSTCu0.05 and BSTCu0.07. (d, e) Cooling performance and generated output power of the modules
+when the temperature diﬀerence increased to 200 K.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+I
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 10 ---
+assure the possibility of commercialization. The assembled
+module has a total of 127 pairs of p−n-type legs based on
+BiSbTe-based materials. The p-type leg materials were
+synthesized by the WA-SPS process and commercialized N-
+type Bi2Te2.5Se0.5 materials used as N-type leg in the module.
+The room-temperature TE properties of commercialized n-
+type materials are shown in Table 2.
+The S and σ values of n-type leg are about −180 μV/K and
+1180 Ω−1cm−1, respectively. As we discussed earlier, the
+eﬃcient thermoelectric module requires a balance of thermal
+ﬂow and electric current between p-type and n-type legs.
+Among the properties of fabricated large-size BSTCux bulks,
+the properties of the BSTCu0.05 sample well matched with
+electrical transport coeﬃcients of n-type materials. Therefore,
+we have fabricated thermoelectric modules using BSTCu0.05
+and BSTCu0.07 samples, and the manufacturing process and a
+photograph of the module are shown in Figure 8a. The
+current−voltage and output power curves obtained with
+various temperature diﬀerences across the modules of
+BSTCu0.05 and BSTCu0.07 are presented in Figure 8b,c.
+The cooling performance of the two modules is shown in
+Figure 8d, which is collected at the cold side of the module at
+an applied current in the range of 0−10 A. Both modules
+exhibited lower temperatures on the cold side with increasing
+applied current. The BSTCu0.05 module performed below
+−19.4 °C from its initial temperature of 23 °C on the cold side
+of the module, while the BSTCu0.07 module showed −17 °C.
+The outstanding cooling performance of the BSTCu0.05
+module is not only having a higher ZT but also well-balanced
+electrical characteristics between p-type and n-type materials.
+Figure 8e shows the power output generated by the two
+modules when the applied temperature gradient. It can be
+observed that the output power of a thermoelectric module is
+increased with an increasing temperature gradient between the
+cold and hot sides of the module. As the temperature
+diﬀerence increased to 200 K across the BSTCu0.05 module,
+the open-circuit voltage of 3.6 V leads to a maximum output
+power of 6.91 W. For the BSTCu0.07 module, the open-circuit
+voltage and the maximum output power reached 3.5 V and
+6.84 W, respectively. The power generation performance of
+both modules is almost same regardless of the temperature
+gradient. According to the previous reports, the best
+thermoelectric properties at temperatures higher than 100 °C
+are required for eﬃcient power generation. Therefore, unlike
+cooling performance, it is expected that the diﬀerence in
+thermoelectric properties between the BSTCu0.05 and
+BSTCu0.07 samples at elevated temperatures are relatively
+small compared to the values at room temperature, and
+Figure 9. Diﬀerence of temperature on the thermoelectric module with diﬀerent applied voltages: (a) 0 V, (b) 15 V, (c) −15 V, and (d) 15 V; (e)
+module performance under cyclic temperature; and (f) impedance variation after one-cycle test.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+J
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 11 ---
+therefore both modules exhibited similar power generation.
+However, the maximum output power of the BSTCu0.05
+module is superior to commercial ZM,5 BST + ZnTe,5 and
+BST + Cd7-based modules.
+3.4.1. Module Reliability Evaluation Tests for Mass
+Production. To further evaluate the reliability of the
+BSTCu0.05 module for mass production, several reliability
+tests have been performed. The most reliable evaluation tests
+are the thermal shock test, temperature cycle test, vibration
+test, voltage application cycle test, high-temperature storage
+test, and short-time overload test. All of the tests are described
+in detail in the Supporting Information (Table S1). For the
+ﬁrst time, the thermal imaging evaluation test is conducted at
+50−60% relative humidity. The reliability is evaluated by
+checking the uniformity of the temperature distribution of the
+TE module using a thermal imaging camera. Figure 9a−d
+shows the images captured by applying diﬀerent voltages
+during thermal image evaluation. It can be observed in Figure
+9a that the temperature at three diﬀerent positions is similar by
+employing 0 V. When the temperature distribution is measured
+by employing a voltage of 0−15 V, the module showed the
+smallest temperature diﬀerence. While applying voltages of 15
+to −15 V and −15 to 15 V, the module exhibited temperature
+deviations at diﬀerent positions. The thermoelectric module is
+under severe temperature change from −20 to 120 °C and
+then decreased to −20 °C (Figure 9e). This is repeated ﬁve
+times as one cycle, and then the variation in resistance and Z
+value of the thermoelectric module is measured. The module
+exhibited 1.33 and −0.96% variations in resistance and Z,
+respectively (Table S1). It is conﬁrmed that the resistance and
+Z value changed within the rate of ±2%. Figure 9f shows the
+resistance of the thermoelectric module by heating or cooling
+at both ends of the module. The resistance was measured from
+room temperature to 90 and −20 °C. The result of the
+resistance test is comparable with the result of the resistance
+value measured through a Z-meter.
+Based on the reliability evaluation results of the module
+under severe thermal shock, temperature cycle, vibration,
+excessive voltage, high-temperature preservation, and short-
+time overload, the variations of resistance and Z value are
+within ±5% and ±3%, respectively. These stable and uniform
+properties of the modules could be useful for mass market
+applications.
+These results strongly suggest that water atomization (WA)
+combined with the SPS process is a promising approach for
+BiSbTe-based alloys with outstanding mechanical, thermo-
+electric, and module properties, which could be used in the
+miniaturization of eﬃcient thermoelectric modules for
+commercial applications.
+4. CONCLUSIONS
+In this work, p-type BSTCux (x = 0, 0.03, 0.05, and 0.07)
+materials are prepared by a rapid solidiﬁcation single-step
+water atomization process. The alloy powder is consolidated
+into a large-scale bulk (500 g) with a diameter of 50 mm and a
+thickness of about 40 mm thick samples by SPS. We
+systematically investigate the role of Cu in the electron and
+thermal transport properties of BST alloys. The inclusion of
+Cu into BST greatly boosts the carrier concentration, leading
+to a signiﬁcant increase in electrical conductivity, and inhibits
+the bipolar thermal conductivity by 73%. Consequently, the
+peak ZT is shifted to the mid-temperature range and obtained
+a maximum of ∼1.31 at 425 K and a ZTave value of 1.24 from
+300 to 500 K for the BSTCu0.05 sample, which are considerably
+greater than those of the bare BST sample. Moreover, the
+maximum compressive mechanical strength of large-size bulk
+samples manufactured by the WA-SPS process is measured as
+102 MPa, which is substantially greater than commercial zone
+melting samples. The module fabricated with the WA-SPS-
+synthesized BSTCu0.05 material achieved an outstanding
+cooling performance (−19.4 °C), and a maximum output
+power of 6.91 W is generated when the temperature diﬀerence
+increased to 200 K across the module. Due to the unique
+advantages of water atomization (WA), it serves as an eﬃcient
+approach for large-scale economically viable production of
+BiSbTe materials. This result proves that the BSTCux samples
+are eminently suitable for the fabrication of industrial
+thermoelectric modules.
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsami.1c23736.
+Temperature-dependent Seebeck coeﬃcient (S), elec-
+trical conductivity (σ), and power factor (PF) measured
+at diﬀerent positions of the large-size bulk (50 mm)
+sample of BSTCu0.05; TE properties measurement
+positions on the large-size bulk sample (Figure S1);
+temperature-dependent Lorenz number (L) for the
+BSTCux (x = 0, 0.03, 0.05, and 0.07 wt %) samples
+(Figure S2); and module reliability evaluation tests
+thermal shock test, temperature cycle test, vibration test,
+voltage application test, high-temperature preservation
+test, and short-time overload test (Table S1) (PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+Soon-Jik Hong −Division of Advanced Materials Engineering
+and Center for Advanced Materials and Parts of Powder,
+Kongju National University, Cheonan 330-717
+Chungcheongnam-do, Republic of Korea;
+orcid.org/0000-
+0003-1293-6538; Email: hongsj@kongju.ac.kr
+Authors
+Chul-hee Lee −Division of Advanced Materials Engineering
+and Center for Advanced Materials and Parts of Powder,
+Kongju National University, Cheonan 330-717
+Chungcheongnam-do, Republic of Korea; Metal & Ceramics
+Team, Metal, Parts and Equipment Industry Department,
+Korea Evaluation Institute of Industrial Technology (KEIT),
+Daegu 701-300, Republic of Korea
+Peyala Dharmaiah −Division of Advanced Materials
+Engineering and Center for Advanced Materials and Parts of
+Powder, Kongju National University, Cheonan 330-717
+Chungcheongnam-do, Republic of Korea
+Dong Hwan Kim −Division of Nanotechnology, Daegu
+Gyeongbuk Institute of Science and Technology (DGIST),
+Daegu 42988, Republic of Korea
+Duck Ki Yoon −R&D Center, Jeong Kwan Co., Ltd.,
+Yangsan-si 50581 Gyeongsangnam-do, Republic of Korea
+Tae Hoon Kim −R&D Center, Jeong Kwan Co., Ltd.,
+Yangsan-si 50581 Gyeongsangnam-do, Republic of Korea
+Sung Ho Song −Division of Advanced Materials Engineering
+and Center for Advanced Materials and Parts of Powder,
+Kongju National University, Cheonan 330-717
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+K
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 12 ---
+Chungcheongnam-do, Republic of Korea;
+orcid.org/0000-
+0002-3685-0184
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsami.1c23736
+Author Contributions
+⊥C.-h.L. and P.D. contributed equally to this work.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This work was supported by the Korea Institute of Energy
+Technology Evaluation and Planning (KETEP) and was
+granted ﬁnancial resource from the Ministry of Trade, Industry
+& Energy, Republic of Korea (no. 20152020001210). Part of
+this work was supported by the National Research Foundation
+of Korea (NRF) grant funded by the Korea Government
+(MSIT) (2019R1A4A1026125). This work was also partly
+supported by the Korea Institute for Advancement of
+Technology (KIAT), and Ministry of Trade, Industry and
+Energy.
+■REFERENCES
+(1) Li, G.; He, J.; An, Q.; Morozov, S. I.; Hao, S.; Zhai, P.; Zhang,
+Q.; Goddard, W. A., III; Snyder, G. J. Dramatically reduced lattice
+thermal conductivity of Mg2Si thermoelectric material from nano
+twinning. Acta Mater. 2019, 169, 9−14.
+(2) Qiu, J.; Yan, Y.; Luo, T.; Tang, K.; Yao, L.; Zhang, J.; Zhang, M.;
+Su, X.; Tan, G.; Xie, H.; Kanatzidis, M. G.; Uher, C.; Tang, X. 3D
+printing of highly textured bulk thermoelectric materials: mechanically
+robust BiSbTe alloys with superior performance. Energy Environ. Sci.
+2019, 12, 3106.
+(3) Dharmaiah, P.; Nagarjuna, C.; Sharief, P.; Hong, S. J. Synergetic
+effects of co-dispersed Cu and insulating HfO2 nanoparticles enabled
+high thermoelectric figure of merit in Bi0.5Sb1.5Te3 composites. Appl.
+Surf. Sci. 2021, 556, No. 149783.
+(4) Qi, X.; Huang, Y.; Wu, D.; Jiang, B.; Zhu, B.; Xu, X.; Feng, J.; Jia,
+B.; Shu, Z.; He, J. Eutectoid nano-precipitates including remarkably
+enhanced thermoelectric performance in (Sn1‑xCdxTe)1‑y(Cu2Te)y. J.
+Mater. Chem. A 2020, 8, 2798.
+(5) Deng, R.; Su, X.; Hao, S.; Zheng, Z.; Zhang, M.; Xie, H.; Liu, W.;
+Yan, Y.; Wolverton, C.; Uher, C.; Kanatzidis, M. G.; Tang, X. High
+thermoelectric performance in Bi0.46Sb1.54Te3 nanostructured with
+ZnTe. Energy Environ. Sci. 2018, 11, 1520.
+(6) Fu, C.; Bai, S.; Liu, Y.; Tang, Y.; Chen, L.; Zhao, X.; Zhu, T.
+Realizing high figure of merit in heavy-band p-type half-Heusler
+thermoelectric materials. Nat. Commun. 2015, 6, No. 8144.
+(7) Hao, F.; Qiu, P.; Tang, Y.; Bai, S.; Xing, T.; Chu, H. S.; Zhang,
+Q.; Lu, P.; Zhang, T.; Ren, D.; Chen, J.; Shi, X.; Chen, L. High
+efficiency Bi2Te3-based materials and devices for thermoelectric
+power generation between 100 and 300 °C. Energy Environ. Sci. 2016,
+9, 3120.
+(8) Yoon, J. S.; Song, J. M.; Rahman, J. U.; Lee, S.; Seo, W. S.; Lee,
+K. H.; Kim, S.; Kim, H. S.; Kim, S.; Shin, W. H. High thermoelectric
+performance of melt-spun CuxBi0.5Sb1.5Te3 by synergetic effect of
+carrier tuning and phonon engineering. Acta Mater. 2018, 158, 289−
+296.
+(9) Banik, A.; Shenoy, U. S.; Saha, S.; Waghmare, U. V.; Biswas, K.
+High power factor and enhanced thermoelectric performance of
+SnTe-AgInTe2: Synergistic effect of resonance level and valence band
+convergence. J. Am. Chem. Soc. 2016, 138, 13068−13075.
+(10) Heremans, J. P.; Jovovic, V.; Toberer, E. S.; Saramat, A.;
+Kurosaki, K.; Charoenphakdee, A.; Yamanaka, S.; Snyder, G. J.
+Enhancement of thermoelectric efficiency in PbTe by distortion of the
+electronic density of states. Science 2008, 321, 554−557.
+(11) Fu, C. G.; Zhu, T. J.; Pei, Y. Z.; Xie, H. H.; Wang, H.; Snyder,
+G. J.; Liu, Y.; Liu, Y. T.; Zhao, X. B. High band degeneracy
+contributes to high thermoelectric performance in p-type Half-heusler
+compounds. Adv. Energy Mater. 2014, 4, No. 1400600.
+(12) Fu, C. G.; Zhu, T. J.; Liu, Y. T.; Xie, H. H.; Zhao, X. B. Band
+engineering of high performance p-type FeNbSb based half-Heusler
+thermoelectric materials for figure of merit ZT>1. Energy Environ. Sci.
+2015, 8, 216−220.
+(13) Li, C.; Ma, S.; Wei, P.; Zhu, W.; Nie, X.; Sang, X.; Sun, Z.;
+Zhang, Q.; Zhao, W. Magnetism-induced huge enhancement of the
+room-temperature thermoelectric and cooling performance of p-type
+BiSbTe alloys. Energy Environ. Sci. 2020, 13, 535−544.
+(14) Ma, S.; Li, C.; Wei, P.; Zhu, W.; Nie, X.; Sang, X.; Zhang, Q.;
+Zhao, W. High-pressure synthesis and excellent thermoelectric
+performance of Ni/BiTeSe magnetic nanocomposites. J. Mater.
+Chem. A 2020, 8, 4816−4826.
+(15) Fu, L. W.; Yin, M. J.; Wu, D.; Li, W.; Feng, D.; Huang, L.; He,
+J. Q. Large enhancement of thermoelectric properties in n-type PbTe
+via dual-site point defects. Energy Environ. Sci. 2017, 10, 2030−2040.
+(16) Kim, E. B.; Dharmaiah, P.; Lee, K. H.; Lee, C. H.; Lee, J. H.;
+Yang, J. K.; Jang, D. H.; Kim, D. S.; Hong, S. J. Enhanced
+thermoelectric properties of Bi0.5Sb1.5Te3 composites with in-situ
+formed senarmontite Sb2O3 nanophase. J. Alloys Compd. 2019, 777,
+703−711.
+(17) Biswas, K.; He, J.; Blum, I. D.; Wu, C. I.; Hogan, T. P.;
+Seidman, D. N.; Dravid, V. P.; Kanatzidis, M. G. High-performance
+bulk thermoelectrics with all-scale hierarchical architectures. Nature
+2012, 489, 414−418.
+(18) Zhao, L. D.; Hao, S.; Lo, S. H.; Wu, C. I.; Zhou, X.; Lee, Y.; Li,
+H.; Biswas, K.; Hogan, T. P.; Uher, C.; Wolverton, C.; Dravid, V. P.;
+Kanatzidis, M. G. High thermoelectric performance via hierarchical
+compositionally alloyed nanostructures. J. Am. Chem. Soc. 2013, 135,
+7364−7370.
+(19) Carmo, J. P.; Silva, M. F.; Ribeiro, J. F.; Wolffen, R. F.; Alpuim,
+P.; Rocha, J. G.; Goncalves, L. M.; Correia, J. H. Digitally-controlled
+array of solid-state micro coolers for use in surgery. Microsyst. Technol.
+2011, 17, 1283−1291.
+(20) Bensaid, S.; Brignone, M.; Ziggiotti, A.; Specchia, S. High
+efficiency thermo-electric power generator. Int. J. Hydrogen Energy
+2012, 37, 1385−1398.
+(21) Sokolov, O. B.; Skipidarov, S. Y.; Duvankov, N. I. The variation
+of the equilibrium of chemical reactions in the process of
+(Bi2Te3)(Sb2Te3)(Sb2Se3) crystal growth. J. Cryst. Growth 2002,
+236, 181−190.
+(22) Xu, Z. J.; Hu, L. P.; Ying, P. J.; Zhao, X. B.; Zhu, T. J. Enhanced
+thermoelectric and mechanical properties of zone melted p-type
+(Bi,Sb)2Te3 thermoelectric materials by hot deformation. Acta Mater.
+2015, 84, 385−392.
+(23) Miura, S.; Sato, Y.; Fukuda, K.; Nishimura, K.; Ikeda, K.
+Texture and thermoelectric properties of hot-extruded Bi2Te3
+compound. Mater. Sci. Eng. A 2000, 277, 244−249.
+(24) Poudel, B.; Hao, Q.; Ma, Y.; Lan, Y.; Minnich, A.; Yu, B.; Yan,
+X.; Wang, D.; Muto, A.; Vashaee, D.; Chen, X.; Liu, J.; Dresselhaus,
+M. S.; Chen, G.; Ren, Z. High-thermo electric performance of
+nanostructured bismuth antimony telluride bulk alloys. Science 2008,
+320, 634−638.
+(25) Cai, B.; Zhuang, H.-L.; Cao, Q.; Hu, H.; Dong, J.; Asfandiyar;
+Li, J.-F. Practical high-performance (Bi,Sb)2Te3-Based thermoelectric
+nanocomposites fabricated by nanoparticle mixing and scrap
+recycling. ACS Appl. Mater. Interfaces 2020, 12, 16426−16435.
+(26) Xie, W.; He, J.; Kang, H. J.; Tang, X.; Zhu, S.; Laver, M.; Wang,
+S.; Copley, J. R.; Brown, C. M.; Zhang, Q.; Tritt, T. M. Identifying the
+specific nanostructures responsible for the high thermoelectric
+performance of (Bi, Sb)2Te3 nano composites. Nano Lett. 2010, 10,
+3283−3289.
+(27) Kim, S. I.; Lee, K. H.; Mun, H. A.; Kim, H. S.; Hwang, S. W.;
+Roh, J. W.; Yang, D. J.; Shin, W. H.; Li, X. S.; Lee, Y. H.; Snyder, G. J.;
+Kim, S. W. Dense dislocation arrays embedded in grain boundaries for
+high-performance bulk thermoelectrics. Science 2015, 348, 109.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+L
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 13 ---
+(28) Zheng, G.; Su, X.; Li, X.; Liang, T.; Xie, H.; She, X.; Yan, Y.;
+Uher, C.; Kanatzidis, M. G.; Tang, X. Toward high-thermoelectric-
+performance large-size nanostructured BiSbTe alloys via optimization
+of sintering-temperature distribution. Adv. Energy Mater. 2016, 6,
+No. 1600595.
+(29) Yu, Y.; He, D. S.; Zhang, S.; Mirédin, O. C.; Schwarz, T.;
+Stoffers, A.; Wang, X. Y.; Zheng, S.; Zhu, B.; Scheu, C.; Wu, D.; He, J.
+Q.; Wuttig, M.; Huang, Z. Y.; Zu, F. Q. Simultaneous optimization of
+electrical and thermal transport properties of Bi0.5Sb1.5Te3 thermo-
+electric alloy by twin boundary engineering. Nano Energy 2017, 37,
+203−213.
+(30) Zheng, G.; Su, X.; Xie, H.; Shu, Y.; Liang, T.; She, X.; Liu, W.;
+Yan, Y.; Zhang, Q.; Uher, C.; Kanatzidis, M. G.; Tang, X. High
+thermoelectric performance of p-BiSbTe compounds prepared by
+ultra-fast thermally induced reaction. Energy Environ. Sci. 2017, 10,
+2638−2652.
+(31) Hu, L.; Zhu, T.; Liu, X.; Zhao, X. Point defect engineering of
+high-performance bismuth-telluride-based thermoelectric materials.
+Adv. Funct. Mater. 2014, 24, 5211−5218.
+(32) Dharmaiah, P.; Lee, C. H.; Song, G.; Hong, S. J. Mechanical
+and thermoelectric properties of environment friendly higher
+manganese silicide fabricated using water atomization and spark
+plasma sintering. Intermetallics 2020, 119, No. 106705.
+(33) Kim, H. S.; Liu, W.; Ren, Z. Efficiency and output power of
+thermoelectric module by taking into account corrected Joule and
+Thomson heat. J. Appl. Phys. 2015, 118, 115103−115110.
+(34) Kim, H. S.; Liu, W.; Chen, G.; Chu, C. W.; Ren, Z. Relationship
+between thermoelectric thermoelectric figure of merit and energy
+conversion efficiency. Proc. Natl. Acad. Sci. U.S.A. 2015, 112, 8205−
+8210.
+(35) Kim, E. B.; Dharmaiah, P.; Shin, D.; Lee, K. H.; Hong, S. J.
+Enhanced thermoelectric performance through carrier scattering at
+spherical nanoparticles in Bi0.5Sb1.5Te3/Ta2O5composites. J. Alloys
+Compd. 2017, 703, 614−623.
+(36) Lee, J. K.; Park, S. D.; Kim, B. S.; Oh, M. W.; Cho, S. H.; Min,
+B. K.; Lee, H. W.; Kim, M. H. Control of thermoelectric properties
+through the addition of Ag in the Bi0.5Sb1.5Te3 alloy. Electron. Mater.
+Lett. 2010, 6, 201−207.
+(37) Qin, H.; Xie, L.; Zhang, Z.; Qin, D.; Guo, F.; Cai, W.; Zhang,
+Q.; Sui, J. Rare earth ytterbium enhanced thermoelectric properties of
+p-type Bi0.5Sb1.5Te3. Appl. Phys. Lett. 2019, 114, No. 123901.
+(38) Kim, H. S.; Lee, K. H.; Yoo, J.; Youn, J.; Roh, J. W.; Kim, S. I.;
+Kim, S. W. Effect of substitutional Pb doping on bipolar and lattice
+thermal conductivity in p-type Bi0.48Sb1.52Te3. Materials 2017, 10, 763.
+(39) Qin, H.; Liu, Y.; Zhang, Z.; Wang, Y.; Cao, J.; Cai, W.; Zhang,
+Q.; Sui, J. Improved thermoelectric performance of p-type
+Bi0.5Sb1.5Te3 through Mn doping at elevated temperature. Mater.
+Today Phys. 2018, 6, 31−37.
+(40) Kim, H.; Lee, J. K.; Park, S. D.; Ryu, B.; Lee, J. E.; Kim, B. S.;
+Min, B. K.; Joo, S. J.; Lee, H. W.; Cho, Y. R. Enhanced thermoelectric
+properties and development of nanotwins in Na-doped Bi0.5Sb1.5Te3
+alloy. Electron. Mater. Lett. 2016, 12, 290−295.
+(41) Lim, Y. S.; Song, M.; Lee, S.; An, T. H.; Park, C.; Seo, W. S.
+Enhanced thermoelectric properties and their controllability in p-type
+(BiSb)2Te3 compounds through simultaneous adjustment of charge
+and thermal transports by Cu incorporation. J. Alloys Compd. 2016,
+687, 320−325.
+(42) Du, Z. L.; Zhu, T. J.; Chen, Y.; He, J.; Gao, H. L.; Jiang, G. Y.;
+Tritt, T. M.; Zhao, X. B. Roles of interstitial Mg in improving
+thermoelectric properties of Sb-doped Mg2Si0.4Sn0.6 solid solutions. J.
+Mater. Chem. 2012, 22, 6838−6844.
+(43) Pei, Y.; May, A. F.; Snyder, G. J. Self-tuning the carrier
+concentration of PbTe/Ag2Te composites with excess Ag for high
+thermoelectric performance. Adv. Energy Mater. 2011, 1, 291−296.
+(44) Köhler, H. Non-parabolicity of the highest valence band of
+Bi2Te3 from Shubnikov-de Hass effect. Phys. Status Solidi B 1976, 74,
+591.
+(45) Wei, Z.; Li, Z.; Luo, P.; Zhang, J.; Luo, J. Simultaneously
+increased carrier concentration and mobility in p-type Bi0.5Sb1.5Te3
+throng Cd doping. J. Alloys Compd. 2020, 830, No. 154625.
+(46) Muzaffar, M. U.; Zhu, B.; Yang, Q.; Zhou, Y.; Zhang, S.; Zhang,
+Z.; He, J. Suppressing bipolar effect to broadening the optimum range
+of thermoelectric performance for p-type bismuth telluride-based
+alloys via calcium doping. Mater. Today Phys. 2019, 9, No. 100130.
+(47) Kim, K.; Kim, G.; Lee, H.; Lee, K. H.; Lee, W. Band
+engineering and tuning thermoelectric transport properties of p-type
+Bi0.52Sb1.48Te3 by Pb doping for low-temperature power generation.
+Scr. Mater. 2018, 145, 41−44.
+(48) Zheng, Y.; Zhang, Q.; Su, X.; Xie, H.; Shu, S.; Chen, T.; Tan,
+G.; Yan, Y.; Tang, X.; Uher, C.; Snyder, G. J. Mechanically robust
+BiSbTe alloys with superior thermoelectric performance: A case study
+of stable hierarchical nanostructured thermoelectric materials. Adv.
+Energy Mater. 2015, 5, No. 1401391.
+(49) Zheng, Y.; Xie, H.; Shu, S.; Yan, Y.; Li, H.; Tang, X. High-
+temperature mechanical and thermoelectric properties of p-type
+Bi0.5Sb1.5Te3 commercial zone melting ingots. J. Electron. Mater. 2014,
+43, 2017−2022.
+(50) Park, K.; Dharmaiah, P.; Kim, H. S.; Hong, S. J. Investigation of
+microstructure and thermoelectric properties at different positions of
+large diameter pellets of Bi0.5Sb1.5Te3 compound. J. Alloys Compd.
+2017, 692, 573−582.
+(51) Qiu, J.; Yan, Y.; Xie, H.; Luo, T.; Xia, F.; Yao, L.; Zhang, M.;
+Zhu, T.; Tan, G.; Su, X.; Wu, J.; Uher, C.; Jiang, H.; Tang, X.
+Achieving superior performance in thermoelectric Bi0.4Sb1.6Te3.72 by
+enhancing texture and inducing high-density line defects. Sci. China
+Mater. 2021, 64, 1507−1520.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.1c23736
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX−XXX
+M
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​8/​10394/​4553553/​am1c23736.​pdf by BEIHANG UNIV user on 21 December 2026

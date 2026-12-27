@@ -1,0 +1,53 @@
+{
+  "pdf_files": 53,
+  "unique_hashes": 53,
+  "page_mismatch": [],
+  "doi_not_found_on_first_page": [
+    "P007",
+    "P008",
+    "P014",
+    "P024",
+    "P096",
+    "P222"
+  ],
+  "doi_absent": [
+    "P007",
+    "P222"
+  ],
+  "neither_title_nor_doi": [],
+  "matched_ids": [
+    "P001",
+    "P007",
+    "P008",
+    "P051",
+    "P129",
+    "P179",
+    "P202",
+    "P205",
+    "P211",
+    "P214",
+    "P245",
+    "P248",
+    "P250",
+    "P252",
+    "P278",
+    "P287"
+  ],
+  "rt_gain": 11.812871657702338,
+  "peak_same_papers": 23.14012458333448,
+  "triple_ids": [
+    "P007",
+    "P179",
+    "P205",
+    "P211",
+    "P214",
+    "P245",
+    "P248",
+    "P250"
+  ],
+  "exact_signed_rank_p": {
+    "RT_vs_peak": 0.0390625,
+    "RT_vs_avg": 0.078125,
+    "peak_vs_avg": 0.3125
+  }
+}

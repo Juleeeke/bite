@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">3686</journal-id><journal-id journal-id-type="pmc-domain">acsomega</journal-id><journal-title-group><journal-title>ACS Omega</journal-title><abbrev-journal-title>ACS Omega</abbrev-journal-title></journal-title-group><publisher><publisher-name>American Chemical Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6648560</article-id><article-id pub-id-type="pmcaid">6648560</article-id><article-id pub-id-type="pmcaiid">6648560</article-id><article-id pub-id-type="pmid">31460027</article-id><article-id pub-id-type="doi">10.1021/acsomega.9b00551</article-id><title-group><article-title>Highly Effective GeNi Alloy Contact Diffusion Barrier
+for BiSbTe Long-Term Thermal Exposure</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Song</surname><given-names initials="E">Erdong</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Swartzentruber</surname><given-names initials="BS">Brian S</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Koripella</surname><given-names initials="CR">Chowdary R</given-names></name><xref ref-type="aff" rid="aff3">§</xref></contrib><contrib><name name-style="western"><surname>Martinez</surname><given-names initials="JA">Julio A</given-names></name><xref ref-type="aff" rid="aff4">∥</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="aff1"><label>†</label>Department
+of Chemical &amp; Materials Engineering, New Mexico State University, Las Cruces, New Mexico 88003, United States</aff><aff id="aff2"><label>‡</label>Center
+for Integrated Nanotechnologies, Sandia
+National Laboratories, Albuquerque, New Mexico 87185, United States</aff><aff id="aff3"><label>§</label>Sandia
+National Laboratories, Albuquerque, New Mexico 87185, United States</aff><aff id="aff4"><label>∥</label>Chemical
+and Chemical Technology Department, Bronx Community College, The City University of New York, Bronx, New York 10453, United States</aff><author-notes><fn id="cor1"><label>*</label><p>E-mail: <email>julio.martinez06@bcc.cuny.edu</email>.</p></fn></author-notes><pub-date><day>29</day><month>5</month><year>2019</year></pub-date><volume>4</volume><issue>5</issue><fpage>9376</fpage><page-range>9376–9382</page-range><pub-history><event event-type="pmc-release"><date><day>27</day><month>8</month><year>2019</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2019 American Chemical
+Society</copyright-statement><license><license-p>This is an open access article published under an ACS AuthorChoice <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/page/policy/authorchoice_termsofuse.html" ext-link-type="uri">License</ext-link>, which permits copying and redistribution of the article or any adaptations for non-commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao9b00551.pdf" content-type="pmc-pdf"><?cloudpmc-path 5033/6648560/2ce45e1e3ae4/ao9b00551.pdf?><?cloudpmc-bucket app?><?size 6129849?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="ao-2019-00551g_0008.jpg"><?cloudpmc-path blobs/5033/6648560/12608905840b/ao-2019-00551g_0008.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 536?><?original-width 666?><?scaled-height 536?><?scaled-width 666?></graphic><p>A GeNi alloy diffusion barrier for
+contacts on bismuth antimony
+telluride is proposed. Multiple gold contact diffusion barriers were
+tested at different thermal aging conditions in air and reducing atmospheres.
+Among all diffusion barriers, the GeNi alloy barrier shows the best
+performance for bulk samples with no substantial degradation of the
+contact resistance, no contact color change, and no change of thermoelectric
+properties. We observed <italic>D</italic><sub>Au–GeNi</sub> = (9.8 ± 2.7) × 10<sup>–20</sup> m<sup>2</sup>/s
+within the GeNi alloy barrier, which is 4 times smaller than <italic>D</italic><sub>Au–BiSbTe</sub>. The presence of the initial
+Ge layer also proves to be effective in reducing nickel diffusion
+yielding <italic>D</italic><sub>Ni–BiSbTe</sub> = (8.57 ±
+0.49) × 10<sup>–19</sup> m<sup>2</sup>/s. During GeNi
+alloy formation, Ge diffusion into BiSbTe produces GeTe, which apparently
+blocks the van der Waals gaps eliminating Au and Ni fast diffusion
+pathways. Thermal aging of BiSbTe nanowires shows that Au and Ni diffusion
+degrades the thermoelectric power factor, whereas the GeNi alloy barrier
+sample is mostly preserved. The GeNi alloy barrier is a reliable solution
+to long-term thermal applications of BiTe-based materials.</p></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2019 Feb 27; Accepted 2019 May 15; Collection date 2019 May 31.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><title>Introduction</title><p>BiTe- and BiSe-based materials have a
+unique crystal structure
+with large spacing between the group VIa (Te or Se) atoms along the <italic>c</italic>-axis direction because of bonding by relatively weak van
+der Waals forces. Bi<sub>2</sub>Te<sub>3</sub>,<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref5" ref-type="bibr">5</xref></sup> Bi<sub>2</sub>Se<sub>3</sub>,<sup><xref rid="ref3" ref-type="bibr">3</xref></sup> and Bi<sub><italic>x</italic></sub>Sb<sub>2–<italic>x</italic></sub>Te<sub>3</sub><sup><xref rid="ref4" ref-type="bibr">4</xref></sup> are examples of
+group V–VI materials containing van der Waals gaps. These materials
+are known as topological insulators<sup><xref rid="ref6" ref-type="bibr">6</xref>−<xref rid="ref8" ref-type="bibr">8</xref></sup> with great potential
+for thermoelectric applications.<sup><xref rid="ref3" ref-type="bibr">3</xref>,<xref rid="ref9" ref-type="bibr">9</xref>−<xref rid="ref12" ref-type="bibr">12</xref></sup> The stability and performance of electrical and thermal contacts
+for long-term thermoelectric applications are one of the most important
+topics for research and industrial devices. Gold is a desirable metal
+contact because of its chemical inertness and high electrical and
+thermal conductivities. However, a large contact resistivity (∼10<sup>–8</sup> to 10<sup>–9</sup> Ω m<sup>2</sup>)
+between Au and BiTe-based materials is reported.<sup><xref rid="ref13" ref-type="bibr">13</xref>,<xref rid="ref14" ref-type="bibr">14</xref></sup> This limitation is also observed for other common metal contacts
+such as Ag and Cu. In addition, these metals diffuse along the direction
+of the van der Waals gaps<sup><xref rid="ref15" ref-type="bibr">15</xref>−<xref rid="ref18" ref-type="bibr">18</xref></sup> limiting high temperature or thermal contact annealing
+applications.<sup><xref rid="ref19" ref-type="bibr">19</xref>−<xref rid="ref25" ref-type="bibr">25</xref></sup></p><p>Although Au solubility in BiTe-based materials is low, its
+fast
+diffusion causes material loss, resulting in contact degradation proportional
+to the operating temperature.<sup><xref rid="ref18" ref-type="bibr">18</xref></sup> BiSbTe
+and BiTe-based thermoelectrics have their largest dimensionless figure
+of merit (<italic>ZT</italic>) from 45 to 200 °C.<sup><xref rid="ref26" ref-type="bibr">26</xref>−<xref rid="ref29" ref-type="bibr">29</xref></sup> For example, nanocrystalline p-type Bi<sub><italic>x</italic></sub>Sb<sub>2–<italic>x</italic></sub>Te<sub>3</sub> has a peak <italic>ZT</italic> of 1.4 at 100 °C.<sup><xref rid="ref27" ref-type="bibr">27</xref></sup> To
+ensure the best thermoelectric performance, a large temperature gradient
+is preferred, so that the operating temperature at the hot end would
+be higher than the temperature at peak <italic>ZT</italic>. Thermoelectric
+devices operating at such a high temperature must have insignificant
+contact diffusion to be reliable in long-term applications.<sup><xref rid="ref19" ref-type="bibr">19</xref></sup></p><p>Contact diffusion barriers such as nickel
+and cobalt have been
+employed to prevent Au diffusion, but they are still permeable to
+Au, resulting in contact material loss and electrical contact degradation.<sup><xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref30" ref-type="bibr">30</xref>,<xref rid="ref31" ref-type="bibr">31</xref></sup> In fact, Ni strongly diffuses
+into BiTe-based materials,<sup><xref rid="ref30" ref-type="bibr">30</xref>,<xref rid="ref32" ref-type="bibr">32</xref></sup> so it is not a desirable
+choice for long-term high-temperature thermoelectric applications.
+In this work, a GeNi alloy barrier for Au contacts on BiSbTe is explored.
+We found that the GeNi alloy barrier does not alter the electrical
+contact characteristics and it preserves the contact appearance even
+after long-term thermal aging studies.</p><sec id="sec1.1" disp-level="2"><title>Experimental Methods</title><p>The electrical contact resistance
+for bulk samples was evaluated by the transfer length method<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>A). E-beam contact evaporation through a shadow mask was employed
+to make electrical contacts on Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> bulk polycrystalline samples. The diffusion barrier test
+was carried out by first evaporating the barrier material, immediately
+followed by 1000 nm Au evaporation. Ni (100 nm), W (100 nm), Ge (100
+nm), or Ge (80 nm)/Ni (100 nm) were tested as diffusion barriers.
+The Ge/Ni barrier was rapid thermal annealed (RTA) at 350 °C
+for 3 min in forming gas in order to produce a germanium–nickel
+alloy (GeNi).<sup><xref rid="ref34" ref-type="bibr">34</xref></sup> The resistances of the
+samples were measured right after contact deposition (the GeNi/Au
+sample was annealed at 350 °C for 3 min before resistance measurement)
+and kept at ambient conditions for 5 days. After that period, bulk
+samples were tested before and after thermal aging at 250 °C
+in forming gas (N<sub>2</sub> 95%, H<sub>2</sub> 5%) up to 5 h, or
+at 200 °C in air up to 2 weeks. The 5 day waiting period ensured
+that any contact resistivity change after thermal aging is the result
+of material diffusion rather than contact degradation due to ambient
+exposure. Energy-dispersive system (EDS) was carried out on an FEI
+dual-beam focused ion beam/scanning electron microscope and the atomic
+ratios were analyzed by EDAX genesis software. EDS concentration profile
+studies for thermally aged contacts were carried out on thermal-evaporated
+BiSbTe on silicon samples.</p><fig id="fig1" position="float"><?disp-level 3?><label>Figure 1</label><caption><p>(A) Optical image of a Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> bulk sample with Au contact pads. Inset:
+Representation of the transfer
+length characterization. (B) SEM image of the NW thermoelectric characterization
+platform. Right inset: BiSbTe NW with Ge/Ni/Au contacts. Left inset:
+Illustration of the top contact fabrication procedure. (C) EDS spectrum
+of bulk Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> sample. The
+Si, Na, Al, and K peaks are from glass substrate. (D) Resistances
+vs contact separation length for Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/Au samples before and after thermal aging in forming gas
+at 250 °C for 5 h. Solid lines represent the linear fitting of
+the data.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="ao-2019-00551g_0001.jpg"><?cloudpmc-path blobs/5033/6648560/fb7625650f06/ao-2019-00551g_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1162?><?original-width 1250?><?scaled-height 581?><?scaled-width 625?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2019-00551g_0001.gif"><?cloudpmc-path blobs/5033/6648560/e939900c7be6/ao-2019-00551g_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>For BiSbTe nanowires (NWs), we
+measured 4-probe electrical resistivity,
+contact resistivity, and Seebeck coefficient from 25 to 310 K to evaluate
+the influence of thermal aging for Au, Ni/Au, and GeNi/Au contacts.
+The thermoelectric measurement platform was patterned by a combination
+of photo- and electron-beam lithographies<sup><xref rid="ref35" ref-type="bibr">35</xref></sup> on a ⟨100⟩ silicon wafer with 1 μm thermal silicon
+dioxide on the surface. Contacts were patterned on the substrate by
+photolithography followed by the sequential deposition of 5 nm Cr
+and 50 nm Au. An e-beam lithography (EBL) procedure was carried out
+to pattern a thin line perpendicularly crossing the bottom contact
+lines of about 400 nm wide and 23 μm long for BiSbTe NW evaporation
+(<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>B left inset,
+blue line). After e-beam resist development, oxygen plasma at 30 W
+for 3 min was carried out, and the exposed gold contacts at the patterned
+regions were etched with I<sub>2</sub>/KI aqueous solution for 20
+s (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>B left inset)
+followed by deionized (DI) water rinse. Then, the sample was exposed
+to 1:6 buffered oxide etch solution for 10 s followed by DI water
+rinse. The sample was placed in a thermal evaporation unit to deposit
+about 300 nm BiSbTe from Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> source material. After lift-off in acetone, a second EBL step was
+carried out again to pattern the four top contact lines on the NW
+(<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>B left inset,
+yellow lines). The following metal recipes were e-beam evaporated
+for the top contacts: 5 nm Cr (adhesion layer)/300 nm Au (referred
+to as Au contact sample), 100 nm Ni/250 nm Au, or 80 nm Ge/100 nm
+Ni/250 nm Au. The thermally evaporated BiSbTe NW has an elemental
+composition of Bi (8.84%), Sb (61.38%), and Te (29.78%) (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>C). These NW devices
+were thermally aged under vacuum in forming gas (N<sub>2</sub> 95%,
+H<sub>2</sub> 5%) for various lengths of time.</p><p>The thermal and
+electronic properties of the samples were measured
+from 25 to 310 K in a helium closed-loop cryostat. The electrical
+resistivity, ρ, was calculated from 4-probe resistance data
+at each temperature using the dimensions (cross-sectional area and
+length) measured by SEM. The Seebeck coefficient (<italic>S</italic> = −Δ<italic>V</italic><sub>th</sub>/Δ<italic>Τ</italic>) was extracted by measuring Δ<italic>V</italic><sub>th</sub> when a dc current was applied on the heater producing
+a temperature gradient Δ<italic>T</italic> between the two middle
+contacts.<sup><xref rid="ref35" ref-type="bibr">35</xref></sup> Electrical contacts were confirmed
+to be Ohmic for Ni/Au and GeNi/Au contact samples within the entire
+temperature range while the Au contact sample was not Ohmic below
+140 K. Measurements were taken on the same sample before and after
+thermal aging to determine the changes caused by contact diffusion.</p></sec><sec id="sec1.2" disp-level="2"><title>Contact Thermal Aging Studies for Bulk Samples</title><p>Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/Au resistances for bulk devices
+are shown in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>D for samples before and after thermal aging. After thermal aging,
+the slope of the linear regression does not appreciably change, indicating
+that the resistance of bulk Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> is not affected. However, the intercepts are different because
+of a change of contact resistance. Au diffuses into the Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> crystal matrix through the van der
+Waals gaps during thermal aging.<sup><xref rid="ref15" ref-type="bibr">15</xref>,<xref rid="ref19" ref-type="bibr">19</xref></sup> A consequence
+of Au diffusion into the Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> material is electrical contact degradation, and contact and substrate
+color change. The contact resistivity for Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/Au bulk sample increased from (3.39 ± 0.17) ×
+10<sup>–9</sup> to (4.88 ± 0.91) × 10<sup>–9</sup> Ω m<sup>2</sup> after thermal aging (<xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>).</p><table-wrap id="tbl1" position="float"><?disp-level 3?><label>Table 1</label><caption><title>Contact Resistivities
+before and after
+Thermal Aging at 250 °C in Forming Gas<xref rid="t1fn1" ref-type="table-fn"><sup>a</sup></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">contact</th><th style="border:none;" align="center" colspan="1" rowspan="1">before aging (10<sup>–9</sup> Ω m<sup>2</sup>)</th><th style="border:none;" align="center" colspan="1" rowspan="1">after aging (10<sup>–9</sup> Ω m<sup>2</sup>)</th><th style="border:none;" align="center" colspan="1" rowspan="1">color change</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">Au</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.39 ± 0.17</td><td style="border:none;" align="left" colspan="1" rowspan="1">4.88 ± 0.91</td><td style="border:none;" align="left" colspan="1" rowspan="1">yes</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">Ni/Au</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.70 ± 0.94</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.47 ± 0.28</td><td style="border:none;" align="left" colspan="1" rowspan="1">yes</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">W/Au</td><td style="border:none;" align="left" colspan="1" rowspan="1">≈150</td><td style="border:none;" align="left" colspan="1" rowspan="1">≈96</td><td style="border:none;" align="left" colspan="1" rowspan="1">yes</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">Ge/Au</td><td style="border:none;" align="left" colspan="1" rowspan="1">not conductive</td><td style="border:none;" align="left" colspan="1" rowspan="1">not conductive</td><td style="border:none;" align="left" colspan="1" rowspan="1">yes</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">GeNi/Au</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.30 ± 0.89</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.44 ± 0.45</td><td style="border:none;" align="left" colspan="1" rowspan="1">no</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>Standard deviations:
+± 95.5%
+confidence interval.</p></fn></table-wrap-foot></table-wrap><p><xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref> also shows
+the contact resistivity for several barrier recipes before and after
+thermal aging in forming gas at 250 °C for 5 h. The Ni/Au sample
+data yielded a smaller slope after thermal aging (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>) because of a decrease of
+bulk Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> resistance. Although
+Ni is commonly used as a diffusion barrier for contacts on BiTe-based
+materials, Ni actually diffuses into the substrate forming NiTe compounds.<sup><xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref30" ref-type="bibr">30</xref></sup> Ni diffusion in BiTe-based materials was reported by Lan et al.<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> with a Ni diffusion coefficient at 500 K of
+1.8 × 10<sup>–17</sup> m<sup>2</sup>/s in p-type BiSbTe,
+while in n-type BiSeTe, the Ni diffusion coefficient was found to
+be 3.1 × 10<sup>–14</sup> m<sup>2</sup>/s. The smaller
+contact resistivity and bulk resistance for Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/Ni/Au sample after thermal aging is probably
+due to a relatively large Ni diffusion.</p><fig id="fig2" position="float"><?disp-level 3?><label>Figure 2</label><caption><p>Resistances for Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/GeNi/Au
+and Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/Ni/Au samples before
+and after thermal aging in forming gas at 250 °C for 5 h.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="ao-2019-00551g_0002.jpg"><?cloudpmc-path blobs/5033/6648560/aaa66a1ce791/ao-2019-00551g_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 615?><?original-width 833?><?scaled-height 410?><?scaled-width 555?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2019-00551g_0002.gif"><?cloudpmc-path blobs/5033/6648560/3289852b2f3a/ao-2019-00551g_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>After thermal aging, the Ge/Au
+sample was not electrically conductive,
+and it presented contact discoloration without substrate discoloration
+(<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>D). Ge and
+Au form an eutectic mixture at 361 °C in nanostructured and bulk
+materials.<sup><xref rid="ref36" ref-type="bibr">36</xref>,<xref rid="ref37" ref-type="bibr">37</xref></sup> The Ge–Au eutectic has
+a relatively small electrical conductivity, and it is commonly used
+for Schottky diode contacts.<sup><xref rid="ref38" ref-type="bibr">38</xref>−<xref rid="ref41" ref-type="bibr">41</xref></sup> The diffusion of Au in Ge is considered relatively
+slow.<sup><xref rid="ref42" ref-type="bibr">42</xref></sup> The diffusion length calculated
+by 2√(<italic>D</italic><sub>Au–Ge</sub><italic>t</italic>) (where <italic>D</italic><sub>Au–Ge</sub> = diffusion coeff.
+of Au in Ge, <italic>t</italic> = time) is ca. 13 nm after thermal
+aging assuming <italic>D</italic><sub>Au–Ge</sub> = 1.6 ×
+10<sup>–21</sup> m<sup>2</sup>/s.<sup><xref rid="ref42" ref-type="bibr">42</xref></sup> Thus, the Ge layer acted as an effective diffusion barrier for Au,
+but it is not practical for thermoelectric applications.</p><fig id="fig3" position="float"><?disp-level 3?><label>Figure 3</label><caption><p>Au discoloration
+after thermal aging at 250 °C for 5 h in
+forming gas. (A) Ge/Ni before thermal aging. (B) No barrier. (C) 100
+nm Ni. (D) 100 nm Ge. (E) 80 nm Ge/100 nm Ni. All the devices before
+thermal aging had the same Au contact color appearance.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="ao-2019-00551g_0003.jpg"><?cloudpmc-path blobs/5033/6648560/fd282adf9f77/ao-2019-00551g_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1117?><?original-width 1000?><?scaled-height 744?><?scaled-width 666?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2019-00551g_0003.gif"><?cloudpmc-path blobs/5033/6648560/2264bc0f5ad5/ao-2019-00551g_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Among all samples subjected to thermal aging, the
+GeNi/Au contact
+showed an insignificant increase of electrical contact resistivity,
+no apparent contact color change, and no appreciable degradation of
+the Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> bulk resistance
+(<xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>, <xref rid="fig2" ref-type="fig">Figures <xref rid="fig2" ref-type="fig">2</xref></xref> and <xref rid="fig3" ref-type="fig">3</xref>E). The Ni/Au and the Ge/Au contacts do not perform as well
+as the GeNi/Au contact. During RTA, GeNi is formed in the Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/Ge/Ni/Au sample.<sup><xref rid="ref34" ref-type="bibr">34</xref></sup> The GeNi layer is expected to have a relatively low electrical
+resistivity. A contact resistivity of about 2 × 10<sup>–11</sup> Ω m<sup>2</sup> for a GeNi contact on n-type Ge substrate
+was reported.<sup><xref rid="ref34" ref-type="bibr">34</xref></sup> We conclude that the initial
+RTA step for the Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/Ge/Ni/Au
+sample is fundamental for achieving a small contact resistivity.</p><p>During thermal aging, the GeNi barrier restricted the Au diffusion
+into bulk Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> based on
+the results shown in <xref rid="fig2" ref-type="fig">Figures <xref rid="fig2" ref-type="fig">2</xref></xref> and <xref rid="fig3" ref-type="fig">3</xref>. The concentration depth profiles
+measured by EDS after thermal aging for Au and GeNi/Au contacts on
+thermal evaporated BiSbTe samples are shown in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>. Au diffusion reached to about 600 nm without
+the GeNi barrier (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>A). Assuming that the EDS intensity (<italic>I</italic>) is
+directly proportional to the concentration, the diffusion coeff. of
+Au in BiSbTe can be found by (<italic>I</italic>(<italic>x</italic>,<italic>t</italic>) – <italic>I</italic><sub>∞</sub>)/(<italic>I</italic><sub>S</sub> – <italic>I</italic><sub>∞</sub>) = erfc(<italic>x</italic>/(2√<italic>Dt</italic>)), where <italic>t</italic> is time, <italic>D</italic> is the diffusion
+coefficient, <italic>x</italic> is the distance from the BiSbTe/Au
+interface, <italic>I</italic>(<italic>x</italic>,<italic>t</italic>) is the Au EDS intensity as a function of <italic>x</italic> and <italic>t</italic>, <italic>I</italic><sub>S</sub> is the Au EDS intensity
+at the BiSbTe/Au interface (assumed to be constant), and <italic>I</italic><sub>∞</sub> is the residual Au EDS intensity far from the
+BiSbTe/Au interface. We found <italic>D</italic><sub>Au–BiSbTe</sub> = (4.28 ± 0.02) × 10<sup>–19</sup> m<sup>2</sup>/s, which is considerably smaller than the Ni diffusion coeff. in
+BiSbTe.</p><fig id="fig4" position="float"><?disp-level 3?><label>Figure 4</label><caption><p>EDS line profile after 5 h at 250 °C in forming gas. (A) BiSbTe/Au
+without barrier. (B) BiSbTe/GeNi/Au.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="ao-2019-00551g_0004.jpg"><?cloudpmc-path blobs/5033/6648560/4edd57a393b7/ao-2019-00551g_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1346?><?original-width 833?><?scaled-height 897?><?scaled-width 555?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2019-00551g_0004.gif"><?cloudpmc-path blobs/5033/6648560/4c6293623bdd/ao-2019-00551g_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The Au concentration profile shown in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>B (BiSbTe/GeNi/Au sample) turned out to be
+different. For practical purposes, the GeNi layer is assumed to be
+located where Ge and Ni are observed in the EDS spectrum (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>B). Within the GeNi
+layer, the Au concentration is not proportional to erfc(<italic>x</italic>/(2√<italic>Dt</italic>)). In fact, the Au concentration can
+be represented by the diffusion transport in a two-layer media (<xref rid="eq1" ref-type="disp-formula">eq <xref rid="eq1" ref-type="disp-formula">1</xref></xref>), where <italic>L</italic> is the thickness of the first layer from the Au interface and <italic>k</italic> is the Au equilibrium concentration ratio at the two-layer
+interface. In principle, it is reasonable to assume that only two
+layers are present (GeNi and BiSbTe layers) and that the diffusion
+coeff. of Au in those layers are different.</p><disp-formula id="eq1"><label>1</label><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="ao-2019-00551g_m001.jpg"><?cloudpmc-path blobs/5033/6648560/531ba3bbf8ad/ao-2019-00551g_m001.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 54?><?original-width 394?><?scaled-height 54?><?scaled-width 394?></graphic></disp-formula><p>On the basis of the Au EDS profile shown in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>B, <italic>L</italic> is observed to be ca.
+125 nm, so <italic>D</italic><sub>Au–GeNi</sub> = (9.8 ±
+2.7) × 10<sup>–20</sup> m<sup>2</sup>/s was obtained,
+assuming that <italic>D</italic><sub>Au–BiSbTe</sub> remained
+the same as observed in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>A. It seems that the initial RTA step resulted in a substantial
+diffusion of Au into the entire sample while the GeNi layer was produced.
+During thermal aging, the slower diffusion of Au in the GeNi layer
+reduces the amount of Au diffusing into the BiSbTe.</p><disp-formula id="eq2"><label>2</label><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="ao-2019-00551g_m002.jpg"><?cloudpmc-path blobs/5033/6648560/e3d976db4fed/ao-2019-00551g_m002.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 37?><?original-width 201?><?scaled-height 37?><?scaled-width 201?></graphic></disp-formula><p>From <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>, nickel
+diffusion in BiSbTe/GeNi/Au seems insignificant because the contact
+resistance did not decrease and the overall resistance of bulk BiSbTe
+did not change as observed for the BiSbTe/Ni/Au sample. No appreciable
+Ni is observed beyond ca. 200 nm from the BiSbTe/GeNi interface (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>B). Ni diffusion
+in the BiSbTe can be modeled by the Gaussian drive-in diffusion equation
+(<xref rid="eq2" ref-type="disp-formula">eq <xref rid="eq2" ref-type="disp-formula">2</xref></xref>), where γ
+is a fitting constant. <italic>D</italic><sub>Ni–BiSbTe</sub> = (8.57 ± 0.49) × 10<sup>–19</sup> m<sup>2</sup>/s was obtained from <xref rid="eq2" ref-type="disp-formula">eq <xref rid="eq2" ref-type="disp-formula">2</xref></xref>, which is about 20 times smaller than the previously reported <italic>D</italic><sub>Ni–BiSbTe</sub> value.<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> GeTe alloy can be produced in situ during RTA.<sup><xref rid="ref43" ref-type="bibr">43</xref></sup> Unlike BiTe-based materials, there are no van der Waals
+gaps between the Te planes in GeTe, thus Ge-rich bismuth telluride
+materials should have a similar crystalline structure.<sup><xref rid="ref44" ref-type="bibr">44</xref></sup> GeTe could have formed at the interface of Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/GeNi closing the van der
+Waals gaps along the [001] direction and preventing a path for the
+fast diffusion of Au and Ni.</p><p>Long-term thermal aging studies
+carried out in air revealed that
+the GeNi barrier is also effective in avoiding contact discoloration
+and contact resistivity degradation (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). The GeNi barrier is further tested for
+nanoscale thermoelectric devices. Nanoscale devices should magnify
+any change of the thermoelectric properties because contact diffusion
+would occur in a relatively large portion of the BiSbTe NW. Thus,
+the influence of contact diffusion in BiSbTe NW could be measured
+in a substantially shorter time compared to the one for bulk samples.</p><fig id="fig5" position="float"><?disp-level 3?><label>Figure 5</label><caption><p>(A) Contact
+resistivity change as a function of aging time in air
+at 200 °C. (B) Pictures of devices after thermal aging for 303
+h. Discoloration is only observed for the BiSbTe/Au sample.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="ao-2019-00551g_0005.jpg"><?cloudpmc-path blobs/5033/6648560/8d775fa65605/ao-2019-00551g_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1206?><?original-width 833?><?scaled-height 804?><?scaled-width 555?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2019-00551g_0005.gif"><?cloudpmc-path blobs/5033/6648560/cad84910c9aa/ao-2019-00551g_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec1.3" disp-level="2"><title>Contact Thermal Aging Studies
+for Nanometer-Scale Devices</title><p>To better understand the influence
+of Au diffusion and the performance
+of Ni and GeNi barriers on contact thermal aging, studies on NW devices
+were carried out. <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>A shows the 4-probe resistance of the BiSbTe NW samples. None
+of the samples have electrical contact before annealing. The GeNi/Au
+sample achieved Ohmic contact after RTA (3 min. at 350 °C) because
+of the formation of GeNi alloy<sup><xref rid="ref45" ref-type="bibr">45</xref>−<xref rid="ref49" ref-type="bibr">49</xref></sup> while the Ni/Au and Au contact samples achieve Ohmic contacts only
+after 1 h of thermal aging in forming gas at 250 °C. Au and Ni/Au
+contacts absorbed into the BiSbTe NW if annealed at 350 °C for
+3 min in forming gas. This observation supports the fact that GeNi
+alloy is a superior diffusion barrier for Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>.</p><fig id="fig6" position="float"><?disp-level 3?><label>Figure 6</label><caption><p>(A) Resistivity and (B) contact resistivity vs temperature.
+Au
+resistivity data in (A) are multiplied by 0.6 and contact resistivity
+data in (B) are multiplied by 5 × 10<sup>–4</sup>. The
+negative contact resistivity values for Ni/Au sample result from experimental
+error being larger than the value of the resistivity.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr6" xlink:href="ao-2019-00551g_0006.jpg"><?cloudpmc-path blobs/5033/6648560/dbb5687362c0/ao-2019-00551g_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1287?><?original-width 833?><?scaled-height 857?><?scaled-width 555?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2019-00551g_0006.gif"><?cloudpmc-path blobs/5033/6648560/4e143d0026eb/ao-2019-00551g_0006.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The contact resistivity of GeNi/Au and Ni/Au contacts
+are more
+than 3 orders of magnitude lower than the one for Au contact (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>B). The contact resistivity
+of the Ni/Au sample decreased from 1 to 8 h thermal aging conditions.
+On the other hand, the contact resistivity of the GeNi/Au sample does
+not present any detectable change after the first annealing. The Au
+sample after 1 h of annealing has the largest electrical resistivity,
+so Au diffusion not only degraded the contact but also negatively
+influenced the electrical conduction of the NW. By comparing 1–8
+h thermal aging, the resistivity of NW for the Ni/Au device increased
+about 10% while the resistivity of NW for the GeNi/Au device has no
+significant change. It is reasonable to assume that the contact metal
+diffusion in Ni/Au degraded the NW, resulting in an increased 4-probe
+resistivity. For GeNi/Au sample, the electrical resistivity of the
+NW increased after 1 h aging, but it remained essentially the same
+after 8 h of aging. Au diffusion into the NW could degrade the electrical
+conductivity of the NWs for both Ni/Au and GeNi/Au. However, the fact
+that after 1 h aging the 4-probe resistance did not change for the
+GeNi/Au sample implies that the NW degradation process should have
+stopped.</p><p>The Seebeck coefficient versus temperature (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>) shows the dependences
+of the three samples
+at the different aging conditions. The Seebeck coefficient at 300
+K of the Ni/Au sample decreased nearly 60% after 8 h of thermal aging
+while the GeNi/Au sample has almost the same Seebeck coefficient.
+The Seebeck coefficient peaks at about 100 K for the GeNi/Au sample
+annealed for 3 min at 350 °C in forming gas. This peak is associated
+with the presence of a small band gap conduction channel in the BiSbTe
+NW, and it is reduced after thermal aging for the other GeNi/Au samples.
+The surface states in BiTe-based materials are influenced by doping.<sup><xref rid="ref50" ref-type="bibr">50</xref></sup> Our BiSbTe NWs are Te depleted, which may have
+different surface state bands and unpredictable influence on Seebeck
+coefficient, especially at lower temperature.</p><fig id="fig7" position="float"><?disp-level 3?><label>Figure 7</label><caption><p>Seebeck coefficient vs
+of BiSbTe samples with Au, Ni/Au, and GeNi/Au
+contact at different thermal aging conditions.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr7" xlink:href="ao-2019-00551g_0007.jpg"><?cloudpmc-path blobs/5033/6648560/c75df965506e/ao-2019-00551g_0007.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 694?><?original-width 833?><?scaled-height 462?><?scaled-width 555?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2019-00551g_0007.gif"><?cloudpmc-path blobs/5033/6648560/fb929d53b0f5/ao-2019-00551g_0007.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>At 300 K, the power factor (<italic>S</italic><sup>2</sup>/ρ)
+shows a clear trend between metal diffusion and thermal aging (<xref rid="tbl2" ref-type="table">Table <xref rid="tbl2" ref-type="table">2</xref></xref>). Contact metal doping
+could create centers that quench charges and degrade both electrical
+conductivity and Seebeck coefficient. The power factor drastically
+decreased for the Ni/Au sample after 8 h of thermal aging while <italic>S</italic><sup>2</sup>/ρ for GeNi/Au sample is nearly constant
+(<xref rid="tbl2" ref-type="table">Table <xref rid="tbl2" ref-type="table">2</xref></xref>). <italic>ZT</italic> is one of the lead parameters associated with the performance
+of thermoelectric materials. <italic>ZT</italic> is directly proportional
+to <italic>S</italic><sup>2</sup>/ρ and inversely proportional
+to the thermal conductivity (<italic>k</italic>). The small <italic>k</italic> values reported for BiTe-based materials are mainly dictated
+by phonon scattering at the van der Waals gaps.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref5" ref-type="bibr">5</xref></sup> Au and Ni diffusions in BiSbTe/GeNi/Au are greatly
+reduced by the formation of GeTe at the BiSbTe/GeNi interface resulting
+in the blocking of van der Waals gaps close to the interface (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>B). Thus, the thermal
+conductivity for the BiSbTe should remain unchanged because of the
+preservation of bulk van der Waals gaps.</p><table-wrap id="tbl2" position="float"><?disp-level 3?><label>Table 2</label><caption><title>Power Factor
+(<italic>S</italic><sup>2</sup>/ρ, μW m<sup>–1</sup> K<sup>–2</sup>) at 300 K as a Function of Thermal Aging Time
+in Forming Gas</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">contact</th><th style="border:none;" align="center" colspan="1" rowspan="1">initial</th><th style="border:none;" align="center" colspan="1" rowspan="1">1 h</th><th style="border:none;" align="center" colspan="1" rowspan="1">8 h</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">Au</td><td style="border:none;" align="left" colspan="1" rowspan="1">no contact</td><td style="border:none;" align="center" colspan="1" rowspan="1">33.6</td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">Ni/Au</td><td style="border:none;" align="left" colspan="1" rowspan="1">no contact</td><td style="border:none;" align="center" colspan="1" rowspan="1">144.1</td><td style="border:none;" align="left" colspan="1" rowspan="1">21.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">GeNi/Au</td><td style="border:none;" align="left" colspan="1" rowspan="1">87.1</td><td style="border:none;" align="center" colspan="1" rowspan="1">71.0</td><td style="border:none;" align="left" colspan="1" rowspan="1">64.7</td></tr></tbody></table></table-wrap></sec></sec><sec id="sec2" disp-level="1"><title>Conclusions</title><p>Contact degradation of BiSbTe-based materials is observed due to
+the diffusion of Au. In BiSbTe NWs, the diffusion of Au contacts caused
+a degradation of thermoelectric properties. Ni/Au forms Ohmic contact
+with small contact resistivity, but Ni is not a diffusion barrier
+to prevent Au diffusion during long-term thermal aging. For Ni/Au
+contacts, the electrical resistivity and Seebeck coefficient decrease
+because of Ni diffusion into the bulk BiSbTe. Ge/Ni/Au contact becomes
+Ohmic after short thermal annealing because of the formation of GeNi
+alloy. We observed that the GeNi layer prevents Au and Ni diffusion
+into the BiSbTe. We suspect that the formation of GeTe at the BiSbTe/Ge
+interface blocks the van der Waals gaps limiting contact diffusion.
+Our studies on BiSbTe NWs show that GeNi alloy preserves the NW electrical
+resistivity and Seebeck coefficient, hence it is a superior option
+for high-temperature operations.</p></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>This work was performed, in part, at the Center
+for Integrated Nanotechnologies, an Office of Science User Facility
+operated for the U.S. Department of Energy (DOE) Office of Science.
+Sandia National Laboratories is a multimission laboratory managed
+and operated by National Technology Engineering Solutions of Sandia,
+LLC, a wholly owned subsidiary of Honeywell International, Inc., for
+the U.S. Department of Energy’s National Nuclear Security Administration
+under contract DE-NA-0003525.</p></sec><sec id="NOTES-d7e1551-autogenerated" disp-level="1"><p>The authors declare no
+competing financial interest.</p></sec><sec id="notes1" disp-level="1"><title>Notes</title><p>This
+paper
+describes objective technical results
+and analysis. Any subjective views or opinions that might be expressed
+in the paper do not necessarily represent the views of the U.S. Department
+of Energy or the United States Government.</p></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Huang B.-L.; Kaviany M.
+Ab initio and molecular
+dynamics predictions for electron
+and phonon transport in bismuth telluride. Phys.
+Rev. B: Condens. Matter Mater. Phys.
+2008, 77, 125209. 10.1103/physrevb.77.129904.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/physrevb.77.129904"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. B: Condens. Matter Mater. Phys.&amp;title=Ab initio and molecular dynamics predictions for electron and phonon transport in bismuth telluride&amp;author=B.-L. Huang&amp;author=M. Kaviany&amp;volume=77&amp;publication_year=2008&amp;pages=125209&amp;doi=10.1103/physrevb.77.129904&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Hinsche N. F.; Yavorsky B. Y.; Gradhand M.; Czerner M.; Winkler M.; König J.; Böttner H.; Mertig I.; Zahn P.
+Thermoelectric
+transport in Bi 2 Te 3/Sb 2 Te 3 superlattices. Phys. Rev. B: Condens. Matter Mater. Phys.
+2012, 86, 085323. 10.1103/physrevb.86.085323.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/physrevb.86.085323"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. B: Condens. Matter Mater. Phys.&amp;title=Thermoelectric transport in Bi 2 Te 3/Sb 2 Te 3 superlattices&amp;author=N. F. Hinsche&amp;author=B. Y. Yavorsky&amp;author=M. Gradhand&amp;author=M. Czerner&amp;author=M. Winkler&amp;volume=86&amp;publication_year=2012&amp;pages=085323&amp;doi=10.1103/physrevb.86.085323&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Mishra S. K.; Satpathy S.; Jepsen O.
+Electronic structure and thermoelectric
+properties of bismuth telluride and bismuth selenide. J. Phys.: Condens. Matter
+1997, 9, 461. 10.1088/0953-8984/9/2/014.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/0953-8984/9/2/014"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys.: Condens. Matter&amp;title=Electronic structure and thermoelectric properties of bismuth telluride and bismuth selenide&amp;author=S. K. Mishra&amp;author=S. Satpathy&amp;author=O. Jepsen&amp;volume=9&amp;publication_year=1997&amp;pages=461&amp;doi=10.1088/0953-8984/9/2/014&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Chiritescu C.; Mortensen C.; Cahill D. G.; Johnson D.; Zschack P.
+Lower limit
+to the lattice thermal conductivity of nanostructured Bi2Te3-based
+materials. J. Appl. Phys.
+2009, 106, 073503. 10.1063/1.3226884.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.3226884"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Appl. Phys.&amp;title=Lower limit to the lattice thermal conductivity of nanostructured Bi2Te3-based materials&amp;author=C. Chiritescu&amp;author=C. Mortensen&amp;author=D. G. Cahill&amp;author=D. Johnson&amp;author=P. Zschack&amp;volume=106&amp;publication_year=2009&amp;pages=073503&amp;doi=10.1063/1.3226884&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Park K. H.; Mohamed M.; Aksamija Z.; Ravaioli U.
+Phonon scattering due
+to van der Waals forces in the lattice thermal conductivity of Bi2Te3
+thin films. J. Appl. Phys.
+2015, 117, 015103. 10.1063/1.4905294.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.4905294"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Appl. Phys.&amp;title=Phonon scattering due to van der Waals forces in the lattice thermal conductivity of Bi2Te3 thin films&amp;author=K. H. Park&amp;author=M. Mohamed&amp;author=Z. Aksamija&amp;author=U. Ravaioli&amp;volume=117&amp;publication_year=2015&amp;pages=015103&amp;doi=10.1063/1.4905294&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Chen Y. L.; Analytis J. G.; Chu J.-H.; Liu Z. K.; Mo S.-K.; Qi X. L.; Zhang H. J.; Lu D. H.; Dai X.; Fang Z.; Zhang S. C.; Fisher I. R.; Hussain Z.; Shen Z.-X.
+Experimental realization
+of a three-dimensional topological
+insulator, Bi2Te3. Science
+2009, 325, 178–181. 10.1126/science.1173034.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.1173034"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19520912"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Experimental realization of a three-dimensional topological insulator, Bi2Te3&amp;author=Y. L. Chen&amp;author=J. G. Analytis&amp;author=J.-H. Chu&amp;author=Z. K. Liu&amp;author=S.-K. Mo&amp;volume=325&amp;publication_year=2009&amp;pages=178-181&amp;pmid=19520912&amp;doi=10.1126/science.1173034&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Hasan M. Z.; Kane C. L.
+Colloquium: topological insulators. Rev. Mod. Phys.
+2010, 82, 3045. 10.1103/revmodphys.82.3045.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/revmodphys.82.3045"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Rev. Mod. Phys.&amp;title=Colloquium: topological insulators&amp;author=M. Z. Hasan&amp;author=C. L. Kane&amp;volume=82&amp;publication_year=2010&amp;pages=3045&amp;doi=10.1103/revmodphys.82.3045&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Ren Z.; Taskin A.; Sasaki S.; Segawa K.; Ando Y.
+Large bulk
+resistivity and surface quantum oscillations in the topological insulator
+Bi 2 Te 2 Se. Phys. Rev. B: Condens. Matter
+Mater. Phys.
+2010, 82, 241306. 10.1103/physrevb.82.241306.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/physrevb.82.241306"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. B: Condens. Matter Mater. Phys.&amp;title=Large bulk resistivity and surface quantum oscillations in the topological insulator Bi 2 Te 2 Se&amp;author=Z. Ren&amp;author=A. Taskin&amp;author=S. Sasaki&amp;author=K. Segawa&amp;author=Y. Ando&amp;volume=82&amp;publication_year=2010&amp;pages=241306&amp;doi=10.1103/physrevb.82.241306&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Ma Y.; Hao Q.; Poudel B.; Lan Y.; Yu B.; Wang D.; Chen G.; Ren Z.
+Enhanced thermoelectric
+figure-of-merit
+in p-type nanostructured bismuth antimony tellurium alloys made from
+elemental chunks. Nano Lett.
+2008, 8, 2580–2584. 10.1021/nl8009928.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/nl8009928"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18624384"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Enhanced thermoelectric figure-of-merit in p-type nanostructured bismuth antimony tellurium alloys made from elemental chunks&amp;author=Y. Ma&amp;author=Q. Hao&amp;author=B. Poudel&amp;author=Y. Lan&amp;author=B. Yu&amp;volume=8&amp;publication_year=2008&amp;pages=2580-2584&amp;pmid=18624384&amp;doi=10.1021/nl8009928&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Zhao X. B.; Ji X. H.; Zhang Y. H.; Zhu T. J.; Tu J. P.; Zhang X. B.
+Bismuth telluride nanotubes and the effects on the
+thermoelectric properties of nanotube-containing nanocomposites. Appl. Phys. Lett.
+2005, 86, 062111. 10.1063/1.1863440.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.1863440"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Lett.&amp;title=Bismuth telluride nanotubes and the effects on the thermoelectric properties of nanotube-containing nanocomposites&amp;author=X. B. Zhao&amp;author=X. H. Ji&amp;author=Y. H. Zhang&amp;author=T. J. Zhu&amp;author=J. P. Tu&amp;volume=86&amp;publication_year=2005&amp;pages=062111&amp;doi=10.1063/1.1863440&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Goldsmid H.
+Bismuth telluride
+and its alloys as materials for thermoelectric generation. Materials
+2014, 7, 2577–2592. 10.3390/ma7042577.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/ma7042577"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5453363"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28788584"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Materials&amp;title=Bismuth telluride and its alloys as materials for thermoelectric generation&amp;author=H. Goldsmid&amp;volume=7&amp;publication_year=2014&amp;pages=2577-2592&amp;pmid=28788584&amp;doi=10.3390/ma7042577&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Li S.; Toprak M. S.; Soliman H. M. A.; Zhou J.; Muhammed M.; Platzek D.; Müller E.
+Fabrication
+of nanostructured thermoelectric
+bismuth telluride thick films by electrochemical deposition. Chem. Mater.
+2006, 18, 3627–3633. 10.1021/cm060171o.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/cm060171o"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Mater.&amp;title=Fabrication of nanostructured thermoelectric bismuth telluride thick films by electrochemical deposition&amp;author=S. Li&amp;author=M. S. Toprak&amp;author=H. M. A. Soliman&amp;author=J. Zhou&amp;author=M. Muhammed&amp;volume=18&amp;publication_year=2006&amp;pages=3627-3633&amp;doi=10.1021/cm060171o&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Shafai C.; Brett M.
+A micro-integrated
+Peltier heat pump for localized on-chip temperature
+control. Can. J. Phys.
+1996, 74, 139–142. 10.1139/p96-847.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1139/p96-847"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Can. J. Phys.&amp;title=A micro-integrated Peltier heat pump for localized on-chip temperature control&amp;author=C. Shafai&amp;author=M. Brett&amp;volume=74&amp;publication_year=1996&amp;pages=139-142&amp;doi=10.1139/p96-847&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Liao C.-N.; Lee C.-H.; Chen W.-J.
+Effect of Interfacial Compound Formation
+on Contact Resistivity of Soldered Junctions Between Bismuth Telluride-Based
+Thermoelements and Copper. Electrochem. Solid-State
+Lett.
+2007, 10, P23. 10.1149/1.2749330.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1149/1.2749330"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Electrochem. Solid-State Lett.&amp;title=Effect of Interfacial Compound Formation on Contact Resistivity of Soldered Junctions Between Bismuth Telluride-Based Thermoelements and Copper&amp;author=C.-N. Liao&amp;author=C.-H. Lee&amp;author=W.-J. Chen&amp;volume=10&amp;publication_year=2007&amp;pages=P23&amp;doi=10.1149/1.2749330&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Keys J. D.; Dutton H. M.
+Diffusion and Solid Solubility of Gold in Single-Crystal
+Bismuth Telluride. J. Appl. Phys.
+1963, 34, 1830–1831. 10.1063/1.1702694.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.1702694"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Appl. Phys.&amp;title=Diffusion and Solid Solubility of Gold in Single-Crystal Bismuth Telluride&amp;author=J. D. Keys&amp;author=H. M. Dutton&amp;volume=34&amp;publication_year=1963&amp;pages=1830-1831&amp;doi=10.1063/1.1702694&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Dibbs H. P.; Tremblay J. R.
+Thermal Diffusion of Silver in Single-Crystal Bismuth
+Telluride. J. Appl. Phys.
+1968, 39, 2976–2977. 10.1063/1.1656714.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.1656714"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Appl. Phys.&amp;title=Thermal Diffusion of Silver in Single-Crystal Bismuth Telluride&amp;author=H. P. Dibbs&amp;author=J. R. Tremblay&amp;volume=39&amp;publication_year=1968&amp;pages=2976-2977&amp;doi=10.1063/1.1656714&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Carlson R. O.
+Anisotropic
+diffusion of copper into bismuth telluride. J. Phys. Chem. Solids
+1960, 13, 65–70. 10.1016/0022-3697(60)90127-x.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0022-3697(60)90127-x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. Solids&amp;title=Anisotropic diffusion of copper into bismuth telluride&amp;author=R. O. Carlson&amp;volume=13&amp;publication_year=1960&amp;pages=65-70&amp;doi=10.1016/0022-3697(60)90127-x&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Shaughnessy M. C.; Bartelt N. C.; Zimmerman J. A.; Sugar J. D.
+Energetics and diffusion
+of gold in bismuth telluride-based thermoelectric compounds. J. Appl. Phys.
+2014, 115, 063705. 10.1063/1.4865735.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.4865735"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Appl. Phys.&amp;title=Energetics and diffusion of gold in bismuth telluride-based thermoelectric compounds&amp;author=M. C. Shaughnessy&amp;author=N. C. Bartelt&amp;author=J. A. Zimmerman&amp;author=J. D. Sugar&amp;volume=115&amp;publication_year=2014&amp;pages=063705&amp;doi=10.1063/1.4865735&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Lin W. P.; Wang P. J.; Lee C. C.. Bonding/barrier
+layers on bismuth telluride (Bi 2 Te 3) for high temperature applications. Electronic Components and Technology Conference (ECTC),
+2010 Proceedings 60th; IEEE, 2010; pp 447–450.</named-content></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Shaughnessy M. C.; Bartelt N. C.; Zimmerman J. A.; Sugar J. D.
+Energetics and diffusion
+of gold in bismuth telluride-based thermoelectric compounds. J. Appl. Phys.
+2014, 115, 063705. 10.1063/1.4865735.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.4865735"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Appl. Phys.&amp;title=Energetics and diffusion of gold in bismuth telluride-based thermoelectric compounds&amp;author=M. C. Shaughnessy&amp;author=N. C. Bartelt&amp;author=J. A. Zimmerman&amp;author=J. D. Sugar&amp;volume=115&amp;publication_year=2014&amp;pages=063705&amp;doi=10.1063/1.4865735&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Eginligil M.; Zhang W.; Kalitsov A.; Lu X.; Yang H.
+Tunneling
+behavior of bismuth telluride nanoplates in electrical transport. Chem. Phys. Lett.
+2012, 546, 125–128. 10.1016/j.cplett.2012.07.068.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cplett.2012.07.068"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Phys. Lett.&amp;title=Tunneling behavior of bismuth telluride nanoplates in electrical transport&amp;author=M. Eginligil&amp;author=W. Zhang&amp;author=A. Kalitsov&amp;author=X. Lu&amp;author=H. Yang&amp;volume=546&amp;publication_year=2012&amp;pages=125-128&amp;doi=10.1016/j.cplett.2012.07.068&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Stoltz N.; Snyder G.. Effects of annealing
+electrodeposited bismuth telluride films, Twenty-First International Conference on Thermoelectrics, 2002. In
+Proceedings ICT’02; IEEE, 2002; pp 28–30.</named-content></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Goldsmid H.
+Bismuth telluride
+and its alloys as materials for thermoelectric generation. Materials
+2014, 7, 2577–2592. 10.3390/ma7042577.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/ma7042577"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5453363"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28788584"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Materials&amp;title=Bismuth telluride and its alloys as materials for thermoelectric generation&amp;author=H. Goldsmid&amp;volume=7&amp;publication_year=2014&amp;pages=2577-2592&amp;pmid=28788584&amp;doi=10.3390/ma7042577&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Picard M.; Turenne S.; Vasilevskiy D.; Masut R. A.
+Numerical simulation
+of performance and thermomechanical behavior of thermoelectric modules
+with segmented bismuth-telluride-based legs. J. Electron. Mater.
+2013, 42, 2343–2349. 10.1007/s11664-012-2435-5.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s11664-012-2435-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Electron. Mater.&amp;title=Numerical simulation of performance and thermomechanical behavior of thermoelectric modules with segmented bismuth-telluride-based legs&amp;author=M. Picard&amp;author=S. Turenne&amp;author=D. Vasilevskiy&amp;author=R. A. Masut&amp;volume=42&amp;publication_year=2013&amp;pages=2343-2349&amp;doi=10.1007/s11664-012-2435-5&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Yamashita O.; Odahara H.; Tomiyoshi S.
+Effect of
+metal electrode on thermoelectric
+power in bismuth telluride compounds. J. Mater.
+Sci.
+2004, 39, 5653–5658. 10.1023/b:jmsc.0000040072.92877.cd.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1023/b:jmsc.0000040072.92877.cd"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Mater. Sci.&amp;title=Effect of metal electrode on thermoelectric power in bismuth telluride compounds&amp;author=O. Yamashita&amp;author=H. Odahara&amp;author=S. Tomiyoshi&amp;volume=39&amp;publication_year=2004&amp;pages=5653-5658&amp;doi=10.1023/b:jmsc.0000040072.92877.cd&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Lee K.-H.; Kim H.-S.; Kim S.-I.; Lee E.-S.; Lee S.-M.; Rhyee J.-S.; Jung J.-Y.; Kim I.-H.; Wang Y.; Koumoto K.
+Enhancement of Thermoelectric
+Figure of Merit for Bi0.5Sb1.5Te3
+by Metal Nanoparticle Decoration. J. Electron.
+Mater.
+2012, 41, 1165–1169. 10.1007/s11664-012-1913-0.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s11664-012-1913-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Electron. Mater.&amp;title=Enhancement of Thermoelectric Figure of Merit for Bi0.5Sb1.5Te3 by Metal Nanoparticle Decoration&amp;author=K.-H. Lee&amp;author=H.-S. Kim&amp;author=S.-I. Kim&amp;author=E.-S. Lee&amp;author=S.-M. Lee&amp;volume=41&amp;publication_year=2012&amp;pages=1165-1169&amp;doi=10.1007/s11664-012-1913-0&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Poudel B.; Hao Q.; Ma Y.; Lan Y.; Minnich A.; Yu B.; Yan X.; Wang D.; Muto A.; Vashaee D.; Chen X.; Liu J.; Dresselhaus M. S.; Chen G.; Ren Z.
+High-thermoelectric
+performance of nanostructured bismuth antimony telluride bulk alloys. Science
+2008, 320, 634–638. 10.1126/science.1156446.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.1156446"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18356488"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=High-thermoelectric performance of nanostructured bismuth antimony telluride bulk alloys&amp;author=B. Poudel&amp;author=Q. Hao&amp;author=Y. Ma&amp;author=Y. Lan&amp;author=A. Minnich&amp;volume=320&amp;publication_year=2008&amp;pages=634-638&amp;pmid=18356488&amp;doi=10.1126/science.1156446&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Hu L.-P.; Zhu T.-J.; Wang Y.-G.; Xie H.-H.; Xu Z.-J.; Zhao X.-B.
+Shifting up the
+optimum figure of merit of p-type bismuth
+telluride-based thermoelectric materials for power generation by suppressing
+intrinsic conduction. NPG Asia Mater.
+2014, 6, e88 10.1038/am.2013.86.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/am.2013.86"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=NPG Asia Mater.&amp;title=Shifting up the optimum figure of merit of p-type bismuth telluride-based thermoelectric materials for power generation by suppressing intrinsic conduction&amp;author=L.-P. Hu&amp;author=T.-J. Zhu&amp;author=Y.-G. Wang&amp;author=H.-H. Xie&amp;author=Z.-J. Xu&amp;volume=6&amp;publication_year=2014&amp;pages=e88&amp;doi=10.1038/am.2013.86&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">Jiang J.; Chen L.; Bai S.; Yao Q.; Wang Q.
+Thermoelectric
+properties of p-type (Bi2Te3)x(Sb2Te3)1–x crystals prepared
+via zone melting. J. Cryst. Growth
+2005, 277, 258–263. 10.1016/j.jcrysgro.2004.12.144.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jcrysgro.2004.12.144"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cryst. Growth&amp;title=Thermoelectric properties of p-type (Bi2Te3)x(Sb2Te3)1–x crystals prepared via zone melting&amp;author=J. Jiang&amp;author=L. Chen&amp;author=S. Bai&amp;author=Q. Yao&amp;author=Q. Wang&amp;volume=277&amp;publication_year=2005&amp;pages=258-263&amp;doi=10.1016/j.jcrysgro.2004.12.144&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Lan Y. C.; Wang D. Z.; Chen G.; Ren Z. F.
+Diffusion of nickel
+and tin in p-type (Bi,Sb)2Te3 and n-type Bi2(Te,Se)3 thermoelectric
+materials. Appl. Phys. Lett.
+2008, 92, 101910. 10.1063/1.2896310.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.2896310"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Lett.&amp;title=Diffusion of nickel and tin in p-type (Bi,Sb)2Te3 and n-type Bi2(Te,Se)3 thermoelectric materials&amp;author=Y. C. Lan&amp;author=D. Z. Wang&amp;author=G. Chen&amp;author=Z. F. Ren&amp;volume=92&amp;publication_year=2008&amp;pages=101910&amp;doi=10.1063/1.2896310&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Gupta R. P.; Iyore O. D.; Xiong K.; White J. B.; Cho K.; Alshareef H. N.; Gnade B. E.
+Interface Characterization of Cobalt
+Contacts on Bismuth Selenium Telluride for Thermoelectric Devices. Electrochem. Solid-State Lett.
+2009, 12, H395. 10.1149/1.3143918.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1149/1.3143918"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Electrochem. Solid-State Lett.&amp;title=Interface Characterization of Cobalt Contacts on Bismuth Selenium Telluride for Thermoelectric Devices&amp;author=R. P. Gupta&amp;author=O. D. Iyore&amp;author=K. Xiong&amp;author=J. B. White&amp;author=K. Cho&amp;volume=12&amp;publication_year=2009&amp;pages=H395&amp;doi=10.1149/1.3143918&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Bae N.-H.; Han S.; Lee K. E.; Kim B.; Kim S.-T.
+Diffusion at interfaces
+of micro thermoelectric devices. Curr. Appl.
+Phys.
+2011, 11, S40–S44. 10.1016/j.cap.2011.05.036.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cap.2011.05.036"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Appl. Phys.&amp;title=Diffusion at interfaces of micro thermoelectric devices&amp;author=N.-H. Bae&amp;author=S. Han&amp;author=K. E. Lee&amp;author=B. Kim&amp;author=S.-T. Kim&amp;volume=11&amp;publication_year=2011&amp;pages=S40-S44&amp;doi=10.1016/j.cap.2011.05.036&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Reeves G. K.; Harrison H. B.
+Obtaining the specific
+contact resistance from transmission
+line model measurements. IEEE Electron Device
+Lett.
+1982, 3, 111–113. 10.1109/edl.1982.25502.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1109/edl.1982.25502"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=IEEE Electron Device Lett.&amp;title=Obtaining the specific contact resistance from transmission line model measurements&amp;author=G. K. Reeves&amp;author=H. B. Harrison&amp;volume=3&amp;publication_year=1982&amp;pages=111-113&amp;doi=10.1109/edl.1982.25502&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Gallacher K.; Velha P.; Paul D. J.; MacLaren I.; Myronov M.; Leadley D. R.
+Ohmic contacts to
+n-type germanium with low specific
+contact resistivity. Appl. Phys. Lett.
+2012, 100, 022113. 10.1063/1.3676667.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.3676667"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Lett.&amp;title=Ohmic contacts to n-type germanium with low specific contact resistivity&amp;author=K. Gallacher&amp;author=P. Velha&amp;author=D. J. Paul&amp;author=I. MacLaren&amp;author=M. Myronov&amp;volume=100&amp;publication_year=2012&amp;pages=022113&amp;doi=10.1063/1.3676667&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Song E.; Li Q.; Swartzentruber B.; Pan W.; Wang G. T.; Martinez J. A.
+Enhanced thermoelectric transport in modulation-doped
+GaN/AlGaN core/shell nanowires. Nanotechnology
+2015, 27, 015204. 10.1088/0957-4484/27/1/015204.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/0957-4484/27/1/015204"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26606258"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanotechnology&amp;title=Enhanced thermoelectric transport in modulation-doped GaN/AlGaN core/shell nanowires&amp;author=E. Song&amp;author=Q. Li&amp;author=B. Swartzentruber&amp;author=W. Pan&amp;author=G. T. Wang&amp;volume=27&amp;publication_year=2015&amp;pages=015204&amp;pmid=26606258&amp;doi=10.1088/0957-4484/27/1/015204&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Adhikari H.; Marshall A. F.; Goldthorpe I. A.; Chidsey C. E. D.; McIntyre P. C.
+Metastability
+of Au–Ge Liquid Nanocatalysts: Ge Vapor-Liquid-Solid Nanowire
+Growth Far below the Bulk Eutectic Temperature. ACS Nano
+2007, 1, 415–422. 10.1021/nn7001486.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/nn7001486"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19206662"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Metastability of Au–Ge Liquid Nanocatalysts: Ge Vapor-Liquid-Solid Nanowire Growth Far below the Bulk Eutectic Temperature&amp;author=H. Adhikari&amp;author=A. F. Marshall&amp;author=I. A. Goldthorpe&amp;author=C. E. D. Chidsey&amp;author=P. C. McIntyre&amp;volume=1&amp;publication_year=2007&amp;pages=415-422&amp;pmid=19206662&amp;doi=10.1021/nn7001486&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Kodambaka S.; Tersoff J.; Reuter M. C.; Ross F. M.
+Germanium nanowire
+growth below the eutectic temperature. Science
+2007, 316, 729–732. 10.1126/science.1139105.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.1139105"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17478716"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Germanium nanowire growth below the eutectic temperature&amp;author=S. Kodambaka&amp;author=J. Tersoff&amp;author=M. C. Reuter&amp;author=F. M. Ross&amp;volume=316&amp;publication_year=2007&amp;pages=729-732&amp;pmid=17478716&amp;doi=10.1126/science.1139105&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Hudait M. K.; Venkateswarlu P.; Krupanidhi S. B.
+Electrical
+transport characteristics
+of Au/n-GaAs Schottky diodes on n-Ge at low temperatures. Solid-State Electron.
+2001, 45, 133–141. 10.1016/s0038-1101(00)00230-6.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0038-1101(00)00230-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Solid-State Electron.&amp;title=Electrical transport characteristics of Au/n-GaAs Schottky diodes on n-Ge at low temperatures&amp;author=M. K. Hudait&amp;author=P. Venkateswarlu&amp;author=S. B. Krupanidhi&amp;volume=45&amp;publication_year=2001&amp;pages=133-141&amp;doi=10.1016/s0038-1101(00)00230-6&amp;"/></mixed-citation></ref><ref id="ref39"><mixed-citation id="cit39"><named-content content-type="citation-string">Robinson G. Y.
+Metallurgical
+and electrical properties of alloyed Ni/Au–Ge films on n-type
+GaAs. Solid-State Electron.
+1975, 18, 331–338. 10.1016/0038-1101(75)90088-x.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0038-1101(75)90088-x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Solid-State Electron.&amp;title=Metallurgical and electrical properties of alloyed Ni/Au–Ge films on n-type GaAs&amp;author=G. Y. Robinson&amp;volume=18&amp;publication_year=1975&amp;pages=331-338&amp;doi=10.1016/0038-1101(75)90088-x&amp;"/></mixed-citation></ref><ref id="ref40"><mixed-citation id="cit40"><named-content content-type="citation-string">Rhoderick E. H.
+Metal-semiconductor
+contacts. IEE Proc. I Solid State Electron.
+Devices
+1982, 129, 1. 10.1049/ip-i-1.1982.0001.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1049/ip-i-1.1982.0001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=IEE Proc. I Solid State Electron. Devices&amp;title=Metal-semiconductor contacts&amp;author=E. H. Rhoderick&amp;volume=129&amp;publication_year=1982&amp;pages=1&amp;doi=10.1049/ip-i-1.1982.0001&amp;"/></mixed-citation></ref><ref id="ref41"><mixed-citation id="cit41"><named-content content-type="citation-string">Robinson G. Y.
+Variation
+of Schottky-barrier energy with interdiffusion in Au and Ni/Au-Ge
+films on GaAs. J. Vac. Sci. Technol.
+1976, 13, 884–887. 10.1116/1.569011.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1116/1.569011"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Vac. Sci. Technol.&amp;title=Variation of Schottky-barrier energy with interdiffusion in Au and Ni/Au-Ge films on GaAs&amp;author=G. Y. Robinson&amp;volume=13&amp;publication_year=1976&amp;pages=884-887&amp;doi=10.1116/1.569011&amp;"/></mixed-citation></ref><ref id="ref42"><mixed-citation id="cit42"><named-content content-type="citation-string">Bracht H.; Stolwijk N. A.; Mehrer H.
+Diffusion and solubility of copper,
+silver, and gold in germanium. Phys. Rev. B:
+Condens. Matter Mater. Phys.
+1991, 43, 14465. 10.1103/physrevb.43.14465.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/physrevb.43.14465"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9997338"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. B: Condens. Matter Mater. Phys.&amp;title=Diffusion and solubility of copper, silver, and gold in germanium&amp;author=H. Bracht&amp;author=N. A. Stolwijk&amp;author=H. Mehrer&amp;volume=43&amp;publication_year=1991&amp;pages=14465&amp;pmid=9997338&amp;doi=10.1103/physrevb.43.14465&amp;"/></mixed-citation></ref><ref id="ref43"><mixed-citation id="cit43"><named-content content-type="citation-string">Schlieper A.; Feutelais Y.; Fries S. G.; Legendre B.; Blachnik R.
+Thermodynamic
+evaluation of the Germanium - Tellurium system. Calphad
+1999, 23, 1–18. 10.1016/s0364-5916(99)00012-7.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0364-5916(99)00012-7"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Calphad&amp;title=Thermodynamic evaluation of the Germanium - Tellurium system&amp;author=A. Schlieper&amp;author=Y. Feutelais&amp;author=S. G. Fries&amp;author=B. Legendre&amp;author=R. Blachnik&amp;volume=23&amp;publication_year=1999&amp;pages=1-18&amp;doi=10.1016/s0364-5916(99)00012-7&amp;"/></mixed-citation></ref><ref id="ref44"><mixed-citation id="cit44"><named-content content-type="citation-string">Rosenthal T.; Schneider M. N.; Stiewe C.; Döblinger M.; Oeckler O.
+Real Structure and
+Thermoelectric Properties of GeTe-Rich
+Germanium Antimony Tellurides. Chem. Mater.
+2011, 23, 4349–4356. 10.1021/cm201717z.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/cm201717z"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Mater.&amp;title=Real Structure and Thermoelectric Properties of GeTe-Rich Germanium Antimony Tellurides&amp;author=T. Rosenthal&amp;author=M. N. Schneider&amp;author=C. Stiewe&amp;author=M. Döblinger&amp;author=O. Oeckler&amp;volume=23&amp;publication_year=2011&amp;pages=4349-4356&amp;doi=10.1021/cm201717z&amp;"/></mixed-citation></ref><ref id="ref45"><mixed-citation id="cit45"><named-content content-type="citation-string">Klement W. Jr.
+Nickel-rich solid solutions in binary alloys with tin,
+germanium, and silicon. Can. J. Phys.
+1962, 40, 1397–1400. 10.1139/p62-147.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1139/p62-147"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Can. J. Phys.&amp;title=Nickel-rich solid solutions in binary alloys with tin, germanium, and silicon&amp;author=W. Klement&amp;volume=40&amp;publication_year=1962&amp;pages=1397-1400&amp;doi=10.1139/p62-147&amp;"/></mixed-citation></ref><ref id="ref46"><mixed-citation id="cit46"><named-content content-type="citation-string">Chawanda A.; Nyamhere C.; Auret F. D.; Mtangi W.; Diale M.; Nel J. M.
+Thermal annealing behaviour of platinum, nickel and
+titanium Schottky barrier diodes on n-Ge (100). J. Alloys Compd.
+2010, 492, 649–655. 10.1016/j.jallcom.2009.11.202.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jallcom.2009.11.202"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Alloys Compd.&amp;title=Thermal annealing behaviour of platinum, nickel and titanium Schottky barrier diodes on n-Ge (100)&amp;author=A. Chawanda&amp;author=C. Nyamhere&amp;author=F. D. Auret&amp;author=W. Mtangi&amp;author=M. Diale&amp;volume=492&amp;publication_year=2010&amp;pages=649-655&amp;doi=10.1016/j.jallcom.2009.11.202&amp;"/></mixed-citation></ref><ref id="ref47"><mixed-citation id="cit47"><named-content content-type="citation-string">Tang M.; Huang W.; Li C.; Lai H.; Chen S.
+Thermal stability
+of nickel germanide formed on tensile-strained Ge epilayer on Si substrate. IEEE Electron Device Lett.
+2010, 31, 863–865. 10.1109/led.2010.2049979.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1109/led.2010.2049979"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=IEEE Electron Device Lett.&amp;title=Thermal stability of nickel germanide formed on tensile-strained Ge epilayer on Si substrate&amp;author=M. Tang&amp;author=W. Huang&amp;author=C. Li&amp;author=H. Lai&amp;author=S. Chen&amp;volume=31&amp;publication_year=2010&amp;pages=863-865&amp;doi=10.1109/led.2010.2049979&amp;"/></mixed-citation></ref><ref id="ref48"><mixed-citation id="cit48"><named-content content-type="citation-string">Zhang Q.; Wu N.; Osipowicz T.; Bera L. K.; Zhu C.
+Formation and thermal
+stability of nickel germanide on germanium substrate. Jpn. J. Appl. Phys.
+2005, 44, L1389. 10.1143/jjap.44.l1389.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1143/jjap.44.l1389"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Jpn. J. Appl. Phys.&amp;title=Formation and thermal stability of nickel germanide on germanium substrate&amp;author=Q. Zhang&amp;author=N. Wu&amp;author=T. Osipowicz&amp;author=L. K. Bera&amp;author=C. Zhu&amp;volume=44&amp;publication_year=2005&amp;pages=L1389&amp;doi=10.1143/jjap.44.l1389&amp;"/></mixed-citation></ref><ref id="ref49"><mixed-citation id="cit49"><named-content content-type="citation-string">Nash A.; Nash P.
+The Ge–Ni (Germanium-Nickel)
+system. J. Phase Equilib.
+1987, 8, 255–264. 10.1007/bf02874917.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/bf02874917"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phase Equilib.&amp;title=The Ge–Ni (Germanium-Nickel) system&amp;author=A. Nash&amp;author=P. Nash&amp;volume=8&amp;publication_year=1987&amp;pages=255-264&amp;doi=10.1007/bf02874917&amp;"/></mixed-citation></ref><ref id="ref50"><mixed-citation id="cit50"><named-content content-type="citation-string">Chen Y. L.; Analytis J. G.; Chu J.-H.; Liu Z. K.; Mo S.-K.; Qi X. L.; Zhang H. J.; Lu D. H.; Dai X.; Fang Z.; Zhang S. C.; Fisher I. R.; Hussain Z.; Shen Z.-X.
+Experimental realization of a three-dimensional topological
+insulator, Bi2Te3. Science
+2009, 325, 178–181. 10.1126/science.1173034.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.1173034"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19520912"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Experimental realization of a three-dimensional topological insulator, Bi2Te3&amp;author=Y. L. Chen&amp;author=J. G. Analytis&amp;author=J.-H. Chu&amp;author=Z. K. Liu&amp;author=S.-K. Mo&amp;volume=325&amp;publication_year=2009&amp;pages=178-181&amp;pmid=19520912&amp;doi=10.1126/science.1173034&amp;"/></mixed-citation></ref></ref-list></sec></sec></body></article>

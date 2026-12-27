@@ -1,0 +1,54 @@
+paper_code,doi,first_author,pub_year,pdf_filename,pdf_version,rigor_tier,rt_window_compliant,ctrl_rt_algebraic_status,mod_rt_algebraic_status,has_unresolved_source_conflict,m_modified_doses
+P001,10.1039/c9ee03446c,Cuncheng Li,2020,BST_2020_10.1039_c9ee03446c.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,4
+P004,10.1039/c9ee02044f,Junhao Qiu,2019,BST_2019_10.1039_c9ee02044f.pdf,published,Tier4_CrossDir_or_PhysicsFail,True,pass_checked_5pct,fail_gt_15pct,True,1
+P007,10.1039/c8ee00290h,Rigui Deng,2018,BST_2018_10.1039_c8ee00290h_作者稿.pdf,author_manuscript,Tier1_Strict_CoDir_SingleFactor,True,warning_5_to_10pct,pass_checked_5pct,True,5
+P008,10.1126/sciadv.aar5606,Rigui Deng,2018,BST_2018_10.1126_sciadv.aar5606.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,5
+P009,10.1039/c8ta08238c,Amir Pakdel,2018,BST_2018_10.1039_c8ta08238c.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,True,4
+P011,10.1039/c7ee02677c,Gang Zheng,2017,BST_2017_10.1039_c7ee02677c.pdf,published,Tier2_CoDir_CoVaried,True,not_checkable,pass_checked_5pct,False,9
+P014,10.1126/science.aaa4166,Sang Il Kim,2015,BST_2015_10.1126_science.aaa4166.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,3
+P020,10.1039/c0ee00012d,Junjie Shen,2010,BST_2010_10.1039_c0ee00012d.pdf,published,Tier4_CrossDir_or_PhysicsFail,True,pass_checked_5pct,pass_checked_5pct,False,2
+P024,10.1126/science.1156446,Bed Poudel,2008,BST_2008_10.1126_science.1156446.pdf,published,Tier2_CoDir_CoVaried,True,pass_checked_5pct,pass_checked_5pct,False,1
+P025,10.1021/nl8009928,Yi Ma,2008,BST_2008_10.1021_nl8009928.pdf,published,Tier2_CoDir_CoVaried,True,pass_checked_5pct,pass_checked_5pct,False,2
+P038,10.1021/acsami.0c02408,Zichen Wei,2020,BST_2020_10.1021_acsami.0c02408.pdf,published,Tier3_Direction_Unreported,False,pass_checked_5pct,pass_checked_5pct,False,13
+P040,10.3390/en13174524,Amin Nozariasbmarz,2020,BST_2020_10.3390_en13174524.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,2
+P051,10.1021/acsami.7b18451,Weon Ho Shin,2018,BST_2018_10.1021_acsami.7b18451.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,4
+P096,10.1088/0957-4484/23/41/415604,Phi-Khanh Nguyen,2012,BST_2012_10.1088_0957-4484_23_41_415604.pdf,published,Tier2_CoDir_CoVaried,True,pass_checked_5pct,pass_checked_5pct,False,1
+P097,10.1007/s11664-012-1913-0,Kyu-Hyoung Lee,2012,BST_2012_10.1007_s11664-012-1913-0.pdf,published,Tier1_Strict_CoDir_SingleFactor,False,pass_checked_5pct,pass_checked_5pct,False,6
+P099,10.1007/s11664-012-2284-2,Mohsen K. Keshavarz,2012,BST_2012_10.1007_s11664-012-2284-2.pdf,published,Tier1_Strict_CoDir_SingleFactor,False,not_checkable,not_checkable,False,6
+P102,10.1007/s11664-011-1549-5,J. J. Shen,2011,BST_2011_10.1007_s11664-011-1549-5.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,3
+P129,10.1021/acsaem.5c03890,Jungmin Park,2026,BST_2026_10.1021_acsaem.5c03890.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,4
+P134,10.26599/nr.2026.94909109,Tianyi Ma,2026,BST_2026_10.26599_nr.2026.94909109.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,True,3
+P135,10.1007/s11664-026-12788-z,Cihat Boyraz,2026,BST_2026_10.1007_s11664-026-12788-z.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,True,3
+P147,10.1021/acsami.6c14017,Mateusz Pindel,2026,BST_2026_10.1021_acsami.6c14017.pdf,published,Tier4_CrossDir_or_PhysicsFail,True,pass_checked_5pct,pass_checked_5pct,False,2
+P159,10.1038/s41467-025-62611-2,Min Zhou,2025,BST_2025_10.1038_s41467-025-62611-2.pdf,published,Tier2_CoDir_CoVaried,True,pass_checked_5pct,pass_checked_5pct,False,3
+P161,10.1039/d4ee04930f,Adil Mansoor,2025,BST_2025_10.1039_d4ee04930f.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,5
+P167,10.1038/s41467-025-66578-y,Christophe Candolfi,2025,BST_2025_10.1038_s41467-025-66578-y.pdf,published,Tier2_CoDir_CoVaried,False,pass_checked_5pct,pass_checked_5pct,False,1
+P168,10.1021/acsami.5c01688,Weiqiang Cao,2025,BST_2025_10.1021_acsami.5c01688.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,True,3
+P176,10.1007/s40243-024-00293-4,Ranu Bhatt,2025,Bhatt_2025_Te.pdf,published,Tier4_CrossDir_or_PhysicsFail,True,warning_5_to_10pct,pass_checked_5pct,True,4
+P179,10.20517/energymater.2025.22,Anil Kumar,2025,BST_2025_10.20517_energymater.2025.22.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,3
+P180,10.20517/energymater.2025.48,Yu-Kun Xie,2025,BST_2025_10.20517_energymater.2025.48.pdf,published,Tier3_Direction_Unreported,False,pass_checked_5pct,pass_checked_5pct,True,2
+P183,10.1021/acsaem.5c00443,Jiushun Zhu,2025,BST_2025_10.1021_acsaem.5c00443.pdf,published,Tier2_CoDir_CoVaried,True,pass_checked_5pct,pass_checked_5pct,False,4
+P185,10.1007/s10854-025-16016-y,Man Linghu,2025,BST_2025_10.1007_s10854-025-16016-y.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,2
+P187,10.7498/aps.74.20250150,ZHONG Wenlong,2025,BST_2025_10.7498_aps.74.20250150.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,4
+P196,10.7498/aps.75.20251368,Yihan QIN,2025,BST_2025_10.7498_aps.75.20251368.pdf,published,Tier2_CoDir_CoVaried,True,pass_checked_5pct,pass_checked_5pct,False,7
+P202,10.1021/acsnano.4c03926,Kangpeng Jin,2024,BST_2024_10.1021_acsnano.4c03926.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,5
+P204,10.1039/d4ee00866a,A. N. M. Tanvir,2024,BST_2024_10.1039_d4ee00866a.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,3
+P205,10.1002/advs.202400870,Xian Yi Tan,2024,BST_2024_10.1002_advs.202400870.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,True,5
+P211,10.1021/acsami.4c12307,Xiang Qu,2024,BST_2024_10.1021_acsami.4c12307.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,4
+P214,10.1021/acs.nanolett.4c01304,Wei Zhao,2024,BST_2024_10.1021_acs.nanolett.4c01304.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,True,4
+P218,10.1021/acsami.3c17859,Shuankui Li,2024,BST_2024_10.1021_acsami.3c17859.pdf,published,Tier2_CoDir_CoVaried,True,pass_checked_5pct,pass_checked_5pct,True,8
+P222,10.1063/5.0235499,Raphael Fortulan,2024,BST_2024_10.1063_5.0235499_arXiv预印本.pdf,arXiv_preprint,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,True,3
+P225,10.3390/ma17235751,Shifang Ma,2024,BST_2024_10.3390_ma17235751.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,4
+P231,10.1039/d2ta09850d,Bo Zhu,2023,BST_2023_10.1039_d2ta09850d.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,True,5
+P245,10.1002/advs.202200432,Haixu Qin,2022,BST_2022_10.1002_advs.202200432.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,warning_5_to_10pct,warning_5_to_10pct,True,3
+P248,10.1021/acsami.1c23736,Chul-hee Lee,2022,BST_2022_10.1021_acsami.1c23736.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,True,3
+P250,10.1021/acsami.2c17532,Yifeng Tong,2022,BST_2022_10.1021_acsami.2c17532.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,4
+P251,10.1002/advs.202105709,Fengxian Bai,2022,BST_2022_10.1002_advs.202105709.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,15
+P252,10.1021/acsami.2c16646,Duo Liu,2022,BST_2022_10.1021_acsami.2c16646.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,2
+P253,10.1021/acsami.2c10424,Yiming Cheng,2022,BST_2022_10.1021_acsami.2c10424.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,4
+P259,10.1007/s10853-022-07532-x,Peyala Dharmaiah,2022,BST_2022_10.1007_s10853-022-07532-x.pdf,published,Tier2_CoDir_CoVaried,True,pass_checked_5pct,pass_checked_5pct,True,3
+P278,10.1021/acsaem.1c00388,Fanfan Shi,2021,BST_2021_10.1021_acsaem.1c00388.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,4
+P286,10.1016/j.matchemphys.2020.124116,Olu Emmanuel Femi,2021,BST_2021_10.1016_j.matchemphys.2020.124116.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,1
+P287,10.3390/app11030910,Hyun‐Sik Kim,2021,BST_2021_10.3390_app11030910.pdf,published,Tier1_Strict_CoDir_SingleFactor,True,pass_checked_5pct,pass_checked_5pct,False,2
+P291,10.24425/amm.2021.136384,Pathan Sharief,2021,BST_2021_10.24425_amm.2021.136384.pdf,published,Tier3_Direction_Unreported,True,pass_checked_5pct,pass_checked_5pct,False,3
+P295,10.3390/ma14247567,Dong Ho Kim,2021,BST_2021_10.3390_ma14247567.pdf,published,Tier1_Strict_CoDir_SingleFactor,False,pass_checked_5pct,pass_checked_5pct,False,8

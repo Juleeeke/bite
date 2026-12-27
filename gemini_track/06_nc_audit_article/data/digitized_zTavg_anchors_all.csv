@@ -1,0 +1,13 @@
+paper_id,study,curve_role,curve_label,window_K,zT_avg_published,zT_avg_digitized,ape_pct,concordant_note
+159,Zhou 2025 (NC SGF-RM),mod,BST-1 (SGF-RM),300-500 K,1.66,1.661,0.06,Concordant
+202,Jin 2024 (CsPbI3),mod,0.50 mol% CsPbI3/BST,300-523 K,1.4,1.404,0.29,Concordant
+205,Tan 2024 (Sb2Si2Te6),ctrl,x=0 BST,300-473 K,0.88,0.883,0.34,Concordant
+205,Tan 2024 (Sb2Si2Te6),mod,x=1% Sb2Si2Te6,300-473 K,1.21,1.237,2.23,Concordant
+211,Qu 2024 (AgSbTe2),ctrl,x=0 BM+SPS,303-483 K,1.05,1.05,0.0,Concordant
+211,Qu 2024 (AgSbTe2),mod,x=0.15 wt% AgSbTe2,303-483 K,1.25,1.25,0.0,Concordant
+214,Zhao 2024 (POM),mod,0.1 mol% PW/BST,300-473 K,1.28,1.286,0.47,Concordant
+245,Qin 2022 (Nanotwins),ctrl,delta=0 (Bi0.4Sb1.6Te3),303-523 K,0.86,0.87,1.16,Concordant
+245,Qin 2022 (Nanotwins),mod,delta=-0.03 (nanotwins),303-523 K,1.07,0.899,15.98,Qin 2022 text attributes delta=-0.02 (1.07) to delta=-0.03 (dig 0.90)
+245,Qin 2022 (Nanotwins),mod_alt_delta_m002,delta=-0.02 (true zTavg=1.07),303-523 K,1.07,1.084,1.31,True delta=-0.02 curve matching published 1.07
+250,Tong 2022 (Cu8GeSe6),ctrl,x=0 BST,300-500 K,0.69,0.694,0.58,Concordant
+250,Tong 2022 (Cu8GeSe6),mod,x=0.08 wt% Cu8GeSe6,300-500 K,1.13,1.135,0.44,Concordant

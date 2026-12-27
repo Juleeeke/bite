@@ -1,0 +1,19 @@
+label,form,direction,pf_300k,kappa_tot,kappa_L
+Deng 2018 (Sci. Adv. ⊥P),bulk,perp,42.0,1.03,0.65
+Zheng 2017 (TIFS-PAS),bulk,perp,40.0,1.0,0.65
+Candolfi 2025 (Ref 14 T),bulk,perp,36.8,1.5,0.9
+Candolfi 2025 (MS 14 T),bulk,perp,33.7,1.5,0.9
+Qu 2024 (BM Pure Ctrl),bulk,perp,39.0,1.17,0.72
+Tan 2024 (Pure BST Ctrl),bulk,perp,35.8,1.03,0.73
+Kim 2021 (Pure BST Ctrl),bulk,perp,26.9,1.03,0.81
+Kim 2021 (1% NiTe2),composite,perp,31.5,0.92,0.7
+Zhao 2024 (0.1% POM),composite,para,33.8,0.73,0.42
+Bai 2022 (1.8 GPa ETT),bulk,unspecified,48.0,0.89,
+Deng 2018 (Overdoped ZnTe),composite,perp,31.4,1.75,0.35
+Liu 2022 (PBM Te3.3),bulk,perp,43.4,,0.52
+Tong 2022 (Cu8GeSe6),composite,perp,42.0,,0.51
+Tan 2024 (1% Sb2Si2Te6),composite,perp,41.1,,0.59
+Shi 2021 (0.3% AgBiSe2),bulk,perp,40.0,,0.55
+Deng 2018 (Opt. ZnTe),composite,perp,43.0,,0.62
+Zhu 2023 (0.6% SiC LPS),composite,unspecified,22.5,,0.33
+Zhou 2025 (Super-Gravity),bulk,growth,46.7,,0.2

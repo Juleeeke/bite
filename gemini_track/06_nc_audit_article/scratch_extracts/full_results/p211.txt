@@ -1,0 +1,275 @@
+=== PID 211 | 2024 | Xiang Qu | 10.1021/acsami.4c12307 | BST_2024_10.1021_acsami.4c12307.pdf (11 pp) ===
+--- [Page 1] ---
+Synergistic Suppression of Bipolar Effect and Lattice Thermal
+Conductivity Leading to High Average Figure of Merit in Bi0.4Sb1.6Te3
+properties is still necessary. Moreover, the narrow band gap of these materials results in a bipolar effect at elevated temperatures,
+effectively reduce the lattice thermal conductivity of the samples. The alloying of AgSbTe2 leads to a gradual increase in hole carrier
+concentration, resulting in an enhanced electrical conductivity and optimized power factor. Additionally, the bipolar effect is also
+weakened due to the increased hole carrier concentration. Furthermore, the substitution of Ag in the Bi/Sb sublattice causes further
+reduction in the lattice thermal conductivity. Ultimately, the sample alloyed with 0.15 wt % AgSbTe2 demonstrates its best
+thermoelectric performance with a maximum zT of 1.35 at 393 K, showing a 20.5% improvement compared to the commercial
+sample. Besides, its average zT reaches a high value of 1.25 between 303 and 483 K, with a 27.6% improvement compared to that of
+KEYWORDS: Bi−Sb−Te, Thermoelectric, Bipolar effect, Thermal conductivity, Figure of merit zT
+als capable of directly converting thermal energy to electrical
+zT,5 which is defined as zT = S2σT/κtot, where σ represents the
+electrical conductivity, S denotes the Seebeck coefficient, κtot
+stands for the total thermal conductivity, and T is the absolute
+temperature. Generally, a higher zT value is favorable for a
+zT
+zT
+respectively, and zTave is the average zT between Th and Tc.
+According to the definition, a higher zT requires a larger
+numerator (the power factor S2σ) and/or a smaller
+denominator (the thermal conductivity κtot). However, due
+to the interdependence among these parameters, enhancing zT
+poses certain challenges. Currently, optimization strategies for
+structure,6 optimizing the power factor by alloying,7 doping,8
+--- [Page 2] ---
+and other methods to adjust the carrier concentration.
+employed to decrease the lattice thermal conductivity of the
+in industrial production, and the zT value can reach around
+semiconductors, they exhibit a strong bipolar effect as
+thermoelectric parameters (decreased Seebeck coefficient and
+increased thermal conductivity) and ultimately resulting in a
+rapid decrease in zT at high temperatures.
+such as hot pressing,26 cold pressing,27 spark plasma
+sintering,28 liquid-phase sintering,29 hydrothermal30 method,
+power factor, thermal conductivity, mechanical properties, and
+approach that can effectively adjust the carrier concentration
+It is particularly important to suppress the bipolar effect of
+efficiently improve the average zT and ultimately increase
+excitation of minority carriers can be suppressed by the
+increase of either band gap51 or majority carrier concen-
+temperature shifted to 425 K with maximum zT of 1.20 for the
+doping of Pb in Bi0.4Sb1.6Te3 can also effectively suppress the
+bipolar effect due to the increased hole concentrations.52
+low thermal conductivity. At room temperature, its intrinsic
+thermal conductivity is approximately 0.6 W m−1 K−1, and the
+highest zT value is around 1.0 at 450 K. Extensive research had
+been conducted on AgSbTe2 and its zT value reached up to 2.6
+incorporation of AgSbTe2 effectively increases the hole carrier
+concentration of Bi0.4Sb1.6Te3, and the optimal power factor is
+obtained with x = 0.15 wt % sample with a high carrier
+concentration of 3.75 × 1019 cm−3. The high carrier
+concentration significantly suppresses the bipolar effect. In
+scattering, which reduces lattice thermal conductivity. All these
+factors lead to a maximum zT of 1.35 at 393 K. Especially, the
+synergistic suppression of bipolar effect and lattice thermal
+conductivity leads to a high average zT of 1.25 between 303
+resulting ingot was extracted and ground into powder with an average
+50 MPa for 5 min. The mass density of all samples was higher than
+(Thermo Fisher Nicolet iS50). The carrier concentration nH and
+carrier mobility μH were determined by the Hall measurement system
+--- [Page 3] ---
+CTA-3 instrument (Cryoall, China) under a low-pressure helium
+electrical and thermal transport performance, respectively, and all the
+perpendicular to the pressing direction.
+room temperature are shown in Figure 1. The Rietveld
+Figure S1 and Table S2. As shown in Figure 1(a), the main
+diffraction peaks for the secondary phase, demonstrating a pure
+rhombohedral structure phase. Besides, compared to the
+after ball milling. Additionally, as shown in Figure 1(b), the
+lattice constant along a/b directions is minor, while there is a
+notable increase in the c direction, consistent with the previous
+= 0, 0.1, 0.15, 0.2, 0.25) samples are shown in Figure 3. It
+structure with anisotropy. Besides, noticeable morphological
+compared to the commercial sample (a), while the
+incorporation of AgSbTe2 has a negligible impact. The ball
+direction of the samples and increases the density of the grain
+boundaries in all directions. This structural change can
+Figure 1. (a) XRD patterns of the commercial Bi0.4Sb1.6Te3, synthesized AgSbTe2, and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0, 0.1, 0.15, 0.2,
+Figure 2. Lattice constants of the sintered Bi0.4Sb1.6Te3 - x wt %
+--- [Page 4] ---
+lattice thermal conductivity of the materials.31,62
+sample are shown in Figure 4. Figure 4a-e show the electron-
+enrichment area. Figure 4f-g show the high-resolution
+As shown in Figure 5, the peak-normalized positron
+the alloying of AgSbTe2 has a negligible impact on the
+electrical conductivity σ with temperature for the Bi0.4Sb1.6Te3
+- x wt % AgSbTe2 samples is shown in Figure 6(a). The σ of all
+Figure 3. SEM images of the commercial sample (a) and the sintered
+Figure 4. Transmission electron microscopy (TEM) results for the Bi0.4Sb1.6Te3 - 0.15 wt % AgSbTe2 sample: (a) The low-magnification TEM
+--- [Page 5] ---
+pure Bi0.4Sb1.6Te3 sample (x = 0) which had ball milling
+The temperature dependence of Seebeck coefficient S for
+holes as the majority carriers. After the ball milling process, the
+S of the pure sample (x = 0) demonstrates an overall increase
+in the entire measurement temperature range in comparison to
+opposite to the variation trend of electrical conductivity. This
+is apparently associated with the change of carrier concen-
+tration, since the electrical conductivity and Seebeck coefficient
+show opposite change trends with the carrier concentration.
+decrease. This phenomenon is induced by the bipolar effect
+temperature increases, intrinsic excitation of carriers across the
+energy gap becomes prominent, and the minority carriers
+begin to participate in the conductivity, leading to variation of
+both the electrical conductivity and Seebeck coefficient. In case
+of two types of carriers, the electrical conductivity σ and
+Seebeck coefficient S is determined by
+where σe and σh are the electrical conductivity for electrons and
+holes, respectively. e is electron charge, Se is the Seebeck
+which is positive. ne and nh are the electron and hole carrier
+participation of minority carriers in the conduction will always
+cause an increase in the electrical conductivity but a decrease
+in the Seebeck coefficient. As a result, the bipolar effect is more
+distinct in the variation of Seebeck coefficient but is hardly
+visible in the change of electrical conductivity. It is worth
+suppress the bipolar effect in the Bi0.4Sb1.6Te3 materials.
+The variation of power factor PF with temperature for
+value of the pure sample (x = 0) is lower than that of the
+This is apparently due to the decrease of electrical conductivity
+after ball milling, as shown in Figure 6(a). However, after
+Figure 5. (a) Peak-normalized positron annihilation lifetime spectra and (b) average positron annihilation lifetimes (τave) of the commercial
+Figure 6. Temperature dependence of (a) electrical conductivity σ; (b) Seebeck coefficient S and (c) power factor PF for the commercial
+--- [Page 6] ---
+maximum PF value of 4.91 mW m−1 K−2, which is comparable
+transport behavior, Hall measurements were conducted. The
+Hall carrier concentration (nH) and Hall carrier mobility (μH)
+(303 K) are shown in Figure 7(a). The nH of the commercial
+sample is 2.88 × 1019 cm−3, while the ball milled pure sample
+(x = 0) exhibits a slightly lower value of 2.61 × 1019 cm−3. As
+and 5.63 × 1019 cm−3, respectively. Additionally, there is a
+certain decreasing trend in the hole mobility μH, which are
+measured as 285, 253, 255, 241, 248, and 200 cm2V−1s−1,
+conductivity σ after alloying with AgSbTe2 as shown in Figure
+6(a). It is known that the hole carriers in p-type BST are
+carriers. The substantial increase in hole carriers compensates
+for the decrease in hole carrier mobility and thus results in an
+increase in electrical conductivity.
+With the available hole carrier concentration, the variation of
+Seebeck coefficient in the Bi0.4Sb1.6Te3 - x wt % AgSbTe2
+(SPB) model to obtain the room temperature effective mass.
+density-of-states effective mass and h is Planck constant. Figure
+density of states effective mass (md*) of all samples ranges from
+Figure 6(c) is primarily due to tuning of the carrier
+thermal equilibrium the product of hole and electron
+concentration is the square of the intrinsic carrier concen-
+carriers is dependent on the energy gap Eg, temperature T, as
+well as the concentration of majority carriers. This suggests
+that at certain temperature the bipolar effect can be suppressed
+carrier concentration.
+supported the results by eq 9. As revealed by the Hall
+measurements, the hole carrier concentration of Bi0.4Sb1.6Te3 -
+(electron) carriers according to eq 8. Therefore, we may
+conclude that the suppression of the bipolar effect in
+Figure 7. (a) Hall carrier concentration (nH) and Hall carrier mobility (μH) at room temperature (303 K) for the commercial Bi0.4Sb1.6Te3 and
+--- [Page 7] ---
+carrier concentration through alloying with AgSbTe2. A higher
+temperature is thus needed for enough minority carriers to
+make the bipolar effect obvious, as verified in Figure 6(b).
+Thermal Transport Properties. The temperature depend-
+ence of the total thermal conductivity (κtot) of the commercial
+samples is shown in Figure 8(a). All samples exhibit a trend of
+The commercial sample has the highest κtot, which is 1.45 W
+m−1 K−1 at 303 K and decreases to 1.31 W m−1 K−1 at 393 K,
+then it increases to 1.56 W m−1 K−1 at 483 K. This unusual
+variation of thermal conductivity is also associated with the
+bipolar effect. At higher temperatures, the intrinsic excitation
+induced minority carriers also participate in the thermal
+transportation, causing an increase in the total thermal
+conductivity. After ball milling process, the pure sample (x =
+0) exhibits an overall reduction in κtot, dropping to 1.17 W m−1
+sample, with the lowest thermal conductivity of 1.08 W m−1
+the content of AgSbTe2, the κtot shows a monotonic increase.
+Besides, the temperature corresponding to the minimum κtot
+indicates that the bipolar effect is suppressed after alloying with
+In order to give a more detailed discussion of the thermal
+transportation, the contribution of electronic thermal con-
+ductivity (κe), lattice thermal conductivity (κL) and bipolar
+thermal conductivity (κbi) were analyzed individually. κe was
+calculated by the Wiedemannn-Franz’s law:70
+where L is the Lorenz number, which was calculated by using
+The lattice thermal conductivity κL was roughly estimated
+the bipolar effect is negligible at room temperature. The
+bipolar thermal conductivity κbi was then obtained by κbi = κtot
+−κe −κL.
+Figure 8(b) shows the temperature dependence of the κe
+in Supporting Information. The variation trend of κe is
+consistent with that of σ shown in Figure 6(a). As temperature
+increases, the κe in all samples shows monotonical decrease.
+Besides, κe increases as the content of AgSbTe2 increases.
+Figure 8(c) shows the variation of the lattice thermal
+conductivity with increasing temperature. The κL of the
+commercial sample is the highest, which is around 0.78 W m−1
+K−1 at 303 K. For the pure sample (x = 0) with ball milling, it
+drops slightly to 0.72 W m−1 K−1. The ball milling process
+can enhance phonon scattering, thereby reducing the κL. After
+alloying with AgSbTe2, the κL shows a substantial decrease.
+and interface scattering, further lowering the κL.39−46,48−50
+Figure 8(d) shows the variation of bipolar thermal
+conductivity with the temperature in all samples. According
+to eq 8, the bipolar thermal conductivity will increase
+confirmed by the variation of κbi shown in the figure. The
+Figure 8. Temperature dependence of (a) total thermal conductivity (κtot); (b) electronic thermal conductivity (κe); (c) lattice thermal
+conductivity (κL) and (d) bipolar thermal conductivity (κbi) for the commercial Bi0.4Sb1.6Te3 and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0,
+--- [Page 8] ---
+variation of κbi with temperature is further analyzed in terms of
+ln(κbi) vs 1000/T, which is plotted in Figure 9. The data for
+the slope of each line in Figure 9 is nearly the same, suggesting
+It can be seen that the κbi shows continuous decrease with
+AgSbTe2 samples. This further confirms the suppression of
+bipolar excitation after alloying with AgSbTe2, which is due to
+the increase in the majority carrier concentration. The
+suppression of bipolar thermal conductivity is particularly
+TE Figure of Merit zT. Figure 10(a) shows the zT values of
+sample and pure AgSbTe2 sample are provided in Figure S9−
+S10. Compared to the commercial sample, all other samples
+exhibit higher zT values, primarily attributed to the significant
+reduction in κtot. The zT values in the x = 0.15 sample show a
+is due to the enhanced power factor as well as the relatively low
+thermal conductivity. A maximum zT of 1.35 was achieved in
+temperature corresponding to the maximum zT value is higher
+compared to that of the commercial and pure (x = 0) samples.
+This is the result of the suppressed bipolar effect due to the
+The average zT was further calculated according to the
+zT
+zT T
+As shown in Figure 10(b), the x = 0.15 sample exhibits a high
+zTave value of 1.25, representing an increase of 27.6%
+compared to that of the commercial sample. Such high zTave
+is a result of multiple factors, i.e., the optimized power factor,
+reduced lattice thermal conductivity, and suppressed bipolar
+effect. The suppression of the bipolar effect plays a key role in
+the achievement of high zTave, since it not only avoids
+unfavorable decrease of the Seebeck coefficient but also
+reduces the bipolar thermal conductivity. In many cases,
+despite that a high maximum zT was achieved, the average zT
+bipolar effect. The excitation of minority carriers causes a rapid
+decrease of zT at higher temperatures and results in a low zTave
+The incorporation of AgSbTe2 introduces more hole carriers
+and thus optimizes the power factor. The ball milling process
+can reduce the lattice thermal conductivity by introducing
+phonon scattering. Moreover, the increase in hole carrier
+presses the bipolar effect, leading to a further enhancement in
+the power factor and a reduction in bipolar thermal
+conductivity. As a result of the above factors, a zTmax value
+of 1.35 at 393 K and zTave value of 1.25 in the temperature
+suppression of the bipolar effect is a good strategy to achieve a
+high zTave value in Bi0.4Sb1.6Te3 materials for more efficient
+Figure 9. Plot of ln(κbi) vs 1000/T for the commercial Bi0.4Sb1.6Te3
+Figure 10. (a) Temperature dependence of zT; (b) maximum and average zT for the commercial Bi0.4Sb1.6Te3 and sintered Bi0.4Sb1.6Te3 - x wt %
+--- [Page 9] ---
+0.5 sample and pure AgSbTe2 sample. The detailed
+and Challenges for Practical Devices. Nat. Mater. 2022, 21, 503−513.
+Coolers: Progress, Challenges, and Opportunities. Small Methods
+Z.; Li, J.-F. High ZT in P-Type Thermoelectric (Bi,Sb)2Te3 with
+L.; Tang, X. F. Anisotropic Thermoelectric Transport Properties of
+Bi0.5Sb1.5Te2.96+x Zone Melted Ingots. J. Solid State Chem. 2020, 288,
+--- [Page 10] ---
+Zhang, C.; Xie, H.; He, J. Leveraging Deep Levels in Narrow Bandgap
+Bi0.5Sb1.5Te3 for Record-High zTave Near Room Temperature. Adv.
+Growth on Thermoelectric Properties of Hot-Pressed Bi0.5Sb1.5Te3
+Cyclic Spark Plasma Sintering with Liquid Phase. Adv. Funct. Mater.
+Peak ZT at Elevated Temperature via Suppressing Intrinsic Excitation.
+Increased Carrier Concentration and Mobility in P-Type Bi0.5Sb1.5Te3
+Zhang, Q.; Suwardi, A.; Zheng, Y. Enhanced Thermoelectric
+P.; Zhang, W.; Liu, E.; Luo, J. Precise Regulation of Carrier
+Combination of Sb2Si2Te6 Additives for Enhanced Average ZT and
+suppress bipolar excitation to optimize thermoelectric performance of
+by suppressing bipolar effect. Chemical Engineering Journal 2021, 426,
+--- [Page 11] ---
+G. Solvothermally Silver Doping Boosting the Thermoelectric
+Chen, L. D. Suppressed Intrinsic Excitation and Enhanced Thermo-
+(69) Goldsmid, H. J.; Sharp, J. W. Estimation of the Thermal Band
+Gap of a Semiconductor from Seebeck Measurements. J. Electron.
+Characterization of Lorenz Number with Seebeck Coefficient

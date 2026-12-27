@@ -1,0 +1,1205 @@
+=== P211 | DOI: 10.1021/acsami.4c12307 | BST_2024_10.1021_acsami.4c12307.pdf | 11 pages ===
+
+--- PAGE 1 ---
+Synergistic Suppression of Bipolar Effect and Lattice Thermal
+Conductivity Leading to High Average Figure of Merit in Bi0.4Sb1.6Te3
+Materials through Alloying with AgSbTe2
+Xiang Qu, Xiangbin Chen, Tian Yu, Ning Qi,* and Zhiquan Chen*
+Cite This: ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: Bismuth telluride-based materials have been widely used in commercial thermoelectric applications due to their
+excellent thermoelectric performance in the near-room-temperature range, yet further improvement of their thermoelectric
+properties is still necessary. Moreover, the narrow band gap of these materials results in a bipolar effect at elevated temperatures,
+which causes severe degradation of the thermoelectric performance. In this work, the commercial Bi0.4Sb1.6Te3 was alloyed with
+AgSbTe2 by using high-energy ball milling method combined with spark plasma sintering. It was found that ball milling can
+effectively reduce the lattice thermal conductivity of the samples. The alloying of AgSbTe2 leads to a gradual increase in hole carrier
+concentration, resulting in an enhanced electrical conductivity and optimized power factor. Additionally, the bipolar effect is also
+weakened due to the increased hole carrier concentration. Furthermore, the substitution of Ag in the Bi/Sb sublattice causes further
+reduction in the lattice thermal conductivity. Ultimately, the sample alloyed with 0.15 wt % AgSbTe2 demonstrates its best
+thermoelectric performance with a maximum zT of 1.35 at 393 K, showing a 20.5% improvement compared to the commercial
+sample. Besides, its average zT reaches a high value of 1.25 between 303 and 483 K, with a 27.6% improvement compared to that of
+the commercial sample.
+KEYWORDS: Bi−Sb−Te, Thermoelectric, Bipolar effect, Thermal conductivity, Figure of merit zT
+■INTRODUCTION
+Thermoelectric materials are environmentally friendly materi-
+als capable of directly converting thermal energy to electrical
+energy and vice versa. They possess numerous advantages such
+as low pollution, long service life and absence of mechanical
+motion.1−4 The evaluation of thermoelectric performance of a
+material primarily depends on its dimensionless figure of merit
+zT,5 which is defined as zT = S2σT/κtot, where σ represents the
+electrical conductivity, S denotes the Seebeck coefficient, κtot
+stands for the total thermal conductivity, and T is the absolute
+temperature. Generally, a higher zT value is favorable for a
+higher thermoelectric conversion efficiency η by the following
+relationship:
+=
++
++
++
+T
+T
+T
+zT
+zT
+T T
+1
+1
+1
+/
+h
+c
+h
+ave
+ave
+c
+h
+(1)
+where Th and Tc are the hot end and cold end temperatures,
+respectively, and zTave is the average zT between Th and Tc.
+According to the definition, a higher zT requires a larger
+numerator (the power factor S2σ) and/or a smaller
+denominator (the thermal conductivity κtot). However, due
+to the interdependence among these parameters, enhancing zT
+poses certain challenges. Currently, optimization strategies for
+thermoelectric materials typically involve the tuning of band
+structure,6 optimizing the power factor by alloying,7 doping,8
+Received:
+July 23, 2024
+Revised:
+October 24, 2024
+Accepted:
+October 27, 2024
+Published: November 4, 2024
+Research Article
+www.acsami.org
+© 2024 American Chemical Society
+62347
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 2 ---
+and other methods to adjust the carrier concentration.
+Alternatively, techniques such as defect engineering,9 nano-
+structure,10 and introduction of secondary phases11 are
+employed to decrease the lattice thermal conductivity of the
+materials.
+Up to now, a variety of thermoelectric materials with
+excellent performance have been investigated, including
+telluride-based materials (Bi2Te3,12,13 PbTe,14 GeTe,15
+SnTe16), perovskites,17 skutterudites,18 half-Heusler materi-
+als,19 oxides,20 and others. As one of the materials for the near
+room temperature range (such as Bi0.5Sb1.5Te3, AgSbTe2,21
+MgAgSb22), Bi2Te3-based materials are widely utilized
+commercially for thermoelectric applications. In practical
+applications, a solid solution of Bi2Te3 and Sb2Te3 is
+commonly utilized to obtain Bi−Sb−Te (BST) alloys, with
+the optimal composition being approximately Bi0.5Sb1.5Te3 for
+p-type BST. The zone melting method is frequently employed
+in industrial production, and the zT value can reach around
+1.0.23 However, BiSbTe-based materials still exhibit several
+limitations, such as the susceptibility to fragmentation due to
+their layered structure and poor mechanical performance.24
+Furthermore, as BiSbTe-based materials are narrow band gap
+semiconductors, they exhibit a strong bipolar effect as
+temperature rises,25 leading to a detrimental effect on the
+thermoelectric parameters (decreased Seebeck coefficient and
+increased thermal conductivity) and ultimately resulting in a
+rapid decrease in zT at high temperatures.
+In order to overcome the above drawbacks and further
+improve the performance of Bi2Te3-based materials, various
+strategies have been utilized. Different experimental methods
+such as hot pressing,26 cold pressing,27 spark plasma
+sintering,28 liquid-phase sintering,29 hydrothermal30 method,
+ball milling,31 etc. have been employed to prepare the
+materials. Each method offers unique benefits in terms of
+power factor, thermal conductivity, mechanical properties, and
+other relevant aspects. In addition, doping8 is a widely utilized
+approach that can effectively adjust the carrier concentration
+and band structure of the materials. For example, extensive
+research has been conducted on the doping of Bi2Te3-based
+materials with elements such as Li,32 Mn,33 Ni,34 Cu,35 Ag,36
+Cd,37 In,25 Sn,30 Pb,38 and so on. Moreover, compositing with
+other materials is also an effective way to enhance the
+thermoelectric performance of Bi2Te3-based materials. The
+composite components include porous B,39 POM,40 SiC,41
+magnetic materials such as Fe3O4,42 Fe/Co,43 BaFe12O19,44
+and other thermoelectric materials such as Sb2Si2Te6,45
+Cu2GeSe3,46 PbTe,47 PbSe,48 ZnTe,49 and AgSbSe2.50
+It is particularly important to suppress the bipolar effect of
+Bi2Te3-based materials to improve their performance and
+elevate their optimal working temperatures. This could
+efficiently improve the average zT and ultimately increase
+the conversion efficiency as determined by eq 1. The intrinsic
+excitation of minority carriers can be suppressed by the
+increase of either band gap51 or majority carrier concen-
+tration.52 Through alloying with tiny amount of Se, Chen et al.
+reported that the band gap of Bi0.35Sb1.65Te3 materials
+increased from 0.169 to 0.195 eV, and the optimal working
+temperature shifted to 425 K with maximum zT of 1.20 for the
+Bi0.35Sb1.65Te2.96Se0.04 sample.51 Guo et al. reported that tiny
+doping of Pb in Bi0.4Sb1.6Te3 can also effectively suppress the
+bipolar effect due to the increased hole concentrations.52
+AgSbTe2 (AST) is a high-performance thermoelectric
+material working in the room-to-middle temperature range.21
+It processes a face-centered-cubic (FCC) crystal structure with
+randomly distributed Ag/Sb cations, leading to a remarkably
+low thermal conductivity. At room temperature, its intrinsic
+thermal conductivity is approximately 0.6 W m−1 K−1, and the
+highest zT value is around 1.0 at 450 K. Extensive research had
+been conducted on AgSbTe2 and its zT value reached up to 2.6
+after optimization.53 Furthermore, AgSbTe2 demonstrates
+favorable synergistic effects when alloyed with other thermo-
+electric materials such as PbTe,54 GeTe,55 SnTe56 and SnSe.57
+Besides, several studies have indicated that Ag doping can
+effectively enhance the thermoelectric properties of telluride-
+based materials.58−61 Therefore, it is expected that alloying
+BiSbTe with AgSbTe2 may improve its thermoelectric
+performance.
+In this study, Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0, 0.1,
+0.15, 0.2, 0.25) samples were successfully prepared by ball
+milling and the spark plasma sintering technique. The
+incorporation of AgSbTe2 effectively increases the hole carrier
+concentration of Bi0.4Sb1.6Te3, and the optimal power factor is
+obtained with x = 0.15 wt % sample with a high carrier
+concentration of 3.75 × 1019 cm−3. The high carrier
+concentration significantly suppresses the bipolar effect. In
+addition, the substitution of Bi with Ag also enhances phonon
+scattering, which reduces lattice thermal conductivity. All these
+factors lead to a maximum zT of 1.35 at 393 K. Especially, the
+synergistic suppression of bipolar effect and lattice thermal
+conductivity leads to a high average zT of 1.25 between 303
+and 483 K in the x = 0.15 wt % sample, which is beneficial for a
+high thermoelectric conversion efficiency.
+■EXPERIMENTAL SECTION
+Sample Synthesis. The AgSbTe2 material was synthesized via a
+melting method. The raw elements of Ag (granules, 99.9%), Sb
+(granules, 99.99%), and Te (granules, 99.99%) were loaded into a
+quartz tube and evacuated to a vacuum of 10−5 Pa. The tube was then
+heated to 1123 K in a furnace and maintained for 10 h. Subsequently,
+it was slowly cooled for 20 h until reaching room temperature. The
+resulting ingot was extracted and ground into powder with an average
+particle size of approximately 100 mesh. The Bi0.4Sb1.6Te3 material is a
+commercially available powder prepared by zone melting with a
+particle size of 200 mesh. The commercial sample was directly
+densified by spark plasma sintering. For the alloying process,
+Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0, 0.1, 0.15, 0.2, 0.25) composite
+samples were placed in a ball milling jar filled with argon gas and then
+milled for 1 h before being retrieved. Subsequently, the composite
+powders were subjected to spark plasma sintering (SPS) at 733 K and
+50 MPa for 5 min. The mass density of all samples was higher than
+97% of the theoretical mass density.
+Characterization. The phase structures were analyzed by the X-
+ray diffractometer (XRD, Rigaku) with Cu Kα radiation, and the
+scanning angle was from 10° to 80° with a scanning interval of 0.01°.
+The peak position was calibrated using Si as a standard sample.
+Detailed parameters can be found in Table S1. The morphology and
+element distribution of the samples were analyzed by Field emission
+scanning electron microscopy (FESEM, Zeiss Sigma) and energy
+dispersive spectrometer (EDS). A transmission electron microscope
+with an EDS analyzer (TEM, JEOL JEM-F200, Japan) was employed
+to fully analyze the crystallographic structure. The valence states of
+the elements were determined by X-ray photoelectron spectroscopy
+(XPS, ESCALAB250Xi). The microstructures of the samples were
+also investigated by positron annihilation lifetime (PAL) measure-
+ments using a fast−fast coincidence lifetime spectrometer. Room
+temperature optical diffuse reflectance spectra of the samples were
+taken by using a Fourier transform infrared spectrum (FTIR) system
+(Thermo Fisher Nicolet iS50). The carrier concentration nH and
+carrier mobility μH were determined by the Hall measurement system
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62348
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 3 ---
+(Lakeshore 7704A), under a magnetic field of ±6 kG at room
+temperature. The thermoelectric parameters were measured by a
+CTA-3 instrument (Cryoall, China) under a low-pressure helium
+atmosphere and a laser flash system (LFA-467, Netzsch, Germany)
+under an Ar atmosphere. All samples were cut into blocks with
+dimensions of 3 × 3 × 11 mm3 and 6 × 6 × 1 mm3 to measure the
+electrical and thermal transport performance, respectively, and all the
+measurements for the thermoelectric performance were conducted
+perpendicular to the pressing direction.
+■RESULTS AND DISCUSSION
+Phase and Microstructure Characterization. The X-ray
+diffraction patterns of the commercial Bi0.4Sb1.6Te3 sample, the
+synthesized AgSbTe2 powder, and the sintered Bi0.4Sb1.6Te3 - x
+wt % AgSbTe2 (x = 0, 0.1, 0.15, 0.2, 0.25) samples measured at
+room temperature are shown in Figure 1. The Rietveld
+refinement and crystal structure parameters are provided in
+Figure S1 and Table S2. As shown in Figure 1(a), the main
+diffraction peaks of synthesized AgSbTe2 can be perfectly
+indexed to the AgSbTe2 phase (PDF#15−0540), but there is a
+secondary phase of Ag2Te. Nevertheless, the presence of the
+secondary phase is inherent in the material prepared according
+to the stoichiometric ratio.21
+The diffraction peaks of all the Bi0.4Sb1.6Te3 - x wt %
+AgSbTe2 samples are consistent with the standard card
+PDF#49−1713 of Bi0.5Sb1.5Te3, and there are no apparent
+diffraction peaks for the secondary phase, demonstrating a pure
+rhombohedral structure phase. Besides, compared to the
+commercial sample, the relative intensities of some diffraction
+peaks in the alloyed samples show significant decrease, such as
+the (006) and (0015) peaks. This may be attributed to the
+change in the grain size and the number of grain boundaries
+after ball milling. Additionally, as shown in Figure 1(b), the
+diffraction angle of the main peak (015) exhibits a tendency to
+shift toward lower angles as the content of AgSbTe2 increases
+in the composite samples. This may be attributed to the
+substitution of Ag+ ions for Bi3+ or Sb3+ ions, as the ionic
+radius of Ag+ (126 pm) is larger than that of both Bi3+ (108
+pm) and Sb3+ (92 pm). These results were similar to that of
+Ag-doped BiSbTe2Se58 and Ag-doped Bi2Te3.59 However, the
+magnitude of the shift is relatively small, possibly due to the
+low content of AgSbTe2 in the composites. As the atomic ratio
+of Ag atoms in the x = 0.15 sample is only 0.06%, we prepared
+an additional sample containing 0.5 wt % AgSbTe2. The XRD
+patterns of it is shown in Figure S2 and the main peak (015)
+also shifts toward lower angles.
+The variations in lattice constant of Bi0.4Sb1.6Te3 after
+alloying with different amount of AgSbTe2 are shown in Figure
+2 and the details are provided in Table S3. It indicates that
+with the increase in the content of AgSbTe2, the change in
+lattice constant along a/b directions is minor, while there is a
+notable increase in the c direction, consistent with the previous
+research for Ag-doped Bi0.5Sb1.5Te3.61 An increase in the lattice
+constant typically leads to a shift of diffraction peaks toward
+smaller diffraction angles, which is consistent with the observed
+peak shifts in the XRD pattern of the samples.
+To further investigate the morphological changes and
+element distribution of the samples, scanning electron
+microscopy (SEM) and Transmission Electron Microscopy
+(TEM) were utilized. SEM images of the commercial
+Bi0.4Sb1.6Te3 and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x
+= 0, 0.1, 0.15, 0.2, 0.25) samples are shown in Figure 3. It
+indicates that all samples exhibit a pronounced layered
+structure with anisotropy. Besides, noticeable morphological
+changes are observed in the ball milled samples (b, c, d, e, f)
+compared to the commercial sample (a), while the
+incorporation of AgSbTe2 has a negligible impact. The ball
+milling process induces increased disorder in the layered
+direction of the samples and increases the density of the grain
+boundaries in all directions. This structural change can
+Figure 1. (a) XRD patterns of the commercial Bi0.4Sb1.6Te3, synthesized AgSbTe2, and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0, 0.1, 0.15, 0.2,
+0.25) samples and (b) enlarged diffraction peaks in the 2θ range from 27.5° to 28.5°.
+Figure 2. Lattice constants of the sintered Bi0.4Sb1.6Te3 - x wt %
+AgSbTe2 (x = 0, 0.1, 0.15, 0.2, 0.25) samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62349
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 4 ---
+enhance the phonon scattering and consequently reduce the
+lattice thermal conductivity of the materials.31,62
+The detailed transmission electron microscopy (TEM)
+characterization of the Bi0.4Sb1.6Te3 - 0.15 wt % AgSbTe2
+sample are shown in Figure 4. Figure 4a-e show the electron-
+dispersive spectroscopy profiles, and they reveal the uniform
+distribution of the elements Ag, Bi, Sb, and Te with no element
+enrichment area. Figure 4f-g show the high-resolution
+transmission electron microscopy (HRTEM) and fast Fourier
+transformation (FFT) image. Besides, the x = 0.15 and 0.5
+samples were performed with the X-ray photoelectron
+spectroscopy (XPS) analysis and Energy dispersive X-ray
+spectroscopy (EDS) images. As shown in Figure S3−S4, the
+Ag 3d peak at 367.5 and 374.3 eV indicates the presence of Ag+
+in x = 0.5 sample. And as shown in Figure S5−S6 and Table
+S4, the EDS images and experimental atomic percentage
+confirm the uniform distribution of all elements in the x = 0.5
+sample.
+Positron annihilation lifetime (PAL) spectroscopy is capable
+of detecting atomic scaled microstructures in materials, which
+is particularly sensitive to the variation in vacancy type defects.
+As shown in Figure 5, the peak-normalized positron
+annihilation lifetime spectra of all samples exhibit a high
+degree of similarity. Furthermore, the average positron
+annihilation lifetimes (τave) for all samples show nearly no
+change, which are within the range 317−320 ps, suggesting
+that there is no significant variation in vacancy size and
+concentration among the samples. These results indicate that
+the alloying of AgSbTe2 has a negligible impact on the
+vacancies (VBi, VSb and VTe) in Bi0.4Sb1.6Te3 materials.
+Electrical Transport Properties. The variation of
+electrical conductivity σ with temperature for the Bi0.4Sb1.6Te3
+- x wt % AgSbTe2 samples is shown in Figure 6(a). The σ of all
+Figure 3. SEM images of the commercial sample (a) and the sintered
+Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0 (b), 0.1 (c), 0.15 (d), 0.2 (e),
+0.25 (f)) samples.
+Figure 4. Transmission electron microscopy (TEM) results for the Bi0.4Sb1.6Te3 - 0.15 wt % AgSbTe2 sample: (a) The low-magnification TEM
+image; (b) Ag element; (c) Bi element; (d) Sb element; (e) Te element; (f) Typical HRTEM image; (g) Fast Fourier transformation (FFT)
+pattern.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62350
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 5 ---
+samples exhibits a decrease as the temperature increases,
+demonstrating typical behavior of degenerate semiconductors.
+Notably, the σ at 303 K decreases significantly from 13.6 × 104
+S m−1 for the commercial sample to 9.3 × 104 S m−1 for the
+pure Bi0.4Sb1.6Te3 sample (x = 0) which had ball milling
+process. With the increase of the AgSbTe2 content, the σ of
+alloyed samples (x = 0.1, 0.15, 0.2, 0.25) monotonically
+increases. For example, the σ of x = 0.15 sample increases to
+14.1 × 104 S m−1 at 303 K, which is slightly higher than that of
+the commercial sample.
+The temperature dependence of Seebeck coefficient S for
+the Bi0.4Sb1.6Te3 - x wt % AgSbTe2 samples is shown in Figure
+6(b). All samples exhibit positive S values across the entire
+temperature range, indicating their p-type conduction with
+holes as the majority carriers. After the ball milling process, the
+S of the pure sample (x = 0) demonstrates an overall increase
+in the entire measurement temperature range in comparison to
+the commercial sample. Besides, with the increase in the
+content of AgSbTe2, the S gradually decreases, which is
+opposite to the variation trend of electrical conductivity. This
+is apparently associated with the change of carrier concen-
+tration, since the electrical conductivity and Seebeck coefficient
+show opposite change trends with the carrier concentration.
+Furthermore, the variation of S with increasing temperature
+in all samples exhibits a trend of initial increase and then
+decrease. This phenomenon is induced by the bipolar effect
+associated with the narrow band gap of Bi0.4Sb1.6Te3.12 As the
+temperature increases, intrinsic excitation of carriers across the
+energy gap becomes prominent, and the minority carriers
+begin to participate in the conductivity, leading to variation of
+both the electrical conductivity and Seebeck coefficient. In case
+of two types of carriers, the electrical conductivity σ and
+Seebeck coefficient S is determined by
+=
++
+=
++
+e n
+n
+(
+)
+e
+h
+e e
+h
+h
+(2)
+=
++
++
+S
+S n
+S n
+n
+n
+e e e
+h h
+h
+e e
+h
+h
+(3)
+where σe and σh are the electrical conductivity for electrons and
+holes, respectively. e is electron charge, Se is the Seebeck
+coefficient for electrons, which is negative, while Sh is for holes,
+which is positive. ne and nh are the electron and hole carrier
+concentration, respectively, and μe and μh are their mobilities.
+Since μe, μh, and Sh are all positive, while Se is negative, the
+participation of minority carriers in the conduction will always
+cause an increase in the electrical conductivity but a decrease
+in the Seebeck coefficient. As a result, the bipolar effect is more
+distinct in the variation of Seebeck coefficient but is hardly
+visible in the change of electrical conductivity. It is worth
+noting that as the content of AgSbTe2 increases, the
+temperature corresponding to the peak S shifts to higher
+value. For example, the peak temperature for the x = 0 sample
+is 393 K, whereas it rises to 453 K for the x = 0.15 sample. This
+shift indicates that the alloying of AgSbTe2 can effectively
+suppress the bipolar effect in the Bi0.4Sb1.6Te3 materials.
+The variation of power factor PF with temperature for
+Bi0.4Sb1.6Te3 - x wt % AgSbTe2 samples is shown in Figure
+6(c). The PF values of all samples exhibit a decrease as the
+temperature increases. After the ball milling process, the PF
+value of the pure sample (x = 0) is lower than that of the
+commercial sample throughout the whole temperature range.
+This is apparently due to the decrease of electrical conductivity
+after ball milling, as shown in Figure 6(a). However, after
+Figure 5. (a) Peak-normalized positron annihilation lifetime spectra and (b) average positron annihilation lifetimes (τave) of the commercial
+Bi0.4Sb1.6Te3 and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0, 0.1, 0.15, 0.2, 0.25) samples.
+Figure 6. Temperature dependence of (a) electrical conductivity σ; (b) Seebeck coefficient S and (c) power factor PF for the commercial
+Bi0.4Sb1.6Te3 and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0, 0.1, 0.15, 0.2, 0.25) samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62351
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 6 ---
+alloying with AgSbTe2, the PF value of the Bi0.4Sb1.6Te3 - x wt
+% AgSbTe2 samples begin to increase, surpassing that of the
+commercial sample, reaching a maximum value at x = 0.15,
+then it shows decrease with further increase of AgSbTe2
+content. At room temperature, the x = 0.15 sample attains a
+maximum PF value of 4.91 mW m−1 K−2, which is comparable
+to the value reported by others.29,49,52,63−67
+In order to have a better understanding of the electrical
+transport behavior, Hall measurements were conducted. The
+Hall carrier concentration (nH) and Hall carrier mobility (μH)
+of Bi0.4Sb1.6Te3 - x wt % AgSbTe2 samples at room temperature
+(303 K) are shown in Figure 7(a). The nH of the commercial
+sample is 2.88 × 1019 cm−3, while the ball milled pure sample
+(x = 0) exhibits a slightly lower value of 2.61 × 1019 cm−3. As
+the content of AgSbTe2 increases, the nH of the alloyed
+samples (x = 0.1, 0.15, 0.2, 0.25) increases to 2.94, 3.75, 3.93,
+and 5.63 × 1019 cm−3, respectively. Additionally, there is a
+certain decreasing trend in the hole mobility μH, which are
+measured as 285, 253, 255, 241, 248, and 200 cm2V−1s−1,
+respectively. Therefore, the significant increase of hole
+concentration is the major reason for the increase in electrical
+conductivity σ after alloying with AgSbTe2 as shown in Figure
+6(a). It is known that the hole carriers in p-type BST are
+originated from antisite defects (such as BiTe or SbTe), while
+the anion vacancies (VTe) may act as donors.68 The alloying of
+AgSbTe2 may cause an increase in the Bi/SbTe antisites or
+decrease in the number of VTe, since Bi/SbTe antisites are the
+intrinsic acceptors, while VTe acts as a donor. The positron
+annihilation results presented above indicate that there is no
+change in vacancies after AgSbTe2 alloying. In addition, the
+substitution of Ag+ for Bi3+ or Sb3+ may also provide hole
+carriers. The substantial increase in hole carriers compensates
+for the decrease in hole carrier mobility and thus results in an
+increase in electrical conductivity.
+With the available hole carrier concentration, the variation of
+Seebeck coefficient in the Bi0.4Sb1.6Te3 - x wt % AgSbTe2
+samples was further analyzed using the single parabolic band
+(SPB) model to obtain the room temperature effective mass.
+The corresponding formulas are as follows:
+=
+S
+k
+e
+F
+F
+2 ( )
+( )
+B
+1
+0
+i
+k
+jjjjj
+y
+{
+zzzzz
+(4)
+=
++
+F
+x
+x
+x
+( )
+d
+1
+exp(
+)
+j
+j
+0
+(5)
+=
+*
+n
+m k T
+F
+h
+4 (2
+)
+( )
+H
+d
+B
+3/2
+1/2
+3
+(6)
+=
+*
+S
+k T
+eh
+n
+m
+8
+3
+3
+2
+B
+2
+2
+2/3
+d
+i
+k
+jjj
+y
+{
+zzz
+(7)
+where kB is Boltzmann constant, Fj(η) is the Fermi integral of
+order j, η is the reduced Fermi energy ( =
+E
+k T
+F
+B ), md* is
+density-of-states effective mass and h is Planck constant. Figure
+7(b) shows the calculated Pisarenko relationship curves. The
+density of states effective mass (md*) of all samples ranges from
+1.20 me to 1.53 me (free electron mass), with no significant
+changes observed. This suggests that the optimized PF in
+Figure 6(c) is primarily due to tuning of the carrier
+concentration through alloying with AgSbTe2.
+According to the mass action law in semiconductors, under
+thermal equilibrium the product of hole and electron
+concentration is the square of the intrinsic carrier concen-
+tration independent of the doping level:
+=
+=
+n n
+n
+N N
+E
+k T
+exp
+i
+e h
+2
+C
+V
+g
+B
+i
+k
+jjjjj
+y
+{
+zzzzz
+(8)
+where NC and NV are the electron and hole effective density of
+states, respectively. Therefore, the concentration of minority
+carriers is dependent on the energy gap Eg, temperature T, as
+well as the concentration of majority carriers. This suggests
+that at certain temperature the bipolar effect can be suppressed
+by either increasing the band gap or increasing the majority
+carrier concentration.
+The band gap (Eg) value of all the samples were estimated
+by using the Goldsmid-Sharp relationship:69
+=
+E
+eS
+T
+2
+S
+g
+max
+max
+(9)
+The obtained Eg value for all samples was approximately 0.18
+eV, independent of the AgSbTe2 content. To confirm this
+result, infrared diffuse reflectance measurements were also
+performed (Figure S7 in Supporting Information). The band
+gaps of all samples remain basically unchanged, which
+supported the results by eq 9. As revealed by the Hall
+measurements, the hole carrier concentration of Bi0.4Sb1.6Te3 -
+x wt % AgSbTe2 samples show continuous increase with
+AgSbTe2 content. This will inhibit the formation of minority
+(electron) carriers according to eq 8. Therefore, we may
+conclude that the suppression of the bipolar effect in
+Figure 7. (a) Hall carrier concentration (nH) and Hall carrier mobility (μH) at room temperature (303 K) for the commercial Bi0.4Sb1.6Te3 and
+sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0, 0.1, 0.15, 0.2, 0.25) samples; (b) The calculated Pisarenko relationship lines at room temperature
+(303 K).
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62352
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 7 ---
+Bi0.4Sb1.6Te3 is primarily attributed to the increase in the hole
+carrier concentration through alloying with AgSbTe2. A higher
+temperature is thus needed for enough minority carriers to
+make the bipolar effect obvious, as verified in Figure 6(b).
+Thermal Transport Properties. The temperature depend-
+ence of the total thermal conductivity (κtot) of the commercial
+Bi0.4Sb1.6Te3 and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2
+samples is shown in Figure 8(a). All samples exhibit a trend of
+initial decrease and then increase as the temperature increases.
+The commercial sample has the highest κtot, which is 1.45 W
+m−1 K−1 at 303 K and decreases to 1.31 W m−1 K−1 at 393 K,
+then it increases to 1.56 W m−1 K−1 at 483 K. This unusual
+variation of thermal conductivity is also associated with the
+bipolar effect. At higher temperatures, the intrinsic excitation
+induced minority carriers also participate in the thermal
+transportation, causing an increase in the total thermal
+conductivity. After ball milling process, the pure sample (x =
+0) exhibits an overall reduction in κtot, dropping to 1.17 W m−1
+K−1 at 303 K. It shows similar trend with that of commercial
+sample, with the lowest thermal conductivity of 1.08 W m−1
+K−1 at 363 K.
+For the samples alloyed with AgSbTe2, with the increase of
+the content of AgSbTe2, the κtot shows a monotonic increase.
+Besides, the temperature corresponding to the minimum κtot
+also increases gradually from 363 to 423 K, which again
+indicates that the bipolar effect is suppressed after alloying with
+AgSbTe2.
+In order to give a more detailed discussion of the thermal
+transportation, the contribution of electronic thermal con-
+ductivity (κe), lattice thermal conductivity (κL) and bipolar
+thermal conductivity (κbi) were analyzed individually. κe was
+calculated by the Wiedemannn-Franz’s law:70
+= L T
+e
+(10)
+where L is the Lorenz number, which was calculated by using
+the single parabolic band (SPB) model:
+=
+L
+k
+e
+F
+F
+F
+F
+3 ( ) ( )
+4
+( )
+( )
+B
+2
+2
+0
+2
+1
+2
+0
+2
+(11)
+The lattice thermal conductivity κL was roughly estimated
+assuming that it follows the trend of T−1 with temperature, and
+the bipolar effect is negligible at room temperature. The
+bipolar thermal conductivity κbi was then obtained by κbi = κtot
+−κe −κL.
+Figure 8(b) shows the temperature dependence of the κe
+values of all samples. The value of L was presented in Figure S8
+in Supporting Information. The variation trend of κe is
+consistent with that of σ shown in Figure 6(a). As temperature
+increases, the κe in all samples shows monotonical decrease.
+Besides, κe increases as the content of AgSbTe2 increases.
+Figure 8(c) shows the variation of the lattice thermal
+conductivity with increasing temperature. The κL of the
+commercial sample is the highest, which is around 0.78 W m−1
+K−1 at 303 K. For the pure sample (x = 0) with ball milling, it
+drops slightly to 0.72 W m−1 K−1. The ball milling process
+potentially introduces lattice defects and grain boundaries that
+can enhance phonon scattering, thereby reducing the κL. After
+alloying with AgSbTe2, the κL shows a substantial decrease.
+There are several reasons for this phenomenon. The
+substitution of Ag on either Bi or Sb sublattice introduces
+strong local distortions due to the large difference in both
+atomic mass and ionic radius between Ag and Bi/Sb, which
+may enhance phonon scattering and/or lower the phonon
+group velocity. In addition, The limited incorporation of
+composite materials typically results in lattice discontinuities
+and interface scattering, further lowering the κL.39−46,48−50
+Figure 8(d) shows the variation of bipolar thermal
+conductivity with the temperature in all samples. According
+to eq 8, the bipolar thermal conductivity will increase
+exponentially with increasing temperature. This trend is
+confirmed by the variation of κbi shown in the figure. The
+Figure 8. Temperature dependence of (a) total thermal conductivity (κtot); (b) electronic thermal conductivity (κe); (c) lattice thermal
+conductivity (κL) and (d) bipolar thermal conductivity (κbi) for the commercial Bi0.4Sb1.6Te3 and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0,
+0.1, 0.15, 0.2, 0.25) samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62353
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 8 ---
+variation of κbi with temperature is further analyzed in terms of
+ln(κbi) vs 1000/T, which is plotted in Figure 9. The data for
+each sample can be well fitted to a straight line, showing the
+perfect relationship of
+( )
+exp
+E
+k T
+bi
+g
+B
+. It is also notable that
+the slope of each line in Figure 9 is nearly the same, suggesting
+that the band gap Eg remains unchanged in all the samples,
+which is consistent with the results from other methods
+mentioned above.
+It can be seen that the κbi shows continuous decrease with
+increasing AgSbTe2 content in the Bi0.4Sb1.6Te3 - x wt %
+AgSbTe2 samples. This further confirms the suppression of
+bipolar excitation after alloying with AgSbTe2, which is due to
+the increase in the majority carrier concentration. The
+suppression of bipolar thermal conductivity is particularly
+important to enhance thermoelectric performance in the high
+temperature region.
+TE Figure of Merit zT. Figure 10(a) shows the zT values of
+all samples. And the thermoelectric performance of x = 0.5
+sample and pure AgSbTe2 sample are provided in Figure S9−
+S10. Compared to the commercial sample, all other samples
+exhibit higher zT values, primarily attributed to the significant
+reduction in κtot. The zT values in the x = 0.15 sample show a
+significant improvement in the entire temperature range, which
+is due to the enhanced power factor as well as the relatively low
+thermal conductivity. A maximum zT of 1.35 was achieved in
+this sample at 393 K, which is 20.5% higher than that of the
+commercial sample. More important result is that the
+temperature corresponding to the maximum zT value is higher
+compared to that of the commercial and pure (x = 0) samples.
+This is the result of the suppressed bipolar effect due to the
+alloying of AgSbTe2.
+The average zT was further calculated according to the
+following equation:
+=
+zT
+T
+T
+zT T
+1
+d
+T
+T
+ave
+h
+c
+c
+h
+(12)
+As shown in Figure 10(b), the x = 0.15 sample exhibits a high
+zTave value of 1.25, representing an increase of 27.6%
+compared to that of the commercial sample. Such high zTave
+is a result of multiple factors, i.e., the optimized power factor,
+reduced lattice thermal conductivity, and suppressed bipolar
+effect. The suppression of the bipolar effect plays a key role in
+the achievement of high zTave, since it not only avoids
+unfavorable decrease of the Seebeck coefficient but also
+reduces the bipolar thermal conductivity. In many cases,
+despite that a high maximum zT was achieved, the average zT
+was still not high,42,63,66 which is induced by the serious
+bipolar effect. The excitation of minority carriers causes a rapid
+decrease of zT at higher temperatures and results in a low zTave
+and therefore a low conversion efficiency.
+■CONCLUSION
+In summary, a series of Bi0.4Sb1.6Te3 samples alloyed with
+different content of AgSbTe2 were synthesized by high-energy
+ball milling combined with the Spark plasma sintering method.
+The incorporation of AgSbTe2 introduces more hole carriers
+and thus optimizes the power factor. The ball milling process
+can reduce the lattice thermal conductivity by introducing
+defects and grain boundaries. In addition, the lattice distortion
+induced by substitution of Ag on Bi/Sb site further enhances
+phonon scattering. Moreover, the increase in hole carrier
+concentration through AgSbTe2 alloying significantly sup-
+presses the bipolar effect, leading to a further enhancement in
+the power factor and a reduction in bipolar thermal
+conductivity. As a result of the above factors, a zTmax value
+of 1.35 at 393 K and zTave value of 1.25 in the temperature
+range of 303 to 483 K was achieved in the sample alloyed with
+0.15 wt % AgSbTe2, which is 20.5% and 27.6% higher than that
+of the commercial sample, respectively. This work suggests that
+suppression of the bipolar effect is a good strategy to achieve a
+high zTave value in Bi0.4Sb1.6Te3 materials for more efficient
+thermoelectric conversion.
+Figure 9. Plot of ln(κbi) vs 1000/T for the commercial Bi0.4Sb1.6Te3
+and sintered Bi0.4Sb1.6Te3 - x wt % AgSbTe2 (x = 0, 0.1, 0.15, 0.2,
+0.25) samples. The lines are obtained from least-squares linear fitting.
+Figure 10. (a) Temperature dependence of zT; (b) maximum and average zT for the commercial Bi0.4Sb1.6Te3 and sintered Bi0.4Sb1.6Te3 - x wt %
+AgSbTe2 (x = 0, 0.1, 0.15, 0.2, 0.25) samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62354
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 9 ---
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsami.4c12307.
+Rietveld refinement of all samples. XRD patterns of x =
+0.5 sample. XPS analysis and EDS mapping of x = 0.15
+and 0.5 samples. The normalized optical absorption
+versus photon energy at room temperature for all
+samples. The temperature dependence of the L values
+for all samples. Thermoelectric performance of the x =
+0.5 sample and pure AgSbTe2 sample. The detailed
+parameters of Si standard sample of XRD. Crystal
+structure parameters of all samples. The measured
+density and lattice constant of all samples. The
+experimental atomic percentage of x = 0, 0.15, and 0.5
+samples measured using EDS. (PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Ning Qi −Hubei Nuclear Solid Physics Key Laboratory,
+Department of Physics, Wuhan University, Wuhan 430072,
+China; Email: ningqi@whu.edu.cn
+Zhiquan Chen −Hubei Nuclear Solid Physics Key Laboratory,
+Department of Physics, Wuhan University, Wuhan 430072,
+China;
+orcid.org/0000-0002-9518-7837;
+Email: chenzq@whu.edu.cn
+Authors
+Xiang Qu −Hubei Nuclear Solid Physics Key Laboratory,
+Department of Physics, Wuhan University, Wuhan 430072,
+China
+Xiangbin Chen −Hubei Nuclear Solid Physics Key
+Laboratory, Department of Physics, Wuhan University,
+Wuhan 430072, China
+Tian Yu −Hubei Nuclear Solid Physics Key Laboratory,
+Department of Physics, Wuhan University, Wuhan 430072,
+China
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsami.4c12307
+Notes
+The authors declare no competing financial interest.
+■ACKNOWLEDGMENTS
+This work was supported by the National Natural Science
+Foundation of China under Grant Nos. 12375289, 12175166,
+and 12075173, and the National Key R&D Program of China
+(2019YFA0210003).
+■REFERENCES
+(1) Shi, X.-L.; Zou, J.; Chen, Z.-G. Advanced Thermoelectric
+Design: From Materials and Structures to Devices. Chem. Rev. 2020,
+120, 7399−7515.
+(2) Mao, J.; Chen, G.; Ren, Z. F. Thermoelectric Cooling Materials.
+Nat. Mater. 2021, 20, 454−461.
+(3) Yan, Q.; Kanatzidis, M. G. High-Performance Thermoelectrics
+and Challenges for Practical Devices. Nat. Mater. 2022, 21, 503−513.
+(4) Chen, W.-Y.; Shi, X.-L.; Zou, J.; Chen, Z.-G. Thermoelectric
+Coolers: Progress, Challenges, and Opportunities. Small Methods
+2022, 6, 2101235.
+(5) DiSalvo, F. J. Thermoelectric Cooling and Power Generation.
+Science 1999, 285, 703−706.
+(6) Pei, Y. Z.; Shi, X.; LaLonde, A.; Wang, H.; Chen, L.; Snyder, G.
+J. Convergence of Electronic Bands for High Performance Bulk
+Thermoelectrics. Nature 2011, 473, 66−69.
+(7) Akrami, S.; Edalati, P.; Fuji, M.; Edalati, K. High-Entropy
+Ceramics: Review of Principles, Production and Applications.
+Materials Science and Engineering: R: Reports 2021, 146, 100644.
+(8) Saberi, Y.; Sajjadi, S. A. A Comprehensive Review on the Effects
+of Doping Process on the Thermoelectric Properties of Bi2Te3 Based
+Alloys. J. Alloys Compd. 2022, 904, 163918.
+(9) Zheng, Y.; Slade, T. J.; Hu, L.; Tan, X. Y.; Luo, Y.; Luo, Z.-Z.;
+Xu, J.; Yan, Q.; Kanatzidis, M. G. Defect Engineering in Thermo-
+electric Materials: What Have We Learned? Chem. Soc. Rev. 2021, 50,
+9022−9054.
+(10) Zhuang, H.-L.; Hu, H.; Pei, J.; Su, B.; Li, J.-W.; Jiang, Y.; Han,
+Z.; Li, J.-F. High ZT in P-Type Thermoelectric (Bi,Sb)2Te3 with
+Built-in Nanopores. Energy Environ. Sci. 2022, 15, 2039−2048.
+(11) Liu, J.; Wang, P.; Wang, M.; Xu, R.; Zhang, J.; Liu, J.; Li, D.;
+Liang, N.; Du, Y.; Chen, G.; Tang, G. D. Achieving High
+Thermoelectric Performance with Pb and Zn Codoped Polycrystalline
+SnSe via Phase Separation and Nanostructuring Strategies. Nano
+Energy 2018, 53, 683−689.
+(12) Witting, I. T.; Chasapis, T. C.; Ricci, F.; Peters, M.; Heinz, N.
+A.; Hautier, G.; Snyder, G. J. The Thermoelectric Properties of
+Bismuth Telluride. Advanced Electronic Materials 2019, 5, 1800904.
+(13) Mamur, H.; Bhuiyan, M. R. A.; Korkmaz, F.; Nil, M. A Review
+on Bismuth Telluride (Bi2Te3) Nanostructure for Thermoelectric
+Applications. Renewable and Sustainable Energy Reviews 2018, 82,
+4159−4169.
+(14) Luo, Z.-Z.; Cai, S.; Hao, S.; Bailey, T. P.; Luo, Y.; Luo, W.; Yu,
+Y.; Uher, C.; Wolverton, C.; Dravid, V. P.; Zou, Z.; Yan, Q.;
+Kanatzidis, M. G. Extraordinary Role of Zn in Enhancing Thermo-
+electric Performance of Ga-doped n-Type PbTe. Energy Environ. Sci.
+2022, 15, 368−375.
+(15) Jiang, B.; Wang, W.; Liu, S.; Wang, Y.; Wang, C.; Chen, Y.; Xie,
+L.; Huang, M.; He, J. Q. High Figure-of-Merit and Power Generation
+in High-Entropy GeTe-based Thermoelectrics. Science 2022, 377,
+208−213.
+(16) Li, F.; Liu, X.; Li, S.-R.; Zhang, X.-F.; Ma, N.; Li, X.-J.; Lin, X.-
+Y.; Chen, L.; Wu, H.; Wu, L.-M. Rare Three-Valence-Band
+Convergence Leading to Ultrahigh Thermoelectric Performance in
+All-Scale Hierarchical Cubic SnTe. Energy Environ. Sci. 2024, 17,
+158−172.
+(17) Hu, S.; Ren, Z.; Djurišić, A. B.; Rogach, A. L. Metal Halide
+Perovskites as Emerging Thermoelectric Materials. ACS Energy Letters
+2021, 6, 3882−3905.
+(18) Li, D.; Shi, X.-L.; Zhu, J.; Li, M.; Wang, J.; Liu, W.-D.; Zhao,
+Q.; Zhong, H.; Li, S.; Chen, Z.-G. Ce-Filled Ni1.5Co2.5Sb12
+Skutterudite Thin Films with Record-High Figure of Merit And
+Device Performance. Adv. Energy Mater. 2023, 13, 2301525.
+(19) Li, W.; Ghosh, S.; Liu, N.; Poudel, B. Half-Heusler
+Thermoelectrics: Advances from Materials Fundamental to Device
+Engineering. Joule 2024, 8, 1274−1311.
+(20) Zhao, Z.; Zhang, X.; Zhao, L.-D. Strategies for Manipulating
+Thermoelectric Properties of Layered Oxides. Matter 2023, 6, 3274−
+3295.
+(21) Ghosh, T.; Roychowdhury, S.; Dutta, M.; Biswas, K. High-
+Performance Thermoelectric Energy Conversion: A Tale of Atomic
+Ordering in AgSbTe2. ACS Energy Letters 2021, 6, 2825−2837.
+(22) Zhang, Z.; Zhu, Y.; Ji, J.; Zhang, J.; Luo, H.; Fu, C.; Li, Q.;
+Brod, M.; Snyder, G. J.; Zhang, Y.; Yang, J.; Zhang, W. Ag
+Rearrangement Induced Metal-Insulator Phase Transition in Thermo-
+electric MgAgSb. Materials Today Physics 2022, 25, 100702.
+(23) Huang, H. W.; Li, J.; Chen, S.; Zhang, Z. K.; Yan, Y. G.; Su, X.
+L.; Tang, X. F. Anisotropic Thermoelectric Transport Properties of
+Bi0.5Sb1.5Te2.96+x Zone Melted Ingots. J. Solid State Chem. 2020, 288,
+121433.
+(24) Qin, H.; Qu, W.; Zhang, Y.; Zhang, Y.; Liu, Z.; Zhang, Q.; Wu,
+H.; Cai, W.; Sui, J. Nanotwins Strengthening High Thermoelectric
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62355
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 10 ---
+Performance Bismuth Antimony Telluride Alloys. Advanced Science
+2022, 9, 2200432.
+(25) Hu, L.; Meng, F.; Zhou, Y.; Li, J.; Benton, A.; Li, J.; Liu, F.;
+Zhang, C.; Xie, H.; He, J. Leveraging Deep Levels in Narrow Bandgap
+Bi0.5Sb1.5Te3 for Record-High zTave Near Room Temperature. Adv.
+Funct. Mater. 2020, 30, 2005202.
+(26) Wei, H. X.; Tang, J. Q.; Xu, D. Y. Effect of Abnormal Grain
+Growth on Thermoelectric Properties of Hot-Pressed Bi0.5Sb1.5Te3
+Alloys. J. Alloys Compd. 2020, 817, 153284.
+(27) Zhang, X. Z.; Wang, Z. Y.; Hou, Y.; Liu, Y.; Hu, L. W.; Xie, W.
+H.; Shi, J.; Wei, J. H.; Xiong, R. High-Performance Bi0.4Sb1.6Te3 Alloy
+Prepared by a Low-Cost Method for Wearable Real-Time Power
+Supply and Local Cooling. Chemical Engineering Journal 2024, 481,
+148530.
+(28) Hu, Z.-Y.; Zhang, Z.-H.; Cheng, X.-W.; Wang, F.-C.; Zhang, Y.-
+F.; Li, S.-L. A Review of Multi-Physical Fields Induced Phenomena
+and Effects in Spark Plasma Sintering: Fundamentals and
+Applications. Materials & Design 2020, 191, 108662.
+(29) Zhuang, H.-L.; Pei, J.; Cai, B.; Dong, J.; Hu, H.; Sun, F.-H.;
+Pan, Y.; Snyder, G. J.; Li, J.-F. Thermoelectric Performance
+Enhancement in BiSbTe Alloy by Microstructure Modulation via
+Cyclic Spark Plasma Sintering with Liquid Phase. Adv. Funct. Mater.
+2021, 31, 2009681.
+(30) Wu, X. K.; Cao, W.; Gu, Y. X.; Wang, Z. Y.; Hou, Y.; Yu, T.;
+Chen, Z. Q.; Jin, D.; Liu, Y.; Yu, H. Y.; Shi, J.; Xiong, R. Realizing
+High Thermoelectric Performance in Bi0.4Sb1.6Te3 Nanosheets by
+Doping Sn Element. ACS Applied Energy Materials 2022, 5, 12614−
+12621.
+(31) Poudel, B.; Hao, Q.; Ma, Y.; Lan, Y.; Minnich, A.; Yu, B.; Yan,
+X.; Wang, D.; Muto, A.; Vashaee, D.; Chen, X.; Liu, J.; Dresselhaus,
+M. S.; Chen, G.; Ren, Z. F. High-Thermoelectric Performance of
+Nanostructured Bismuth Antimony Telluride Bulk Alloys. Science
+2008, 320, 634−638.
+(32) Sun, Y.; Zhu, Y.; Wu, H.; Qu, N.; Xie, L.; Zhu, J.; Liu, Z.;
+Zhang, Q.; Cai, W.; Guo, F.; Sui, J. Rational Design from Materials to
+Devices Enables an Efficiency of 10.5% Based on Thermoelectric (Bi,
+Sb)2Te3 and Mg3(Bi, Sb)2 for Power Generation. Energy Environ. Sci.
+2024, 17, 738−747.
+(33) Qin, H.; Liu, Y.; Zhang, Z.; Wang, Y.; Cao, J.; Cai, W.; Zhang,
+Q.; Sui, J. Improved Thermoelectric Performance of P-Type
+Bi0.5Sb1.5Te3 through Mn Doping at Elevated Temperature. Materials
+Today. Physics 2018, 6, 31−37.
+(34) Bano, S.; Misra, D. K.; Tawale, J. S.; Auluck, S. Enhanced
+Thermoelectric Performance of Bi0.5Sb1.5Te3 via Ni-doping: A Shift of
+Peak ZT at Elevated Temperature via Suppressing Intrinsic Excitation.
+Journal of Materiomics 2021, 7, 1264−1274.
+(35) Li, S.; Zhao, W.; Cheng, Y.; Chen, L.; Xu, M.; Guo, K.; Pan, F.
+Thermoelectric Performance Enhancement in Commercial
+Bi0.5Sb1.5Te3 Materials by Introducing Gradient Cu-Doped Grain
+Boundaries. ACS Appl. Mater. Interfaces 2023, 15, 1167−1174.
+(36) Cao, S.; Huang, Z.-Y.; Zu, F.-Q.; Xu, J.; Yang, L.; Chen, Z.-G.
+Enhanced Thermoelectric Properties of Ag-Modified Bi0.5Sb1.5Te3
+Composites by a Facile Electroless Plating Method. ACS Appl.
+Mater. Interfaces 2017, 9, 36478−36482.
+(37) Wei, Z.; Li, Z.; Luo, P.; Zhang, J.; Luo, J. Simultaneously
+Increased Carrier Concentration and Mobility in P-Type Bi0.5Sb1.5Te3
+Throng Cd Doping. J. Alloys Compd. 2020, 830, 154625.
+(38) Zhang, Z. K.; Tao, Q. R.; Bai, H.; Tang, H.; Cao, Y.; Shi, Y. X.;
+Wu, J. S.; Su, X. L.; Tang, X. F. Regulation of Exciton for High
+Thermoelectric Performance in (Bi, Sb)2Te3 Alloys via Doping with
+Pb and Multi-Scale Microstructure. Journal of the European Ceramic
+Society 2021, 41, 7703−7710.
+(39) Yang, G.; Niu, R.; Sang, L.; Liao, X.; Mitchell, D. R. G.; Ye, N.;
+Pei, J.; Li, J.-F.; Wang, X. Ultra-High Thermoelectric Performance in
+Bulk BiSbTe/Amorphous Boron Composites with Nano-Defect
+Architectures. Adv. Energy Mater. 2020, 10, 2000757.
+(40) Zhao, W.; Jin, K.; Xu, P.; Wu, F.; Fu, L.; Xu, B. Bismuth
+Telluride Supported Sub-1 Nm Polyoxometalate Cluster for High-
+Efficiency Thermoelectric Energy Conversion. Nano Lett. 2024, 24,
+5361−5370.
+(41) Zhu, B.; Luo, Y.; Wu, H.; Sun, D.; Liu, L.; Shu, S.; Luo, Z.-Z.;
+Zhang, Q.; Suwardi, A.; Zheng, Y. Enhanced Thermoelectric
+Performance in Bi0.5Sb1.5Te3/SiC Composites Prepared by Low-
+Temperature Liquid Phase Sintering. Journal of Materials Chemistry A
+2023, 11, 8912−8921.
+(42) Li, C. C.; Ma, S. F.; Wei, P.; Zhu, W. T.; Nie, X. L.; Sang, X. H.;
+Sun, Z. G.; Zhang, Q. J.; Zhao, W. Y. Magnetism-Induced Huge
+Enhancement of the Room-Temperature Thermoelectric and Cooling
+Performance of p-Type BiSbTe Alloys. Energy Environ. Sci. 2020, 13,
+535−544.
+(43) Wei, Z.; Wang, C.; Zhang, J.; Yang, J.; Li, Z.; Zhang, Q.; Luo,
+P.; Zhang, W.; Liu, E.; Luo, J. Precise Regulation of Carrier
+Concentration in Thermoelectric BiSbTe Alloys via Magnetic Doping.
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663.
+(44) Xie, W. H.; Wu, X. K.; Chen, Z.; Li, C.; Cao, W.; Wang, Z. Y.
+Enhancement of Thermoelectric Properties of P-Type Bi0.4Sb1.6Te3
+Incorporated by BaFe12O19 Magnetic Nanoparticles. ACS Applied
+Energy Materials 2023, 6, 12013−12021.
+(45) Tan, X. Y.; Dong, J.; Liu, J.; Zhang, D.; Solco, S. F. D.; Saglık,
+K.; Jia, N.; You, I. J. W. J.; Chien, S. W.; Wang, X.; et al. Synergistic
+Combination of Sb2Si2Te6 Additives for Enhanced Average ZT and
+Single-Leg Device Efficiency of Bi0.4Sb1.6Te3-based Composites.
+Advanced. Science 2024, 11, 2400870.
+(46) Pang, K.; Yuan, M.; Zhang, Q.; Li, Y.; Zhang, Y.; Zhou, W.;
+Wu, G.; Tan, X.; Noudem, J. G.; Cui, C.; et al. High Performance
+Thermoelectric Power of Bi0.5Sb1.5Te3 Through Synergistic Cu2GeSe3
+and Se Incorporations. Small 2024, 20, 2306701.
+(47) Xu, B.; Agne, M. T.; Feng, T.; Chasapis, T. C.; Ruan, X.; Zhou,
+Y.; Zheng, H.; Bahk, J.-H.; Kanatzidis, M. G.; Snyder, G. J.; Wu, Y.
+Nanocomposites from Solution-Synthesized PbTe-BiSbTe Nano-
+heterostructure with Unity Figure of Merit at Low-Medium
+Temperatures (500−600 K). Adv. Mater. 2017, 29, 1605140.
+(48) Jiang, Z. S.; Ming, H. W.; Qin, X. Y.; Feng, D.; Zhang, J.; Song,
+C. J.; Li, D.; Xin, H. X.; Li, J. C.; He, J. Q. Achieving High
+Thermoelectric Performance in P-Type BST/PbSe Nanocomposites
+through the Scattering Engineering Strategy. ACS Appl. Mater.
+Interfaces 2020, 12, 46181−46189.
+(49) Deng, R. G.; Su, X. L.; Hao, S. Q.; Zheng, Z.; Zhang, M.; Xie,
+H. Y.; Liu, W.; Yan, Y. G.; Wolverton, C.; Uher, C.; Kanatzidis, M. G.;
+Tang, X. F. High Thermoelectric Performance in Bi0.46Sb1.54Te3
+Nanostructured with ZnTe. Energy Environ. Sci. 2018, 11, 1520−
+1535.
+(50) Zhang, Q.; Wu, G.; Guo, Z.; Sun, P.; Wang, R.; Chen, L.;
+Wang, X.; Tan, X.; Hu, H.; Yu, B.; Noudem, J. G.; Liu, G.; Jiang, J.
+Enhanced Thermoelectric and Mechanical Performances in Sintered
+Bi0.48Sb1.52Te3−AgSbSe2 Composite. ACS Appl. Mater. Interfaces
+2021, 13, 24937−24944.
+(51) Chen, L.; Zhang, Q.; Guo, Z.; Yan, Z.; Song, K.; Wu, G.; Wang,
+X.; Tan, X.; Hu, H.; Sun, P.; Liu, G.-Q.; Jiang, J. Expand band gap and
+suppress bipolar excitation to optimize thermoelectric performance of
+Bi0.35Sb1.65Te3 sintered materials. Materials Today. Physics 2021, 21,
+100544.
+(52) Guo, Z.; Song, K.; Yan, Z.; Sun, P.; Tan, X. J.; Wu, G.; Zhang,
+Q.; Liu, G.-Q.; Yu, B.; Jiang, J. Broadening the optimum
+thermoelectric power generation range of p-type sintered Bi0.4Sb1.6Te3
+by suppressing bipolar effect. Chemical Engineering Journal 2021, 426,
+131853.
+(53) Roychowdhury, S.; Ghosh, T.; Arora, R.; Samanta, M.; Xie, L.;
+Singh, N. K.; Soni, A.; He, J.; Waghmare, U. V.; Biswas, K. Enhanced
+Atomic Ordering Leads to High Thermoelectric Performance in
+AgSbTe2. Science 2021, 371, 722−727.
+(54) Li, Y.; Ma, B.; Zhu, L.; Liu, S.; Zhang, F.; Li, X.; Liang, P.;
+Chao, X.; Yang, Z.; He, J. Q.; Wu, D. Identifying Polymorphic Lattice
+Positioning of Copper and the Effects on the Thermoelectric
+Performance of δ-LAST. Materials Today Physics 2022, 27, 100833.
+(55) Ma, B.; Ren, H.; Zhang, F.; Peng, Z.; He, H.; Cui, M.; Ge, Z.;
+Li, B.; Wu, W.; Liang, P.; et al. All Cubic-Phase δ-TAGS
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62356
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 11 ---
+Thermoelectrics Over the Entire Mid-Temperature Range. Small
+2023, 19, 2206439.
+(56) Hong, T.; Wang, D.; Qin, B.; Zhang, X.; Chen, Y.; Gao, X.;
+Zhao, L.-D. Band Convergence and Nanostructure Modulations Lead
+to High Thermoelectric Performance in SnPb0.04Te-y% AgSbTe2.
+Materials Today. Physics 2021, 21, 100505.
+(57) Wang, H.; Hu, H.; Man, N.; Xiong, C.; Xiao, Y.; Tan, X.; Liu,
+G.; Jiang, J. Band Flattening and Phonon-Defect Scattering in Cubic
+SnSe−AgSbTe2 Alloy for Thermoelectric Enhancement. Materials
+Today Physics 2021, 16, 100298.
+(58) Ahmad, A.; Zhu, B.; Wang, Z.; Gui, Z.; Wang, W.; Wang, T.;
+Yu, Y.; Huang, L.; He, J. Q. Largely Enhanced Thermoelectric
+Performance in P-Type Bi2Te3-based Materials through Entropy
+Engineering. Energy Environ. Sci. 2024, 17, 695−703.
+(59) Chen, W.-Y.; Shi, X.-L.; Yang, Q.; Li, M.; Lyu, W.; Liu, T.; Cao,
+T.; Hu, B.; Liu, W.; Sun, S.; Mao, Y.; Dargusch, M.; Zou, J.; Chen, Z.-
+G. Solvothermally Silver Doping Boosting the Thermoelectric
+Performance of Polycrystalline Bi2Te3. Chemical Engineering Journal
+2023, 475, 146428.
+(60) Yang, E.; Jiang, Q.; Li, G.; Tian, Z.; Li, J.; Kang, H.; Chen, Z.;
+Guo, E.; Wang, J.; Wang, T. Enhancing Thermoelectric Performance
+of CuInTe2 via Trace Ag Doping at Indium Sites. ACS Appl. Mater.
+Interfaces 2023, 15, 49370−49378.
+(61) Xing, T.; Liu, R. H.; Hao, F.; Qiu, P. F.; Ren, D. D.; Shi, X.;
+Chen, L. D. Suppressed Intrinsic Excitation and Enhanced Thermo-
+electric Performance in AgxBi0.5Sb1.5‑xTe3. Journal of Materials
+Chemistry C 2017, 5, 12619−12628.
+(62) Son, J. H.; Oh, M. W.; Kim, B. S.; Park, S. D.; Min, B. K.; Kim,
+M. H.; Lee, H. W. Effect of Ball Milling Time on the Thermoelectric
+Properties of P-Type (Bi,Sb)2Te3. J. Alloys Compd. 2013, 566, 168−
+174.
+(63) Wang, H.; Wu, G.; Yan, Z.; Tan, X.; Cai, J.; Hu, H.; Sun, P.;
+Liu, G.; Jiang, J. Synergistic effects of B-In codoping in zone-melted
+Bi0.48Sb1.52Te3-based thermoelectric. Chemical Engineering Journal
+2021, 420, 130381.
+(64) Yang, G.; Sang, L.; Yun, F. F.; Mitchell, D. R. G.; Casillas, G.;
+Ye, N.; See, K.; Pei, J.; Wang, X.; Li, J.-F.; et al. Significant
+Enhancement of Thermoelectric Figure of Merit in BiSbTe-Based
+Composites by Incorporating Carbon Microfiber. Adv. Funct. Mater.
+2021, 31, 2008851.
+(65) Wu, G.; Zhang, Q.; Fu, Y.; Tan, X. J.; Noudem, J. G.; Zhang,
+Z.; Cui, C.; Sun, P.; Hu, H.; Wu, J.; et al. High-Efficiency
+Thermoelectric Module Based on High-Performance Bi0.42Sb1.58Te3
+Materials. Adv. Funct. Mater. 2023, 33, 2305686.
+(66) Sun, Y.; Wu, H.; Dong, X.; Xie, L.; Liu, Z.; Liu, R.; Zhang, Q.;
+Cai, W.; Guo, F.; Sui, J. High Performance BiSbTe Alloy for Superior
+Thermoelectric Cooling. Adv. Funct. Mater. 2023, 33, 2301423.
+(67) Zhang, Y.; Pang, K.; Zhang, Q.; Li, Y.; Zhou, W.; Tan, X.;
+Noudem, J. G.; Wu, G.; Chen, L.; Hu, H.; et al. Enhanced
+Thermoelectric Performance of P-Type (Bi,Sb)2Te3 by Incorporating
+Non-Stoichiometric Ag5Te3 and Refining Te-Se Ratio. Small Methods
+2024, 8, 2301256.
+(68) Zhu, T.; Hu, L.; Zhao, X.; He, J. New Insights into Intrinsic
+Point Defects in V2VI3 Thermoelectric Materials. Advanced Science
+2016, 3, 1600004.
+(69) Goldsmid, H. J.; Sharp, J. W. Estimation of the Thermal Band
+Gap of a Semiconductor from Seebeck Measurements. J. Electron.
+Mater. 1999, 28, 869−872.
+(70) Kim, H.-S.; Gibbs, Z. M.; Tang, Y.; Wang, H.; Snyder, G. J.
+Characterization of Lorenz Number with Seebeck Coefficient
+Measurement. APL Materials 2015, 3, No. 041506.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.4c12307
+ACS Appl. Mater. Interfaces 2024, 16, 62347−62357
+62357
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​16/​45/​62347/​1303780/​am4c12307.​pdf?download=true by BEIHANG UNIV user on 21 December 2026

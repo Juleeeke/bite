@@ -1,0 +1,537 @@
+
+*** N01_Xin2026_AdvSci ***
+  Consequently, the 0.5 mol% composite achieves a peak figure of merit of 1.47 at 333 K.
+  Translating this material‐level breakthrough into a device, we fabricated a thermoelectric module that delivers a conversion efficiency of ∼7% and an output power of 13.1 mW under a temperature difference of 180 K.
+  Keywords: atomic disorder, bismuth telluride, in situ reaction, mesoscale architectures, thermoelectric module The in situ reaction of PbTiO 3 precursor reacts in situ with the Bi 0.5 Sb 1.5 Te 3 matrix, effectively enlarging the energy barrier for minority carrier excitation and suppressing bipolar diffusion, and predominantly scattering mid‐to‐low frequency phonons.
+  Ultimately, a single thermoelectric module was fabricated to achieve a competitive efficiency of ∼7% at 180 K temperature difference.
+  The conversion efficiency of these materials is governed by the dimensionless figure of merit, zT = S 2 σT /( κ e + κ ph ) [ 1 , 2 , 3 , 4 , 5 , 6 ], where the interdependent nature of the Seebeck coefficient ( S ), electrical conductivity ( σ ), and electronic thermal conductivity ( κ e ) creates a formidable bottleneck [ 6 , 7 , 8 , 9 , 10 , 11 , 12 ].
+  Consequently, we achieved a peak zT of 1.47 at 333 K.
+  The fabricated thermoelectric module demonstrates a conversion efficiency of ∼7%, establishing a competitive performance among state‐of‐the‐art Bi 2 Te 3 ‐based technologies [ 24 , 25 , 26 , 27 , 28 , 29 , 30 , 31 , 32 ] (Figure 1d ).
+  (d), Comparison of the energy conversion efficiency of the PTO/BST module in this work against state‐of‐the‐art Bi 2 Te 3 ‐based modules reported in the literature over the past decade.
+  The fabricated single‐stage thermoelectric module achieves a competitive efficiency of ∼7% at a temperature difference (ΔT) of 180 K.
+  Thermoelectric Transport Measurement Electrical transport properties (resistivity ρ and Seebeck coefficient S ) were measured simultaneously using a commercial system (ZEM‐3, ULVAC‐Riko) under a helium atmosphere from 298 to 513 K.
+  The combined uncertainty for the zT calculation is estimated to be ∼12%.
+  Module Fabrication and Evaluation A thermoelectric unicouple was assembled using the optimized p‐type BST/0.5%PTO composite (height: 13.5 mm; cross‐sectional area: 11.84 mm 2 ) and an n‐type Bi 2 Te 2.7 Se 0.3 leg (height: 13.5 mm; cross‐sectional area: 8.91 mm 2 ).
+  Consequently, the electrical resistivity decreases significantly across the entire temperature range (Figure 3a ), exhibiting typical degenerate semiconductor behavior.
+  The temperature‐dependent Seebeck coefficient provides further insight into the electronic structure (Figure 3b ).
+  As shown in Figure 3c , the optimized carrier concentration balances the trade‐off between electrical conductivity and the Seebeck coefficient.
+  The 0.5 mol% PTO/BST sample yields a maximum power factor of 4134 µWm −1 K −2 at 333 K, representing a ∼38% enhancement over the pristine matrix.
+
+*** N02_Li2026_AdvSci_ZnSb ***
+  Although Bi 2 Te 3 ‐based compounds remain the only commercially viable near‐room‐temperature TE system, their deployment is still constrained by moderate conversion efficiency, limited mechanical robustness, and restricted multifunctionality.
+  The optimized Bi 0.4 Sb 1.6 Te 2.97 Se 0.04 + 0.15% ZnSb achieves a peak zT of ∼1.51 at 353 K and an average zT of ∼1.47 below 403 K, together with high Vickers hardness (∼97 Hv) and compressive strength (∼188 MPa).
+  As a result, the optimal sample achieves an ultra‐high zT ∼1.51, cooling temperature difference of ∼70 K, power‐generation efficiency of ∼7.1%, and robust room‐temperature power output.
+  The performance of TE materials is primarily characterized by the dimensionless figure of merit, zT = σS 2 T / κ , where σ , S , T , and κ denote the electrical conductivity, Seebeck coefficient, absolute temperature, and total thermal conductivity, respectively ( κ = κ e + κ l + κ b , with κ e , κ l , and κ b representing the electronic, lattice, and bipolar contributions) [ 7 , 8 ].
+  Maximizing zT requires a simultaneous enhancement of the power factor ( PF = σS 2 ) and suppression of κ , which directly translates into improved device efficiency in both power generation and cooling applications [ 9 ].
+  Despite extensive optimization, a substantial performance gap between commercial Bi 2 Te 3 materials and their laboratory‐scale counterparts, particularly for p‐type compositions, whose PF and overall zT values remain far below research‐grade samples [ 13 , 14 ].
+  Additionally, during powder sintering, volatilized Te can induce microporous and dislocation arrays, which scatter mid‐frequency phonons and reduce κ l [ 25 , 26 ].
+  As a classic Zn‐Sb‐based TE compound, ZnSb exhibits pronounced lattice anharmonicity, intrinsically suppressing κ l [ 35 ].
+  Benefiting from the synergistic ZnSb–Se regulation, the optimized Bi 0.4 Sb 1.6 Te 2.97 Se 0.04 + 0.15% ZnSb exhibits a peak zT of ∼1.51 (average zT ave ∼1.47 below 403 K), high Vickers hardness (∼97 Hv), and compressive strength (∼188 MPa) (Figure 1a ).
+  A multifunctional TE device fabricated from this material achieves a maximum temperature difference (Δ T max ) of ∼70 K at a hot‐side temperature ( T h ) of 303 K and a conversion efficiency ( η ) of ∼7.1% under a 208 K temperature gradient, maintaining stable power output at room temperature with a power density of 27.3 µW cm −2 at T h = 312 K (Figure 1b ).
+  (a) Temperature‐dependent zT values of pristine Bi 0.4 Sb 1.6 Te 3.01 and optimally engineered Bi 2 Te 3 ‐based alloys.
+  (b2) Measured TE conversion efficiency ( η ) of the Bi 0.4 Sb 1.6 Te 2.97 Se 0.04 + 0.15% ZnSb/Bi 2 Te 2.7 Se 0.3 device at different temperature gradients T h ‐ T c ( T c is the cold‐side temperature), benchmarked against representative literature reports.
+  As shown in Figure 4b–d , slight ZnSb incorporation predominantly decreases κ e , while exerting only a modest influence on κ l .
+  (f) Frequency‐dependent spectral lattice thermal conductivity ( κ s ) of Bi 0.4 Sb 1.6 Te 3.01 .
+  For Bi 2 Te 3 ‐based TE systems, bipolar conduction must be considered when evaluating κ l .
+  Using κ l = aT −1 + b , the κ l value before bipolar conduction begins can be estimated and extrapolated to higher temperatures [ 8 , 44 ].
+
+*** N03_Chen2026_AdvSci_SnSe ***
+  As a result, the optimized composite achieves a peak dimensionless figure of merit ( ZT ) of ∼1.38 at 363 K and an average ZT of ∼1.25 across 303–423 K.
+  Moreover, a single‐leg thermoelectric device fabricated from this material delivers an energy conversion efficiency of ∼6.47% under a temperature difference of 200 K.
+  Here, SnSe‐induced interfacial reconstruction simultaneously optimizes carrier and phonon transport in Bi 0.4 Sb 1.6 Te 3 , achieving a peak ZT of ∼1.38 at 363 K and a device efficiency of ∼6.47%, providing an effective strategy for high‐performance thermoelectrics.
+  However, further improving ZT remains a longstanding challenge because these transport parameters are intrinsically coupled, and optimizing one often compromises the others [ 9 , 10 ].
+  For p‐type Bi x Sb 2− x Te 3 , partial substitution of Bi for Sb effectively optimizes the carrier concentration ( n ) while introducing lattice distortion, thereby suppressing κ l through enhanced phonon scattering without compromising electrical transport [ 2 , 5 ].
+  Notably, Ag 8 GeTe 6 /(Bi, Sb) 2 Te 3 composites have achieved a peak ZT of 1.53 near room temperature, highlighting the considerable potential of inclusion engineering for developing high‐performance thermoelectric materials [ 29 ].
+  In parallel, although secondary‐phase engineering has significantly advanced the performance of Bi x Sb 2− x Te 3 ‐based thermoelectric materials, most reported inclusions function primarily as passive scattering centers that either enhance phonon scattering or locally modify carrier transport [ 22 , 26 , 29 ].
+  The reconstructed interfaces, together with the Sb‐rich precipitates, synergistically facilitate carrier transport while generating lattice distortion and multiscale phonon‐scattering centers, thereby simultaneously enhancing electrical transport and suppressing κ l (Figure 1b ).
+  Consequently, the optimized Bi 0.4 Sb 1.6 Te 3 + 0.5 wt.% SnSe composite exhibits an ultralow κ l of 0.40 W m −1 K −1 and achieves a competitive peak ZT of ∼1.38 at 363 K, outperforming most previously reported Bi x Sb 2− x Te 3 ‐based materials (Figure 1c ) [ 27 , 29 , 36 , 39 , 40 , 41 , 42 , 43 , 44 ].
+  (c) Comparison of the temperature‐dependent figure of merit ( ZT ) of the optimized Bi 0.4 Sb 1.6 Te 3 + 0.5 wt.% SnSe composite with previously reported Bi 0.4 Sb 1.6 Te 3 ‐based materials [ 27 , 29 , 36 , 39 , 40 , 41 , 42 , 43 , 44 ].
+  (d) Comparison of the energy conversion efficiency ( η ) of the fabricated thermoelectric device (TED) with previously reported Bi 2 Te 3 ‐based TEDs [ 26 , 29 , 41 , 42 , 44 , 45 , 46 , 47 , 48 ].
+  Owing to the pronounced crystallographic texture of the spark plasma‐sintered samples, all transport properties were measured along the in‐plane direction, perpendicular to the pressing direction.
+  Although the incorporation of SnSe leads to a gradual reduction in S , the substantial increase in σ more than compensates for this decrease, resulting in a maximum power factor ( S 2 σ ) 37.4 µW cm −1 K −2 at 0.5 wt.% SnSe as shown in Figure 4c .
+  Temperature‐dependent (a) Seebeck coefficient ( S ), (b) electrical conductivity ( σ ), and (c) power factor ( S 2 σ ).
+  As shown in Figure 4g , κ l decreases monotonically with increasing SnSe content, demonstrating that SnSe‐induced interfacial reconstruction effectively suppresses lattice heat transport.
+  To further elucidate the origin of the reduced κ l , the Debye–Callaway model was employed to analyze the phonon‐scattering mechanisms (Figure S16 ) [ 53 ].
+
+*** N04_Li2025_AdvSci_Cu3SbSe3 ***
+  As a result, the optimized sample achieves a peak zT of ≈1.45 at 378 K and an average zT of ≈1.3 over 303–503 K.
+  A 7‑pair thermoelectric device fabricated from the optimized material delivers a maximum conversion efficiency of ≈6.9% at a temperature difference of 182 K.
+  Combining microstructural engineering with Cu 3 SbSe 3 alloying significantly improves the performance of Bi 2 Te 3 ‑based thermoelectric materials, yielding a high zT of ≈1.45 (average zT ≈1.3 over 303–503 K), excellent mechanical robustness (Vickers hardness of 96 Hv and compressive strength of 187 MPa), and an impressive conversion efficiency of ≈6.9% at a Δ T of 182 K.
+  The performance of thermoelectric materials is evaluated by the dimensionless figure of merit, zT = S 2 σT / κ , where σ is the electrical conductivity, S is the Seebeck coefficient, T is the absolute temperature, and κ is the total thermal conductivity, consisting of lattice ( κ l ), electronic ( κ e ), and bipolar ( κ b ) contributions.
+  [ 4 ] Higher zT values enable greater conversion efficiency.
+  [ 11 ] Moreover, with Bi 2 Te 3 ‐based modules increasingly being explored for advanced applications such as human‐machine interfaces, biomedical devices, and nuclear energy recovery, there is an urgent need for materials with enhanced mechanical properties that can satisfy the stringent requirements of these emerging fields.
+  For example, liquid‐phase compaction with ≈25 wt.% Te promotes the formation of intensive dislocation arrays at low‐energy grain boundaries, effectively scattering intermediate‐frequency phonons and significantly reducing κ l .
+  As a result, the optimized sample achieved a maximum figure of merit ( zT max ) of ≈1.45 at 378 K and an average zT ( zT ave ) of ≈1.3 over the range of 303–503 K (Figure 1b ).
+  A 1 cm × 1 cm thermoelectric device, composed of this p ‐type sample and an n ‐type hot‐extruded Bi 2 Te 2.7 Se 0.3 leg, demonstrated a maximum conversion efficiency ( η max ) of ≈6.9% under a temperature gradient (Δ T ) of 182 K (Figure 1c ).
+  a) Schematic illustration showing that incorporating the low‐thermal‐conductivity Cu 3 SbSe 3 second phase into the Bi 0.4 Sb 1.6 Te 3.01 matrix introduces various defects that more effectively scatter phonons, thereby reducing the total thermal conductivity ( κ ).
+  [ 8 , 10 , 19 , 20 ] c) Maximum conversion efficiency ( η max ) of a thermoelectric device based on this material across different temperature differences (Δ T ) values, compared with those reported in the literature.
+  Temperature‐dependent properties: b) hole carrier concentration ( p H ), c) hole carrier mobility ( µ H ), d) electrical conductivity ( σ ), e) Seebeck coefficient ( S ), f) weight mobility ( µ w ), and g) power factor ( PF = S 2 σ ).
+  [ 10 , 15 , 20 , 23 ] This high PF ave is advantageous for achieving an improved zT ave and higher thermoelectric module output power.
+  [ 24 ] By subtracting κ e from the κ , the κ l + κ b were extracted (Figure 4b ).
+  The introduction of Cu 3 SbSe 3 significantly suppresses κ l + κ b .
+  At room temperature, κ l + κ b decreased from 0.65 W m −1 K −1 in pristine Bi 0.4 Sb 1.6 Te 3.01 to 0.54 W m −1 K −1 in the sample with 0.06 wt.% Cu 3 SbSe 3 .
+
+*** N05_Thoravat2026_Small_NaCl ***
+  Consequently, a maximum ZT ≈ 1.49 at 350 K and an average ZT avg ≈ 1.4(300–425 K) were achieved.
+  A 31‐pair module fabricated with optimized p‐type (BST) 1 − x (NaCl) x and n‐type (CuI) 0.3 Bi 2 Te 2.7 Se 0.3 materials exhibit competitive thermoelectric performance to that of commercial Bi 2 Te 3 ‐based modules.
+  Consequently, the optimized BST–NaCl composition achieves a peak ZT of ∼1.49 and a high average ZT (∼1.4), enabling a thermoelectric module efficiency of ∼3.4%, comparable to commercial devices.
+  The conversion efficiency (η) depends on the dimensionless figure of merit, ZT = (σS 2 T)/κ , where σ is the electrical conductivity, S is the Seebeck coefficient, T is the absolute temperature, and κ is the thermal conductivity that composed of electronic κ el , lattice κ L and bipolar κ bi contributions [ 7 ].
+  The material results showed a maximum ZT value of 1.2 at 323 K and an average ZT avg of 1.1 below 400 K via reducing the bandgap and increasing the density of states (DOS) at the Fermi level [ 12 ].
+  This solid solubility decreases the thermal conductivity while enhancing the electrical conductivity, resulting in the highest ZT of 1.44 and average ZT avg of 1.38 [ 13 ].
+  Additionally, the BST alloy in the NaCl and KCl solvent offers enhanced crystal structure while preventing excessive elemental loss, resulting in uniform element distribution, which achieves maximum ZT value of 1.11 at 400 K [ 14 , 15 ].
+  Also, the high‐pressure synthesis of BST alloy by adding NaCl adjusts the size distribution and decreases the number of pores per volume, resulting in the reduction of lattice thermal conductivity, reaching the ZT value 1.0 at 490 K [ 16 ].
+  Chlorine doping suppresses the bipolar thermal conductivity, which is critical to improve thermoelectric properties [ 17 , 20 , 21 ].
+  As a result, the maximum figure of merit ZT reaches about to 1.49 and an average ZT avg of 1.4 are achieved for 3.0 mol% doping in (BST) 1‐x (NaCl) x .
+  By using the p‐type (BST) 1‐x (NaCl) x and n‐type (CuI) x Bi 2 Te 2.7 Se 0.3 compounds, we fabricated the TE module with new module fabrication process.
+  The 31 pair TE module using the cost‐effective new process showed that the module efficiency of the power generation is 3.4%, which is comparable to the commercial Bismuth Telluride thermoelectric module (3.9%).
+  2 Results and Discussion 2.1 Cost‐Effective & Mechanically Robust TE Module Fabrication Process The detailed TE module design and fabrication process are presented in Figure 1 .
+  The multipair (31 pairs) thermoelectric module was fabricated by using high figure of merit (ZT) p‐type (BST) 1‐x (NaCl) x (x = 0.5) and n‐type (CuI) 0.3 Bi 2 Te 2.7 Se 0.3 materials.
+  FIGURE 1 New thermoelectric module fabrication process: Step 1 .
+  The samples were measured along the parallel (Pa) and perpendicular (Pe)‐directions to the uniaxial hot press direction due to anisotropic property.
+
+*** N06_Zhang2023_AdvSci_MgB2 ***
+  Moreover, adding MgB 2 facilitates the simultaneous optimization of electron and phonon transport for enhancing the TE figure of merit (ZT).
+  By further optimizing the Bi/Sb ratio, the sample (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 shows a maximum ZT of ≈1.3 at 350 K and an average ZT of 1.1 within 300–473 K.
+  As a consequence, robust TE devices with an energy conversion efficiency of 4.2% at a temperature difference of 215 K are fabricated.
+  An average figure of merit of 1.1 within 300–473 K can be obtained in (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 , and an energy conversion efficiency of 4.2% at a temperature difference of 215 K can be achieved in an eight‐pair device.
+  [ 1 , 2 , 3 , 4 ] The performance of a TE material is usually gauged by a dimensionless figure of merit (ZT), defined as ZT = S 2 σ T / κ , where S is the Seebeck coefficient, σ is the electrical conductivity, T is the absolute temperature, and κ is the total thermal conductivity contributed by the lattice vibration κ lat and the carrier transport κ e .
+  [ 5 ] Boosting ZT is still the leading goal for TE research, which can be realized by various strategies such as band engineering, [ 6 , 7 , 8 ] microstructural engineering, [ 5 , 9 , 10 , 11 , 12 , 13 ] chemical bonding engineering, [ 14 , 15 ] and grain boundary (GB) engineering.
+  [ 32 ] Thus, the bond strength is very weak, which is good for low thermal conductivity but not for superior mechanical properties.
+  Those multi‐scale microstructures induced by MgB 2 decomposition can also reduce the κ lat while maintaining the weighted carrier mobility ( µ W ), leading to an enhancement of ZT.
+  Further optimizing the Bi/Sb ratio, a higher ZT of 1.3 at 350 K and an average ZT of 1.1 within 300–473 K can be obtained in the sample (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 .
+  A robust TE device with an energy conversion efficiency ( η ) of 4.2% at a temperature difference of 215 K using (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 as p‐legs and (Bi 2 Te 2.7 Se 0.3 ) 0.995 (MgB 2 ) 0.005 as n‐legs is thus fabricated.
+  The refined grain sizes and the GB clusters and dispersoids enhance the phonon scattering, leading to a reduced κ lat , as illustrated in Figure 6a .
+  The increase of κ lat at higher MgB 2 content ( x > 3%) should be ascribed to the intrinsic high κ from segregated B dispersoids, which have also been observed in B‐added GeTe and Bi 2 Te 3 .
+  Therefore, enhanced ZT values can be obtained in the MgB 2 ‐added samples, where the maximum reaches in sample x = 3% (Figure 6e ).
+  Temperature‐dependent a) lattice thermal conductivity κ – κ e , b) Seebeck coefficient S c) electrical conductivity σ , d) weighted mobility µ w and e) ZT of (Bi 0.5 Sb 1.5 Te 3 ) 1− x (MgB 2 ) x with different addition of MgB 2 .
+  f) Temperature‐dependent ZT of (Bi y Sb 2−y Te 3 ) 0.97 (MgB 2 ) 0.03 with different Bi/Sb ratio.
+  [ 24 , 26 ] Usually, the strong bipolar transport in Bi 2 Te 3 can lead to a significant increase of κ lat at higher temperatures (Figure 6a ), which can be suppressed by optimizing the Bi/Sb ratio (Figure S8 , Supporting Information).
+
+*** N07_JECS2026_SiBST ***
+  The optimal composite (x = 0.55) exhibited a Seebeck coefficient of 224 ± 15 μV/K and a power factor of 3.80 ± 0.55 mW/mK² at 50°C.
+  Simultaneously, Si-induced lattice strain and interfacial phonon scattering had the effect of slightly decreasing κl + κb by approximately 9%.
+  These synergistic effects yielded a maximum ZT of 1.56 ± 0.23 at 50°C—a 14% enhancement over pristine BST—and an average ZT (ZTₐᵥₑ) of 1.33 ± 0.20 between 50 and 200°C, corresponding to a conversion efficiency of 7.6 ± 1.14 %.
+  However, despite these developments, the thermoelectric figure of merit (ZT) of Bi2Te3-based materials is still limited to about ~1 at room temperature, which prevents their overall commercial application [9,10].
+  On the electronic side, texture engineering [11,12] and several band engineering techniques such as resonant state [13] and deep-level defect building [14] have been employed to enhance carrier mobility and electrical conductivity.
+  In order to improve the thermoelectric performance of Bi2Te3-based alloys, various second-phase nanoparticles such as BN [25], ZrO₂ [26], Al₂O₃ [27], and MgO/VO₂ [28] have been added to reduce the lattice thermal conductivity by increasing phonon scattering.
+  As a result, at 50°C, the Bi0.5Sb1.5Te3 + 0.55 wt % Si composite achieved a high ZT value of 1.56 ± 0.23, which was improved by 14% compared to the one of the pristine BST sample.
+  Additionally, the composite showed consistent performance over the 50–200 °C temperature range, with an average ZTₐᵥₑ of 1.33 and a conversion efficiency of 7.6%.
+  Electrical conductivity and Seebeck coefficient were measured separately using four-probe techniques (FPP and LSR-3, Linseis GmbH, Germany) at temperatures ranging from 50 to 200 °C.
+  The 5 thermal conductivity ( = DdCp) was calculated by combining the heat capacity (Cp), density (d), and thermal diffusivity (D).
+  All thermoelectric measurements were conducted parallel to the pressing direction applied during SPS.
+  The measurement errors for electrical conductivity, Seebeck coefficient, and thermal conductivity were ±5.30%, ±6.75%, and ±4%, respectively.
+  After considering individual contributions and performing conventional error propagation analysis, the total uncertainty in the computed dimensionless figure of merit (ZT) was determined to be ±15%.
+  Temperature dependence of a) Seebeck coefficient; b) electrical conductivity; c) power factor; and d) weighted mobility for Bi0.5Sb1.5Te3 and Bi0.5Sb1.5Te3 + x wt.% Si (x = 0.35, 0.45, 0.55, and 0.65) composite samples.
+  3 shows the temperature-dependent a) Seebeck coefficient, b) electrical conductivity, c) power factor (PF = S2σ), and d) weighted mobility for Bi0.5Sb1.5Te3 + x wt % Si (x = 0, 0.35, 0.45, 0.55 and 0.65).
+  3a illustrates the Seebeck coefficient (α) as a function of temperature for all of the Bi0.5Sb1.5Te3-Si composites.
+
+*** N08_Xiong2026_iSci_CP ***
+  The sample with an average particle size of ∼200 nm achieved a high ZT of 1.18 at 300 K, attributed to the enhancement of the Seebeck coefficient by filtering of low energy charge carriers and the reduction of thermal conductivity through interface scattering.
+  1 The efficiency of TE materials is typically characterized by the dimensionless figure of merit ZT , defined as Z T = S 2 σ K T , where S is the Seebeck coefficient, σ is electrical conductivity, K is thermal conductivity, and T is the absolute temperature.
+  The numerator, known as the thermoelectric power factor ( S 2 σ ), quantifies the material’s capability to generate electrical power.
+  2 With growing emphasis on energy efficiency and environmental protection, improving ZT and optimizing fabrication methods have become major research priorities.
+  6 Achieving high TE efficiency in these materials requires a synergistic balance between high electrical conductivity and low thermal conductivity.
+  8 , 9 Recent studies have demonstrated that embedding hetero-inclusions such as Sb 2 O 3 , 10 MnO 2 , 11 PbTe, 12 Cu, C, g-C 3 N 4 , Ga/In, FeTe 2 , Zn, Sn, Pb, and C 60 13 into p-type Bi-Sb-Te matrices can significantly enhance the ZT .
+  27 , 28 These densification routes often lead to microstructures with high densities of lattice imperfections, including grain boundaries and dislocations, which are beneficial for enhancing phonon scattering and reducing thermal conductivity, thereby improving the overall TE efficiency.
+  Thermoelectric characterization Figure 3 A illustrates the temperature-dependent electrical conductivity ( σ ) of p-type BST samples measured between 300 and 475 K.
+  Figure 3 Electrical transport properties in cold-pressed, cold-pressed and sintered, hot-pressed, and hot-pressed and sintered Bi 0.3 Sb 1.7 Te 3 samples Data are represented as mean ± SEM.
+  (F) Seebeck coefficient versus charge carrier concentration (Pisarenko lines) at 300 K.
+  The power factor PF = σS 2 is commonly used to evaluate the electronic transport performance of TE materials.
+  As shown in Figure 4 A, the total thermal conductivity ( K tot ) of all samples initially decreased with temperature, and after reaching a minimum point it increased.
+  Figure 5 shows the temperature-dependent ZT values for the BST samples fabricated via different consolidation methods.
+  Within the 300–350 K range, the CPS sample maintained ZT values around unity, which were approximately 2–4 times greater than those of the CP sample.
+  The HP and HPS samples achieved peak ZT values of 0.78 and 1.0 at 325 K and 300 K, respectively.
+  Using an integration-based method, the average ZT values of the CP, CPS, HP, and HPS samples are 0.33, 0.99, 0.75, and 0.95, respectively.
+
+*** N09_Nozar2020_iSci ***
+  There is demand for BiTe materials with high figure of merit (zT) and TEG modules with high conversion efficiency over intermediate temperatures (25°C–250°C).
+  Here we provide fundamental breakthrough in design of BiTe-based TE materials and utilize them to demonstrate modules with outstanding conversion efficiency of 8%, which is 40% higher compared with state-of-the-art commercial modules.
+  The average zT of 1.08 for p-type and 0.84 for n-type bismuth telluride alloys is obtained between 25 and 250°C.
+  The theoretical conversion efficiency ( η max ) of TEGs is expressed by Equation (1) ( Goldsmid, 1995 ): (Equation 1) η max = ( T H − T C T H ) 1 + ( zT ) avg − 1 1 + ( zT ) avg + ( T C T H ) where T C and T H are cold and hot side temperatures, respectively, and (zT) avg is the average thermoelectric (TE) materials figure-of-merit.
+  zT is a dimensionless materials-dependent component that is defined by Equation (2) : (Equation 2) zT = σ S 2 κ T where σ, S, κ, and T are electrical conductivity, Seebeck coefficient, total thermal conductivity (including electronic [κ Electronic ], lattice [κ Lattice ], and bipolar [κ Bipolar ] thermal conductivities), and absolute temperature, respectively ( Snyder and Toberer, 2008 ).
+  The term σS 2 is known as power factor (PF).
+  It is known that high PF is an important factor toward enhancing the output power of a TEG ( Liu et al., 2016 ; He et al., 2016 ); however, it is not sufficient to improve TEG's conversion efficiency, which is mainly dependent on zT.
+  At the device level, thermal contact resistance at the TE leg/metal interconnect junction and metal interconnect/ceramic substrate, as well as the thermal conductivity of the ceramic substrate affects the temperature distribution and drop across the TEG ( Liu and Bai, 2019 ).
+  We demonstrate p- and n-type bismuth telluride (BiTe) alloys with high (zT) avg leading to efficient module performance for waste heat recovery application in the temperature range of 25 to 250°C.
+  Results Theoretically, the conversion efficiency of TEGs is enhanced by augmented temperature difference (ΔT) and (zT) avg ( Figure 1 A).
+  In ideal conditions, at a ΔT of 230°C, the η max of a module with (zT) avg equal to 0.8, 1, 1.2, and 1.4 is 7.9%, 9.3%, 10.4%, and 11.5%, respectively.
+  Figure 1 B shows the schematic of a single couple TEG module investigated in this study.
+  Type (I) module is constructed using Type (I)-p (Bi 0.5 Sb 1.5 Te 3 ) and Type (I)-n (Bi 2 Te 2.7 Se 0.3 S 0.01 ) materials, and Type (II) module is constructed using Type (II)-p (Bi 0.4 Sb 1.6 Te 3 ) and Type (II)-n (Bi 2 Te 2.7 Se 0.3 S 0.01 Cu 0.01 ) materials.
+  Figure 1 Conversion Efficiency, Output Power, and Components of Customized Single Couple TEG Module (A) Theoretical conversion efficiency ( η max ) of TEGs versus temperature difference (ΔT) for different (zT) avg values.
+  (C) Conversion efficiency of the fabricated BiTe modules compared with commercial and state-of-the-art modules ( Kuroki et al., 2014 ; Hao et al., 2016 ).
+  (D) Output power density of the fabricated BiTe modules compared with commercial and state-of-the-art modules ( Kuroki et al., 2014 ; Hao et al., 2016 ).
+
+*** N10_Zhuang2024_NSR ***
+  The peak ZT is improved to ∼1.50 at 348 K, and the flexural and compressive strengths are significantly enhanced to ∼140 MPa and ∼224 MPa, respectively.
+  This performance stems from two aspects [ 2 , 3 ]: (i) efficient heat transfer perpendicular to the heating surface in the three-dimensional (3D) structure of π-type PCs, which is superior to devices with a two-dimensional (2D) structure due to their parasitic heat loss through the substrate; (ii) unparalleled thermoelectric (TE) performance of Bi 2 Te 3 -based alloys at near room temperature.
+  However, with increasing integration and power density of 5G modules, such PCs face significant challenges: they need to become smaller with higher packing density that requires smaller TE legs while maintaining high TE performance for efficient cooling [ 3 ].
+  Simultaneously, this technique can improve the TE performance of Bi 2 Te 3 -based alloys by reducing the lattice thermal conductivity ( κ L ) through the introduction of atomic point defects, dislocations, grain boundaries and nano distortions [ 5 ].
+  Following this A-HF process, a (Bi, Sb) 2 Te 3 nanocomposite containing nano SiC and excess Te presents a peak ZT of ∼1.50 with excellent processability.
+  Temperature dependence of (a) electrical conductivity, (b) Seebeck coefficient, (c) power factor, (d) total thermal conductivity, (e) lattice and bipolar thermal conductivity, and (f) ZT value for (Bi, Sb) 2 Te 3 samples under different fabrication processes.
+  2d ), and the κ L generally decreases after the 4 steps of fabrication process optimization (Fig.
+  The A-HF process plays an important role in the reduction of κ L from 0.65 to 0.57 W·m −1 ·K −1 from Sample 1 to Sample 2 at 303 K.
+  The decreased κ L suggests enhanced phonon scattering, which is probably due to the generation of dislocations during the HF process [ 40 ].
+  Finally, the κ L for Sample 4 is ∼0.61 W·m −1 ·K −1 , which is still lower than that of the pristine Sample 1.
+  Specifically, the peak ZT value increases from 1.20 at 303 K for Sample 1 to 1.34 at 348 K for Sample 2 by using the A-HF method, and further to 1.42 at 348 K for Sample 3 by incorporating nano SiC.
+  Through the introduction of excess Te, a high peak ZT value of 1.50 is achieved at 348 K for Sample 4.
+  Comparison of (c) lattice thermal conductivity and (d) electronic quality factor in this work with other notable works in recent years [ 6 , 8 , 23 , 26 , 45 , 46 ].
+  (e) Electrical current dependence of the measured TE energy conversion efficiency for the single-leg device fabricated using Sample 4.
+  (f) The measured conversion efficiency as a function of temperature difference, in comparison with other measured values reported in recent years [ 19 , 21 , 47–50 ].
+  The TE quality factor ( B ), consisting of the electronic quality factor ( B E ) and κ L , B = B E T / κ L , provides a guide for optimizing TE performance [ 44 ].
+
+*** N11_AMT2024_MXene ***
+  2D MXene Interface Engineered Bismuth Telluride Thermoelectric Module with Improved Efficiency for Waste Heat Recovery Vaskuri C.
+  The thermoelectric performance of a material can be measured using the figure of merit, 𝑍𝑍𝑍𝑍= (𝑆𝑆2𝑇𝑇) ⁄ 𝜌𝜌(𝜅𝜅𝑒𝑒+ 𝜅𝜅𝑝𝑝), where ρ represents the electrical resistivity, S represents the Seebeck coefficient, (𝜅𝜅𝑒𝑒+ 𝜅𝜅𝑝𝑝) represents total thermal conductivity, and T represents absolute temperature.
+  Commercial thermoelectric devices are primarily synthesized using heavily doped bismuth and antimony telluride materials, with an average ZT of less than one [5].
+  While heavy doping has significantly enhanced the power factor (𝑆𝑆2𝜎𝜎), there remains a challenge in reducing thermal conductivity to further improve the ZT of traditional heavily doped bismuth and antimony telluride materials.
+  This type of structure exhibits strong interfacial phonon scattering to reduce lattice thermal conductivity (κl) [6].
+  The addition of semiconductive nano-inclusions offers the advantage of simultaneously maintaining or improving the power factor and reducing thermal conductivity [6].
+  Compared to graphene, MXenes show low thermal conductivity due to their surface functional groups, an essential parameter for strong thermoelectric performance [11,12].
+  The reported power performance in these pristine and organic composited MXene-based TEG devices is only around nW to μW, primarily due to the ultra-low Seebeck coefficient of MXene [18,19].
+  Adding MXenes, known for their high electrical conductivity and carrier concentration, as a secondary phase in composite materials contributes to improving electrical conductivity through carrier injection (or charge reservoir) and reducing thermal conductivity through phonon scattering mechanisms [18,20].
+  In most reported MXene-based composite systems, enhanced electrical conductivity due to carrier injection is observed rather than an improved Seebeck coefficient by energy filtering, which was attributed to MXene's ultra-high metallic- type electrical conductivity [20–29].
+  [21] were the first group to incorporate MXene nanosheets into the traditional p-type Bi0.4Sb1.6Te3 (BST), achieving improved electrical conductivity (σ) and reduced thermal conductivity (κ) through carrier injection and interfacial phonon scattering mechanisms simultaneously.
+  [23] added MXene to an n-type Bi2Te2.7Se0.3 (BTS) and successfully improved ZT by filtering low-energy carriers, enhancing σ through carrier injection, and reducing κ through interfacial phonon scattering mechanisms.
+  In Figure 1, we depict using the facile solid-state mechanical alloying process (high- energy ball milling followed by hot-pressing) to synthesize the TEG legs.
+  Figure 3a demonstrates the electrical conductivity reduction with increasing temperature due to the degenerate semiconducting behaviour in all the samples [32].
+  The high carrier density of the MXene nanophase helps improve electrical conductivity in the composite compared with the pristine samples [21,23,27], as shown in Figure 3a.
+  [21] reported similar electrical conductivity and Seebeck coefficient behaviour by incorporating MXene nanophases in the BTS and BST materials.
+
+*** N12_Giri2026_Small_WSe2 ***
+  Temperature-dependent transport measurements show enhanced electrical conductivity, with S3 reaching the highest values and S2 closely following, driven by thermally activated carrier generation.
+  Positive Seebeck coefficients indicate p-type transport, with S2 maintaining >430 µV K−1 from 310 to 440 K due to interfacial energy filtering.
+  Effective mass analysis suggests band flattening due to interfacial strain and moiré reconstruction, enabling high Seebeck coefficients and thermally stable power factor (>50 µW cm−1 K−2).
+  The p-type BixSb2−xTe3 alloys demonstrate figure-of-merit (ZT) values exceeding 1.2 within 300–400 K [2, 3], owing to their narrow bandgap (∼0.1 eV), high carrier mobility (µ), large density-of- states effective mass (m*), high carrier concentration (n), high electrical conductivity (σ), intrinsically high Seebeck coefficient (S), and low thermal conductivity (κ) [4, 5].
+  Recent studies highlight the role of intralayer vdW dynamics in Bi0.4Sb1.6Te3, where atomistic diffusion and crystal-amorphicity duality increase n while maintaining S, boosting power factor (PF) to ∼49 µW cm−1 This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.
+  Concurrent surface reconstruction reduces the lattice thermal conductivity (κl) to ∼0.97 W m−1 K−1, achieving a ZT of ∼1.54 at 373 K [23, 24].
+  The ZT of a thermoelectric material is defined as 𝑍𝑇= 𝜎𝑆2𝑇 𝑘 , where S2σ is the PF reflecting electrical transport, T is absolute temperature, and κ = κe+κl represents total thermal conductiv- ity.
+  While reducing κl through interface engineering [25, 26], defect incorporation, and microstructural modifications is well- established [22, 27, 28], PF enhancement is more challenging due to the intrinsic interdependence of S, σ, and n [29].
+  For instance, LaFeSi/BST nanocomposites exploit vacancy- induced phonon scattering and interfacial interactions to achieve ZT = 1.11 at 380 K [32].
+  In contrast, nano-TiC/BST systems achieve a ZT of 1.3 at 400 K through the combined suppression of κl and energy filtering [33].
+  CuGaTe2/BST nanocomposites deliver ZT = 1.36 over 300–500 K via energy filtering and bipolar effect suppres- sion [35], while Cu3SbSe4/BST heterostructures attain ZT = 1.6 at 476 K through heterojunction interfaces [36].
+  Mixed-grain BST achieves PF = 4.2 × 10−3 W m−1 K−2 at 300 K and ZT = 1.16 at 350 K [38].
+  Incorporated into the BST matrix, nanoscale WSe2 phases act as phonon-scattering centers to suppress κl and optimize carrier concentration through partial W4+ substitution of Sb3+ or Bi3+ [41].
+  Instead, the stabilized PF, com- bined with a Seebeck coefficient of 400–430 µV K−1, carrier concentration of (2–4) × 1019 cm−3, modest mobility reduction (100→47 cm2 V−1 s−1), and EDS evidence of WSe2-rich nanoscale domains, indicates that interface-mediated energy filtering and band modulation primarily govern the enhanced thermoelectric response.
+  In particular, S3 and S4 form well-defined, flake-like architectures oriented perpendicular to the substrate, with lateral flake dimensions and porosity both increasing at higher substrate temperatures, likely due to shadowing effects during growth.
+  6 of 11 Small, 2026 FIGURE 5 Temperature-dependent transport properties of BST/WSe2 heterostructures: (a) electrical conductivity, (b) carrier concentration, (c) mobility, (d) Seebeck coefficient, (e) effective mass, and (f) power factor.
+
+*** N13_Zhu2026_Langmuir ***
+  Upon consolidation by layered directional sintering, the textured grains preserve high electrical transport, whereas the chemically/structurally complex interfaces suppress lattice thermal conductivity, yielding a peak ZT of 1.54 at 400 K.
+  ■INTRODUCTION Bi2Te3-based alloys remain the premier thermoelectric materials for near-room-temperature thermal management and waste heat recovery.1−3 The conversion efficiency is dictated by the dimensionless figure of merit, ZT = S2σT/κ, where S, σ, T, and κ denote the Seebeck coefficient, electrical conductivity, absolute temperature, and thermal conductivity, respectively.
+  Lastly, we confirm that this method works well for bulk materials made using Layered Directional Sintering (LDS),28 getting a better ZT of about 1.54.
+  As the solidification front moves forward, heat extraction only happens in a direction that is perpendicular to the substrate.
+  The Inverse Pole Figure (IPF) map shows a clear direction, which proves that the grains are perfectly aligned with their direction parallel to the ribbon thickness.
+  Bright-field imaging at low magnification (Figure 4b) confirms that a dense array of columnar nanograins has formed and is aligned perpendicular to the ribbon plane.
+  The Seebeck coefficient (S) remains largely consistent across all processing speeds, peaking at approximately 425 K.
+  Furthermore, in a heterogeneous microstructure, the total Seebeck coefficient is governed by a conductivity- weighted average: = S S i i i (1) Because the functional interfaces are characterized by high- density dislocations and lattice strain, their local electrical conductivity is significantly lower than that of the high- mobility grain interiors.
+  This enhancement is directly attributed to the retention of the highly aligned columnar texture (as evidenced in Figure 2c), which aligns the high-mobility ab-planes parallel to the transport direction.
+  Consequently, the LDS-4000 sample achieves an optimized Power Factor (PF) of ∼45 μW/ (cm K2).
+  The total thermal conductivity (κ) of the LDS-4000 sample is very low.
+  Temperature dependence of (a) Seebeck coefficient (S), (b) electrical conductivity (σ), (c) power factor (PF), (d) total thermal conductivity (κ), (e) lattice thermal conductivity (κL), and (f) dimensionless figure of merit (ZT) for LDS-2000, LDS-4000, and LDS-6000 samples.
+  The LDS-4000 sample, derived from the optimized ribbons, exhibits the highest ZT of ∼1.54, driven by a synergistic combination of high power factor and suppressed lattice thermal conductivity.
+  The LDS-4000 sample has a peak figure of merit (ZT) of 1.54 at 400 K.
+  This kinetic locking is directly evidenced by the persistent ultralow lattice thermal conductivity observed in the bulk LDS-4000 samples, confirming that the multiscale scattering architecture survives the consolidation process.
+  Bulk materials sintered from these optimized ribbons achieve a peak ZT of 1.54.
+
+*** N14_Shen2010_EES ***
+  The maximum ZT values of >1.3 at room temperature were reproducibly obtained for the hot forged samples, suggesting that the simple new method can be applied for large scale production of high performance polycrystalline thermoelectric materials with in situ nanostructures.
+  The state-of-the-art ZT values of >1.3 have been reproducibly obtained, suggesting that the present method can be applied for large scale production of high performance polycrystalline thermoelectric materials.
+  For example, synthesized by low-temperature hydrothermal method and hot pressing, the bulk Bi2Te3 containing Bi2Te3 nanotubes with ZT ¼ 1.2 and the laminated nanostructured Bi2Te3/Sb2Te3 bulk nanocomposites with ZT  1.5 have been reported in our previous study.12,13 Poudel et al.
+  High ZT values of >1.3 have been obtained and the results are conﬁrmed to be reproducible.
+  The Seebeck coefﬁ- cient, a, and electrical conductivity, s, were simultaneously measured using a DC four-probe method and differential voltage/temperature technique.18 The electrical transport prop- erties have also been measured by Ulvac-Riko ZEM-2 system for comparison, and two sets of measurements are within 8% of each other.
+  The thermal diffusivity, D, and speciﬁc heat, Cp, was determined on a Netzsch LFA 457 laser ﬂash apparatus with a Pyroceram standard and DSC 404C thermal analyzer, respec- tively.19 The thermal conductivity, k, was calculated by using k ¼ DrDCp, where rD is the sample density.
+  4 Temperature dependences of thermoelectric properties of the Bi0.5Sb1.5Te3 bulk samples before and after hot-forging: (a) the Seebeck coefﬁcient, (b) the electrical conductivity, (c) the thermal conductivity, (d) the lattice thermal conductivity, (e) power factor, and (f) ZT value.
+  4(a), all the samples exhibit a typical p-type conduction, and reach the maximum Seebeck coefﬁcients at about 300 K.
+  In particular, the room temperature thermal conductivity of 0.78 W m1 K1 for the BST-R sample is only about 80% of that for the BST-O sample (more details, such as the thermal diffusivity, the speciﬁc heat and the sample density at room temperature, can be found in Table S1†).
+  One of main concerns with thermoelectric prop- erty measurement for Bi2Te3 based materials with quasi-layered structure is that the oriented texture will affect the data reliability if the thermal conductivity and electrical conductivity are measured along the out-of-plane and in-plane directions of textured samples, respectively, which generally results in higher calculated ZT values.
+  4(e) shows the calculated power factors of the three samples.
+  In particular, the power factor value of the BST-A sample showed a 32% increase at room temperature.
+  4(f), the highest dimensionless ﬁgure of merit ZT reaches 1.32 at room temperature for the sample BST-A, almost 50% increased compared with ZT ¼ 0.9 of the BST-O sample.
+  Although the ZT values of all the three samples decrease with increasing temper- ature, the hot forged samples exhibited ZT 1 even at 350 K.
+  The highly repeatable and remarkable ZT values of 1.40 were also shown in Fig.
+  We also applied the same hot forging process to the commercial p-type (Bi, Sb)2Te3 ingots and the similar improve- ment of ZT values by 2030% were observed.
+
+*** N15_Wei2019_RSCAdv_Ti ***
+  The carrier concentration of Bi 0.5 Sb 1.5− x Ti x Te 3 is reduced by partially replacing Sb with Ti, leading to not only a significantly increased Seebeck coefficient but also an improved power factor near room temperature.
+  An optimal zT value of ∼1.2 is achieved near room temperature for the sample containing 6 at% Ti, and its average zT value below 150 °C increases to ∼1.1, demonstrating the great potential of this material for room-temperature thermoelectric devices.
+  2–4 The thermoelectric properties of a material are assessed by the thermoelectric figure of merit z T , where z is defined as z = S 2 σ /( κ e + κ L + κ b ) ( S is the Seebeck coefficient, σ is the electrical conductivity, κ e is the electronic thermal conductivity, κ L is the lattice thermal conductivity, κ b is the bipolar thermal conductivity, and T is the absolute temperature).
+  10–13 Because the Seebeck coefficient S , electrical conductivity σ , and thermal conductivity κ in z T are all highly dependent on the carrier concentration, 14,15 optimization of the carrier concentration is crucial to achieve improved thermoelectric performance.
+  Atomic doping in p-type Bi 0.5 Sb 1.5 Te 3 is generally performed to increase the carrier concentration, 22–26 thereby improving the electrical conductivity to achieve enhanced thermoelectric properties.
+  An ULVAC-RIKO ZEM-3 thermoelectric measurement system was used to simultaneously measure the Seebeck coefficient and electrical resistivity.
+  2 shows the temperature dependence of the electrical conductivity, Seebeck coefficient, and power factor (PF) of the Ti x Bi 0.5 Sb 1.5− x Te 3 samples.
+  Therefore, the electrical and thermal transport properties in our works were measured along the same direction (parallel to the hot-pressing direction) to eliminate the anisotropic effect.
+  2a and 3a , both the electrical and thermal transport properties were measured parallel to the direction of applied pressure for the hot pressing.
+  Because a Ti atom provides one extra electron compared with the host Sb atom, the substitution of Ti for Sb leads to decreased hole carrier concentration and electrical conductivity in p-type Bi 0.5 Sb 1.5 Te 3 .
+  2 Temperature dependences of (a) electrical conductivity, (b) Seebeck coefficient, and (c) power factor for Bi 0.5 Ti x Sb 1.5− x Te 3 samples.
+  3 (a) Temperature dependence of total thermal conductivity, (b) sum of the lattice and bipolar thermal conductivity for Bi 0.5 Ti x Sb 1.5− x Te 3 samples and (c) measured κ L + κ b data points for Bi 0.5 Sb 1.5 Te 3 pellet compared with calculated κ L determined by different models.
+  29 The inset of (b) shows the κ L + κ b as a function of the Ti concentration at 323 K.
+  2b , the Seebeck coefficients of all the samples were positive, demonstrating the hole-dominant p-type conduction.
+  Carrier concentration ( n ) and mobility ( μ ) of Ti x Bi 0.5 Sb 1.5− x Te 3 samples Ti content n (10 19 cm −3 ) μ (cm 2 V −1 s −1 ) x = 0 2.6 201 x = 0.06 2.4 213 x = 0.08 1.9 216 x = 0.10 1.4 230 x = 0.16 1.1 238 The Seebeck coefficients of the samples with x = 0.10 and x = 0.16 were almost the same because the solid solubility limit of Ti is approximately x = 0.10.
+  2c , the power factors of all the samples monotonically decreased with increasing temperature.
+
+*** N16_Kumari2025_STAM ***
+  We further estimated the performance of a thermoelectric module made from the reference composition, which gives the power output of over 2.51 W and an efficiency of 3.58% at a temperature difference of 120 K.
+  TE modules can also support wireless sensor networks by powering each sensor through small, localized temperature gradients [5].
+  (1) Here, the temperature difference Δ𝑇 is crucial as it bounds the total efficiency, and zT is the dimensionless thermoelectric figure of merit, defined as 𝑧𝑇= 𝑆2𝜎 𝜅𝑇, which serves as a defining parameter for the material thermoelectric conversion potential.
+  It is determined by a product between 5 / 45 the thermoelectric properties: Seebeck coefficient (S), electrical conductivity ( 𝜎), thermal conductivity (𝜅), and absolute temperature (𝑇).
+  With this zT milestone, numerous high-performance TE material systems have been proposed since the early 2000s, expanding beyond BiTe-based materials [11–13].
+  Alternatives, such as Mg-Si and Mg-Sb-based alloys, have been proposed; however, issues of phase stability, defect-induced material degradation, and long-term performance in actual modules remain unresolved, which still makes them far from industrial deployment [20–23].
+  The composition range is broad, and the reported zT values span 0 to 2.3, consistently showing peak performance around a 300-500 K temperature range.
+  Recent studies have extended to quaternary systems, aiming to tune the microstructure, charge, and phonon transport to achieve high zT [31–33].
+  A similar study on creating reference material for high-temperature measurement up to 1000 K of the thermoelectric power factor was conducted by Ziolkowski et al.
+  Studies on the directional TE properties were conducted both parallel and perpendicular to the sample's pressing direction.
+  Sample sectioning for directional TE properties measurement To evaluate the directional TE properties of the HP and SPS samples in both parallel (∥) and perpendicular (⊥) directions to the sample pressing direction, it is necessary to cut or slice the consolidated pellet.
+  The brown-colored shape, a rectangular bar, and the disk-shaped pellet (Figure 7(b)) are used to measure the TE properties parallel to the pressing direction.
+  The C-axis measurement indicates the measurement parallel to the pressing direction.
+  The turquoise-colored shape, consisting of a rectangular bar and a slab (Figure 7(d)), is used for measuring the TE properties perpendicular to the pressing direction.
+  The A-axis measurement indicates the measurement perpendicular to the pressing direction.
+  TE property measurements Temperature-dependent TE properties, including the Seebeck coefficient, electrical conductivity, and thermal diffusivity, were measured over a temperature range from room temperature (RT) to 300°C in 50°C increments.
+
+*** N17_Hao2017_Mat_Cu ***
+  Combining the suppression on the intrinsic excitation, a high thermoelectric performance—with a maximum thermoelectric figure of merit of around 1.4 at 430 K—has been achieved in Cu 0.005 Bi 0.5 Sb 1.495 Te 3 , which is 70% higher than the Bi 0.5 Sb 1.5 Te 3 matrix.
+  The energy conversion efficiency of a TE material is governed by the figure of merit zT = S 2 σT / κ , where S is the Seebeck coefficient, σ is the electrical conductivity, T is the absolute temperature, and κ is the thermal conductivity [ 3 ].
+  However, the peak zT s of these alloys usually appear around room temperature because of their small band gaps (less than 0.2 eV) [ 5 ].
+  At high temperature, the zT s are severely degraded due to the enhanced κ and quickly decreased S caused by the thermal-activated bipolar effect [ 6 , 7 ].
+  High zT s, about 1.4 at 400–500 K, have been successfully obtained in Cu 0.005 Bi 0.5 Sb 1.495 Te 3 .
+  Furthermore, the TE modules based on the developed Cu 0.005 Bi 0.5 Sb 1.495 Te 3 material show a high energy conversion efficiency, about 6% under a temperature gradient of 217 K, superior to the modules using undoped materials.
+  In this manuscript, we will just show the electrical and thermal transports along the direction parallel to the sintering press because this direction shows better TE properties.
+  Figure 3 Temperature dependences of ( a ) electrical conductivity σ and ( b ) Seebeck coefficient S for nominal Cu-doped Cu x Bi 0.5 Sb 1.5- x Te 3 samples and nominal Cu-intercalated Cu x Bi 0.5 Sb 1.5 Te 3 samples.
+  Figure 5 a displays the temperature dependence of total thermal conductivity κ for Cu-doped Cu x Bi 0.5 Sb 1.5- x Te 3 samples.
+  Figure 5 Temperature dependences of ( a ) total thermal conductivity κ (and lattice thermal conductivity κ L ) and ( b ) bipolar thermal conductivity κ b for Cu x Bi 0.5 Sb 1.5- x Te 3 samples.
+  The data for x = 0 and x = 0.005 are taken from [ 8 ]; ( c ) Low-temperature κ L for Bi 0.5 Sb 1.5 Te 3 and Cu 0.01 Bi 0.5 Sb 1.49 Te 3 .
+  The solid lines are the fitting results by Debye model; ( d ) Contribution of phonon–phonon Umklapp scattering (U), point defects scattering (PD), and grain boundary scattering (GB) to the total κ L for Bi 0.5 Sb 1.5 Te 3 and Cu 0.01 Bi 0.5 Sb 1.49 Te 3 at 300 K.
+  The color-filled area represents the reduction of κ L by enhanced U scattering in Cu 0.01 Bi 0.5 Sb 1.49 Te 3 .
+  The very low κ L values approaching the theoretical minimum value (0.31 Wm −1 K −1 ) in Cu-doped Bi 0.5 Sb 1.5 Te 3 samples are very interesting [ 30 ].
+  By fitting the low-temperature κ L , these parameters can be obtained (see Table 1 ).
+  Figure 5 d shows the integral area of reduced κ L by each individual scattering mechanism.
+
+*** N18_Kim2017_Mat_Pb ***
+  Pb doping significantly increased the electrical conductivity up to ~2700 S/cm at x = 0.02 in Bi 0.48- x Pb x Sb 1.52 Te 3 due to the increase in hole carrier concentration.
+  Even though the total thermal conductivity increased as Pb was added, due to the increased hole carrier concentration, the thermal conductivity was reduced by 14–22% if the contribution of the increased hole carrier concentration was excluded.
+  At Pb doping of x = 0.02, the bipolar thermal conductivity decreased by ~30% from 0.47 W/mK to 0.33 W/mK at 480 K, which accounts for 70% of the total reduction.
+  However, current TE applications are limited due to low conversion efficiency, which is evaluated from a dimensionless TE figure of merit, zT = S 2 · σ · T / κ ( S : Seebeck coefficient, σ : electrical conductivity, and κ : thermal conductivity) at a given absolute temperature ( T ).
+  [ 1 ] reported a peak zT of 1.4 at 100 °C in nanograin composite Bi 0.5 Sb 1.5 Te 3 .
+  It has been experimentally found that certain elements, such as Al, Ga, In, Cu, Ag, and Fe, reduce κ latt effectively [ 4 , 5 , 6 , 7 , 8 ].
+  However, the substitutional doping approach is inherently accompanied with the modification of electronic structure, resulting in the variation of power factor ( σ · S 2 ) and bipolar conduction.
+  We have recently demonstrated that the substitutional doping of Pb in Bi 0.48 Sb 1.52 Te 3 can reduce κ latt and increase power factor ( σ · S 2 ) [ 9 ].
+  In this study, the TE transport properties, including S , σ , and κ latt of Pb-doped Bi 0.48 Sb 1.52 Te 3 polycrystalline samples, were further analyzed by using the single parabolic band (SPB) model [ 10 ] and Callaway model [ 11 ], and compared with a Bi 0.48 Sb 1.52 Te 3 polycrystalline sample in order to closely examine the effect of Pb substitution on bipolar conduction and κ latt reduction.
+  Figure 2 shows the temperature dependence of κ tot and ( κ tot - κ elec ) of the Pb-doped samples (Bi 0.48- x Pb x Sb 1.52 Te 3 , x = 0.0025, 0.005, 0.01, 0.015, and 0.02) and undoped Bi 0.48 Sb 1.52 Te 3 (Bi 0.48- x Pb x Sb 1.52 Te 3 , x = 0), where κ tot is the measured total thermal conductivity and κ elec is the electronic thermal conductivity without considering the bipolar conduction.
+  Indeed, the κ tot increased with Pb content due to a significantly enhanced N p value ( Figure 2 a).
+  As seen in Figure 2 b, the ( κ tot - κ elec ) value decreased by over 14% to 0.55 W/mK for x = 0.02, as compared to 0.64 W/mK of the undoped sample at 300 K.
+  Furthermore, the amount of reduction in the ( κ tot - κ elec ) value increased with increasing temperature and reduced up to 22% for x = 0.02 at 480 K.
+  For x = 0.02, which is only a 1% substitution for the cation site, a significant reduction of 14–22% in ( κ tot - κ elec ) was achieved.
+  Figure 3 a shows the temperature dependence of power factor, which shows ~40% increase to 4.11 mW/mK 2 for x = 0.01 from 2.97 mW/mK 2 for x = 0.
+  The N p value of 4.96 × 10 19 /cm 3 at x = 0.01 seems to be the optimum value for the highest power factor.
+
+*** N19_Mun2015_Mat_Fe ***
+  Abstract The substitutional doping approach has been shown to be an effective strategy to improve ZT of Bi 2 Te 3 -based thermoelectric raw materials.
+  An enhanced ZT of 1.09 at 300 K was obtained in 1.0 at% Fe-doped Bi 0.48 Sb 1.52 Te 3 by these synergetic effects.
+  Keywords: doping, Bi 2 Te 3 , thermoelectric, raw material, lattice thermal conductivity status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no Received 2015 Jan 9; Accepted 2015 Feb 26; Collection date 2015 Mar.
+  The compositions of commercialized p -type and n -type ingots are near Bi 0.5 Sb 1.5 Te 3 and Bi 2 Te 2.7 Se 0.3 , respectively, and their ZT values are about 1.0 at 300 K [ 1 , 2 ].
+  reported that enhanced ZT of 1.1 at 300 K could be obtained in polycrystalline Bi 0.52 Sb 1.48 Te 3 made from pulverized ingot by spark plasma sintering (SPS) [ 3 ].
+  However, this material cannot be used for TE cooling module due to its low σ value (~670 S·cm −1 at 300 K).
+  By this compositional tuning, we could obtain simultaneously enhanced ZT (~1.07 at 360 K) and appropriate σ (~980 S·cm −1 at 300 K) in Bi 0.42 Sb 1.58 Te 3 .
+  This material is a promising candidate for the application of TE power generation from low grade heat ( ZT temperature shifts from 300 K to 360 K.
+  Figure 1 b shows the X-ray diffraction (XRD) patterns for ZM-BST sample in the plane parallel to the growth direction and for BST and Fe-BST samples in the planes perpendicular to the SPS press direction, respectively, as shown in the insets of Figure 1 b.
+  Figure 1 ( a ) Crystal structure of Bi 2 Te 3 -based thermoelectric materials; ( b ) X-ray diffraction (XRD) patterns of the zone-melted ingot of Bi 0.48 Sb 1.52 Te 3 (ZM-BST) sample in the plane parallel to the growth direction and for BST and Fe-BST samples in the planes perpendicular to the spark plasma sintering (SPS) press direction.
+  The power factor (PF, σ · S 2 ) values increase by Fe-doping with the tuning of n .
+  Figure 3 Temperature dependence of ( a ) the electrical conductivity ( σ ) and ( b ) the Seebeck coefficient ( S ) of ZM-BST, BST, and Fe-BTS samples.
+  Inset shows the power factor ( σ · S 2 ) values.
+  We evaluated the κ lat values, and represented them in Figure 4 a.
+  The κ lat values were calculated by subtraction of κ ele from the total κ ( κ lat = κ − κ ele , where κ ele is the electronic contribution of thermal conduction), and the κ ele values was estimated using the Wiedemann-Franz law, κ ele = L 0 T σ , in which L 0 denotes the Lorenz number, taken to be 2 × 10 −8 W·Ω·K −2 , a value reasonable for Bi 2 Te 3 -based TE materials.
+  Room temperature values of κ lat , ranging from 0.49 W·m −1 ·K −1 to 0.53 W·m −1 ·K −1 , are found for Fe-BST samples.
+
+*** N20_Back2021_Mat_MgO ***
+  Here, we report the significant reduction of thermal conductivity by decreasing lattice and bipolar thermal conductivity in extrinsic phase mixing of MgO and VO 2 nanoparticles in Bi 0.5 Sb 1.5 Te 3 (BST) bulk matrix.
+  The TE efficiency is defined by the dimensionless figure-of-merit, Z T = S 2 T / ( κ ρ ) , where S , T , ρ , and κ are the Seebeck coefficient, absolute temperature, electrical resistivity, and thermal conductivity, respectively.
+  A high TE performance is required for a high power-factor, P F = S 2 / ρ , and a lower thermal conductivity.
+  The Seebeck coefficient’s improvement can enhance the PF through the band engineering [ 1 , 2 , 3 ] and carrier filtering effect [ 4 , 5 , 6 ].
+  The nano-structuring [ 7 , 8 ] and secondary phase dispersion [ 9 , 10 ] can induce pronounced phonon scattering, which results in the reduction of thermal conductivity.
+  The anharmonic lattice vibration leads to the intrinsic low lattice thermal conductivity [ 11 , 12 ].
+  There have been investigations on the high power-factor and low thermal conductivity through the Peierls distortion [ 13 , 14 ] and selective charge Anderson localization [ 15 ].
+  Doping or co-doping can reduce the thermal conductivity by inducing phonon scattering [ 17 , 18 , 19 , 20 ].
+  The Te-embedded Bi 2 Te 3 thin films show a considerable reduction of lattice and bipolar thermal conductivity due to the Te–Bi 2 Te 3 heterojunctions [ 21 ].
+  The nano-oxide particles are adopted in BST materials as a scattering center of charge carriers and phonons, reducing thermal conductivity [ 22 , 23 , 24 ].
+  Even though the power factors are decreased, the ZT values are enhanced due to the strong thermal conductivity reduction [ 23 , 24 ].
+  The two-band model for thermal conductivity analysis confirmed that the electronic thermal conductivity is greatly reduced and the bipolar and lattice thermal conductivity are also decreased by MgO and VO 2 .
+  The ZT of 5 mol.% VO 2 /BST composite is enhanced over the entire measured temperature range due to the reduction of thermal conductivity while the powder factor remains similar to the value of BST.
+  The powders obtained after drying hexane were sintered at 623K (below the melting point of Te, 723 K) for 1 h under a uniaxial pressure of 50 MPa using a vacuum hot-press (Y&I Tech, Paju, Korea).
+  All samples were cut and characterized in a direction parallel to the hot-press direction.
+  The temperature-dependent electrical resistivity and Seebeck coefficient were measured under helium atmosphere using the commercial thermoelectric measurement system (ZEM-3, ULVAL-RIKO, Osaka, Japan).
+
+*** N21_Ioannou2024_Mat_Size ***
+  Abstract P-type Bi 0.3 Sb 1.7 Te 3 polycrystalline pellets were fabricated using different methods: melting and mechanical alloying, followed by hot-press sintering.
+  A peak ZT (350 K) of ~1.13 was recorded for hot-pressed samples prepared from mechanical alloyed powder.
+  Moreover, hot-pressed samples prepared from ≤45 μm powder exhibited similar ZT (~1.1).
+  In addition, Bi 0.3 Sb 1.7 Te 3 bulk nanocomposites were fabricated in an attempt to further reduce the lattice thermal conductivity.
+  The conversion efficiency of TE devices depends on the materials’ dimensionless TE figure of merit: ZT = ( S 2 · σ / κ )· T where S , σ , κ and T are the Seebeck coefficient, electrical conductivity, total thermal conductivity and absolute temperature, respectively.
+  All these properties are interrelated and cannot be manipulated separately; thus, ZT optimization is extremely challenging [ 1 , 2 , 3 ].
+  High ZT s were achieved in Bi x Sb 2−x Te 3 (BST) nanocomposite materials consisting of both nano- and micro-sized particles, underlining the fact that the effective scattering of phonons and the moderately good power factor play an important role in achieving a good thermoelectric performance [ 8 , 9 , 10 , 11 ].
+  developed a melt-spinning technique to fabricate nanocomposites, in order to reduce thermal conductivity through the introduction of multi-scale microstructures and coherent grain boundaries [ 12 ].
+  As a result, a high ZT of 1.5 was achieved at 390 K.
+  The highest ZT value obtained was 1.23 at 350 K for the 32–75 μm powder bulk samples [ 13 ].
+  reported an impressive ZT of 1.80 reached by the nanocomposite Bi 0 .
+  Then, the powders were loaded in a cylindrical graphite die (inside diameter = 10 mm) and hot-pressed at 683 K for one hour under an axial pressure of 80 MPa.
+  The temperature dependence of all thermoelectric properties (electrical conductivity, thermal conductivity and Seebeck coefficient) was measured along the same in-plane direction and reliable thermoelectric power factor and ZT values were calculated.
+  This re-configuration allowed for the measurement of D along the in-plane direction (perpendicular to the hot-press direction), the same direction in which the Seebeck coefficient and electrical resistivity were measured.
+  The in-plane electrical conductivity and Seebeck coefficient were simultaneously measured by a standard four-probe method (ZEM-3, Ulvac-Riko, Yokohama, Japan).
+  Figure 2 XRD diffraction patterns for ( a ) the powders produced by MGH, MA and MBM, and ( b ) the hot-pressed Bi 0.3 Sb 1.7 Te 3 samples prepared via MGH for both in-plane and cross-plane direction.
+
+*** N22_Madavali2021_Mat_WA ***
+  The higher power factor values of 4.20, 4.22 × 10 −3 W/mk 2 were, respectively, obtained for large powder specimens, such as 125–200 μm and 75–125 μm, due to their higher electrical conductivity.
+  The 75–125 μm powder specimen exhibited a relatively high thermoelectric figure of merit, ZT of 1.257 due to this higher electric conductivity.
+  Generally, the quality of a thermoelectric device is evaluated using the dimensionless figure of merit, ZT = σα 2 T/κ, where σ is electrical conductivity in 1/Ωcm, α is the Seebeck coefficient in μV/K, T is the working temperature in K, and κ is thermal conductivity in W/m-K [ 4 , 5 , 6 ].
+  Materials that have a high Seebeck coefficient and low thermal conductivity, such as ceramics/glass materials, and simultaneously exhibit high electrical conductivity, such as single crystals, can exhibit high thermoelectric properties [ 4 ].
+  In the last few years, investigators have focused on various novel approaches/methods to improve the ZT values above unity (ZT > 1) by controlling the materials’ microstructure using nanostructuring approaches, such as the nano-dispersion of ceramics/semiconductor elements and doping via powder metallurgical processes [ 14 , 15 , 16 , 17 , 18 ].
+  reported p-type Bi-Sb-Te based nano-crystalline (NC) specimens with a maximum ZT of 1.4 at 100 °C by ball milling and hot pressing [ 14 ].
+  developed dense dislocation arrays in p-type Bi 0.5 Sb 1.5 Te 3+x alloys at the grain boundaries, and achieved a ZT of 1.8 at 320 K [ 15 ].
+  argued that 0.03 wt% Ga excess BiSbTe alloys exhibited a high ZT of 1.13 due to a significant decrease in lattice thermal conductivity owing to phonon scattering [ 16 ] at the interfaces.
+  The intrinsic conduction was dramatically reduced at high temperatures, and achieved a maximum ZT of 1.3 at 380 K [ 17 ].
+  also studied the suppression of intrinsic conduction in Ag doped BiSbTe alloys and achieved a high ZT of 1.07 in a 0.03 wt% Ag specimen due to high electrical conductivity, thanks to their high carrier concentration values [ 18 ].
+  We obtained a maximum ZT of 1.2 with a 32–75 μm specimen due to the high power factor and reasonable thermal conductivity [ 20 ].
+  The hot-pressed samples were cut into small rectangular pieces about (4 × 4 × 12 mm 3 ) for Seebeck coefficient and electrical conductivity, and into square pieces (10 × 10 mm 2 , 2 mm thickness) for measurement of thermal conductivity.
+  The electrical conductivity and Seebeck coefficient were measured by thermoelectric power measurement system (TEP-1000, Seepel) from room temperature to 500 K.
+  All thermoelectric transport properties were measured in the direction perpendicular to the pressing.
+  Figure 5 a shows the electrical conductivity of the p-type Cu 0.07 Bi 0.5 Sb 1.5 Te 3 alloys as a function of temperature.
+  The electrical conductivity ( σ ) can be expressed in terms of carrier concentration ( n ), and mobility ( μ ) as: σ =neμ , where e is the charge of the carrier [ 19 ].
+
+*** N23_Shin2021_Mat_HT ***
+  The electrical conductivity was significantly improved for over 803 K heat treated samples due to the remarkable improvement in hole concentration.
+  The power factor values for the 803 K and 823 K samples were significantly larger at T > 350 K compared to other samples.
+  Consequently, the peak ZT of 0.92 at 350 K was obtained for the 803 K sample, which could be useful in commercial thermoelectric power generation.
+  The efficiency of TE materials is determined by the dimensionless parameter called figure of merit, ZT = S 2 σT/κ , where S is the Seebeck coefficient, σ is the electrical conductivity, κ is the total thermal conductivity comprised of carrier contribution ( κ el ) and lattice contribution ( κ L ), and T is the absolute temperature.
+  For the past decades, significant progress has been made in improvement of ZT by reduction of thermal conductivity through nano-compositing [ 3 , 4 ], twin boundary engineering [ 5 ], hierarchical structuring [ 6 ] and increasing the power factor ( S 2 σ ) via defect engineering [ 7 ] and band structure engineering [ 8 ].
+  The oxygen impurities severely affect the electrical conductivity in Bi 0 .
+  Then the temperature dependent Seebeck coefficient, electrical conductivity and power factor were measured by the four-probe method (TEP-1000, Seepel, Hwaseong, South Korea) in the temperature range of 300–500 K.
+  The thermal conductivity was calculated by the equation of κ = λC p d, where λ is the thermal diffusivity measured on the disk-shaped ( p is the specific heat capacity measured by differential scanning calorimeter (DSC-8000, PerkinElmer, Waltham, MA, USA), and d is the actual density of the bulk sample measured by Archimedes method.
+  It is found that the electrical conductivity for the 673 K, 723 K, 743 K, 773 K samples exhibited similar values, while the 803 K and 823 K samples showed larger electrical conductivity.
+  Figure 4 Temperature dependence of electrical transport properties for the bulk samples obtained by powder heat treatment at different temperatures and consolidation: ( a ) Electrical conductivity ( σ ), ( b ) Seebeck coefficient ( S ), and ( c ) Power factor ( PF ).
+  Table 2 The relative density, Seebeck coefficient ( S ), carrier concentration ( n ), mobility ( μ ), and carrier effective mass ( m* ) for the bulk samples.
+  The Seebeck coefficient for the 673 K, 723 K, 743 K, 773 K samples exhibited a similar tendency with increased temperature and reached a maximum value at 350 K, while the maximum Seebeck coefficient shifted to high temperatures for the 803 K and 823 K samples.
+  In addition, the Seebeck coefficient for the 673 K, 723 K, 743 K, 773 K samples exhibited similar values, while the 803 K and 823 K samples showed a smaller Seebeck coefficient.
+  Assuming a single parabolic band model (SPB), the relation between the density of states effective mass ( m* ), Seebeck coefficient and hole carrier concentration ( n ) can be described as [ 5 ].
+  Therefore, the smaller Seebeck coefficient for the 803 K and 823 K samples was mainly due to the significant increase of n.
+  Figure 4 c shows the temperature dependent power factor ( PF ) for all the bulk samples.
+
+*** N24_Kim2012_NRL_Cu ***
+  After Cu(OAc) 2 decomposition, the Cu-dispersed Bi 0.5 Sb 1.5 Te 3 was hot-pressed.
+  The thermoelectric figure of merit was enhanced remarkably over a wide temperature range of 323-523 K.
+  PACS : 72.15.Jf: 72.20.Pa Keywords: chalcogenides, electronic materials, composites, electrical properties, thermal conductivity status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no Received 2011 Sep 1; Accepted 2012 Jan 5; Collection date 2012.
+  Introduction Thermoelectric materials require a high Seebeck coefficient ( α ), high electrical conductivity ( σ ), and low thermal conductivity ( κ ) at an application temperature ( T in kelvin) for a high figure of merit ( ZT = α 2 σTκ -1 ), which is related to the thermoelectric energy conversion efficiency.
+  The quantity, α 2 σ , is called the power factor, and the Seebeck coefficient and electrical conductivity are related to the carrier concentration and mobility (effective mass of carriers).
+  The phonon glass and electron crystal (PGEC) concept is considered to reduce the thermal conductivity while maintaining the high power factor by nanostructure engineering [ 1 ].
+  The figure of merit can be enhanced if the nanoparticles are well-dispersed and sufficiently small to intensify phonon scattering without increasing charge carrier scattering [ 2 , 3 ].
+  In general, the decrease in thermal conductivity by phonon scattering accompanies the electrical conductivity reduction by charge carrier scattering due to the inhomogeneous distribution and agglomeration of nanoparticles [ 4 - 6 ].
+  Cu-dispersed Bi 0.5 Sb 1.5 Te 3 composites were hot-pressed in a cylindrical graphite die with an internal diameter of 10 mm at 673 K under a pressure of 70 MPa for 1 h in a vacuum.
+  The Seebeck coefficient and electrical conductivity were measured using temperature differential and four-probe methods, respectively, with Ulvac-Riko ZEM3 equipment in a helium atmosphere.
+  The thermal conductivity was estimated from the thermal diffusivity, specific heat, and density measurements using a laser flash Ulvac-Riko TC9000H system in a vacuum.
+  Figure 2 shows the electrical conductivity of the Cu-dispersed Bi 0.5 Sb 1.5 Te 3 .
+  The electrical conductivity of Bi 0.5 Sb 1.5 Te 3 was 5 × 10 4 S/m at room temperature but increased to 2 × 10 5 S/m by Cu dispersion.
+  The relationship between the increase in carrier concentration ( n ) by excitation over the bandgap and the electrical conductivity ( σ ) can be expressed as follows [ 7 ]: Figure 2 Electrical conductivity of Cu-dispersed BiBi 0.5 Sb 1.5 Te 3 .
+  Therefore, the electrical conductivity was increased by the Cu dispersion, as shown in Figure 2 .
+  All specimens had a positive Seebeck coefficient, which confirmed that the electrical charge was transported mainly by holes, as shown in Table 1 .
+
+*** N25_Shen2011_JEM ***
+  A maximum ZT value of 1.1 at room temperature was obtained for the sample forged under 30 MPa pressure, being almost 50% more than that of the initial unforged alloy.
+  Among the various TE materials, bismuth tellu- ride-based alloys, although studied for more than 50 years, are still the most important, due to their excellent TE performance with maximum ZT values of 1 near room temperature.
+  EXPERIMENTAL PROCEDURES Commercial p-type Bi0.5Sb1.5Te3 ingots were pul- verized and hot-pressed in a Ø10 mm graphite die at 673 K for 30 min, resulting in disk-shaped initial bulk samples (named BST-O).
+  Then a hot-forging process was performed by hot-pressing the BST-O samples at 723 K for 40 min in a larger graphite die of Ø12.7 mm.
+  The Seebeck coefﬁcient a and electrical conductivity r were measured simultaneously by using a direct-current (DC) four-probe method and the differential voltage/ temperature technique.18 The electrical transport properties were also measured by using a Ulvac- Riko ZEM-2 system for comparison, and the two sets of measurements were within 8% with each other.
+  The thermal diffusivity D and speciﬁc heat Cp were determined using a Netzsch LFA 457 laser ﬂash apparatus with a Pyroceram standard and DSC 404C thermal analyzer, respectively.19 The thermal conductivity j was calculated by using j = DqDCp, where qD is the sample density.
+  2a, the negative temperature dependence of the electrical conductivity exhibits a metal-like con- duction behavior from room temperature to 400 K.
+  Over the entire measured tem- perature range, the hot-forging process reduced the electrical conductivities of the samples, especially for the BST-HF50 and BST-HF80 samples, com- pared with that of the initial hot-pressed sample BST-O.
+  2b, the Seebeck coefﬁcients of the hot-forged samples attain relatively higher values of 290 lV/K at room tem- perature, while the a value of BST-O is only 265 lV/K.
+  As all the samples exhibit p-type semiconductor behavior and reach their maximum Seebeck coefﬁ- cient at 300 K, the curves of the hot-forged samples show similar variations to each other and decrease more rapidly with increasing temperature than that of BST-O.
+  Especially for the BST-HF30 sample, the room-temperature thermal conductivity of 0.62 W/mK is only 67% of that for the BST-O sample.
+  2d, a highest dimensionless ﬁgure of merit ZT of 1.1 at room temperature for the sample BST-HF30 was obtained.
+  Although this absolute value is not good enough for Bi2Te3-based alloys, it represents an almost 50% increase compared with the value ZT = 0.7 of the BST-O sample.
+  For the BST-HF50 and BST-HF80 samples, the ZT values are almost the same and are about 20% larger than that of the initial hot-pressed alloy.
+  Temperature dependence of the thermoelectric properties of Bi0.5Sb1.5Te3 bulk samples before and after hot forging: (a) electrical conductivity, (b) Seebeck coefﬁcient, (c) thermal conductivity, and (d) ZT.
+  Improved Thermoelectric Performance of p-Type Bismuth Antimony Telluride Bulk Alloys Prepared by Hot Forging 1097 reductions of thermal conductivity are mainly caused by the decrease of j – je, since the je values of all four samples are almost the same.
+
+*** N26_Keshavarz2012_JEM ***
+  The composites show no signiﬁcant degradation of the power factor and high peak ZT values ranging from 0.86 to 1.04.
+  This unexpected behavior can be attributed to two factors: (1) the composites do not yet contain a signiﬁcant number of grains whose sizes are sufﬁciently small to increase phonon scattering, and (2) each of the combined components of the composites corresponds to a phase with thermal conductivity higher than the minimum value corresponding to the (Bi0.2Sb0.8)2Te3 alloy.
+  The thermoelectric properties including Seebeck coefﬁcient, thermal conductivity, electrical resistivity, and ﬁgure of merit of all the composites in Table I were evaluated via the Harman method from 300 K up to 440 K on cubic samples (5 mm side) with electrodeposited Ni coatings on two opposite faces.
+  5b) the plot of electrical conductivity versus temperature for all samples shows the expected behavior for hole transport controlled only by acoustic phonons.
+  Thus, to better compare the performance of different composites, we evalu- ated the dimensionless ﬁgure of merit ZT of all composites in the temperature interval from 295 K to 460 K, containing their peak values, and Fig.
+  p-Type Bismuth Telluride-Based Composite Thermoelectric Materials Produced by Mechanical Alloying and Hot Extrusion 1433 calculated the maximum ZT value for each com- posite.
+  Figure 7 shows the peak ZT values of the composites, compared with those of the conven- tional homogeneous (Bi0.2Sb0.8)2Te3 ternary alloy.
+  The peak ZT values decrease almost monotonically when changing the composi- tion from the conventional ternary alloy (0) to the composite (#6) with the two most extremely sepa- rated phases.
+  8, there is no major degrada- tion of the power factor (PF = a2r, where a is the Seebeck coefﬁcient and r is the electrical conduc- tivity) of the composites.
+  Two factors acting in conjunction can explain this increase: (i) the com- posites do not yet contain a signiﬁcant number of grains whose sizes are sufﬁciently small to increase phonon scattering, and (ii) each of the combined com- ponents of the composites corresponds to a phase with thermal conductivity higher than the minimum value corresponding to the (Bi0.2Sb0.8)2Te3 alloy.
+  The second cause can be better understood by looking at the lattice thermal conductivity data as a function of composition for the (BixSb1x)2Te3 alloys, presented in Fig.
+  Transport and TE properties indicate no degrada- tion of the power factor, and the peak ZT values of the composites decrease from 1.04 to 0.86.
+  Tritt, Thermal Conductivity: Theory, Properties, and Applications (New York: Kluwer Academic/Plenum, 2004).
+
+*** N27_Metals2021_CHCM ***
+  Finally, a maximum thermoelectric ﬁgure of merit (ZT) value of 0.6 was achieved for CHCM sample.
+  The performance of TE materials is characterized by the ﬁgure of merit ZT, ZT = α2σT/κ, where α, σ and κ are the Seebeck coefﬁcient, electrical conductivity, absolute temperature and total thermal conductivity of the material, respectively.
+  The electrical property parameter α2σ is also called the power factor [9–11].
+  The maximum ZT value is about 1.0 at room temperature [20].
+  Therefore, the Bi2Te3 crystal is prone to cleavage along the (00l) plane perpendicular to the crystal c axis.
+  It can describe the deformation of the whole 3D assembly in the deform post-processing module.
+  Structure and Performance of CHCM Material Figure 5 shows the XRD patterns of CHCM samples parallel to the pressure direction under different deformation conditions at 714 K.
+  (a,b) SEM image of the 10% deformation CHCM specimen; (c,d) SEM images of the 30% deformation CHCM specimen, (c) high magniﬁcation image with the direction parallel to the load axis, (d) high magniﬁcation image with the direction perpendicular to the load axis.
+  It can be observed from Figure 6c,d that there is a certain degree of anisotropy in the direction parallel and perpendicular to the pressure, which is consistent with the above XRD results.
+  Thermoelectric properties perpendicular to the pressure direction were measured for the CHCM sample with 30% deformation, and the ZM sample acts as a comparison, as shown in Figure 8.
+  As the temperature increasing, the electrical conductivity of all samples decreases, exhibiting a metallic conduction behavior (Figure 8a).
+  Figure 8b displays the temperature dependent Seebeck coefﬁcient of CHCM sample with 30% deformation and ZM sample.
+  The CHCM sample has the largest Seebeck coefﬁcient of 240 µV/K near room temperature, and the Seebeck coefﬁcient ﬁrst decreases slowly as the temperature rising, then decreases rapidly after 400 K due to intrinsic excitation.
+  Compared with ZM sample, the Seebeck coefﬁcient of CHCM sample is signiﬁcantly improved below 450 K, which may be related to the fact that the anti-site defects generated after deformation in the CHCM sample reduce the carrier concentration of the bulk material [31–34].
+  As a result, the power factor of CHCM sample reaches 2 × 10−3 W/mK2, which is much lower than that of ZM sample (Figure 8c).
+  Figure 8d displays the comparison of total thermal conductivity between ZM and CHCM samples.
+
+*** G4_Sun2023_NC ***
+  A titanium barrier layer with loose structure is optimized, in which the low Young’s modulus and particle sliding synergistically alleviates interfacial stress, while the TiTe 2 reactant enables metallurgical bonding and ohmic contact between the barrier layer and the thermoelectric material, leading to a desirable interface characterized by high-thermostability, high-strength, and low-resistivity.
+  Highly competitive conversion efficiency of 6.2% and power density of 0.51 W cm −2 are achieved for a module with leg length of 2 mm at the hot-side temperature of 523 K, and no degradation is observed following operation for 360 h, a record for stable service at this temperature, paving the way for its application in low-grade waste heat recovery.
+  Here, the authors construct a kind of Ti barrier layer with high strength and low resistivity with a module exhibiting high thermal stability during the service at 523 K.
+  The most common configuration of these TE devices is to connect p- and n-type TE legs with electrodes electrically in series and thermally in parallel 5 .
+  The conversion efficiency ( η ) of TE devices is related to the dimensionless figure of merit ( ZT ) of the constituent TE materials and the connection quality 6 – 8 .
+  Unfortunately, barrier layer design remains a challenge since the interface between the barrier layer and the TE material should exhibit both high strength and low resistivity while ensuring long-term device stability at the service temperature, and the current lack of adequate barrier layers is a bottleneck limiting the application of TE devices in waste heat recovery 13 – 15 .
+  To satisfy the above-mentioned requirements, it has long been assumed that the following standards need to be met between the barrier layer and the TE material: coefficient of thermal expansion (CTE) matching to reduce interfacial stress, a certain degree of reaction at their interface to facilitate strong bonding, and work function matching to ensure low levels of contact resistivity and parasitic loss 16 – 19 .
+  However, when such a device is operated above 473 K, the Ni will continue to react with the BiTe to form brittle Ni-Te compounds, leading to an increase in both interface resistivity and CTE mismatch until cracking and failure occur, especially in the n-type joint 24 – 26 .
+  Although new barrier layers that meet the CTE matching criterion, including Fe, Co-P, FeCrNi, and Ni-based alloy 27 – 31 , have been continuously explored in recent years, they have not been demonstrated to exhibit sufficiently low contact resistivity or the ability to ensure long-term device stability above 473 K.
+  In summary, due to the lack of ideal barrier layers, the highest temperature for long-term stable service of BiTe devices is limited to below 473 K, restricting the improvement of conversion efficiency.
+  Therefore, it is urgent to develop a thermally stable barrier layer that exhibits both high strength and low resistivity above 473 K.
+  Additionally, the interface between TiTe 2 and BiSbTe (BiTeSe) has an ohmic contact with extremely low resistivity of 2 and there is almost no change in contact resistivity or bonding strength after aging at 523 K for 45 days.
+  More excitingly, there was no noticeable deterioration among the output properties of the fabricated module after 30 thermal shocks over a total service time of 360 h at T h of 523 K, demonstrating its service stability and reliability (Fig.
+  Compared with the current service performance of bismuth telluride devices using Ni (or Ni-based alloys) as barrier layers, the module obtained here shows significantly better stability 27 , 31 .
+  1 Schematic diagram of stress release mechanism and the output performance of the module.
+  b Comparison of conversion efficiency and power density between the BiTe module studied here and other reported modules of similar leg length 20 , 21 , 39 – 44 .
+
+*** G4_Chen2023_NC ***
+  The as-fabricated module shows cooling performance comparable to commercial Bi 2 Te 3 module.
+  However, for material systems with intrinsically low lattice thermal conductivity, such as SnSe(S) 7 , Cu 2 Se(S,Te) 8 , MgAgSb 9 , etc., the grain growth has been proposed as an effective strategy to enhance the carrier mobility and figure of merit z , through reduced grain-boundary scattering and having nearly no impacts on Seebeck coefficient.
+  The high thermoelectric performance of n-type Mg 3 (Bi,Sb) 2 originated from its large degeneracy number of the conduction band up to six 10 , 11 and the intrinsically low lattice thermal conductivity of 0.497 W · m −1 · K −1 for Mg 3 Sb 2 and 0.349 W · m −1 · K −1 for Mg 3 Bi 2 10 .
+  Combined with the intrinsically low lattice thermal conductivity 22 , 23 , the z values of both Mg 3 Bi 1.5 Sb 0.5 and Mg 3 Bi 1.25 Sb 0.75 increased significantly below and at room temperatures, which is beneficial for the cooling purpose.
+  1 The synthesis and growth mechanism of coarse-grained Mg 3 Bi 2- x Sb x ( x = 0.5, 0.75) bulk material and characterization of the thermoelectric performances for CGBi1.5 and the relevant TE modules.
+  31 d Comparison of the maximum \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\Delta$$\end{document} Δ T of real cooling devices, including our CGBi1.5/Bi 0.5 Sb 1.5 Te 3 cooling module and new material-based modules 30 , 35 – 37 .
+  Considering the dimensions (~1.3 × 1.3 × 3 mm 3 ) of thermoelectric legs in our cooling device, ideally the transport of electrons in one single leg can be scattered by only two grain boundaries, which is analogy to the scenarios in a single crystal.
+  A 7-pair thermoelectric cooling module was fabricated based on above CGBi1.5 and the commercial p-type Bi 0.5 Sb 1.5 Te 3 .
+  3a , the increasing of electrical resistivity with temperature shows metallic behavior of CGBi1.5 and CGBi1.25 samples with a respective carrier concentration of 2.08 × 10 19 cm −3 and 2.2 × 10 19 cm −3 .
+  Owing to the reduced grain-boundary scattering, the electrical resistivity of CGBi1.5 samples at room temperature was measured to be 14.3 μΩ m, decreased by ~25% compared to that of SPS-processed polycrystalline Mg 3.2 Bi 1.4975 Sb 0.5 Te 0.0025 samples (19.2 μΩ · m) with a similar carrier concentration 30 .
+  d Temperature-dependent Seebeck coefficient with the calculated bandgap in comparison to the literatures 12 , 13 shown in the inset.
+  Since the grain size nearly has no impact on the effective mass of conduction band, the Seebeck coefficient of coarse-grained CGBi1.5 crystals was very close to that of polycrystals with the same carrier concentration 30 .
+  3d , the Goldsmid-Sharp bandgap E g was calculated from the maximum Seebeck coefficient and the temperature at which it occurs 39 .
+  The Seebeck coefficient of CGBi1.5 and CGBi1.25 reached their peak values at 400 K and 525 K, and the bandgaps are 0.19 eV and 0.28 eV, respectively, which was consistent with polycrystalline materials with the same Bi/Sb ratio 12 , 13 , further confirming the excellent uniformity and high quality of coarse-grained crystals.
+  Owing to a wider bandgap, the Seebeck coefficient of CGBi1.25 was less affected at elevated temperature.
+  The enhanced electrical conductivity together with the high Seebeck coefficient enabled the high power factor of 33 μW · cm −1 · K −2 for CGBi1.5, and 27.5 μW · cm −1 · K −2 for CGBi1.25 at 300 K, respectively, as shown in Supplementary Fig.
+
+*** G4_NTE2026_SciAdv ***
+  Notably, the NTE-modified Mg 3 (Sb,Bi) 2 /Bi 0.4 Sb 1.6 Te 3 two-pair module achieves a record-high conversion efficiency (η) of 8.4% at Δ T = 350 K with a 71% interfacial thermal stress reduction, maintaining a stable interface and unchanged η throughout 1000-hour (42 days) thermal cycling.
+  Then, experimentally, the CTE of Mg 3 (Sb,Bi) 2 modified by the FeZr 2 NTE particle is notably lower than that of the NTE-free sample, precisely matching the CTE of the Mg 2 Cu interface layer in the range of 323 to 673 K.Moreover, we fabricate an NTE-modified Mg 3 (Sb,Bi) 2 /Bi 0.4 Sb 1.6 Te 3 two-pair module, in which the interfacial thermal stress is reduced by 71%.
+  We also checked the thermoelectric performances and found that oxide NTE composites exhibit superior figure-of-merit ( zT ) values than ScF 3 composites in Bi 2 Te 3 -based and PbTe-based materials (figs.
+  Oxide NTE composites enhance the zT value of Bi 0.4 Sb 1.6 Te 3 and PbTe by notably reducing electronic or lattice thermal conductivity.
+  The FeZr 2 alloy boosts the power factor of Mg 3 (Sb,Bi) 2 via enhanced electrical conductivity, although this also simultaneously raises the electronic thermal conductivity.
+  Consequently, this results in a slight improvement in zT , as compared to the NTE-free Mg 3 (Sb,Bi) 2 (figs.
+  S48)] clarify key mechanisms: Interfacial charge transfer tunes the carrier concentration and power factor, while multichannel phonon scattering reduces the lattice thermal conductivity, synergistically improving thermoelectric properties.
+  ( E ) Visualized distribution of von Mises stress in the NTE-free and NTE-modified Mg 3 (Sb,Bi) 2 /Mg 2 Cu and Bi 0.4 Sb 1.6 Te 3 /Cu two-pair module after the hot side was heated from 298 to 648 K [on the right side is a long-term annealing SEM image of the interface of the NTE-free and NTE-modified Mg 3 (Sb,Bi) 2 module].
+  When considering the Mg 3 (Sb,Bi) 2 /Fe module, the maximum stress is 140.4 MPa (fig.
+  S24), whereas for the Mg 3 (Sb,Bi) 2 /Mg 2 Cu module, the maximum stress is substantially lower at 31.35 MPa.
+  Furthermore, by replacing Mg 3 (Sb,Bi) 2 with Mg 3 (Sb,Bi) 2 -FeZr 2 , which has a better match between the interface material’s CTE, the maximum stress in the module is further reduced to 15.49 MPa ( Fig.
+  Therefore, we designed and manufactured a CTE-matched two-pair module with NTE-optimized p-(Bi,Sb) 2 Te 3 and n-Mg 3 (Sb,Bi) 2 legs.
+  When the cold-side temperature is constant at 298 K and the hot-side temperature is gradually heated to 648 K, the simulated von Mises stresses of the n-Mg 3 (Sb,Bi) 2 and p-(Bi,Sb) 2 Te 3 two-pair module are shown in Fig.
+  Subsequently, the Mg 3 (Sb,Bi) 2 single-leg device was annealed at a high temperature of 673 K for 30 days.
+  Then, eventually, the NTE-modified Mg 3 (Sb,Bi) 2 single-leg device demonstrates a maximum power generation efficiency of 8.8% at a temperature difference of 350 K, which is comparable to that of the NTE-free device (figs.
+  The data of the NTE-modified Bi 0.4 Sb 1.6 Te 3 and PbTe single-leg power generation devices are presented in figs.

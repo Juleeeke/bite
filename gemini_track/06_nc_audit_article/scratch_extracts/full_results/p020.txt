@@ -1,0 +1,123 @@
+=== PID 20 | 2010 | Junjie Shen | 10.1039/c0ee00012d | BST_2010_10.1039_c0ee00012d.pdf (5 pp) ===
+--- [Page 1] ---
+Recrystallization induced in situ nanostructure formation was used as a new means to obtain high
+both increased electrical power factor and reduced thermal conductivity, compare to the initial alloys
+without hot forging. The maximum ZT values of >1.3 at room temperature were reproducibly obtained
+for the hot forged samples, suggesting that the simple new method can be applied for large scale
+ZT ¼ (a2s/k) T, where a is the Seebeck coefﬁcient, s is the elec-
+trical conductivity, k is the total thermal conductivity including
+the lattice contribution, kl, and the carrier contribution, ke, and
+produced by unidirectional crystal-growth methods such as
+lent thermoelectric performance with maximum ZT values of 1.3
+The so-obtained Bi2Te3 based ingots have the preferred crystalline
+perpendicular to the c axis is much better than that parallel to the c
+the Seebeck coefﬁcient by carrier-energy ﬁltering or by quantum
+conﬁnement,7–11 resulting in the increased ZT values. Based on
+about hot forging process, HRTEM image of the initial hot pressed
+5 N, and thermal diffusivity, speciﬁc heat and relative density of the
+thermal energy for cooling or heating or recover waste heat and convert it into electrical power, are increasingly being seen as one of
+to achieve higher efﬁciency of thermal-electrical energy conversion. It has been demonstrated that thermoelectric efﬁciency can be
+introduced as a new means to obtain high efﬁciency bulk thermoelectric materials for power generation and solid state cooling. We
+near room temperature. The state-of-the-art ZT values of >1.3 have been reproducibly obtained, suggesting that the present method
+--- [Page 2] ---
+example, synthesized by low-temperature hydrothermal method
+and hot pressing, the bulk Bi2Te3 containing Bi2Te3 nanotubes
+with ZT ¼ 1.2 and the laminated nanostructured Bi2Te3/Sb2Te3
+bulk nanocomposites with ZT  1.5 have been reported
+with ZT  1.3 by combining ball milling and hot press.4,14 More
+ZT value of 1.56 has also been prepared by rapid solidiﬁca-
+but also the simple processing and reproducibility are crucial for
+nanostructures is suggested as a new means to improve ther-
+tering. High ZT values of >1.3 have been obtained and the
+results are conﬁrmed to be reproducible. Therefore, the new
+as-solidiﬁed Bi0.5Sb1.5Te3 ingots were pulverized and hot pressed
+forging process was performed by hot pressing the BST-O
+A and BST-R according to the hot forging directions, which are
+along and across the hot press direction of BST-O, respectively.17
+acterize the microstructure of the samples. The Seebeck coefﬁ-
+cient, a, and electrical conductivity, s, were simultaneously
+comparison, and two sets of measurements are within 8% of each
+other. The thermal diffusivity, D, and speciﬁc heat, Cp, was
+a Pyroceram standard and DSC 404C thermal analyzer, respec-
+tively.19 The thermal conductivity, k, was calculated by using
+Fig. 1 shows the XRD patterns of the BST-O, BST-A and BST-R
+Fig. 1
+hot-forging in different directions.
+Fig. 2
+(BST-O) and after hot-forging along and across the initial hot press
+direction (BST-A and BST-R, respectively): (a) the (001) pole ﬁgure, and
+--- [Page 3] ---
+although hot pressed bismuth antimony tellurides tend to grow
+samples were measured and the results are shown in Fig. 2(a). No
+were also measured and shown in Fig. 2(b). Consistent with the
+weaker textures, compared to the initial BST-O sample. These
+milling. Fig. 3 shows the typical HRTEM images for a hot forged
+BST-A sample. As shown in Fig. 3(a)–(d), the 10 nm-sized
+TE performance.4,16 The d-spacing of the nanograins in Fig. 3b
+and Fig. 3c have been measured and the results are 0.20 nm for
+Fig. 3b and 0.34 nm for Fig. 3c, which is very close to the
+Fig. 3(e) shows a typical zone with obvious contrast between the
+Fig. 3(e) are taken and presented in Fig. 3(f). Dislocations and
+the contrast in Fig.3(e).The density of defects is estimated to be
+Fig. 3
+Fig. 4
+Bi0.5Sb1.5Te3 bulk samples before and after hot-forging: (a) the Seebeck
+coefﬁcient, (b) the electrical conductivity, (c) the thermal conductivity,
+(d) the lattice thermal conductivity, (e) power factor, and (f) ZT value.
+--- [Page 4] ---
+properties, but also impede the growth of the recrystallized
+Fig. 4. As shown in Fig. 4(a), all the samples exhibit a typical
+p-type conduction, and reach the maximum Seebeck coefﬁcients
+respectively, compared to 204 mV K1 of the BST-O sample. The
+negative temperature dependence of electrical conductivity, as
+shown in Fig. 4(b), exhibits a metal-like conduction behavior.
+conductivity of the hot forged samples decreases, compared to
+that of initially hot pressed sample BST-O. Shown in Table 1 are
+the carrier concentration, n, and the Hall mobility, mH, of these
+decrease of the room temperature electrical conductivity. The
+thermal conductivity of the bulk samples as a function of
+temperature is plotted in Fig. 4(c). Note that the k value obvi-
+room temperature thermal conductivity of 0.78 W m1 K1 for
+sample (more details, such as the thermal diffusivity, the speciﬁc
+if the thermal conductivity and electrical conductivity are
+measured along the out-of-plane and in-plane directions of
+calculated ZT values. However, as proven by the pole ﬁgure
+measurement in Fig. 2, the hot forging process makes the samples
+zation. The hot-forged samples exhibit both lower thermal
+were measured along different directions. Thus, it can be
+excluded that the reduction in thermal conductivity is due to the
+texture effect. Furthermore, the lattice thermal conductivities of
+the three samples plotted in Fig. 4(d) were estimated by sub-
+tracting the charge carrier contribution (ke) from the total
+thermal conductivity, where ke is calculated by the Wiedemann-
+Franz relationship (ke ¼ L0sT) using a Lorenz number, L0, of
+2.0  108 V2 K2.23 Compared with the BST-O sample without
+lower lattice thermal conductivities, implying enhanced phonon
+structures. The high density of defects shown in Fig. 3 should
+Fig. 4(e) shows the calculated power factors of the three
+samples. The hot forged samples exhibited higher power factor
+remarkable increase in Seebeck coefﬁcient after the hot forging
+treatment due to the decrease in carrier concentration and the
+change in the nanoscale microstruture. As shown in Fig. 4(f), the
+highest dimensionless ﬁgure of merit ZT reaches 1.32 at room
+compared with ZT ¼ 0.9 of the BST-O sample. Although the ZT
+ature, the hot forged samples exhibited ZT 1 even at 350 K.
+In order to corroborate the reproducibility of the astonishing
+repeatable and remarkable ZT values of 1.40 were also shown
+in Fig. 3(f). We also applied the same hot forging process to the
+commercial p-type (Bi, Sb)2Te3 ingots and the similar improve-
+ment of ZT values by 2030% were observed. These results
+pressed polycrystalline Bi0.5Sb1.5Te3 alloys. The pole ﬁgure
+samples. Both increased power factor and decreased lattice
+thermal conductivity were obtained in the hot forged samples.
+The hot forged samples have a peak ZT value of >1.3 at room
+temperature, nearly a 50% increase compare to the sample
+without hot forging. As similar results can be reproduced in the
+Table 1
+Carrier concentration and Hall mobility of the samples before
+Carrier concentration, n (1019 cm3)
+Hall mobility, mH (10 cm2 V1 s1)
+--- [Page 5] ---
+3 D. M. Rowe, CRC Handbook of Thermoelectrics, CRC Press, Boca
+19 J.W.Vandersande,C.Wood,A.ZoltanandD.Whittenberger,inThermal
+Conductivity, ed. D. W. Yarborough, Plenum, New York, 1988, pp. 445.

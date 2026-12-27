@@ -1,0 +1,939 @@
+=== P286 | DOI: 10.1016/j.matchemphys.2020.124116 | BST_2021_10.1016_j.matchemphys.2020.124116.pdf | 11 pages ===
+
+--- PAGE 1 ---
+UNCORRECTED PROOF
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+Contents lists available at ScienceDirect
+Materials Chemistry and Physics
+journal homepage: http://ees.elsevier.com
+Thermoelectric properties of BiSbTe-type alloys prepared by chill-casting and
+cryo-milling
+Olu EmmanuelFemi a,∗, HemaprabhaElangovan b, ShriparnaMukherjee b, ShaliniTripathi c,e,
+KamanioChattopadhyay b,d
+a Faculty of Materials Science and Engineering Jimma University, Institute of Technology, P.O. Box 378, Jimma, Ethiopia
+b Interdisciplinary Centre for Energy Research, Indian Institute of Science, Bangalore, 560012, India
+c Material Research Centre, Indian Institute of Science, Bangalore, 560012, India
+d Department of Materials Engineering, Indian Institute of Science, Bangalore, 560012, India
+e Energy and Environment Directorate, Pacific Northwest National Laboratory, WA, 99354, USA
+A R T I C L E I N F O
+Keywords
+BISbTe
+Cryo-milling p-type to n-type
+Chill-cast
+Induction hot press
+A B S T R A C T
+The thermoelectric properties of BixSb1-xTe3 processed through milling have been extensively studied with var-
+ied results that needs to be rationalized. Since Cryo-milling is a relatively cleaner milling process compared to
+other milling processes, we explore this technique to reduce the particle size prior to compaction to get an insight
+into the thermoelectric properties. We first report the results of Cryomilled BiSbTe3 compacted by SPS process
+and show that milling leads to a change in transport behavior from ‘p’ to ‘n’ type similar to that reported for
+Bi2Te3. It is shown that the defects induced by milling is responsible for this change in materials behavior. We
+further study the effect of change in Bi to Sb ratio and excess tellurium on the thermoelectric properties when
+processed through cryo-milling as well as casting using a chilled copper block. Excess tellurium leads to a mi-
+crostructure containing a fraction of layered eutectic that gets further fragmented during cryo-milling. Although
+the Seebeck coefficient does not change significantly, reflecting the cleanliness of the process, the thermal con-
+ductivity changes during hot compaction leading to an improvement of ZT. However, a comparison of all the
+reported results does not reveal any systematics in thermoelectric properties reflecting the difficulties with these
+materials.
+1. Introduction
+While Bi2Te3 is one of the best thermoelectric materials available
+for room temperature applications, nanostructured solid solutions based
+on Bi, Sb, and Te have potential to outperform the bulk Bi2Te3 [1].The
+higher thermoelectric performance is anticipated due to the enhance-
+ment of the density of states near the Fermi level through quantum con-
+finement [2,3]. Further, the creation of high density of interfaces and
+grain boundaries in nanostructured matrix results in an effective phonon
+scattering over a broad range of mean free paths that leads to a low
+lattice thermal conductivity [4].The combination of high energy ball
+milling (HEBM) with hot pressing or spark plasma sintering techniques
+to compact the fine crystalline powders into a bulk material with em-
+bedded nanoscale features is a viable pathway to achieve high thermo-
+electric performance. For example, Poudel et al. [5] reports a peak ZT
+of 1.4 at 373K in p-type BiSbTe alloy synthesized through ball-milling
+of crystalline ingot and subsequent hot pressing of the milled pow-
+ders. The improvement in ZT was attributed to low thermal con
+ductivity arising from phonon scattering by defects and grain bound-
+aries [5]. Laminated nanocomposites of Bi2Te3/Sb2Te3 synthesized via
+hydrothermal route and hot pressing were reported to give a maxi-
+mum ZT of 1.47 due to the presence of nanoscale laminated structure
+[6]. Likewise, Bulat et al. reported an increase of 20–40% in the ZT of
+p-type BixSb2-xTe3 alloy synthesized by the combination of direct melt-
+ing and mechanical milling. The increase in ZT was attribute to the scat-
+tering of charge carriers by the nanograin boundaries embedded in the
+milled sample [7,8]. However, not all studies report reproducible re-
+sults and considerable variability exists in the results of various studies
+[5–7,9–12].
+The BiSbTe3 compound belongs to the rhombohedral crystal system
+with a space group (Rm). In the presence of excess tellurium, the phase
+diagram indicates that the BiSbTe3 compound forms a eutectic with Te.
+The quintet sequence of Sb, Te and Bi in the compound is as follows
+[13].
+–Te (1) – Sb(Bi) – Te (2) – Bi(Sb) – Te (1)
+∗Corresponding author.
+E-mail address: foluemm@gmail.com (O.E. Femi)
+https://doi.org/10.1016/j.matchemphys.2020.124116
+Received 21 May 2020; Received in revised form 24 August 2020; Accepted 28 November 2020
+Available online xxx
+0254-0584/© 2020.
+
+--- PAGE 2 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+(The Superscript represent two types of bonding)
+The bond within the quintet sequence is covalent while that be-
+tween subsequent layers is van der Waals. Depending on the manner
+of breakage/cleavage in the crystal during milling, the thermoelectric
+properties of this layered material can change [14,15]. The interactions
+of the milling induced anti-site defects and vacancies are reported to
+improve the thermoelectric properties of the BiSbTe3 systems [9–11].
+These reports have mainly focused on the conventional composition
+Bi0.5Sb1.5Te3 (Bi/Sb 1:3) and Bi2Te3 systems with conflicting results on
+the effect of milling time and the compaction mechanism (hot pressing
+or spark plasma sintering) on the thermoelectric properties. While most
+of the work reports p type behavior [6,16–20], there exists report of a
+transition to n type due to milling for Bi2Te3 alloys [12,15–25].
+Low-temperature milling (cryomilling) can achieve nanostructures
+with a high density of interfaces and defects (dislocation) in a short pe-
+riod since the low temperature suppresses the process of recovery and
+recrystallization and promotes fracture [9,26–29]. Such a milling car-
+ried out under inert atmosphere also reduces milling induced contami-
+nation [29]. Hence, in the first part of this work, we have explored the
+effect of milling at cryogenic temperature on the p to n type transition
+in BiSbTe3 compound. Such a transition may have implication in actual
+thermoelectric device applications. We have followed this with a study
+of thermoelectric performance of alloys corresponding to different ratios
+of Bi2Te3 and Sb2Te3 (~1:2) with or without excess Te in the second part
+of the work. We present the thermoelectric performance of two cast al-
+loys (suction-cast in a chilled copper mould and flame melted) followed
+by a comparative study of Te rich alloys subjected to different process-
+ing including low-temperature milling. The compositions were carefully
+selected from the pseudo-binary phase diagram of BiSbTe3 with differ-
+ent Bi/Sb ratio (Figs. S1a–b) taking into consideration the expected mi-
+crostructures and in turn, the thermoelectric performance.
+2. Experimental method
+Pieces of elemental Bi, Sb, and Te were weighed in a stoichiom-
+etry composition corresponding to Bi20Sb20Te60 (at, %), (BiSbTe3),
+Bi13.33Sb26.66Te60 (at. %), (Bi0.33Sb0.66)2Te3, and a (Bi0.33Sb0.66)2Te3
+with excess tellurium having a composition Bi11.66Sb23.33Te65 (at.%).
+These compositions were loaded into a quartz tube fitted with con-
+tinuous flow of argon and melted repeatedly for at least 4 times us-
+ing a gas torch to form an ingot [10]. The as-melted buttons of alloys
+Bi20Sb20Te60 and Bi11.66Sb23.33Te65 were Cryomilled at a temperature of
+78 K under argon atmosphere while that for the alloy Bi13.33Sb26.66Te60
+was subjected to suction-casting in a 12 mm diameter chilled copper
+mould. A portion of the original alloys were retained for benchmarking.
+The resultant powders after milling, except the sample with excess tel-
+lurium, were consolidated by spark plasma sintering at 400 °C for 5 min
+with a pressure of 50 MPa. The excess tellurium samples were subjected
+to induction hot press at 400 °C for 5min with a pressure of 50 MPa. The
+nomenclature of the samples and their processing details are presented
+in Table 1 ).
+The crystalline nature of the milled and consolidated samples along
+with the as-melted and chill-casted samples were examined using PAN-
+alytical Xpert Pro X-ray diffraction (XRD) machine with Cu Kα source ).
+The microstructure of the compacted samples after milling as well as the
+original melted and chill-casted samples were obtained using a scanning
+electron microscope (SEM) (ESEM, FEI make Quanta 2020.) The compo-
+sition of each phase in the samples were determined using field emission
+electron probe micro analyzer (EPMA, JXA 8530F) equipped with a set
+of wavelength and energy dispersive X-ray detectors. The analysis was
+performed on ten different sites on each phase and their average was
+taken as the composition of such phase. Transmission electron micro-
+scope (FEI Tecnai T30) was used to examine the concentration of defect
+in the as-milled powders.
+The transport properties for all the samples required for thermoelec-
+tric characterization were determined. The electrical conductivities and
+Seebeck coefficients were measured using a ULVAC-RIKO make ZEM-3
+M10 commercial instruments. Thermal conductivity was measured us-
+ing laser flash technique using a machine of TA instrument make, model
+DLF-2800. The densities of the bulk as well compacted samples were
+measured using the Archimedes buoyancy test.
+Table 1
+Elemental analysis of each phase measure via the energy dispersive techniques on the different phases of the microstructure and the average taken as the composition of such phase.
+Sample
+Processing
+Routes
+Phase compositions
+(Bi0.33Sb0.66)2Te3
+Chill-cast
+Bi
+14.44 ± 1.8
+Sb
+25.55 ± 1.9
+Te
+59.97 ± 0.1
+Total
+99.96
+(Bi0.29Sb0.58)2Te3.25
+Flame
+melting
+Grey Phase
+Dark Phase
+Bi
+12.6 ± 0.2
+Bi
+5.0 ± 2.9
+Sb
+28.6 ± 0.2
+Sb
+6.4 ± 3.3
+Te
+58.8 ± 0.1
+Te
+88.6 ± 6.3
+Total
+100
+Total
+100
+(Bi0.29Sb0.58)2Te3.25-5hrs
+Low
+temperature
+milling for
+5 h and
+compacted
+by
+Induction
+hot press
+Bi
+12.7 ± 0.6
+Bi
+3.9 ± 2.3
+Sb
+28.4 ± 0.5
+Sb
+2.4 ± 1.9
+Te
+59.0 ± 0.1
+Te
+93.7 ± 4.3
+Total
+100
+Total
+100
+2
+
+--- PAGE 3 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+Table 2
+Reported nature of electrical conduction (p-type or n-type) in BiSbTe alloys by different processing routes compare to this work.
+S/n
+Alloy
+composition
+Processing route
+Milling time
+Compaction
+Carrier type
+Transition
+from p to
+n
+Ref
+1
+Bi2Te3/Sb2Te3
+1:1
+Hydrothermal synthesis of
+respective powders
+-
+Hot pressing
+P-type
+No
+[6]
+2
+BiSbTe3
+Elemental powder subjected to
+high-pressure
+-
+High pressure synthesis at
+different pressure and
+temperature
+p-type
+No
+[16]
+3
+(Bi0.5Sb0.5)2Te3
+Film
+-
+-
+p-type
+No
+[17]
+4
+Bi0.50Sb1.69Te2.81
+Room temperature Milling of
+commercial powders
+3 h
+Spark Plasma
+Sintering
+p-type
+No
+[18]
+5
+Bi2Te3
+Room temperature Milling of
+powders derived from Zone
+melted ingot
+3–9 h
+Spark Plasma
+Sintering
+P-type (Unmilled powder)
+n-type (all milled powder
+for 3-9 h)
+yes
+[15]
+6
+Bi0.5Sb1.5Te3
+RT milling
+Powders
+18 h
+@ 500 rpm @
+differed ball to
+powder ratios
+SPS
+P-type for 500 rpm @ 10:1
+N-type for 500 rpm @20:1
+yes
+[16]
+7
+Bi2Te3
+Milling of powders
+3 h
+SPS
+N-type of milled powder
+No data on bulk
+[23]
+8
+Bi2Te3
+Extrusion
+@ 275 0C
+4hrs, 8 h,
+16 h
+Furnace
+Annealing
+N-type as-extrude
+P-type after annealing
+yes
+[25]
+9
+Bi2Te3
+Room temperature milling
+1min
+To 2hrs
+Hydraulically pressed and
+sintered
+@ 1000 oC
+P-type (bulk, 1min milling)
+N-type (30min and 5hrs)
+yes
+[28]
+10
+Bi2Te3
+Room temperature milling
+5hr
+To 20hrs
+Vacuum
+Hot press
+N-type for all milled sample
+No
+[24]
+11
+Bi20Sb20 Te60
+Low temperature Milling of
+ingot
+30 min and 5hrs
+SPS
+P-type for 30min milled
+sample
+N-type for 5hrs milled
+sample
+Yes
+This
+work
+3. Results and discussions
+3.1. Cryomilled BiSbTe3 and their thermoelectric properties
+3.1.1. Microstructure and phase analysis
+Fig. S1(Supporting information) shows two pseudo-binary section
+of ternary phase diagram of Bi–Sb–Te with marking corresponding to
+the compositions under study. The melted alloy buttons were Cry-
+omilled at a temperature of 78K under inert atmosphere for 30min and
+5h. The initial characterization was carried out through X-ray diffrac-
+tion and is shown in Fig. 1. A standard pattern of BiSbTe3 is also in-
+cluded for comparison. Observation of the diffraction peaks of the 5h
+milled sample reveals the disappearance of some peaks ((0 0 6), (0 0
+15) and (0 0 21)) that were otherwise present in the BiSbTe3 sample
+milled for 30 min. The disappearance or reduction in the peak intensi-
+ties of the reflections from basal planes confirm severe deformation in-
+duced by the milling process at cryogenic temperature. It is well known
+that the quintet sequence in the BiSbTe3 system has an ABC stacking
+Fig. 1. Powder diffraction pattern for BiSbTe3 subjected to low-temperature milling for 30 min(blue) and 5 h (Red). The disappearance or reduction in peak intensities of the (0 0 6), (0 0
+15) and (0 0 21) in the 5 h milled sample confirms severe deformation in the basal plane. (For interpretation of the references to colour in this figure legend, the reader is referred to the
+Web version of this article.)
+3
+
+--- PAGE 4 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+along the c-axis with a van der Waals bond along adjacent layer of –Te
+(1) –Te(1) that can be easily deformed by low-temperature milling lead-
+ing to the creation of both Te vacancies and anti-site defects [30,31].
+The microstructure of the milled and compacted samples exhibits a high
+density with less porosity after the sintering. The crystallite size and the
+lattice strain induced by the milling process were estimated from the
+Williamson-Hall plot as shown in Fig. S2 (Supporting information). The
+negative strain of the sampled milled for 5 h and compacted by spark
+plasma sintering further confirms the sever deformation of the quintet
+layered by the low-temperature milling process.
+Fig. 2a present a high-resolution transmission electron microscopy
+images of the BiSbTe3 sample Cryomilled for 30 min along [] zone axis.
+The FFT from the region shown in Fig. 2b reveals the rhombohedral
+symmetry of the structure. Using the (015) FFT spots as filter, we have
+reconstructed the lattice image to locate the defects in the structure due
+to milling (Fig. 2c). Fig. 2d and e shows similar high-resolution in-
+terference contrast image and FFT pattern from the 5 h milled sample
+while defects, imaged by a similar procedure, is marked in Fig. 2f. Com-
+parison of the inverse FFT images of the two samples reveals that a
+higher concentration of dislocation or lattice defects are induced in the
+samples milled for longer time.
+3.1.2. Thermoelectric properties of BiSbTe3 cryomilled for 30minutes and
+5hours
+The temperature-dependent thermoelectric properties of the Cry-
+omilled and compacted BiSbTe3 samples are shown in Fig. 3a–c. The
+electrical conductivity of the 5h milled sample increases with increas-
+ing temperature indicating a semiconducting behavior while the electri-
+cal conductivity of the BiSbTe3 milled for 30min decreases with increas-
+ing temperature indicating a metal-like behavior. The BiSbTe3 sample
+milled for 5h also exhibits a lower value of electrical conductivity over
+all temperature range compared to that observed for BiSbTe3 sample
+milled for 30min. The low electrical conductivity value and the semicon-
+ducting behavior exhibited by the 5h milled sample can be understood
+from the defect equation because the properties of BiSbTe3 type alloys
+are controlled by the dominant anti-site defect/lattice vacancies due to
+the closeness of the electronegativity values of Bi, Sb and Te [32,33].
+Considering the dominant phase present is BiSbTe3 in both the 30 min
+and 5h samples, the defect state in the BiSbTe3 sample milled for 30min
+can be summarized as
+Bi20Sb20Te60↔BiSbTe3 ↔Bi'Te + Sb'Te + VX(BiSb) + VXTe + 3/
+2Te2 (g)+2h∙… ….
+(1)
+Here, h∙denotes holes, Vx denotes vacancies, Bi'Te and Sb'Te denotes
+the occupation of Te sites by Bi and Sb while superscripts represent the
+formal charge of the particles. From equation (1) it can be said quan-
+titatively that the dominant defects in BiSbTe3-30min sample are Bi'Te
+and Sb'Te. These defect-types have led to the creation of two positive
+charge carrier (i.e., holes) thereby a high electrical conductivity as seen
+in Fig. 3a. Subjecting the sample to 5 h of low-temperature milling (BiS-
+bTe3-5hrs) have resulted in the formation of an intrinsic donor-like de-
+fect of the type shown in equation (2) below due to the interactions of
+vacancies and anti-site defects induced by the milling process [21]. The
+same equation can be written for Sb'Te anti-site defect
+(2)
+The above discussion is supported by the sign of the Seebeck coef-
+ficient shown in Fig. 3b. The BiSbTe3-5hrs exhibited a negative See-
+beck coefficient indicating that electrons are the dominant carrier com-
+pared to the positive sign of the Seebeck coefficient shown for the BiS-
+bTe3-30min where holes are the dominant carrier. The interaction of the
+vacancies and anti-site defects of the type Bi'Te and Sb'Te (equation (2))
+are greatly enhanced during low-temperature milling resulting in the
+elimination of the holes [21,23]. The mechanism for the change in the
+carrier-type from p to n-type can be rationalized in two stages as follows.
+(a) creation of a particular/dominant defects and (b) interaction of these
+defects with vacancies on further milling. At 30 min of milling, the dom-
+inant anti-site defects are Bi'Te and Sb'Te which, as shown in equation
+(1) above', leads to the creation of hole and therefore a p-type conduct-
+ing behavior as corroborated by the positive sign of the Seebeck coeffi-
+cient. On further milling, due to the interaction of these anti-site defects
+and the vacancies, a process significantly intensified by the low-temper-
+ature milling, there is a formation of an intrinsic-donor like defect that
+resulted in the creation of an electron as shown in equation (2) above
+and also corroborated by the negative sign of the Seebeck coefficient
+[21,23].
+In Fig. 3b, two trends in the α for both samples can be clearly
+seen. The first trend described an increase in α as temperature increases.
+This can be attribute to the extrinsic region where the majority carriers
+are dominant and thus, responsible for conduction while the minority
+carrier's contribution are negligible. Therefore, the majority carriers in
+this regime are responsible for the increase in the Seebeck coefficient
+as shown in equation (3) [34]. As the temperature increases further,
+the second trend where the Seebeck falls is due to the creation of elec-
+tron-hole pairs as a result of the participation of the minority carriers
+in the conduction process (bipolar conduction). The decrease in the See-
+beck coefficient in this regime is due to the opposing effects of the two
+types of charge carries [11,34,35]. The peak value of α is referred to as
+the on-set of the bipolar conduction [11].
+(3)
+The power factor shown in Fig. 3c of the BiSbTe3 milled for 30 min
+(BiSbTe3-30min) is higher compared to that obtained for samples milled
+for 5hrs (BiSbTe3-5hrs). This is because the power factor is convention-
+ally calculated from the square of the Seebeck coefficient multiplied by
+the electrical conductivity. Looking at both Fig. 3a and b, both the See-
+beck coefficient and the electrical conductivity of the BiSbTe3-30min
+sample is higher than the BiSbTe3-5hrs sample hence a higher power
+factor for the BiSbTe3-30min sample.
+Our results establish a change from p to n type of behavior during
+cryomilling of BiSbTe3 materials. At the early milling stage, the sam-
+ples still show a p type behavior. However, extensive milling changes
+the transport behavior. The nature of electrical conduction reported in
+the literature for this type of materials during different processing is pre-
+sented in Table 2. The most of the published work on BiSbTe3 reports
+a p type of behavior. However, li et al. [14] reported an n-type carrier
+in Bi0.5Sb1.5Te3 sample milled for 18 h and a change to p-type carrier at
+60 h of milling. The later transition, we believe, can be linked to the for-
+mation of Sb2O3 during milling. As far as we know, our result is the first
+to demonstrated a p to n-type transition in BiSbTe3 system since oxida-
+tion effect can be avoided by milling at cryogenic temperature [14]. The
+only exception is the results of milling of Bi2Te3 where milled samples
+show a n type behavior [24,25,30].
+3.2. The cryomilled and chill-cast BixSb1-x Te3 with or without excess
+tellurium and their thermoelectric properties
+3.2.1. The structure and microstructure
+The replacement of Bi with Sb ((Bi0.33Sb0.66)2Te3) does not change
+the rhombohedral crystal structure of the alloy phase. The x-ray pattern
+from the sample where some of the Bi is replaced by Sb in the structure
+((Bi0.33Sb0.66)2 Te3) is presented in Fig. 4 along with standard pattern of
+BiSbTe3. The perfect matching of both the patterns confirms the above
+conclusion.
+Fig. 5a reveals the microstructure of the as-melted sample of
+(Bi0.33Sb0.66)2Te3 prepared by flame melting. The microstructure shows
+mostly single phase of (Bi,Sb)Te3 as confirmed by the x-ray diffraction
+4
+
+--- PAGE 5 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+Fig. 2. High resolution transmission electron microscopy(HRTEM) images of the milled BiSbTe3 samples (a) HRTEM image of the sample milled for 30 min. (b) Corresponding Full Fourier
+transform of the region shown in (a) in a zone axis of []. (c) Inverse Full Fourier transform of the masked (015) diffraction spot of the region shown in (a) and indexed in (b) reveals less
+amount of defect. (d) HRTEM image of the sample milled for 5hrs. (e) Corresponding Full Fourier transform of the region shown in (d) showing a polycrystalline diffraction pattern. (f)
+Inverse Full Fourier transform of the masked (015) diffraction spot of the region shown (d) and indexed in (e) reveals large amount of defects that are not annihilated after SPS. These
+defects are responsible for the change of carrier type from p-type to n-type.
+5
+
+--- PAGE 6 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+Fig. 3. Temperature-dependent thermoelectric properties of the BiSbTe3 sample subjected to low-temperature milling and spark plasma sintering (SPS): a) Electrical conductivity. The
+samples milled for 5hours reveals a linear increase in σ as T increases indicating a semiconducting propertied while the sample milled for 30 min shows a metal-like property. b) Seebeck
+coefficient. The negative sign of the Seebeck coefficient indicate that electron is the dominant carries in the sample milled for 5hrs and holes in the sample milled for 30 min. c)The Power
+factor. The power factor was estimated from the Seebeck coefficient and electrical conductivity.
+Fig. 4. Powder X-ray diffraction pattern(XRD) for (Bi0.33Sb0.66)2Te3 sample. The peaks show a single phase of BiSbTe3 corresponding to ICSD reference 01-072-1835. The matching of the
+two pattern reveals that the crystal structure does not change with the replacement of Bi by Sb.
+6
+
+--- PAGE 7 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+Fig. 5. Backscattered secondary electron macrographs of the (a) Bulk as-melted sample
+(Bi0.33Sb0.66)2Te3 prepared by flame melting. (b) Bulk as-melted sample (Bi0.33Sb0.66)2Te3
+prepared by chill-casting.
+pattern with occasional segregation at the grain boundaries. Likewise,
+the microstructure of the (Bi0.33Sb0.66)2Te3 sample prepared by chill-cast
+is shown in Fig. 5b. The microstructure contains a single phase with
+finer grains compared to the sample prepared by flame melting hav-
+ing composition shown in Table 1. As Te concentration increases from
+60 to 65, a secondary phase with a dark contrast could be observed in
+the as-solidified sample (Fig. 6a). The eutectic like nature of this dark
+phase is revealed in the higher magnification image shown in the in-
+set. The plate-like primary phase with colonies of eutectic lamellae is
+consistent with the prediction of eutectic from the phase diagram. As
+summarized in Table 1, the phase with the dark contrast (the eutectic
+colony) is Te rich with composition close to the eutectic point while the
+matrix phase with grey contrast has a composition that can be approxi-
+mate as (Bi0.32Sb0.72)2Te2.94 with slight excess of Sb. The microstructure
+obtained for the sample milled for 5 h followed by compaction using in-
+duction hot press is shown in Fig. 6b. The figure shows a composite
+structure with the broken fragments of the plate like eutectic colony em-
+bedded randomly in the grey matrix. The composition of the grey phase
+can be written as (Bi0.32Sb0.71)2Te2.95, while the dark phase is Te-rich
+eutectic fragments, as shown in Table 1.
+Fig. 6. Backscattered secondary electron macrographs of the (a) Bulk as-melted sample
+(Bi0.29Sb0.58)2Te3.25 showing eutectic morphologies. (b) Bulk (Bi0.29Sb0.58)2Te3.25 sample
+subjected to low-temperature milling (LTM) for 5 h and compacted by Induction hot press
+(IHP). The compositions of each of the identified phases are tabulate in Table 1.
+3.2.2. Thermoelectric properties of (Bi0.33Sb0.66)2 Te3 and (Bi0.29Sb0.
+58)2Te3.25
+The
+temperature
+dependent
+thermoelectric
+properties
+of
+the
+(Bi0.33Sb0.66)2Te3 sample prepared by flame melting and chill-casting
+are presented Fig. 7. A decreasing electrical conductivity with increase
+in temperature could be observed in both the alloys confirming a degen-
+erate semiconducting properties. The chill-cast sample shows a higher
+electrical conductivity which can be attributed to the finer grains of the
+microstructure and indicates the creations of more antisite defect lead-
+ing to excess hole creation [21]. The positive value of the Seebeck co-
+efficient reflects that holes are the dominant carrier in this alloy (Fig.
+7b). This is because BiSbTe3 system with excess Sb atoms as in this case
+produces more anti-site defect of the Sb'Te that results in the presence of
+holes in the solid solution [36]. The flame melted sample shows a higher
+Seebeck coefficient in comparison to the chill-cast sample since the See-
+beck coefficient has an inverse relationship to carrier concentration. The
+power factor obtained from the square of the Seebeck coefficient and
+the electrical conductivity is shown in Fig. 7c with the chill-cast sample
+showing a higher power factor due to its higher electrical conductivity.
+7
+
+--- PAGE 8 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+Fig. 7. Temperature-dependent thermoelectric properties of the (Bi0.33Sb0.66)2Te3 a) Electrical conductivity. All sample shows a metal-like property. b) Seebeck coefficient. The positive
+sign of the Seebeck coefficient indicate that holes are the dominant carries in all the sample. c)The Power factor. The power factor was estimated from the Seebeck coefficient and electrical
+conductivity.
+The total thermal conductivity and thermoelectric figure of merit for
+both samples are shown in Fig. 8. Lower thermal conductivity is seen in
+the flame melted sample compared to the chill-cast sample. This is con-
+sistent with the lower electrical conductivity of the flame melted sam-
+ple since this will result in a lower electronic contribution to the to-
+tal thermal conductivity. Closer observation of the trends in Fig. 8a re-
+veal that the total thermal conductivity initially decreases with increase
+in temperature to a minimum before rising again with further increase
+in temperature. This is due to the Umklapp process arising from the
+phonon-phonon scattering effect. A further increase in the total thermal
+conductivity with an increase in the temperature is primarily due to the
+bipolar effect where both hole and electrons contribute to the heat flow
+[10,37,38].
+The thermoelectric properties of the (Bi0.29Sb0.58)2Te3.25 is shown in
+Fig. 9. The electrical conductivity of the Cryomilled (5 h) samples is
+higher than the flame melted sample due to a donor-like effect created
+by the cryo-milling process that results from an increased concentration
+of holes [21]. In contrast to the BiSbTe3 sample (Fig. 3b) subjected to
+cryo-milling and compacted by spark plasma sintering, the positive sign
+of the Seebeck coefficient shown in Fig. 9b establishes that holes are
+the dominant carriers in this sample. This suggests that the interaction
+of the vacancies and anti-site defects induced during the low tempera-
+ture milling have been annihilated during induction hot press via the
+conventional grain growth mechanism [15,23] leaving behind the Bi'Te
+and Sb'Te types of defect which generally leads to the presence of holes.
+The higher Seebeck coefficient shown by the flame melted sample is
+Fig. 8. Temperature-dependent thermal conductivity and ZT of the (Bi0.33Sb0.66)2Te3. a) Thermal conductivity. The flame-melted sample shows a lower thermal conductivity compared to
+the chilled-casted samples due to it lower electrical conductivity. b) Thermoelectric figure of merit ZT. The ZT was calculated from the power factor and thermal conductivity. Higher ZT
+in the chilled-casted sample is due to its higher power factor.
+8
+
+--- PAGE 9 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+Fig. 9. Temperature-dependent thermoelectric properties of flame melted and 5 h cryo-milled plus hot-pressed (Bi0.29Sb0.58)2Te3.25 sample a) Electrical conductivity. All sample shows a
+metal-like property. b) Seebeck coefficient. The positive sign of the Seebeck coefficient indicate that the dominant carries in all the sample are holes. c)The Power factor. The power factor
+was estimated from the Seebeck coefficient and electrical conductivity.
+due to its lower electrical conductivity since the Seebeck coefficient is
+inversely dependent on the carrier concentration. The Seebeck coeffi-
+cient of the Cryomilled sample is comparable to that observed in the
+flame melted sample despite its higher electrical conductivity. This can
+be attributed to energy filtering effect at interface due to size reduction.
+However, the power factor of the Cryomilled sample is higher than the
+flame melted sample (Fig. 9c) due to its higher electrical conductivity.
+The temperature dependent total thermal conductivity of both samples
+are shown in Fig. 10a. In both samples, the total thermal conductivity
+increases with increasing temperature over all the measured temper-
+ature range. This can be attributed to the intrinsic conduction aris-
+ing from the creation of electron-hole pairs due to ambipolar diffu-
+sion [39]. A slightly lower thermal conductivity of the sample Cry-
+omilled for 5 h across all measured temperature range compared to the
+flame melted sample indicates the charge carrier scattering at the grain
+boundaries of the Cryomilled sample due to size reduction [3,20,40].
+Consequently, the same sample shows a higher ZT value as shown in
+Fig. 10b. The improvement of ZT value is solely due to the reduction
+Fig. 10. Temperature-dependent thermal conductivity and ZT of flame melted and 5 h cryo-milled plus hot-press (Bi0.29Sb0.58)2Te3.25. sample a) Thermal conductivity. The flame-melted
+sample shows a higher thermal conductivity compared to the Cryo-milled samples. b) Thermoelectric figure of merit ZT. The ZT was calculated from the power factor and thermal con-
+ductivity. Higher ZT in the Cryo-milled sample is related to its higher power factor and lower thermal conductivity.
+9
+
+--- PAGE 10 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+of thermal conductivity that originates due to nanostructuring through
+cryomilling.
+The effect of excess Te on the thermoelectric properties of the sam-
+ples with and without excess Te can be clearly seen with close inspec-
+tion of Figs. 7 and 9. Te micro-segregation in the samples with excess
+Te can lead to a blocking or branching effect on charge carrier leading
+to a considerable scattering of these carrier by the freestanding Te phase
+and hence a lower electrical conductivity [10,41,42] as shown in the
+samples with excess Te presented in Fig. 9a with lower electrical con-
+ductivity compared to the samples without excess Te presented in Fig.
+7a. Since the Seebeck coefficient is inversely linked to the carrier con-
+centration, the samples with excess Te and lower electrical conductivity
+has the highest Seebeck coefficient when looking at Fig. 9b in compari-
+son to Fig. 7b.
+The values obtained by us in the present investigation is still about
+half of the ZT achieved by some other groups [5,6,12,21,43]. All the
+available reported results of the thermoelectric property measurements
+of ball milled BixSb(1-x) Te3 alloys are presented in Table 3. For com-
+parison, the values listed in the tables are at same temperature of 373K.
+The Figure of merit ZT of the milled and compacted samples by different
+investigators vary from a value of 1.7 to 0.64 while the maximum ZT at
+various temperatures vary from 1.9 to 0.73, the latter being obtained in
+the present study. A closer look at the results indicate that the variation
+of Seebeck coefficient is limited to 265 μV/K to 185 μV/K. The milling
+followed by compaction reduces the thermal conductivity. However, ex-
+cept for one case, they are within a range. The electrical conductivity in
+these alloys, on the other hand, varies significantly. It is clear that the
+large number of reports does not yet reveal any trend in terms of pro-
+cessing parameters that can offer reproducible properties for engineer-
+ing applications. Hence, there exist an urgent need for further probing to
+establish processing -microstructure-property relations that can system-
+atize the evolution of thermoelectric properties of (Bix-Sb1-x)2 Tey class
+of alloys and help mapping a composition-processing domain for future
+applications.
+4. Conclusions
+In this report, the effect of low-temperature milling (LTM) and
+chill-cast processing on the thermoelectric properties of BiSbTe3 – type
+system with different ratios of Bi and Sb and two different compaction
+methods has been investigated. The BiSbTe3 sample milled for 30 min
+and 5 h and compacted by spark plasma sintering shows a transition
+from metal-like to semiconducting behavior coupled with a change in
+nature of conduction from p-type to n-type with milling time. The
+(Bi0.33Sb0.66)2 Te3 samples subjected to chill casting yield a higher
+power factor and a ZT of 0.7 at 400 K due to a lower thermal conductiv-
+ity. The sample (Bi0.29Sb0.58)2Te3.25 with excess Te milled for 5 h shows
+a ZT of 0.73 at 304 K due to a low thermal conductivity and high power
+factor. These results when compared with other reported results indicate
+a large variability in transport properties and demand a rigorous com-
+parison of processing-microstructure -property study for resolution.
+Declaration of competing interest
+The authors declare that they have no known competing financial in-
+terests or personal relationships that could have appeared to influence
+the work reported in this paper.
+Acknowledgement
+The authors will like to express appreciation to all staff of AFMM
+IISc, Prof. Umarji of Materials Research Centre IISc for access to in-
+duction hot press and Prof. B. S Murty of India Institute of Technology
+Madras for access to SPS.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi.
+org/10.1016/j.matchemphys.2020.124116.
+Table 3
+Reported literature values of the thermoelectric properties of BixSb1-xTe3 alloys subjected to ball milling compared to this work.
+Alloy
+Primary process
+consolidation
+Power factor
+mW/mK 2
+@ 373 K
+Electrical
+conductivity
+S/m
+@ 373 K
+Seebeck
+μV/K
+@
+373 K
+Thermal
+Conductivity
+W/m.K
+@ 373 K
+ZT
+@
+373 K
+Maximum
+ZT
+reported
+Ref
+Bi0.5Sb1.5Te3
+RT milling of
+Nanopowders
+Several h
+Hot press
+3.7
+85000
+210
+0.98
+1.4
+1.4
+@ 373 K
+[5]
+Bi0.5Sb1.5Te3
+RT milling
+Powders
+60h
+SPS
+1.1
+18500
+230
+0.17
+1.7
+1.9
+@ 386 K
+[16]
+Bi0.5Sb1.5Te3
+3%te excess
+RT milling
+Powders
+1.5h
+SPS
+2.07
+28500
+260
+0.95
+0.81
+0.98
+@ 300 K
+[12]
+Bi0.3Sb1.7Te3
+Sb excess
+Milling of
+powder
+3h
+SPS
+2.8
+81967
+186
+0.9
+1.1
+1.23
+@ 423 K
+[43]
+Bi0.56Sb1.74Te2.69
+Sb rich Te lean
+Ingot
+melting
+2.7
+58823
+223
+1.57
+0.78
+0.81
+@ 323 K
+[18]
+Bi13.33Sb26.66Te60
+Ingot
+Flame melting
+2.1
+64935
+179
+1.26
+0.62
+0.61
+@ 389 K
+This
+work
+Bi13.33Sb26.66Te60
+Chill-cast
+12 mm dia. Water
+cooled Copper mould
+2. 34
+91609
+160
+1.46
+0.64
+0.7 @
+400 K
+This
+work
+Bi11.66Sb23.33Te65
+(Bi0.29Sb0.58)2Te3 + excess
+Te)
+Ingot
+Flame melting
+679 (μW/
+mK 2)
+15350
+212
+1.9
+0.13
+0.17
+@ 304 K
+This
+work
+Bi11.66Sb23.33Te65
+(Bi0.29Sb0.58)2Te3 + excess
+Te)
+Cryo milling of
+ingot 5h
+Induction hot press
+1.91
+45000
+207
+1.2
+0.63
+0.73 @
+304 K
+This
+work
+10
+
+--- PAGE 11 ---
+UNCORRECTED PROOF
+O.E. Femi et al.
+Materials Chemistry and Physics xxx (xxxx) xxx-xxx
+References
+[1] S. Scherrer, H. Scherrer, Bismuth Telluride, Antimony Telluride, and Their Solid
+Solutions, CRC Handbook of Thermoelectrics, CRC Press, 1995.
+[2] L.D. Hicks, M.S. Dresselhaus, Phys. Rev. B 47 (1993) 12727–12731.
+[3] S. M, S. Amirthapandian, P. Magudapathy, S.K. Srivastava, K. Asokan, ACS Omega
+3 (2018) 18411–18419.
+[4] D.L. Medlin, G.J. Snyder, Curr. Opin. Colloid Interface Sci. 14 (2009) 226–235.
+[5] B. Poudel, Q. Hao, Y. Ma, Y. Lan, A. Minnich, B. Yu, X. Yan, D. Wang, A. Muto, D.
+Vashaee, X. Chen, J. Liu, M.S. Dresselhaus, G. Chen, Z. Ren, Science 320 (2008)
+634–638.
+[6] Y.Q. Cao, X.B. Zhao, T.J. Zhu, X.B. Zhang, J.P. Tu, Appl. Phys. Lett. 92 (2008).
+[7] L.P. Bulat, I.A. Drabkin, V.V. Karataev, V.B. Osvenskii, Y.N. Parkhomenko, D.A.
+Pshenai-Severin, G.I. Pivovarov, N.Y. Tabachkova, Phys. Solid State 53 (2011)
+29–34.
+[8] L.P. Bulat, V.B. Osvenskii, Y.N. Parkhomenko, D.A. Pshenay-Severin, AIP
+Conference Proceeding 1449 (2012) 25–28, doi:10.1063/1.4731488.
+[9] J. Navrátil, Z. Starý, T. Plechác̆ek, Mater. Res. Bull. 31 (1996) 1559–1566.
+[10] O.E. Femi, N. Ravishankar, K. Chattopadhyay, J. Mater. Sci. 51 (2016)
+7254–7265.
+[11] O.E. Femi, K. Akkiraju, B.S. Murthy, N. Ravishankar, K. Chattopadhyay, J. Alloys
+Compd. 682 (2016) 791–798.
+[12] B. Madavali, S.-J. Hong, J. Electron. Mater. 45 (2016) 6059–6066.
+[13] H. Scherrer, S. Scherrer, D.M. Rowe, CRC Handbook of Thermoelectrics, 1995.
+[14] D. Teweldebrhan, V. Goyal, A.A. Balandin, Nano Lett. 10 (4) (2010 Apr 14)
+1209–1218.
+[15] C.-H. Kuo, C.-S. Hwang, M.-S. Jeng, W.-S. Su, Y.-W. Chou, J.-R. Ku, J. Alloys
+Compd. 496 (2010) 687–690.
+[16] X. Guo, X. Jia, K. Jie, H. Sun, Y. Zhang, B. Sun, H. Ma, CrystEngComm 15 (2013)
+7236–7242.
+[17] M.V. Kovalenko, B. Spokoyny, J.-S. Lee, M. Scheele, A. Weber, S. Perera, D.
+Landry, D.V. Talapin, J. Am. Chem. Soc. 132 (2010) 6686–6695.
+[18] Y. Pan, T.-R. Wei, Q. Cao, J.-F. Li, Mater. Sci. Eng. B 197 (2015) 75–81.
+[19] J.H. Son, M.W. Oh, B.S. Kim, S.D. Park, B.K. Min, M.H. Kim, H.W. Lee, J. Alloys
+Compd. 566 (2013) 168–174.
+[20] S.M. Yoon, P. Dharmaiah, O.E. Femi, C.H. Lee, S.-J. Hong, Mater. Chem. Phys.
+195 (2017) 49–57.
+[21] H. Li, H. Jing, Y. Han, G.-Q. Lu, L. Xu, Intermetallics 43 (2013) 16–23.
+[22] S.D. Bhame, D. Pravarthana, W. Prellier, J.G. Noudem, Appl. Phys. Lett. 102
+(2013) 211901.
+[23] L.D. Zhao, B.P. Zhang, J.F. Li, M. Zhou, W.S. Liu, Phys. B Condens. Matter 400
+(2007) 11–15.
+[24] P. Khade, T. Bagwaiya, S. Bhattacharaya, A. Singh, P. Jha, V. Shelke, AIP
+Conference Proceedings 1942 (2018) 110052, doi:10.1063/1.5029035.
+[25] J.M. Schultz, J.P. McHugh, W.A. Tiller, J. Appl. Phys. 33 (1962) 2443–2450.
+[26] D.B. Witkin, E.J. Lavernia, Prog. Mater. Sci. 51 (2006) 1–60.
+[27] E.J. Lavernia, B.Q. Han, J.M. Schoenung, Mater. Sci. Eng., A 493 (2008) 207–214.
+[28] A. Verma, K. Biswas, C.S. Tiwary, A.K. Mondal, K. Chattopadhyay, Metall. Mater.
+Trans. A 42 1127-1137.
+[29] C.S. Tiwary, A. Verma, S. Kashyp, K. Biswas, K. Chattopadhyay, Metall. Mater.
+Trans. A 44 (2013) 1917–1924.
+[30] G.C. Dannangoda, C. Key, M. Sumets, K.S. Martirosyan, J. Electron. Mater. 47
+(2018) 5800–5809.
+[31] Z.-G. Chen, G. Han, L. Yang, L. Cheng, J. Zou, Prog. Nat. Sci. 22 (2012) 535–549.
+[32] C. Drasar, P. Lostak, C. Uher, J. Electron. Mater. 39 (2010) 2162–2164.
+[33] G.R. Miller, C.-Y. Li, J. Phys. Chem. Solid. 26 (1965) 173–177.
+[34] H.J. Goldsmid, J.W. Sharp, J. Electron. Mater. 28 (1999) 869–872.
+[35] F.E. Olu, S.-J. Hong, K. Chattopadhyay, T. Indian I. Metals 73 (2020) 1147–1155.
+[36] S. Scherrer, H. Scherrer, Thermoelectric Properties of BismuthAntimony Telluride
+Solid Solutions, Thermoelectrics Handbook, CRC Press, 2005 27-21-27-19.
+[37] S. Altin, A. Bayri, S. Demirel, M.A. Aksan, Curr. Appl. Phys. 14 (2014) 590–595.
+[38] S. Demirel, S. Avci, E. Altin, S. Altin, M.E. Yakinci, Ceram. Int. 40 (2014)
+5217–5222.
+[39] D.-W. Liu, J.-F. Li, C. Chen, B.-P. Zhang, J. Electron. Mater. 40 (2011) 992–998.
+[40] K. Sang Il, A. Kyunghan, Y. Dong-Hee, H. Sungwoo, K. Hyun-Sik, L. Sang Mock, L.
+Kyu Hyoung, Appl. Phys. Express 4 091801.
+[41] C.H. Champness, P.T. Chiang, K. Grabowski, W.B. Muir, J. Appl. Phys. 39 (1968)
+4177–4183.
+[42] G.J. Cosgrove, J.P. McHugh, W.A. Tiller, J. Appl. Phys. 32 (1961) 621–623.
+[43] C. Chen, D.-W. Liu, B.-P. Zhang, J.-F. Li, J. Electron. Mater. 40 (2011) 942–947.
+11

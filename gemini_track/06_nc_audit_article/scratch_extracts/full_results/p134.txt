@@ -1,0 +1,200 @@
+=== PID 134 | 2026 | Tianyi Ma | 10.26599/nr.2026.94909109 | BST_2026_10.26599_nr.2026.94909109.pdf (12 pp) ===
+--- [Page 1] ---
+material near room temperature, but further improvement in zT
+requires stronger suppression of lattice thermal conductivity
+introduced as a structurally tunable second phase. Thermal
+mesoporosity. Compared with crystalline PB, the amorphous PB-
+derived phase more effectively suppresses lattice thermal
+conductivity through enhanced structural disorder, heterogeneous
+enhanced Seebeck coefficient partly compensates for the reduced electrical conductivity, whereas the dominant
+contribution to the zT enhancement originates from the pronounced reduction in lattice thermal conductivity rather than from
+an increase in power factor. Consequently, the optimized BST/0.8 wt.% 573 K PB composite achieves a peak zT of
+approximately 1.56 over 325–375 K, an average zT of approximately 1.27 over 300–500 K, and a measured prototype-
+KEYWORDS: Bi0.4Sb1.6Te3, Prussian blue, amorphous second phases, thermoelectric, zT enhancement
+temperature control. Their performance is quantified by the
+dimensionless figure of merit zT, which increases with large
+Seebeck coefficient S, high electrical conductivity σ, and low thermal
+conductivity κ [1−4]. In practice, these transport parameters are
+strongly interdependent: Increasing carrier concentration usually
+enhances σ but suppresses S, while strategies that reduce the lattice
+thermal conductivity κlat by introducing disorder or interfaces often
+introduce additional carrier scattering and degrade mobility.
+challenge in TE materials design [1, 3−6].
+structures, relatively high carrier mobility, and intrinsically low
+lattice thermal conductivity. Over the past decades, alloying, carrier
+the peak zT of (Bi,Sb)2Te3-based compounds close to their practical
+and a chemical reservoir for carrier or band-structure tuning.
+--- [Page 2] ---
+partly offset the gains from reduced κlat.
+which are favorable for lowering lattice thermal conductivity
+electronic compatibility.
+and without detailed control of their electronic function [19, 22,
+27−30]. Systematic comparison between crystalline and amorphous
+influence both κlat and the power factor S2σ, are still limited.
+By comparing pristine BST, crystalline-PB-modified BST, and
+κlat because of its greater structural disorder, higher effective
+redistribution, partial carrier compensation, and energy-dependent
+carrier scattering. This combination enhances S, moderately
+preserves the power factor, and strongly suppresses κlat, thereby
+broadening the high-zT temperature window.
+summarized schematically in Fig. 1. Prussian-blue-derived
+that can simultaneously influence carrier transport and phonon
+limited structural disorder provide a comparatively modest
+reduction in κlat. Meanwhile, the interfaces also introduce additional
+carrier scattering, so the net transport benefit remains limited.
+phonon scattering and is expected to lower κlat more effectively. At
+environment. The increased Fe2+/Fe3+ ratio observed after thermal
+sites, which can contribute to partial carrier compensation and
+features are expected to improve the balance between suppressed
+lattice thermal conductivity and preserved charge transport across
+(EDS) analyses were first performed on BST/10 wt.% pristine PB
+composites (Fig. 2). The high loading was selected to strengthen the
+specimens are not assumed to reproduce the number density or
+thermally pretreated PB-derived region shows disordered contrast
+The STEM-EDS maps in Fig. 2 show a Bi/Sb/Te-rich BST matrix
+--- [Page 3] ---
+comparisons
+causes the loss of long-range order without obvious growth or large-
+electron microscopy (SEM) comparison in Fig. S2 in the ESM
+plasma sintering (SPS) are slightly larger than the pristine PB
+particles, indicating limited coalescence or growth during
+are discussed separately in this section. Pristine PB exhibits long-
+range crystalline order, whereas thermal pretreatment progressively
+evolution. In Fig. 3, pristine PB shows sharp framework reflections,
+Compared with pristine PB, the 573 K PB spectrum exhibits
+disorder after thermal pretreatment (Fig. S5 in the ESM).
+evolution. Pristine PB shows well-resolved correlations extending
+Figure 1 Schematic illustration of the proposed roles of crystalline PB and amorphous PB-g in p-type BST composites. (a) Crystalline PB introduces interfacial carrier
+and more effectively suppresses the lattice thermal conductivity, κlat. (b) The increased Fe2+/Fe3+ ratio and disordered PB-g/BST interfacial environment may promote
+interfacial charge redistribution and carrier modulation while preserving the continuity of charge transport through the BST matrix.
+--- [Page 4] ---
+Fig. 3(e), thermal pretreatment produces pronounced changes in
+positions when the BST/10 wt.% pristine PB and BST/10 wt.%
+573 K PB model composites are compared in Fig. 3(f). Because the
+Figure 2 TEM characterization of the BST/10 wt.% PB structural/spectroscopic model composites. ((a)–(d)) BST/10 wt.% pristine PB, showing a crystalline PB-derived
+--- [Page 5] ---
+Figure 3 Structural evolution from pristine crystalline PB to progressively amorphized PB-derived framework phases, together with explicitly identified BST reference
+data. (a) XRD patterns of pristine PB (300 K PB), PB thermally pretreated at 473–573 K, pristine BST, and the BST/10 wt.% 473 K PB structural model composite. (b)
+FTIR spectra of pristine and thermally pretreated PB, highlighting Fe–C, C≡N, and emergent C–N/C=N-related features. (c) Total pair distribution functions G(r) of
+regions showing the most evident structural evolution. (f) G(r) comparison of the BST/10 wt.% pristine PB and BST/10 wt.% 573 K PB structural/spectroscopic model
+the isolated PB-derived phases after thermal pretreatment.
+--- [Page 6] ---
+range, supporting their thermal robustness within the relevant
+and 4(b)). Pristine PB and the thermally pretreated PB samples
+measured mesopore range. After thermal pretreatment, the pore-
+vibrational mismatch and thereby contribute to the suppression of
+lattice thermal conductivity [11−17, 22]. Because the adsorption
+further reveal changes in the local Fe electronic state during thermal
+pretreatment (Figs. 4(c) and 4(d)). Both pristine PB and 573 K PB
+approximately 47:53 in pristine PB to 75:25 after treatment at
+linkages during framework amorphization [31]. The accompanying
+Thermal
+The k3-weighted Fourier-transformed Fe K-edge EXAFS spectra
+in Fig. 4(f) retain detectable Fe-centered short-range correlations
+and Fourier-transformed EXAFS spectra of pristine BST and the
+which thermal pretreatment produces a structurally disordered and
+plausible origin for the carrier modulation observed in the PB-
+Such interface-mediated carrier regulation is conceptually related to
+compare
+disordered supercell representing PB-g (Fig. 5). As shown in
+--- [Page 7] ---
+The phonon densities of states in Fig. 5(f) show that both PB and
+frequency ranges. Such vibrational incompatibility can impede
+increase the interfacial thermal resistance, and thereby enhance
+velocities, and stronger mode localization of PB-g further suppress
+Figure 4 Textural and Fe-centered chemical evolution of isolated PB-derived phases and the BST/10 wt.% 573 K PB structural/spectroscopic model composite. (a) Pore-
+size distributions and (b) N2 adsorption–desorption isotherms of isolated pristine crystalline PB, PB thermally pretreated at 523, 543, and 573 K, and a dense BST
+reference. Thermal pretreatment broadens the mesopore-size distribution, with 573 K PB representing the strongly amorphized PB-derived state. ((c) and (d)) Fe 2p XPS
+spectra of strongly amorphized 573 K PB and pristine crystalline PB, showing an increase in the fitted Fe2+/Fe3+ proportion from 47:53 to 75:25. (e) Fe K-edge XANES and
+(f) k3-weighted Fourier-transformed EXAFS spectra of isolated 573 K PB and the corresponding BST/10 wt.% 573 K PB structural/spectroscopic model composite after
+--- [Page 8] ---
+charge redistribution. PB-g may therefore possess a stronger carrier-
+fraction after thermal treatment and with the composite-induced
+energy-dependent carrier scattering rather than bulk electrical
+with more effective interfacial carrier modulation, increased
+interfacial thermal resistance, and stronger suppression of lattice
+PB incorporation increases the Seebeck coefficient over most of
+the measured temperature range (Fig. 6(b)), partially compensating
+for the reduction in electrical conductivity. Nevertheless, pristine
+BST retains the highest power factor throughout the measured
+temperature range (Fig. 6(c)). Therefore, the enhanced zT of the PB-
+enhancement but primarily from the pronounced suppression of
+lattice thermal conductivity.
+The Pisarenko comparison in Fig. 6(f) shows that pristine BST
+lies close to the r = −0.5 SPB baseline, whereas the PB-modified
+pH decreases. This behavior suggests that the Seebeck enhancement
+is associated not only with partial carrier compensation but also
+with a change in the effective energy dependence of carrier
+electronic density of states. The comparatively moderate variation
+in weighted mobility is also consistent with preservation of the
+The total thermal conductivities of all PB-modified composites
+are lower than that of pristine BST throughout the measured
+temperature range (Fig. 6(g)). Their lattice thermal conductivities
+most persistent suppression (Fig. S9 in the ESM). At 300 K, κlat
+decreases from approximately 0.7 W·m−1·K−1 for pristine BST to
+Figure 5 Calculated vibrational and electronic characteristics of crystalline PB and PB-g. ((a) and (b)) Phonon dispersion of crystalline PB and the dispersion-like
+--- [Page 9] ---
+The Debye–Callaway analysis in Fig. 6(h) is used as a
+semiquantitative comparison of effective phonon-scattering
+parameters [35]. The qualitative κlat behavior of pristine BST is
+reproduced using intrinsic phonon–phonon, point-defect, and
+κlat of BST/0.8 wt.% 573 K PB is reproduced by additionally
+The schematic cumulative κlat analysis in Fig. 6(i) illustrates the
+and strongly suppressed lattice thermal conductivity, reaching a
+Figure 6 Thermoelectric transport properties and thermal conductivity of pristine BST and BST/0.8 wt.% x K PB transport composites, where x denotes the PB
+pretreatment temperature (423, 523, or 573 K). ((a)–(e)) Temperature dependence of electrical conductivity σ, Seebeck coefficient S, power factor PF, weighted mobility μw,
+and zT, respectively. (f) Pisarenko plot of S versus pH, together with SPB calculations for scattering parameters r = −0.5 and −0.25. (g) Total thermal conductivity κtot and
+estimated lattice thermal conductivity κlat as functions of temperature. (h) Experimental κlat values of pristine BST and the transport-optimized BST/0.8 wt.% 573 K PB
+composite, together with Debye–Callaway-model fits incorporating different phonon-scattering terms [35]. (i) Schematic cumulative κlat as a function of phonon
+--- [Page 10] ---
+peak zT of approximately 1.56 within the range of 325–375 K. The
+dominant contribution to the zT enhancement is the pronounced
+suppression of κlat. The enhanced Seebeck coefficient partially
+compensates for the reduction in electrical conductivity and helps
+preserve a moderate power factor, but it does not produce a net
+power-factor enhancement. Repeated measurements of the
+confirming good measurement repeatability (Figs. S10 and S11 in
+working-temperature interval, the average zT values were calculated
+over 300–500 K by integrating the experimentally measured zT(T)
+curves. The resulting zTavg values are approximately 1.01, 1.19, 1.10,
+and 1.27 for pristine BST, BST/0.8 wt.% 423 K PB, BST/0.8 wt.%
+wt.% 573 K PB exhibits both the highest peak zT and the highest
+working-temperature-averaged zT among the investigated samples
+averaged zT of the PB-modified BST composite can be translated
+As shown in Fig. 7(c), a broad high-efficiency plateau is centered
+at Ap/An ≈ 1.4–1.8, whereas ηmax varies comparatively modestly with
+modules additionally contain electrical and thermal contact
+with the cold-side temperature fixed at Tc = 300 K. Figure 7(a)
+corresponding efficiency–current curves are presented in Fig. 7(b).
+Figure 7 Device-level performance of a two-pair thermoelectric module using transport-optimized BST/0.8 wt.% 573 K PB as the p-type leg material and Mg3(Bi,Sb)2 as
+efficiency, ηmax, as a function of the p- to n-type leg cross-sectional-area ratio, Ap/An, and the normalized heat-transfer parameter, H/Apn, at Tc = 300 K. (d) Comparison of
+--- [Page 11] ---
+contact resistance, interfacial thermal resistance, and parasitic heat
+The measured ηmax values are compared in Fig. 7(d) with those of
+investigated temperature span. Nevertheless, this comparison is
+comparison among the reported modules. The underlying
+tunable second phases in Bi0.4Sb1.6Te3. Thermal pretreatment
+Compared with crystalline PB, the amorphous PB-derived
+framework more effectively suppresses lattice thermal conductivity
+reaches a peak zT of approximately 1.56 and an average zT of
+can be translated into device-level performance. Overall, the zT
+enhancement is governed primarily by the pronounced suppression
+of κlat, while Seebeck enhancement and moderately preserved
+electrical transport help maintain a favorable power-factor/thermal-
+conductivity balance, rather than producing an improvement
+repeatability and cyclic stability data for the optimized sample (Figs.
+S10 and S11), and supporting density, fitting, average-zT, and
+project, secured funding, guided the research direction, and
+based thermoelectric devices: Progress and challenges. eScience 2023,
+--- [Page 12] ---
+Adv. Energy Mater. 2021, 11, 2101877.
+organic framework with ultralow thermal conductivity. Joule 2017, 1,
+Thermally stable inorganic Bi0.4Sb1.6Te3/metal-organic framework
+Electronic conductivity in Berlin green and Prussian blue. Phys. Rev.
+Karunadasa, H. I. Electronic conductivity in a porous vanadyl
+Characterization of Prussian blue and its thermal decomposition
+improving carrier mobility through 3D modulation doping. J. Am.
+H.; Niu, C. N. Weighted mobility. Adv. Mater. 2020, 32, 2001537.
+lattice thermal conductivity. Phys. Rev. 1960, 120, 1149–1154.
+W. J.; Sun, Q. Q.; Zhang, Y. Y.; Tan, X. J. et al. Leveraging the
+© The Author(s) 2027. Published by Tsinghua University Press.

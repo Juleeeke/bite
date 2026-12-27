@@ -1,0 +1,447 @@
+=== P020 | DOI: 10.1039/c0ee00012d | BST_2010_10.1039_c0ee00012d.pdf | 5 pages ===
+
+--- PAGE 1 ---
+Recrystallization induced in situ nanostructures in bulk bismuth antimony
+tellurides: a simple top down route and improved thermoelectric properties†
+Jun-Jie Shen, Tie-Jun Zhu,* Xin-Bing Zhao,* Sheng-Nan Zhang, Sheng-Hui Yang and Zhen-Zhong Yin
+Received 2nd April 2010, Accepted 25th May 2010
+DOI: 10.1039/c0ee00012d
+Recrystallization induced in situ nanostructure formation was used as a new means to obtain high
+performance polycrystalline thermoelectric materials, which was realized by a simple hot forging process
+to the coarse-grained Bi0.5Sb1.5Te3 alloys. The pole ﬁgure measurement showed that the oriented
+textures were weakened or eliminated after hot forging of the alloys with a quasi-layered crystal
+structure, implying the presence of deformation recrystallization. Transmission electron microscopy
+observation revealed the recrystallization induced in situ nanostructures and high density of defects in
+the hot forged samples. Transport property measurements indicated that the hot forged samples had
+both increased electrical power factor and reduced thermal conductivity, compare to the initial alloys
+without hot forging. The maximum ZT values of >1.3 at room temperature were reproducibly obtained
+for the hot forged samples, suggesting that the simple new method can be applied for large scale
+production of high performance polycrystalline thermoelectric materials with in situ nanostructures.
+1.
+Introduction
+Thermoelectric (TE) materials have been widely studied over the
+past decades due to their potential applications in power genera-
+tion and electronic cooling. The performance of thermoelectric
+materials can be represented by the dimensionless ﬁgure of merit
+ZT ¼ (a2s/k) T, where a is the Seebeck coefﬁcient, s is the elec-
+trical conductivity, k is the total thermal conductivity including
+the lattice contribution, kl, and the carrier contribution, ke, and
+T is the absolute temperature.1,2 Nowadays, commercial ther-
+moelectric devices used near room temperature, which used to be
+produced by unidirectional crystal-growth methods such as
+Bridgman and zone-melting techniques, are mostly built with
+rhombohedral bismuth telluride and its alloys due to their excel-
+lent thermoelectric performance with maximum ZT values of 1.3
+The so-obtained Bi2Te3 based ingots have the preferred crystalline
+orientation and the thermoelectric performance along the plane
+perpendicular to the c axis is much better than that parallel to the c
+axis. However, their poor mechanical properties caused by weak
+van der Waals bonding between Te(1)–Te(1) layers signiﬁcantly
+increase the fabrication cost for commercial applications.3
+Therefore, many recent efforts have been focused on the property
+optimization and structural modiﬁcation of polycrystalline
+Bi2Te3 based alloys by advanced powder metallurgical processing
+for large scale application in energy harvesting.4–6
+Both theoretical calculations and experimental results have
+suggested that the nanostructuring can introduce more interfaces
+to scatter the phonons more than the electrons, and to increase
+the Seebeck coefﬁcient by carrier-energy ﬁltering or by quantum
+conﬁnement,7–11 resulting in the increased ZT values. Based on
+this scenario, in order to improve both the thermoelectric and the
+mechanical properties, most of the research on Bi2Te3 alloys has
+State Key Laboratory of Silicon Materials & Department of Materials
+Science and Engineering, Zhejiang University, Hangzhou, 310027, P. R.
+China. E-mail: zhutj@zju.edu.cn; zhaoxb@zju.edu.cn
+† Electronic Supplementary Information (ESI) available: Informations
+about hot forging process, HRTEM image of the initial hot pressed
+sample without hot forging, photographs of the Bi0.5Sb1.5Te3 samples,
+photograph
+of
+the
+Bi0.5Sb1.5Te3
+bars
+before
+and
+after
+simple
+three-point bending test from room temperature to 573 K at a load of
+5 N, and thermal diffusivity, speciﬁc heat and relative density of the
+samples before and after hot-forging at room temperature. See DOI:
+10.1039/c0ee00012d/
+Broader context
+The increasing concern of climate change and over-reliance on fossil fuels has spurred an urgent action worldwide in developing
+alternative energy technologies. Thermoelectric devices, which are solid-state systems that can directly convert electricity into
+thermal energy for cooling or heating or recover waste heat and convert it into electrical power, are increasingly being seen as one of
+the possible solutions for reducing greenhouse gas emissions and providing secure, clean and affordable energy for the future.
+Thermoelectric study is a materials-oriented endeavor, in which the central theme is to develop a higher performance material so as
+to achieve higher efﬁciency of thermal-electrical energy conversion. It has been demonstrated that thermoelectric efﬁciency can be
+greatly enhanced through nanostructural engineering. In this article, recrystallization induced in situ nanostructure formation is
+introduced as a new means to obtain high efﬁciency bulk thermoelectric materials for power generation and solid state cooling. We
+use a simple hot forging process to produce nanostructures in the bulk Bi0.5Sb1.5Te3 alloy and signiﬁcantly increase its ﬁgure of merit
+near room temperature. The state-of-the-art ZT values of >1.3 have been reproducibly obtained, suggesting that the present method
+can be applied for large scale production of high performance polycrystalline thermoelectric materials.
+This journal is ª The Royal Society of Chemistry 2010
+Energy Environ. Sci., 2010, 3, 1519–1523 | 1519
+PAPER
+www.rsc.org/ees | Energy & Environmental Science
+Published on 12 August 2010
+Licence and permissions
+
+--- PAGE 2 ---
+been recently focused on bulk nanostructured materials. For
+example, synthesized by low-temperature hydrothermal method
+and hot pressing, the bulk Bi2Te3 containing Bi2Te3 nanotubes
+with ZT ¼ 1.2 and the laminated nanostructured Bi2Te3/Sb2Te3
+bulk nanocomposites with ZT  1.5 have been reported
+in our previous study.12,13 Poudel et al. reported a series of
+p-type
+nanostructured
+bismuth
+antimony
+tellurium
+alloys
+with ZT  1.3 by combining ball milling and hot press.4,14 More
+recently, the layered nanostructured p-type Bi2Te3 with a high
+ZT value of 1.56 has also been prepared by rapid solidiﬁca-
+tion.15,16 However, not only is good TE performance important,
+but also the simple processing and reproducibility are crucial for
+the large-scale commercial applications of high performance
+polycrystalline Bi2Te3 based alloys.
+In the present study, the recrystallization induced in situ
+nanostructures is suggested as a new means to improve ther-
+moelectric performance of bulk materials. We use a simple hot
+forging process to adjust microstructures of the coarse-grained
+p-type Bi0.5Sb1.5Te3 alloy. The in situ nanostructures were
+produced by recrystallization in the samples and high-density
+crystal defects were also introduced to enhance phonon scat-
+tering. High ZT values of >1.3 have been obtained and the
+results are conﬁrmed to be reproducible. Therefore, the new
+method is very promising for large scale production of high
+performance Bi2Te3 based polycrystalline materials.
+2.
+Experimental
+Appropriate amounts of elemental chunks Bi (99.999%), Sb
+(99.999%), and Te (99.999%) with the stoichiometric ratio
+of Bi0.5Sb1.5Te3 were weighed and sealed into a quartz tube.
+The mixtures were melted and held at 1023 K for 10 h. The
+as-solidiﬁed Bi0.5Sb1.5Te3 ingots were pulverized and hot pressed
+in a f 10 mm graphite die at 673 K for 30 min, resulting in the
+disk-shaped initial bulk samples named BST-O. Then a hot
+forging process was performed by hot pressing the BST-O
+samples at 723 K in a larger graphite die of f 12.7 mm. The hot
+forged samples with the diameter of f 12.7 mm were named BST-
+A and BST-R according to the hot forging directions, which are
+along and across the hot press direction of BST-O, respectively.17
+The relative densities of all the samples measured by the Archi-
+medes method were >99% of the theoretical one.
+The phase structures of the bulk samples were investigated by
+X-ray
+diffraction
+(XRD)
+with
+a
+Rigaku
+D/MAX-2550P
+diffractometer, and the texture determination were carried out
+on a Rigaku D/max 2500/PC X-ray diffractometer operated in
+the back reﬂection mode. A JEOL-4000EX high-resolution
+transmission electron microscope (HRTEM) was used to char-
+acterize the microstructure of the samples. The Seebeck coefﬁ-
+cient, a, and electrical conductivity, s, were simultaneously
+measured using a DC four-probe method and differential
+voltage/temperature technique.18 The electrical transport prop-
+erties have also been measured by Ulvac-Riko ZEM-2 system for
+comparison, and two sets of measurements are within 8% of each
+other. The thermal diffusivity, D, and speciﬁc heat, Cp, was
+determined on a Netzsch LFA 457 laser ﬂash apparatus with
+a Pyroceram standard and DSC 404C thermal analyzer, respec-
+tively.19 The thermal conductivity, k, was calculated by using
+k ¼ DrDCp, where rD is the sample density.
+3.
+Results and discussion
+Fig. 1 shows the XRD patterns of the BST-O, BST-A and BST-R
+samples. All the characteristic peaks of the bulk samples can be
+indexed into the rhombohedral Bi0.5Sb1.5Te3 phase. The small
+differences in the diffraction intensities of these XRD patterns
+imply no signiﬁcant change of the grain orientations before and
+after hot-forging. Sine the rhombohedral Bi2Te3 based bulk
+alloys have a quasi-layered crystal structure, in order to conﬁrm
+if the samples are highly oriented or not, the quantitative
+parameter, F, for the degree of preferred orientation of
+(00l)-planes was used to investigate the texture evolution through
+the XRD results, which is deﬁned by the following formulae:20
+F ¼ P  P0
+1  P0
+(1)
+P0 ¼
+I0ð00lÞ
+P I0ðhklÞ; P ¼
+Ið00lÞ
+P IðhklÞ
+(2)
+where I(hkl) and I0(hkl) are the peak integral intensities for
+measured and randomly oriented samples, respectively. The
+Fig. 1
+XRD patterns of the Bi0.5Sb1.5Te3 bulk samples before and after
+hot-forging in different directions.
+Fig. 2
+Pole ﬁgures of the Bi0.5Sb1.5Te3 bulk samples before hot forging
+(BST-O) and after hot-forging along and across the initial hot press
+direction (BST-A and BST-R, respectively): (a) the (001) pole ﬁgure, and
+(b) the (015) pole ﬁgure.
+1520 | Energy Environ. Sci., 2010, 3, 1519–1523
+This journal is ª The Royal Society of Chemistry 2010
+
+--- PAGE 3 ---
+values of F ¼ 0.23, 0.24 and 0.17 were obtained for the BST-O,
+BST-A and BST-R, respectively. It is clear that the hot forging
+process didn’t cause highly oriented texture in the samples
+although hot pressed bismuth antimony tellurides tend to grow
+along the ab plane.12 And surprisingly, the hot forging process
+seemed to make the orientation of the BST-R sample more
+disordered because of its lower F value.
+In order to obtain the complete texture information of these
+samples and elucidate the distribution of crystallographic orien-
+tations, the (001) pole ﬁgures of the BST-O, BST-A and BST-R
+samples were measured and the results are shown in Fig. 2(a). No
+(001) preferred orientation were detected, which implied the
+contribution from textures to thermoelectric properties was
+negligible. Instead, the maximum intensities of the (001) pole
+ﬁgures for BST-O and BST-A samples appear around 5060,
+suggesting slight (015)-oriented texture, especially for the initial
+BST-O sample. To conﬁrm this situation, the (015) pole ﬁgures
+were also measured and shown in Fig. 2(b). Consistent with the
+former results, all the samples show weak (015) preferred orien-
+tation. Therefore, the pole ﬁgure measurement demonstrated
+again that the hot forged BST-A and BST-R samples have much
+weaker textures, compared to the initial BST-O sample. These
+results of reduced textures indicate evidently that there existed the
+deformation induced dynamic recrystallization in the hot forged
+samples.
+Dynamic
+recrystallization
+can affect
+the
+texture
+conﬁguration of the alloys due to the reconstruction and rear-
+rangement of grain boundaries during deformation at elevated
+temperatures driven by the stored energy of deformation.21,22
+Microstructural observation was carried out on the bulk
+samples by HRTEM, which allows us to derive valuable
+information on recrystallization. The sample for HRTEM
+investigation was prepared by standard polishing and ion
+milling. Fig. 3 shows the typical HRTEM images for a hot forged
+BST-A sample. As shown in Fig. 3(a)–(d), the 10 nm-sized
+nanocrystals embedded in the matrix can be easily observed
+through the sample, similar to those found in mechanically
+alloyed and melt-spun (Bi, Sb)2Te3 nanomaterials with improved
+TE performance.4,16 The d-spacing of the nanograins in Fig. 3b
+and Fig. 3c have been measured and the results are 0.20 nm for
+Fig. 3b and 0.34 nm for Fig. 3c, which is very close to the
+interplanar distances of the (0 0 15) and (0 0 9) planes of
+Bi0.5Sb1.5Te3, respectively. However, these features were seldom
+observed in the initial BST-O sample without hot forging
+(Figure S1†). The formation of these in situ nanostructures
+should result from dynamic recrystallization during the hot-
+forging process. On the other hand, the HRTEM image in
+Fig. 3(e) shows a typical zone with obvious contrast between the
+light and dark areas, which sometimes can be wrongly considered
+as nanostructures. To see details clearly, the inverse fast Fourier
+ﬁltered (IFFT) image corresponding to the region ‘‘A’’ of
+Fig. 3(e) are taken and presented in Fig. 3(f). Dislocations and
+lattice distortions can be clearly identiﬁed from the IFFT images,
+indicating that the dislocation-induced strains are the origin of
+the contrast in Fig.3(e).The density of defects is estimated to be
+about 3  1017 m2, which is an extremely high value. These
+defects were widely distributed in the hot forged samples and
+gave another evidence of the occurrence of recrystallization. The
+hot forging raised the local dislocation densities and lattice
+curvatures above the critical levels needed for the initiation and
+Fig. 3
+HRTEM images of hot forged samples: (a)–(d) nano-inclusions
+and nanograins, (e) the region with strain contrast and (f) the IFFT image
+corresponding to region ‘‘A’’ in (e).
+Fig. 4
+Temperature dependences of thermoelectric properties of the
+Bi0.5Sb1.5Te3 bulk samples before and after hot-forging: (a) the Seebeck
+coefﬁcient, (b) the electrical conductivity, (c) the thermal conductivity,
+(d) the lattice thermal conductivity, (e) power factor, and (f) ZT value.
+This journal is ª The Royal Society of Chemistry 2010
+Energy Environ. Sci., 2010, 3, 1519–1523 | 1521
+
+--- PAGE 4 ---
+propagation of the dynamic recrystallization. In addition, the
+nucleation occurred at the margins of existing grains by local
+grain boundary bulging. Highly deformed older grains were
+replaced by relatively undeformed grains via the migration of
+grain boundaries, leading to a decrease in the stored energy of
+deformation.21 High density defects not only affect the transport
+properties, but also impede the growth of the recrystallized
+grains, which is surely beneﬁcial to the production of the in situ
+nanostructures.
+How will the recrystallization induced in situ nanostructures
+and high density of defects affect the thermoelectric properties of
+bismuth antimony tellurides? The thermoelectric transport
+properties of the bulk samples have been measured and plotted in
+Fig. 4. As shown in Fig. 4(a), all the samples exhibit a typical
+p-type conduction, and reach the maximum Seebeck coefﬁcients
+at about 300 K. For the hot forged samples, the maximum
+a attain relatively higher values, which are 247 mV K1 and
+249 mV K1, at room temperature for the BST-A and BST-R,
+respectively, compared to 204 mV K1 of the BST-O sample. The
+negative temperature dependence of electrical conductivity, as
+shown in Fig. 4(b), exhibits a metal-like conduction behavior.
+Over the whole measured temperature range, the electrical
+conductivity of the hot forged samples decreases, compared to
+that of initially hot pressed sample BST-O. Shown in Table 1 are
+the carrier concentration, n, and the Hall mobility, mH, of these
+samples at room temperature. Both n and mH slightly decrease
+after hot forging, which is roughly in accordance with the
+decrease of the room temperature electrical conductivity. The
+thermal conductivity of the bulk samples as a function of
+temperature is plotted in Fig. 4(c). Note that the k value obvi-
+ously decreased after the hot forging process. In particular, the
+room temperature thermal conductivity of 0.78 W m1 K1 for
+the BST-R sample is only about 80% of that for the BST-O
+sample (more details, such as the thermal diffusivity, the speciﬁc
+heat and the sample density at room temperature, can be found
+in Table S1†). One of main concerns with thermoelectric prop-
+erty measurement for Bi2Te3 based materials with quasi-layered
+structure is that the oriented texture will affect the data reliability
+if the thermal conductivity and electrical conductivity are
+measured along the out-of-plane and in-plane directions of
+textured samples, respectively, which generally results in higher
+calculated ZT values. However, as proven by the pole ﬁgure
+measurement in Fig. 2, the hot forging process makes the samples
+more disordered in this work due to the presence of recrystalli-
+zation. The hot-forged samples exhibit both lower thermal
+conductivities and lower electrical conductivities although they
+were measured along different directions. Thus, it can be
+excluded that the reduction in thermal conductivity is due to the
+texture effect. Furthermore, the lattice thermal conductivities of
+the three samples plotted in Fig. 4(d) were estimated by sub-
+tracting the charge carrier contribution (ke) from the total
+thermal conductivity, where ke is calculated by the Wiedemann-
+Franz relationship (ke ¼ L0sT) using a Lorenz number, L0, of
+2.0  108 V2 K2.23 Compared with the BST-O sample without
+hot forging treatment, the two hot forged samples have much
+lower lattice thermal conductivities, implying enhanced phonon
+scattering due to the recrystallization induced in situ nano-
+structures. The high density of defects shown in Fig. 3 should
+also be considered as the additional possible source to enhance
+phonon scattering.
+Fig. 4(e) shows the calculated power factors of the three
+samples. The hot forged samples exhibited higher power factor
+than the sample without hot forging. In particular, the power
+factor value of the BST-A sample showed a 32% increase at room
+temperature. This signiﬁcant increase should be attributed to the
+remarkable increase in Seebeck coefﬁcient after the hot forging
+treatment due to the decrease in carrier concentration and the
+change in the nanoscale microstruture. As shown in Fig. 4(f), the
+highest dimensionless ﬁgure of merit ZT reaches 1.32 at room
+temperature for the sample BST-A, almost 50% increased
+compared with ZT ¼ 0.9 of the BST-O sample. Although the ZT
+values of all the three samples decrease with increasing temper-
+ature, the hot forged samples exhibited ZT 1 even at 350 K.
+In order to corroborate the reproducibility of the astonishing
+results, the BST-A sample has been re-prepared twice (named
+BST-A-2 and BST-A-3) using the same processing. The highly
+repeatable and remarkable ZT values of 1.40 were also shown
+in Fig. 3(f). We also applied the same hot forging process to the
+commercial p-type (Bi, Sb)2Te3 ingots and the similar improve-
+ment of ZT values by 2030% were observed. These results
+deﬁnitely proves the credibility of the present results and the
+feasibility of the applied hot forging processing for the large scale
+production of high performance polycrystalline (Bi, Sb)2Te3
+materials.
+4.
+Conclusions
+In summary, we have applied a simple hot forging process to
+adjust the microstructure and thermoelectric properties of hot
+pressed polycrystalline Bi0.5Sb1.5Te3 alloys. The pole ﬁgure
+measurement showed that recrystallization occurred during the
+hot forging and hence no strongly preferred orientation was
+formed. Re-crystallization induced in situ nanostructures and
+high-density lattice defects could be observed in the hot forged
+samples. Both increased power factor and decreased lattice
+thermal conductivity were obtained in the hot forged samples.
+The hot forged samples have a peak ZT value of >1.3 at room
+temperature, nearly a 50% increase compare to the sample
+without hot forging. As similar results can be reproduced in the
+repetitious experiments, it is believed that this technique is
+extendable to improve the thermoelectric properties of other
+bulk alloys, and is potential for the mass production of high
+performance thermoelectric materials.
+Acknowledgements
+We acknowledge the support of the National ‘‘973’’ Program of
+China (2007CB607502), the National ‘‘863’’ Hi-tech Program
+of China (2007AA03Z234), and the Natural Science Foundation
+of China (50731006 and 50971115).
+Table 1
+Carrier concentration and Hall mobility of the samples before
+and after hot-forging.
+Sample
+BST-O
+BST-A
+BST-R
+Carrier concentration, n (1019 cm3)
+4.56
+3.00
+2.43
+Hall mobility, mH (10 cm2 V1 s1)
+9.30
+8.49
+7.22
+1522 | Energy Environ. Sci., 2010, 3, 1519–1523
+This journal is ª The Royal Society of Chemistry 2010
+
+--- PAGE 5 ---
+Notes and references
+1 F. J. DiSalvo, Science, 1999, 285, 703–706.
+2 M. S. Dresselhaus, G. Chen, M. Y. Tang, R. G. Yang, H. Lee,
+D. Z. Wang, Z. F. Ren, J. P. Fleurial and P. Gogna, Adv. Mater.,
+2007, 19, 1043.
+3 D. M. Rowe, CRC Handbook of Thermoelectrics, CRC Press, Boca
+Raton, 1995.
+4 B. Poudel, Q. Hao, Y. Ma, Y. C. Lan, A. Minnich, B. Yu, X. Yan,
+D. Z. Wang, A. Muto, D. Vashaee, X. Y. Chen, J. M. Liu,
+M. S. Dresselhaus, G. Chen and Z. Ren, Science, 2008, 320,
+634.
+5 M. Scheele, N. Oeschler, K. Meier, A. Kornowski, C. Klinke and
+H. Weller, Adv. Funct. Mater., 2009, 19, 3476.
+6 H. S. Shin, H. P. Ha, D. B. Hyun, J. D. Shim and D. H. Lee, J. Phys.
+Chem. Solids, 1997, 58, 671.
+7 L. D. Hicks and M. S. Dresselhaus, Phys. Rev. B: Condens. Matter,
+1993, 47, 12727.
+8 L. D. Hicks and M. S. Dresselhaus, Phys. Rev. B: Condens. Matter,
+1993, 47, 16631.
+9 L. D. Hicks, T. C. Harman, X. Sun and M. S. Dresselhaus, Phys. Rev.
+B: Condens. Matter, 1996, 53, R10493.
+10 R. Venkatasubramanian, E. Siivola, T. Colpitts and B. O’Quinn,
+Nature, 2001, 413, 597.
+11 T. C. Harman, P. J. Taylor, M. P. Walsh and B. E. LaForge, Science,
+2002, 297, 2229.
+12 X. B. Zhao, X. H. Ji, Y. H. Zhang, T. J. Zhu, J. P. Tu and
+X. B. Zhang, Appl. Phys. Lett., 2005, 86, 062111.
+13 Y. Q. Cao, X. B. Zhao, T. J. Zhu, X. B. Zhang and J. P. Tu, Appl.
+Phys. Lett., 2008, 92, 143106.
+14 Y. Ma, Q. Hao, B. Poudel, Y. C. Lan, B. Yu, D. Z. Wang, G. Chen
+and Z. F. Ren, Nano Lett., 2008, 8, 2580.
+15 X. F. Tang, W. J. Xie, H. Li, W. Y. Zhao, Q. J. Zhang and M. Niino,
+Appl. Phys. Lett., 2007, 90, 012102.
+16 W. J. Xie, X. F. Tang, Y. G. Yan, Q. J. Zhang and T. M. Tritt, Appl.
+Phys. Lett., 2009, 94, 102111.
+17 See Electronic Supplementary Information† for details.
+18 C. Yu, T. J. Zhu, R. Z. Shi, Y. Zhang, X. B. Zhao and J. He, Acta
+Mater., 2009, 57, 2757–2764.
+19 J.W.Vandersande,C.Wood,A.ZoltanandD.Whittenberger,inThermal
+Conductivity, ed. D. W. Yarborough, Plenum, New York, 1988, pp. 445.
+20 O. Ben-Yehuda, R. Shuker, Y. Gelbstein, Z. Dashevsky and
+M. P. Dariel, J. Appl. Phys., 2007, 101, 113707.
+21 T. Sakai and J. J. Jonas, Acta Metall., 1984, 32, 189.
+22 Y. Amouyal, S. V. Divinski, L. Klinger and E. Rabkin, Acta Mater.,
+2008, 56, 5500.
+23 J. L. Mi, X. B. Zhao, T. J. Zhu and J. P. Tu, Appl. Phys. Lett., 2008,
+92, 029905.
+This journal is ª The Royal Society of Chemistry 2010
+Energy Environ. Sci., 2010, 3, 1519–1523 | 1523

@@ -1,0 +1,349 @@
+=== PID 147 | 2026 | Mateusz Pindel | 10.1021/acsami.6c14017 | BST_2026_10.1021_acsami.6c14017.pdf (14 pp) ===
+--- [Page 1] ---
+Comparative PECS and LPBF Processing of Bi0.5Sb1.5Te3:
+Beata Dubiel, and Krzysztof T. Wojciechowski*
+stood. In this work, LPBF-produced p-type Bi0.5Sb1.5Te3 was compared with
+The comparison enabled identiﬁcation of the microstructural characteristics governing electrical and thermal transport. In particular,
+the investigated materials exhibited a wide range of preferred orientation (Lotgering factor F ≈0.02−0.20), while maintaining com-
+parable Seebeck coeﬃcients (∼160−175 μV K−1). In contrast, electrical conductivity (720−2200 S cm−1 at 300 K), thermal conduc-
+tivity (0.9−1.5 W m−1 K−1), and consequently the thermoelectric ﬁgure of merit varied strongly with the processing route and
+crystallographic orientation. PECS samples with moderate preferred orientation reached ZT ≈1.1, while LPBF specimens exhibited
+ZT ≈0.4−0.5. The lower LPBF performance reﬂects weaker texture and processing-induced defects, partly related to nonideal powder
+demonstrating higher output power and overall eﬃciency for the PECS samples compared to the LPBF ones. The comparative anal-
+Thermoelectric materials convert thermal energy directly into
+electrical energy through the Seebeck eﬀect and are also widely
+of electrical and thermal transport properties.9
+results from their intrinsically low lattice thermal conduc-
+tivity, favorable electronic band structure, and high carrier
+mobility,10−18 together with mechanical properties suitable for
+originate from an anisotropic crystal structure: Bi2Te3 crystal-
+substantially higher electrical conductivity and carrier mobility
+Several processing techniques, including directional solidiﬁ-
+cation,31,32 hot pressing,17,33 the pulsed electric current sinter-
+additive manufacturing,38 have been employed to control crys-
+--- [Page 2] ---
+a near-single-crystal Lotgering factor of 0.9 in LPBF-processed
+materials have been investigated separately, direct comparisons
+pressure-assisted consolidation and additive manufacturing of
+The resulting ingot was cleaned in an ultrasonic bath using isopro-
+pyl alcohol (IPA) for 5 min. After drying in air, the ingot was manually
+the sample was controlled by sieving to obtain a particle size fraction of
+To enable controlled modiﬁcation of preferred crystallographic orien-
+723 K for 30 min under an axial compressive stress of 45 MPa. The
+ing rates were 100 and 50 K s−1, respectively. The uniaxial pressure
+grains, resulting in a deﬁned preferred orientation relative to the press-
+characterization along directions parallel and perpendicular to the
+pressing axis, allowing evaluation of anisotropic transport properties.
+measurements performed parallel and perpendicular to the PECS
+pressing axis, respectively. For XRD analysis, “pellet” denotes the sur-
+face perpendicular to the pressing axis, whereas “bar” denotes the lon-
+gitudinal surface parallel to the pressing axis. These XRD surface
+designations are therefore distinguished from the transport-direction
+mum power of 200 W). The system enables control of the build plat-
+protective argon atmosphere with controlled oxygen content. All sam-
+beam scanning direction was rotated by 90° between successive layers,
+the accumulation of thermal gradients and residual stresses during
+igate thermal gradients and residual stresses in larger samples, a “chess-
+beam scanning direction was 67° between successive layers. Laser
+parameters are described in Table 2. The as-built samples were
+(BSE) imaging. Crystal orientation and grain size were analyzed using
+--- [Page 3] ---
+epoxy resin with the analyzed surfaces oriented either parallel or per-
+pendicular to the build/pressing direction. The samples were sequen-
+2.5. Measurements of Electrical and Thermal
+The Seebeck coeﬃcient S and electrical conductivity σ were measured
+range of 300−573 K. Hall-eﬀect measurements were carried out using
+0.9 T with an applied current of 100 mA. Thermal diﬀusivity α was
+capacity Cp was estimated using the Dulong−Petit law. To minimize
+Thermal conductivity κ was calculated according to the formula κ =
+amounted to 7% for the Seebeck coeﬃcient, 5% for electrical resistivity,
+and 3% for thermal diﬀusivity. Following commonly adopted practices
+in thermoelectric characterization, the uncertainty of the derived ZT
+strongly anisotropic layered crystal structure, the development
+cantly inﬂuence their transport properties. Figure 1 presents the
+Bragg positions shown in Figure 1. The powder sample exhibits
+ment direction (parallel or perpendicular to the pressing direc-
+(Figure 1a−c). In the powder and additively manufactured sam-
+ples, the (006) peak is clearly visible and exhibits comparable
+directional dependence, appearing highly intense in one mea-
+surement direction and strongly reduced, or nearly absent, in
+preferred crystallographic orientation (Figure 1b). Since the
+are perpendicular to the c-axis and parallel to the quintuple
+layers, its suppression suggests preferential alignment of the lay-
+ered structure relative to the pressing direction. This behavior is
+(Figure 1d), which facilitates grain reorientation under uniaxial
+pressure during PECS. In contrast, the additively manufactured
+that the applied scanning strategies eﬀectively suppress the for-
+planes, the Lotgering method47 was employed using the follow-
+Figure 1. X-ray diﬀraction patterns of Bi0.5Sb1.5Te3. (a) Powder after
+same cylinder: a bar measured on a surface parallel to the pressing axis
+and a pellet measured on a surface perpendicular to the pressing axis.
+der Waals gaps, gives rise to strong crystallographic anisotropy, which
+--- [Page 4] ---
+that the reported Lotgering factors represent the XRD-analyzed
+Table 1 summarizes the Lotgering factor F for all investigated
+basis for comparing their inﬂuence on transport properties.
+processed samples exhibit comparable phase compositions,
+as they govern the local thermal history, including temperature
+(Figure 2).
+a higher density of pores (Figure 2a−c), whereas increasing
+values, the onset of delamination was observed (Figure 2e−h),
+likely associated with increased thermal gradients and residual
+interlayer bonding, while at higher VED, steep thermal gradients
+lated with the VED value. For the lowest VED (Figure 2a−c),
+large pore channels aligned parallel to the build direction were
+porosity is uncommon. However, owing to the low melting tem-
+appeared as cracks parallel to the build platform, most often
+higher thermal gradients and, consequently, elevated stress
+Table 1. Lotgering factor (F) Determined for the
+--- [Page 5] ---
+(Table 2). The selected parameters represented the best com-
+promise between suppression of lack-of-fusion porosity and
+depend on the processing route (Figure 3). The PECS-
+posed of coarse grains elongated perpendicular to the pressing
+direction and regions of ﬁne, equiaxed grains. The equivalent
+Figure 2. Cross-sectional optical micrographs of samples fabricated under diﬀerent processing conditions, together with the corresponding
+Table 2. Optimized LPBF Processing Parameters Selected
+--- [Page 6] ---
+nonuniform grain growth and the formation of oxide-rich
+incomplete chemical homogeneity (Figure 3c). Additionally,
+grain boundaries, particularly in ﬁne-grained areas (Figure 3c).
+Inclusions probably act as barriers and hinder grain growth dur-
+twin boundaries, especially within the ﬁner grains (Figure 3c),
+thermal
+direction
+(Figure 3a,b and Figure S2). SEM, EBSD, and EDS analyses
+indicate heterogeneous but directionally solidiﬁed grain struc-
+tures with pronounced texture anisotropy related to the build-
+ing direction. The 3D-printed samples exhibit a preferred
+processed material (Figure 3). The 3D-2 variant, processed with
+(∼25.5 μm) compared to the 3D-1 variant (∼32 μm)
+derived TC and the XRD-derived Lotgering factor (Table 1),
+methods: the Lotgering factor reﬂects the XRD-analyzed sam-
+lated from EBSD maps acquired over a comparatively small,
+local area (300 × 300 μm). Given the heterogeneous, direction-
+that the absolute diﬀerence in Lotgering factor between these
+was observed, accompanied by the pronounced segregation of
+of the cross sections parallel to BD revealed that most of them
+exhibited an elongated shape, which indicates epitaxial growth
+along the direction of the maximum thermal gradient. The
+complementary SEM-SE imaging was used to conﬁrm that the
+related to high thermal gradients, rapid solidiﬁcation, and resid-
+directional dependence in the measured electrical and thermal
+aﬀect thermoelectric behavior, the local Seebeck coeﬃcient
+Figure 3. SEM images of LPBF samples (a, b) and of the PECS sam-
+--- [Page 7] ---
+Seebeck coeﬃcient across the polished surfaces is shown in
+Figure 4. Associated histograms were ﬁtted using a Gaussian
+distribution function (Figure 4). To quantify spatial uniformity,
+the standard deviation (SD) of the Seebeck coeﬃcient was used
+as a metric. The obtained SD values range from 8 to 19 μV K−1,
+(Figure 4b). This sample was fabricated using a higher laser
+contrast, sample 3D-1 (Figure 4a) exhibits SD values compara-
+(Figure 4c,d), suggesting a similar level of spatial uniformity.
+that materials with comparable thermoelectric properties can be
+were investigated for all samples (Figure 5). For the LPBF sam-
+port measurements to be performed in-plane and thermal
+diﬀusivity measurements along the build direction. The implica-
+dated bulk were measured parallel and perpendicular to the
+pressing axis, allowing direct evaluation of transport anisotropy.
+The Seebeck coeﬃcient shows comparable values for all
+(Figure 5a). A slightly higher value is observed for the PECS
+sample measured parallel to the pressing axis (PECS-∥), reach-
+ing ∼175 μV K−1 at 520 K, while the remaining samples exhibit
+values close to ∼160 μV K−1 at the same temperature. This
+same initial ingot, retain comparable carrier concentration and
+chemical composition. At the same time, a weak anisotropy of
+the Seebeck coeﬃcient can be observed in the PECS-
+In contrast to the Seebeck coeﬃcient, which remains nearly
+graphic orientation and processing route (Figure 5b). This
+indicates that, while carrier concentration is largely preserved,
+charge transport is strongly governed by carrier mobility. For
+the PECS-processed material, a pronounced anisotropy in elec-
+trical conductivity is observed. The highest value, ∼2200 S
+cm−1 at 300 K, is measured in the direction perpendicular to
+the pressing axis, corresponding to transport within the basal
+planes (perpendicular to the c-axis), where carrier mobility is
+intrinsically higher.60 In contrast, the conductivity in the parallel
+direction is reduced to ∼1400 S cm−1, reﬂecting limited carrier
+By comparison, the LPBF-fabricated samples exhibit substan-
+tially lower electrical conductivity, reaching ∼1120 S cm−1 for
+3D-1 and ∼720 S cm−1 for 3D-2 at 300 K. This corresponds
+diﬀerences occur despite comparable Seebeck coeﬃcients, con-
+ﬁrming that the dominant factor is reduced carrier mobility
+rather than variations in carrier concentration.60 The reduced
+electrical conductivity of the LPBF samples can be associated
+aligned microstructure, enabling more eﬃcient carrier transport
+within the basal planes. Electrical conductivity diﬀers by a factor
+of approximately 1.6 between the two measurement directions
+Figure 4. Spatial distribution of the Seebeck coeﬃcient on polished surfaces of LPBF- and PECS-prepared Bi0.5Sb1.5Te3 samples: (a) 3D-1, (b) 3D-
+2, and PECS samples with surfaces perpendicular (c) and parallel (d) to the pressing direction.
+--- [Page 8] ---
+an important role of crystallographic orientation. By compari-
+Lotgering factors (0.02 and 0.04; Table 1) and comparable rel-
+identical Hall carrier concentrations indicate that the lower elec-
+trical conductivity of 3D-2 is primarily associated with its lower
+Hall mobility (Table 3). These observations suggest that texture
+additional room-temperature Hall-eﬀect measurements were
+sured 10 times, and the average Hall carrier concentration was
+used for further analysis. The obtained carrier concentrations
+lie within a relatively narrow range of 7.3−8.8 × 1019 cm−3
+(Table 3), whereas the Hall mobility varies considerably,
+from 59 to 156 cm2 V−1 s−1. The similar Seebeck coeﬃcients
+temperature Hall carrier concentrations reported in Table 3.
+In contrast, the electrical conductivity varies strongly between
+the samples, from approximately 720 S cm−1 for 3D-2 to
+approximately 2200 S cm−1 for PECS-⊥.
+The room-temperature Hall measurements (Table 3) indi-
+cate that these conductivity diﬀerences are primarily associated
+with diﬀerences in Hall mobility rather than large variations in
+Hall carrier concentration. For example, 3D-1 and 3D-2
+exhibit nearly identical carrier concentrations of 7.8 × 1019
+and 7.7 × 1019 cm−3, respectively, while their Hall mobilities
+decrease from 90 to 59 cm2 V−1 s−1, consistent with the cor-
+responding reduction in electrical conductivity from 1120 to
+720 S cm−1. For the PECS material, the Hall mobility
+increases from 120 cm2 V−1 s−1, parallel to the pressing axis,
+to 156 cm2 V−1 s−1, perpendicular to the pressing axis, consis-
+tent with the pronounced anisotropy of electrical conductivity.
+The carrier concentration changes only moderately between
+these directions. These results therefore conﬁrm that carrier
+mobility plays a major role in determining the electrical trans-
+neity, the Hall measurements show that the carrier concentra-
+carrier density. Instead, the pronounced diﬀerences in electrical
+conductivity are mainly associated with changes in carrier
+mobility. In addition to crystallographic orientation, several
+measured Hall mobility should not be interpreted solely as a
+measure of microscopic carrier scattering in these heteroge-
+remains an important direction for future work.
+In contrast to electrical conductivity, thermal conductivity
+(Figure 5c) exhibits a diﬀerent trend, reﬂecting the complex
+ropy is observed, with the lowest value of ∼0.9 W m−1 K−1 at
+420 K measured in the direction parallel to the pressing axis,
+compared to ∼1.5 W m−1 K−1 in the perpendicular direction.
+In contrast, the LPBF samples exhibit intermediate thermal
+conductivity values of ∼1.1 and ∼1.3 W m−1 K−1, which do
+not follow the same directional trend as electrical conductivity.
+This suggests that thermal transport is governed by both
+leading to a reduction in thermal conductivity.55,56 Although
+directional microstructural features may still inﬂuence thermal
+Bi0.5Sb1.5Te3 samples prepared by PECS (two pressing directions)
+and LPBF (3D-1 and 3D-2): (a) Seebeck coeﬃcient, (b) electrical con-
+ductivity, (c) thermal conductivity, and (d) thermoelectric ﬁgure of
+merit ZT.
+Table 3. Room-Temperature Seebeck Coeﬃcient, Hall
+Carrier Concentration, Electrical Conductivity, and Hall
+Mobility of LPBF- and PECS-Processed Bi0.5Sb1.5Te3
+S (μV K−1) nH (1019 cm−3) σ (S cm−1) μH (cm2 V−1 s−1)
+--- [Page 9] ---
+For the PECS samples, the transport coeﬃcients used for ZT
+calculation were measured along the same direction relative to
+the pressing axis using complementary specimen geometries, fol-
+exhibits appreciable transport anisotropy. The specimens mea-
+sured parallel and perpendicular to the pressing axis were cut
+of approximately 1.6 at 300 K. The combined directional varia-
+tions in electrical and thermal transport result in maximum ZT
+values of approximately 1.1 parallel to the pressing axis and 0.8
+perpendicular to it, corresponding to an increase of approxi-
+transport anisotropy even at modest texture levels and support
+may also contribute to the measured anisotropy, and further stud-
+in-plane, whereas thermal diﬀusivity was measured along the
+build direction. Although the low Lotgering factors (F =
+exclude transport anisotropy associated with the directionally
+nitude of the directional eﬀect therefore remains uncertain.
+Accordingly, the calculated LPBF ZT values should be regarded
+with thermal transport along the build direction, rather than as
+direction-resolved ﬁgures of merit. Quantitative comparisons
+in mind. The LPBF samples exhibit lower estimated ZT values
+material. The pronounced anisotropy observed within the
+measurement directions used for electrical and thermal transport
+Overall, the Hall measurements show that the diﬀerences in
+room-temperature electrical conductivity are primarily associ-
+ated with variations in Hall mobility, while the carrier concen-
+tural features jointly inﬂuence charge transport. The directional
+ble transport anisotropy, whereas the LPBF results reﬂect the
+tions, and residual defects. The lower estimated ZT values of
+parisons subject to the diﬀerent measurement directions used
+for electrical and thermal transport.
+printed samples with the highest ZT were analyzed using a
+temperature range of 300-600 K. Considering the higher ZT
+value in the parallel direction to the pressing direction
+(Figure 5d), modeling was carried out for the Bi0.5Sb1.5Te3
+onding temperature dependences of the Seebeck coeﬃcient
+(Figure 5a), electrical conductivity (Figure 5b), and thermal
+conductivity (Figure 5c), which were approximated using poly-
+nomial expressions (Table S3). The output operating parame-
+sample was assumed to be ideally thermally and electrically
+the Seebeck coeﬃcient, electrical conductivity, and thermal con-
+FEM modeling was performed using a physics-controlled tetra-
+0.1 mW cm−2 (Figure S3a) and 0.02% (Figure S3b), respec-
+thermal power was determined from the heat ﬂux distribution
+--- [Page 10] ---
+available in COMSOL Multiphysics. In turn, the input thermal
+increase in the input thermal power due to the enhancement
+PECS-∥and 3D-1 samples are presented in Figure 6. The tem-
+The maximum open-circuit voltage (Figure 6a) of the PECS-∥
+(Uoc = 45 mV) due to its higher Seebeck coeﬃcient
+(Figure 5a). The higher electrical conductivity of the PECS-
+fabricated sample (Figure 5b) results in a lower internal resis-
+tance (Rint = 2.1 mΩ in Figure 6b) and, consequently, a higher
+current density (j = 15.1 A cm−2 in Figure 6c) compared with
+density (Figure 6d) of the Bi0.5Sb1.5Te3 thermoelectric sample
+fabricated via the PECS technique (pmax = 368 mW cm−2 com-
+pared with pmax = 239 mW cm−2 for the 3D-1 TE sample).
+In turn, the input heat ﬂux (Figure 6e) required to provide
+sample), which is primarily attributed to its higher thermal con-
+ductivity (Figure 5c).
+Finally, the calculated energy conversion eﬃciency (Figure 6f)
+PECS-∥sample is caused by the higher ZT parameter
+(Figure 5d) achieved via the PECS technique compared with
+and 12 mm-thick TE samples (Figure 6a).
+power density to 1435 mW cm−2 (Figure S12c), while the input
+of the 12 mm-high TE sample (Figure 6f). This demonstrates
+the predicted conversion eﬃciency or its comparison between
+Figure 6. (a) Open-circuit voltage, (b) internal resistance, (c) current density, (d) output electrical power density, (e) input heat ﬂux, and (f) energy
+--- [Page 11] ---
+the four-probe method, whereas the input thermal power was
+sample are presented as data points in Figure 6. The experimen-
+tally obtained open-circuit voltage (Figure 6a), internal resis-
+tance (Figure 6b), current density (Figure 6c), and power
+density (Figure 6d) are in close agreement with the numerical
+the case of the input thermal power, the observed deviation
+between the numerical and experimental results (Figure 6e) is
+by the numerical model (Figure 6f).
+Seebeck coeﬃcient, electrical conductivity, and thermal conduc-
+Figure 6f), supporting the reliability of the simulated eﬃciency
+(235.0 ± 10.0) mW·cm−2, whereas the energy conversion eﬃ-
+used here provided control of the texture, ranging from weak
+PECS-fabricated samples exhibited pronounced anisotropy,
+with superior performance in the direction parallel to the press-
+ing axis, reaching a maximum ZT of ∼1.1. This enhancement
+Seebeck coeﬃcient and reduced thermal conductivity associated
+lower estimated ZT values (∼0.4−0.5). Their transport proper-
+diﬀerences. The superior Seebeck coeﬃcient and conductivity
+power density than the LPBF counterpart (368 vs 239 mW
+thermal conductivity. Taken together, the measured transport
+structural features. The pronounced directional dependence
+parameter, the direct PECS−LPBF comparison establishes a
+--- [Page 12] ---
+Krzysztof T. Wojciechowski −Thermoelectric Research
+Z.; He, J. Suppressing Bipolar Eﬀect to Broadening the Optimum Range
+Suppression of Bipolar Eﬀect and Lattice Thermal Conductivity
+Pressing. Mater. Lett. 2026, 403, No. 139486.
+--- [Page 13] ---
+Press: Boca Raton, FL, 2016; pp 39−94.
+Ultralow Lattice Thermal Conductivity and Improved Thermoelectric
+Advances and Challenges of Bi2Te3: Exploring the Intersection of
+Strain on Anisotropic Thermoelectric Transport in Bi2Te3 and Sb2Te3.
+Q. Thermoelectric Properties of Bi2Te3-Based Prepared by Directional
+Behaviour of Directionally Solidiﬁed Bi2Te3−Ga2Te3 Eutectic Alloy. J.
+Pressing of Bi2Te3-Based Thermoelectric Materials. Mater. Sci.
+Control in Metal-Based Additive Manufacturing. J. Manuf. Sci. Eng.
+Thermal Diﬀusivity, Speciﬁc Heat, and Thermal Conductivity. J.
+(47) Lotgering, F. K. Topotactical Reactions with Ferrimagnetic
+Zhang, H.; Zhang, Q.; Suwardi, A.; Zheng, Y. Cold-Sintered Bi2Te3-
+--- [Page 14] ---
+Anisotropic
+Alloys via Suppressing Intrinsic Excitation. ACS Appl. Mater. Interfaces
+Suppressed
+(60) Grin, Y. Inhomogeneity and Anisotropy of Chemical Bonding

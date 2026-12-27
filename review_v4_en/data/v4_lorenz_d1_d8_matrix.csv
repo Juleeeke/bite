@@ -1,0 +1,9 @@
+denom,description,N,pass_common,pass_full_asym_band,pass_directed_asym,pass_mc_scenF,pass_joint
+D1,All transport-complete pairs,51,21,18,19,20,19
+D2,RT-compliant (295-305 K) transport-complete,46,19,17,18,18,18
+D3,Author-claimed kappa_L reduction,38,20,17,18,19,18
+D4,SPB baseline drop >= 15%,28,21,18,19,20,19
+D5,RT-compliant + SPB drop >= 15%,25,19,17,18,18,18
+D6,Co-directional (Tier 1-2) + SPB drop >= 15%,17,10,9,10,10,10
+D7,Tier 1 strict + RT-compliant + SPB drop >= 15%,10,4,3,4,4,4
+D8,Tier 3 (axis unreported) + SPB drop >= 15%,11,11,9,9,10,9

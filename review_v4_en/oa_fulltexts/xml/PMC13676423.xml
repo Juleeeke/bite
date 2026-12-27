@@ -1,0 +1,1404 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="anie74495" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Angew Chem Int Ed Engl</journal-id><journal-id journal-id-type="iso-abbrev">Angew Chem Int Ed Engl</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0370543</journal-id><journal-id journal-id-type="publisher-id">ANIE</journal-id><journal-title-group><journal-title>Angewandte Chemie (International Ed. in English)</journal-title></journal-title-group><issn pub-type="ppub">1433-7851</issn><issn pub-type="epub">1521-3773</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13676423</article-id><article-id pub-id-type="pmcid-ver">PMC13676423.1</article-id><article-id pub-id-type="pmcaid">13676423</article-id><article-id pub-id-type="pmcaiid">13676423</article-id><article-id pub-id-type="pmid">42665950</article-id><article-id pub-id-type="doi">10.1002/anie.9935383</article-id><article-id pub-id-type="publisher-id">ANIE74495</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Magnesium‐Retention Assisted Synthesis of High‐Performance Zintl Thermoelectrics</article-title></title-group><contrib-group><contrib id="anie74495-cr-0001" contrib-type="author"><name name-style="western"><surname>Hu</surname><given-names initials="B">Boxuan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3099-5518</contrib-id><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie74495-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Shi</surname><given-names initials="XL">Xiao‐Lei</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0905-2547</contrib-id><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>xiaolei.shi@qut.edu.au</email></address></contrib><contrib id="anie74495-cr-0003" contrib-type="author"><name name-style="western"><surname>Cao</surname><given-names initials="T">Tianyi</given-names></name><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie74495-cr-0004" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="N">Nanhai</given-names></name><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie74495-cr-0005" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="C">Chao</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5309-8484</contrib-id><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie74495-cr-0006" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="S">Sen</given-names></name><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie74495-cr-0007" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="S">Siqi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5723-8314</contrib-id><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie74495-cr-0008" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="M">Meng</given-names></name><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie74495-cr-0009" contrib-type="author"><name name-style="western"><surname>Golberg</surname><given-names initials="D">Dmitri</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2298-6539</contrib-id><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie74495-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Chen</surname><given-names initials="ZG">Zhi‐Gang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9309-7993</contrib-id><xref rid="anie74495-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>zhigang.chen@qut.edu.au</email></address></contrib></contrib-group><aff id="anie74495-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">ARC Research Hub in Zero‐emission Power Generation for Carbon Neutrality, Centre for Materials Science, and School of Chemistry and Physics</named-content>
+<institution>Queensland University of Technology</institution>
+<city>Brisbane</city>
+<named-content content-type="country-part">Queensland</named-content>
+<country country="AU">Australia</country>
+</aff><pub-date pub-type="epub"><day>28</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><day>19</day><month>10</month><year>2026</year></pub-date><volume>65</volume><issue seq="830">43</issue><issue-id pub-id-type="pmc-issue-id">523580</issue-id><issue-id pub-id-type="doi">10.1002/anie.v65.43</issue-id><elocation-id>e9935383</elocation-id><history>
+<date date-type="rev-recd"><day>31</day><month>7</month><year>2026</year></date>
+<date date-type="received"><day>16</day><month>5</month><year>2026</year></date>
+<date date-type="accepted"><day>20</day><month>8</month><year>2026</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>17</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>18</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-25 10:42:00.040"><day>25</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Angewandte Chemie International Edition</italic> published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ANIE-65-e9935383.pdf"><?pdf-name ANIE-65-e9935383.pdf?><?pdf-size 9670028?><?pdf-md5 94dafa41be6910f12a45d567611650e1?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:91e2/13676423/94dafa41be69/ANIE-65-e9935383.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ANIE-65-e9935383.pdf"/><abstract><title>ABSTRACT</title><p>For decades, performance optimization of Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based thermoelectric materials has mainly relied on doping and alloying strategies, while the influence of synthesis‐process innovation on thermoelectric mechanisms and properties has remained largely unexplored. Here, we develop a magnesium‐retention assisted synthesis (MRAS) strategy that stabilizes Mg through a sacrificial Mg reservoir and an inert‐gas‐regulated melting environment, effectively suppressing Mg volatilization and chemical instability during high‐temperature synthesis. MRAS enables scalable fabrication of phase‐pure, compositionally uniform Mg‐based alloys without costly tantalum encapsulation. The resulting Mg‐rich Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> features interconnected Mg‐rich regions and multiscale defects that synergistically promote electrical transport and suppress lattice thermal conductivity, delivering an ultrahigh power factor of 41.7 µW cm<sup>−1</sup> K<sup>−2</sup>, a <italic toggle="yes">ZT</italic> of 1.2 ± 0.1 at 323 K, and a peak <italic toggle="yes">ZT</italic> of 1.8 ± 0.1 at 523 K. MRAS is also compatible with conventional compositional engineering: Ba doping at the Mg site further reduces thermal conductivity through point‐defect scattering while largely preserving the power factor, yielding a <italic toggle="yes">ZT</italic> around 1.9 ± 0.1 at 523 K in Mg<sub>3.144</sub>Ba<sub>0.006</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub>. Moreover, successful extension to MgCu<sub>2</sub> and MgAgSb highlights the broad applicability of MRAS as a scalable synthesis platform for high‐performance Mg‐based materials.</p></abstract><abstract id="anie74495-abs-0001" abstract-type="graphical"><p>Mg volatilization and chemical instability during high‐temperature synthesis hinder the scalable fabrication of Mg‐based thermoelectrics. Here, a magnesium‐retention assisted synthesis (MRAS) strategy stabilizes Mg using a sacrificial Mg reservoir and an inert‐gas‐regulated melting environment. The resulting Mg<sub>3.144</sub>Ba<sub>0.006</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> compound delivers a <italic toggle="yes">ZT</italic> value of around 1.9 ± 0.1 at 523 K.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ANIE-65-e9935383-g004.webp"><?image-name ANIE-65-e9935383-g004.webp?><?image-size 23356?><?image-md5 85eb713d04be83962e6a7d47e470fd84?><?image-image-server-status NEVER_LOAD?><?image-original-height 280?><?image-original-width 400?><?image-scaled-height 280?><?image-scaled-width 400?><?image-cloudpmc-urn urn:cdn:blobs/91e2/13676423/85eb713d04be/ANIE-65-e9935383-g004.webp?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="anie74495-kwd-0001">bulk</kwd><kwd id="anie74495-kwd-0002">device</kwd><kwd id="anie74495-kwd-0003">magnesium</kwd><kwd id="anie74495-kwd-0004">synthesis</kwd><kwd id="anie74495-kwd-0005">thermoelectric</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Australian Research Council</institution><institution-id institution-id-type="doi">10.13039/501100000923</institution-id></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>HBIS‐UQ Innovation Centre for Sustainable Steel project</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>QUT Capacity Building Professor Program</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><page-count count="15"/><word-count count="10285"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>19 October 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:17.10.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="anie74495-sec-0010"><label>1</label><title>Introduction</title><p>Thermoelectric modules, which enable the direct and reversible conversion between electrical and thermal energy, have emerged as one of the most promising carbon‐free energy technologies [<xref rid="anie74495-bib-0001" ref-type="bibr">1</xref>, <xref rid="anie74495-bib-0002" ref-type="bibr">2</xref>, <xref rid="anie74495-bib-0003" ref-type="bibr">3</xref>, <xref rid="anie74495-bib-0004" ref-type="bibr">4</xref>]. Their dual capabilities in both refrigeration and power generation offer substantial commercial potential [<xref rid="anie74495-bib-0005" ref-type="bibr">5</xref>, <xref rid="anie74495-bib-0006" ref-type="bibr">6</xref>]. In 2023, the global thermoelectric module market was valued at 539.3 million USD and is projected to grow at a compound annual growth rate of 13.5%, reaching 1.6166 billion USD by 2032 [<xref rid="anie74495-bib-0007" ref-type="bibr">7</xref>]. Currently, the commercialization of thermoelectric modules is still at an early stage and is largely concentrated on thermal management applications, where module cooling performance is predominantly dictated by the intrinsic properties of the constituent thermoelectric materials [<xref rid="anie74495-bib-0008" ref-type="bibr">8</xref>]. The efficiency of a thermoelectric material is commonly assessed by the dimensionless figure of merit, <italic toggle="yes">ZT</italic> = <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σT</italic>/<italic toggle="yes">κ</italic>, where <italic toggle="yes">S</italic> is the Seebeck coefficient, <italic toggle="yes">σ</italic> is the electrical conductivity, <italic toggle="yes">T</italic> is the absolute temperature, and <italic toggle="yes">κ</italic> is the total thermal conductivity [<xref rid="anie74495-bib-0007" ref-type="bibr">7</xref>]. The term <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> represents the power factor, while <italic toggle="yes">κ</italic> comprises both the electronic (<italic toggle="yes">κ</italic>
+<sub>e</sub>) and the lattice (<italic toggle="yes">κ</italic>
+<sub>l</sub>) contributions [<xref rid="anie74495-bib-0007" ref-type="bibr">7</xref>]. In general, thermoelectric materials are semiconductors whose bandgap determines their intrinsic <italic toggle="yes">S</italic> [<xref rid="anie74495-bib-0009" ref-type="bibr">9</xref>]. Through appropriate strategies such as doping or alloying, the electronic structure can be further tailored (i.e., via band engineering) to adjust the carrier concentration (<italic toggle="yes">n</italic>) and thereby optimize the <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> [<xref rid="anie74495-bib-0010" ref-type="bibr">10</xref>]. At the same time, introducing various micro‐ and nanoscale defects helps scatter phonons of different wavelengths, significantly reducing the <italic toggle="yes">κ</italic>
+<sub>l</sub> [<xref rid="anie74495-bib-0011" ref-type="bibr">11</xref>]. However, this approach often simultaneously scatters charge carriers, leading to reductions in the carrier mobility (<italic toggle="yes">μ</italic>), <italic toggle="yes">σ</italic>, and <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> [<xref rid="anie74495-bib-0012" ref-type="bibr">12</xref>]. Consequently, achieving overall performance optimization in thermoelectric materials has always been highly challenging.</p><p>Over the past decade, substantial progress has been made in mid‐ to high‐temperature thermoelectric materials, such as lead chalcogenides [<xref rid="anie74495-bib-0013" ref-type="bibr">13</xref>, <xref rid="anie74495-bib-0014" ref-type="bibr">14</xref>], tin selenide [<xref rid="anie74495-bib-0015" ref-type="bibr">15</xref>], half‐Heusler alloys [<xref rid="anie74495-bib-0016" ref-type="bibr">16</xref>], and germanium telluride [<xref rid="anie74495-bib-0017" ref-type="bibr">17</xref>], all of which exhibit high <italic toggle="yes">ZT</italic> values within their optimal operating ranges. In contrast, advancements in near‐room‐temperature thermoelectric materials have remained comparatively limited [<xref rid="anie74495-bib-0018" ref-type="bibr">18</xref>]. Bi<sub>2</sub>Te<sub>3</sub>‐based systems have long dominated this temperature window but suffer from strong crystallographic anisotropy, and the high cost of tellurium significantly restricts their scalability [<xref rid="anie74495-bib-0019" ref-type="bibr">19</xref>]. Although silver‐based chalcogenides such as Ag<sub>2</sub>Se show promising near‐room‐temperature thermoelectric potential [<xref rid="anie74495-bib-0020" ref-type="bibr">20</xref>], their inherently low <italic toggle="yes">S</italic> and limited doping strategies make it difficult to effectively tune their thermoelectric properties [<xref rid="anie74495-bib-0021" ref-type="bibr">21</xref>]. Moreover, phase transitions and selenium volatilization at intermediate to high temperatures further hinder their practical applications [<xref rid="anie74495-bib-0022" ref-type="bibr">22</xref>]. Therefore, the development of high‐performance, low‐cost thermoelectric materials capable of operating near room temperature is crucial for expanding the commercial viability and large‐scale deployment of thermoelectric technologies.</p><p>Both Mg<sub>3</sub>Bi<sub>2</sub> and Mg<sub>3</sub>Sb<sub>2</sub> are prototypical Zintl phases, and by tuning the relative Sb/Bi ratio, a continuous solid solution Mg<sub>3</sub>(Bi, Sb)<sub>2</sub> can be formed, enabling excellent thermoelectric performance over a wide <italic toggle="yes">T</italic>‐range [<xref rid="anie74495-bib-0023" ref-type="bibr">23</xref>]. These Zintl alloys are non‐toxic and low‐cost, and their characteristic layered [Mg<sub>2</sub>(Sb, Bi)<sub>2</sub>]<sup>2−</sup> framework, featuring mixed ionic‐covalent bonding, gives rise to favorable electronic transport properties as well as intrinsically low <italic toggle="yes">κ</italic>
+<sub>l</sub> [<xref rid="anie74495-bib-0007" ref-type="bibr">7</xref>]. By controlling stoichiometry and introducing suitable dopants, n‐type conduction can be effectively induced, while Bi‐rich Mg<sub>3</sub>(Bi, Sb)<sub>2</sub> compositions generally exhibit superior near‐room‐temperature thermoelectric performance [<xref rid="anie74495-bib-0024" ref-type="bibr">24</xref>]. Among various dopants, Te is one of the most widely adopted for anion‐site substitution at Sb/Bi sites. Each Te atom contributes an additional electron to the conduction band, thereby enhancing <italic toggle="yes">σ</italic> and stabilizing n‐type transport [<xref rid="anie74495-bib-0008" ref-type="bibr">8</xref>, <xref rid="anie74495-bib-0025" ref-type="bibr">25</xref>, <xref rid="anie74495-bib-0026" ref-type="bibr">26</xref>, <xref rid="anie74495-bib-0027" ref-type="bibr">27</xref>, <xref rid="anie74495-bib-0028" ref-type="bibr">28</xref>]. The effectiveness of Te doping is closely linked to Mg defect chemistry, because Mg vacancies can compensate donor‐induced electrons and reduce <italic toggle="yes">n</italic>. Therefore, controlling Mg‐related defect chemistry is essential for maximizing electron donation and maintaining favorable electrical transport. Additionally, excess Mg is typically added during synthesis to achieve and maintain n‐type semiconducting behavior [<xref rid="anie74495-bib-0029" ref-type="bibr">29</xref>]. However, Mg volatilizes severely at high temperatures, leading to substantial Mg loss, inaccurate compositions, and consequently unstable thermoelectric properties [<xref rid="anie74495-bib-0029" ref-type="bibr">29</xref>]. This volatilization also compromises the reliability and effectiveness of strategies aimed at enhancing thermoelectric performance. In recent years, improved approaches, such as compensating Mg vacancies (V<sub>Mg</sub>) with excess Mg, developing rapid spark plasma sintering (SPS) processing, and employing defect engineering (for example, introducing V<sub>Bi</sub> to regulate V<sub>Mg</sub> behavior), have shown partial success in mitigating Mg loss [<xref rid="anie74495-bib-0007" ref-type="bibr">7</xref>]. Nevertheless, none of these methods fully resolve the problem. Beyond direct regulation of the Mg stoichiometry, recent studies have achieved substantial performance enhancement in polycrystalline Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based materials through transition‐metal incorporation and interface engineering. Depending on their chemical affinity, site preference, and processing conditions, transition‐metal species may occupy interstitial sites [<xref rid="anie74495-bib-0030" ref-type="bibr">30</xref>] or segregate and precipitate at grain boundaries, thereby modifying the local grain‐boundary chemistry and promoting microstructural evolution. These effects may enhance <italic toggle="yes">σ</italic> and <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> [<xref rid="anie74495-bib-0031" ref-type="bibr">31</xref>, <xref rid="anie74495-bib-0032" ref-type="bibr">32</xref>, <xref rid="anie74495-bib-0033" ref-type="bibr">33</xref>]. Nevertheless, these strategies do not address the root cause of compositional uncertainty: Mg loss during precursor preparation. Specifically, the fundamental challenge arises because, in most studies, the initial powders used to synthesize polycrystalline Mg<sub>3</sub>(Bi, Sb)<sub>2</sub> are prepared by high‐energy ball milling (mechanical alloying) [<xref rid="anie74495-bib-0023" ref-type="bibr">23</xref>]. Traditional melting routes are avoided precisely because they induce severe Mg volatilization. However, ball milling inevitably produces powders with inaccurate compositions, containing significant amounts of unreacted elemental species (Mg, Sb, Bi) and oxide impurities [<xref rid="anie74495-bib-0034" ref-type="bibr">34</xref>]. These inclusions cannot be completely eliminated during subsequent SPS consolidation or annealing, resulting in unstable thermoelectric behavior and obscuring trends in performance improvement. Such compositional and structural inconsistencies severely compromise the accuracy and effectiveness of thermoelectric optimization strategies. Therefore, the development of a revolutionary synthesis strategy for producing high‐quality initial powders is of critical importance.</p></sec><sec id="anie74495-sec-0020"><label>2</label><title>Results and Discussion</title><p>As discussed above, the development of Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based thermoelectric materials remains severely constrained by the high chemical reactivity and strong evaporation tendency of Mg at elevated temperatures. However, current synthesis approaches predominantly rely on high‐energy ball milling of Mg powders or high‐cost tantalum‐tube melting, both of which hinder the scalable fabrication of compositionally uniform, high‐performance bulk materials. To overcome these challenges, we fundamentally redesigned the conventional melting route and developed a magnesium‐retention assisted synthesis (MRAS) process, in which melting is carried out under an inert‐gas‐protected and Mg‐vapor‐saturated environment to effectively suppress Mg evaporation. As schematically illustrated in Figure <xref rid="anie74495-fig-0001" ref-type="fig">1a</xref>, the MRAS configuration combines precursor melting in an open tube‐furnace system with a spatially separated sacrificial Mg reservoir. The atomic illustrations and Mg‐escape symbols are schematic and represent the overall competition between Mg loss and external vapor‐phase compensation rather than site‐specific evaporation from a particular Mg sublattice.</p><fig position="float" fig-type="FIGURE" id="anie74495-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Introduction to Mg<sub>3</sub>(Bi, Sb)<sub>2</sub> synthesized via the Magnesium‐Retention Assisted Synthesis (MRAS) process. (a) Phenomenological illustration of Mg loss and vapor‐phase compensation during the MRAS process, together with the semi‐quantitative evolution of the effective Mg‐retention fraction (<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline"><mml:mrow><mml:msubsup><mml:mi>M</mml:mi><mml:mi>Mg</mml:mi><mml:mo>∗</mml:mo></mml:msubsup></mml:mrow></mml:math>) as a function of the effective compensation factor (<italic toggle="yes">f</italic>). (b) Comparison of the near‐room‐temperature power factor (<italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic>) and <italic toggle="yes">ZT</italic> values of recently reported Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based thermoelectric materials with those of the MRAS‐synthesized Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> sample [<xref rid="anie74495-bib-0008" ref-type="bibr">8</xref>, <xref rid="anie74495-bib-0036" ref-type="bibr">36</xref>, <xref rid="anie74495-bib-0038" ref-type="bibr">38</xref>, <xref rid="anie74495-bib-0046" ref-type="bibr">46</xref>, <xref rid="anie74495-bib-0049" ref-type="bibr">49</xref>, <xref rid="anie74495-bib-0054" ref-type="bibr">54</xref>, <xref rid="anie74495-bib-0055" ref-type="bibr">55</xref>, <xref rid="anie74495-bib-0056" ref-type="bibr">56</xref>, <xref rid="anie74495-bib-0057" ref-type="bibr">57</xref>, <xref rid="anie74495-bib-0071" ref-type="bibr">71</xref>]. (c) Semi‐quantitative comparison of the normalized near‐room‐temperature <italic toggle="yes">ZT</italic>‐to‐high‐purity‐raw‐material‐cost indicator of the MRAS‐derived Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based composition with representative thermoelectric systems, including SnSe, Cu<sub>2</sub>Se, Bi<sub>2</sub>Te<sub>3</sub>, MgAgSb, PbTe, GeTe, BiSbTe<sub>3</sub>, and Ag<sub>2</sub>Se [<xref rid="anie74495-bib-0068" ref-type="bibr">68</xref>, <xref rid="anie74495-bib-0072" ref-type="bibr">72</xref>, <xref rid="anie74495-bib-0073" ref-type="bibr">73</xref>, <xref rid="anie74495-bib-0074" ref-type="bibr">74</xref>, <xref rid="anie74495-bib-0075" ref-type="bibr">75</xref>, <xref rid="anie74495-bib-0076" ref-type="bibr">76</xref>, <xref rid="anie74495-bib-0077" ref-type="bibr">77</xref>, <xref rid="anie74495-bib-0078" ref-type="bibr">78</xref>].</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ANIE-65-e9935383-g003.webp"><?image-name ANIE-65-e9935383-g003.webp?><?image-size 55996?><?image-md5 4833f3a32b19ad80215b1c1f07a7da3c?><?image-image-server-status NEVER_LOAD?><?image-original-height 694?><?image-original-width 600?><?image-scaled-height 694?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/91e2/13676423/4833f3a32b19/ANIE-65-e9935383-g003.webp?><?thumb-name ANIE-65-e9935383-g003.gif?><?thumb-size 14422?><?thumb-md5 bb0dd4f0cc23d08c0b2587957a80ade1?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 200?><?thumb-scaled-width 173?><?thumb-cloudpmc-urn urn:cdn:blobs/91e2/13676423/bb0dd4f0cc23/ANIE-65-e9935383-g003.gif?></graphic></fig><p>Vapor‐phase compensation and Mg‐rich processing have previously been employed to reduce Mg loss and suppress Mg‐vacancy formation in Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based materials [<xref rid="anie74495-bib-0035" ref-type="bibr">35</xref>]. For example, Wood et al. applied a Mg‐vapor annealing treatment to pre‐consolidated specimens to compensate for Mg loss, preserve n‐type conduction characteristics, promote grain growth, and alleviate resistive grain‐boundary effects [<xref rid="anie74495-bib-0035" ref-type="bibr">35</xref>]. The distinction of MRAS lies instead in applying this established compensation principle during prolonged precursor melting and compound formation, integrating a spatially separated sacrificial Mg reservoir with an inert‐gas‐controlled open tube‐furnace environment, followed by short‐duration SPS. This configuration allows the sacrificial Mg supply and the precursor composition to be adjusted independently, providing a practical means of regulating the Mg‐vapor environment without directly increasing the nominal Mg content of the precursor mixture.</p><p>To understand the Mg‐retention behavior enabled by this configuration, we established a semi‐quantitative framework. Within this framework, the competition between Mg vapor loss and external Mg compensation was analyzed to elucidate the physical origin of Mg retention during the MRAS process. It should be noted that the present analysis is intended to describe the overall Mg‐retention behavior under the investigated processing conditions. Several parameters, including Mg retention fraction (<italic toggle="yes">M</italic>*<sub>Mg</sub>) and compensation factor (<italic toggle="yes">f</italic>), were estimated from experimentally observed Mg‐loss and compositional trends in combination with simplified mass‐balance considerations. Representative semi‐quantitative parameters describing the Mg‐retention behavior within the MRAS framework are summarized in Table <xref rid="anie74495-supinfo-0001" ref-type="">S1</xref>. This model qualitatively describes the dependence of the effective <italic toggle="yes">M</italic>*<sub>Mg</sub> on the <italic toggle="yes">f</italic>. Under low or negligible compensation conditions, Mg evaporation dominates owing to the open tube‐furnace environment and continuous Ar gas flow, leading to substantial Mg loss before complete compound formation. In contrast, at higher <italic toggle="yes">f</italic> values, rapid vaporization of Mg from the sacrificial crucible progressively enriches the local Mg vapor atmosphere, thereby suppressing net Mg evaporation and enhancing the effective Mg retention. Importantly, the experimentally measured Mg‐loss trends for samples prepared with and without the Mg‐saturated sacrificial strategy are in reasonable agreement with the predicted model behavior, supporting the proposed Mg‐retention‐assisted synthesis framework. Within the compensation range relevant to the MRAS process, the effective Mg retention can be maintained at relatively high levels, thereby enabling the synthesis of phase‐pure Mg‐based materials with excellent thermoelectric performance.</p><p>Guided by this semi‐quantitative understanding, the MRAS process was implemented by melting the precursor mixture in a graphite crucible inside a tube furnace, accompanied by a dedicated sacrificial Mg crucible that continuously compensates for Mg vapor loss, as schematically illustrated in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S1</xref>. Importantly, the MRAS method eliminates the need for costly tantalum encapsulation, thereby substantially reducing synthesis cost and simplifying processing. As a result, Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based thermoelectric materials synthesized via the MRAS process exhibit a promising combination of high thermoelectric performance, relatively low raw‐material cost, simplified processing, and strong scalability potential compared with conventional Mg<sub>3</sub>(Bi, Sb)<sub>2</sub> synthesis routes and representative near‐room‐temperature thermoelectric systems such as Bi<sub>2</sub>Te<sub>3</sub> and Ag<sub>2</sub>Se [<xref rid="anie74495-bib-0006" ref-type="bibr">6</xref>, <xref rid="anie74495-bib-0008" ref-type="bibr">8</xref>, <xref rid="anie74495-bib-0021" ref-type="bibr">21</xref>, <xref rid="anie74495-bib-0024" ref-type="bibr">24</xref>, <xref rid="anie74495-bib-0031" ref-type="bibr">31</xref>, <xref rid="anie74495-bib-0033" ref-type="bibr">33</xref>, <xref rid="anie74495-bib-0034" ref-type="bibr">34</xref>, <xref rid="anie74495-bib-0036" ref-type="bibr">36</xref>, <xref rid="anie74495-bib-0037" ref-type="bibr">37</xref>, <xref rid="anie74495-bib-0038" ref-type="bibr">38</xref>, <xref rid="anie74495-bib-0039" ref-type="bibr">39</xref>, <xref rid="anie74495-bib-0040" ref-type="bibr">40</xref>, <xref rid="anie74495-bib-0041" ref-type="bibr">41</xref>, <xref rid="anie74495-bib-0042" ref-type="bibr">42</xref>, <xref rid="anie74495-bib-0043" ref-type="bibr">43</xref>, <xref rid="anie74495-bib-0044" ref-type="bibr">44</xref>, <xref rid="anie74495-bib-0045" ref-type="bibr">45</xref>, <xref rid="anie74495-bib-0046" ref-type="bibr">46</xref>, <xref rid="anie74495-bib-0047" ref-type="bibr">47</xref>, <xref rid="anie74495-bib-0048" ref-type="bibr">48</xref>, <xref rid="anie74495-bib-0049" ref-type="bibr">49</xref>, <xref rid="anie74495-bib-0050" ref-type="bibr">50</xref>, <xref rid="anie74495-bib-0051" ref-type="bibr">51</xref>, <xref rid="anie74495-bib-0052" ref-type="bibr">52</xref>, <xref rid="anie74495-bib-0053" ref-type="bibr">53</xref>, <xref rid="anie74495-bib-0054" ref-type="bibr">54</xref>, <xref rid="anie74495-bib-0055" ref-type="bibr">55</xref>, <xref rid="anie74495-bib-0056" ref-type="bibr">56</xref>, <xref rid="anie74495-bib-0057" ref-type="bibr">57</xref>, <xref rid="anie74495-bib-0058" ref-type="bibr">58</xref>, <xref rid="anie74495-bib-0059" ref-type="bibr">59</xref>, <xref rid="anie74495-bib-0060" ref-type="bibr">60</xref>, <xref rid="anie74495-bib-0061" ref-type="bibr">61</xref>, <xref rid="anie74495-bib-0062" ref-type="bibr">62</xref>, <xref rid="anie74495-bib-0063" ref-type="bibr">63</xref>, <xref rid="anie74495-bib-0064" ref-type="bibr">64</xref>, <xref rid="anie74495-bib-0065" ref-type="bibr">65</xref>, <xref rid="anie74495-bib-0066" ref-type="bibr">66</xref>, <xref rid="anie74495-bib-0067" ref-type="bibr">67</xref>, <xref rid="anie74495-bib-0068" ref-type="bibr">68</xref>, <xref rid="anie74495-bib-0069" ref-type="bibr">69</xref>, <xref rid="anie74495-bib-0070" ref-type="bibr">70</xref>]. Using MRAS, we successfully synthesized an n‐type Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based bulk material with clear scalability, achieving a <italic toggle="yes">ZT</italic> of ∼1.2 ± 0.1 at 323 K, surpassing the performance of samples produced by tantalum‐tube melting or high‐energy ball‐milling techniques (Figure <xref rid="anie74495-fig-0001" ref-type="fig">1b</xref> and Figure <xref rid="anie74495-supinfo-0001" ref-type="">S2</xref>) [<xref rid="anie74495-bib-0008" ref-type="bibr">8</xref>, <xref rid="anie74495-bib-0024" ref-type="bibr">24</xref>, <xref rid="anie74495-bib-0031" ref-type="bibr">31</xref>, <xref rid="anie74495-bib-0033" ref-type="bibr">33</xref>, <xref rid="anie74495-bib-0034" ref-type="bibr">34</xref>, <xref rid="anie74495-bib-0036" ref-type="bibr">36</xref>, <xref rid="anie74495-bib-0037" ref-type="bibr">37</xref>, <xref rid="anie74495-bib-0038" ref-type="bibr">38</xref>, <xref rid="anie74495-bib-0039" ref-type="bibr">39</xref>, <xref rid="anie74495-bib-0040" ref-type="bibr">40</xref>, <xref rid="anie74495-bib-0041" ref-type="bibr">41</xref>, <xref rid="anie74495-bib-0042" ref-type="bibr">42</xref>, <xref rid="anie74495-bib-0043" ref-type="bibr">43</xref>, <xref rid="anie74495-bib-0044" ref-type="bibr">44</xref>, <xref rid="anie74495-bib-0045" ref-type="bibr">45</xref>, <xref rid="anie74495-bib-0046" ref-type="bibr">46</xref>, <xref rid="anie74495-bib-0047" ref-type="bibr">47</xref>, <xref rid="anie74495-bib-0048" ref-type="bibr">48</xref>, <xref rid="anie74495-bib-0049" ref-type="bibr">49</xref>, <xref rid="anie74495-bib-0050" ref-type="bibr">50</xref>, <xref rid="anie74495-bib-0051" ref-type="bibr">51</xref>, <xref rid="anie74495-bib-0052" ref-type="bibr">52</xref>, <xref rid="anie74495-bib-0053" ref-type="bibr">53</xref>, <xref rid="anie74495-bib-0054" ref-type="bibr">54</xref>, <xref rid="anie74495-bib-0055" ref-type="bibr">55</xref>, <xref rid="anie74495-bib-0056" ref-type="bibr">56</xref>, <xref rid="anie74495-bib-0057" ref-type="bibr">57</xref>, <xref rid="anie74495-bib-0058" ref-type="bibr">58</xref>, <xref rid="anie74495-bib-0059" ref-type="bibr">59</xref>, <xref rid="anie74495-bib-0060" ref-type="bibr">60</xref>, <xref rid="anie74495-bib-0061" ref-type="bibr">61</xref>, <xref rid="anie74495-bib-0062" ref-type="bibr">62</xref>, <xref rid="anie74495-bib-0063" ref-type="bibr">63</xref>, <xref rid="anie74495-bib-0064" ref-type="bibr">64</xref>, <xref rid="anie74495-bib-0065" ref-type="bibr">65</xref>, <xref rid="anie74495-bib-0066" ref-type="bibr">66</xref>, <xref rid="anie74495-bib-0067" ref-type="bibr">67</xref>, <xref rid="anie74495-bib-0071" ref-type="bibr">71</xref>]. To systematically evaluate the cost‐effectiveness of the MRAS‐derived Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based material, a semi‐quantitative comparison was conducted against representative near‐room‐temperature thermoelectric materials (Figure <xref rid="anie74495-fig-0001" ref-type="fig">1c</xref>) [<xref rid="anie74495-bib-0068" ref-type="bibr">68</xref>, <xref rid="anie74495-bib-0072" ref-type="bibr">72</xref>, <xref rid="anie74495-bib-0073" ref-type="bibr">73</xref>, <xref rid="anie74495-bib-0074" ref-type="bibr">74</xref>, <xref rid="anie74495-bib-0075" ref-type="bibr">75</xref>, <xref rid="anie74495-bib-0076" ref-type="bibr">76</xref>, <xref rid="anie74495-bib-0077" ref-type="bibr">77</xref>, <xref rid="anie74495-bib-0078" ref-type="bibr">78</xref>]. The raw‐material cost for each composition was estimated based on high‐purity elemental prices from international markets, with detailed pricing and resulting <italic toggle="yes">ZT</italic>/cost metrics provided in Tables <xref rid="anie74495-supinfo-0001" ref-type="">S2</xref> and <xref rid="anie74495-supinfo-0001" ref-type="">S3</xref> [<xref rid="anie74495-bib-0068" ref-type="bibr">68</xref>, <xref rid="anie74495-bib-0072" ref-type="bibr">72</xref>, <xref rid="anie74495-bib-0073" ref-type="bibr">73</xref>, <xref rid="anie74495-bib-0074" ref-type="bibr">74</xref>, <xref rid="anie74495-bib-0075" ref-type="bibr">75</xref>, <xref rid="anie74495-bib-0076" ref-type="bibr">76</xref>, <xref rid="anie74495-bib-0077" ref-type="bibr">77</xref>, <xref rid="anie74495-bib-0078" ref-type="bibr">78</xref>]. Under this standardized framework, the MRAS‐derived Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based material exhibits a more favorable <italic toggle="yes">ZT</italic>/cost balance than its counterparts under near‐room‐temperature conditions, highlighting its application potential. This comparison serves as a raw‐material‐level estimate and excludes downstream processing and device‐assembly costs. Overall, MRAS is presented as a practical precursor‐processing configuration that combines competitive near‐room‐temperature properties with simplified Mg‐activity control and compatibility with subsequent optimization strategies. We further verified the compatibility of this new synthesis strategy with conventional thermoelectric performance optimization approaches. For example, Ba doping at the Mg site was introduced, which effectively reduced the <italic toggle="yes">κ</italic> through point‐defect engineering without significantly compromising the <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic>, thereby further enhancing the <italic toggle="yes">ZT</italic> value to around 1.9 ± 0.1 at 523 K in Mg<sub>3.144</sub>Ba<sub>0.006</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub>. Moreover, various Mg‐based alloys synthesized via the MRAS process, including Mg<sub>2</sub>Ge, Mg<sub>2</sub>Sn, MgCu<sub>2</sub>, and MgAgSb, exhibit successful formation of the dominant target phases. In particular, the Mg<sub>2</sub>Ge and Mg<sub>2</sub>Sn samples show largely phase‐pure characteristics within the x‐ray diffraction (XRD) detection limit. These results suggest the potential applicability of the MRAS strategy to multiple Mg‐based thermoelectric systems. To evaluate device‐level performance, a thermoelectric module was assembled using n‐type Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> and p‐type (Bi, Sb)<sub>2</sub>Te<sub>3</sub>, both the p‐type and n‐type legs employed Ni powder as a diffusion barrier layer and Fe powder as the electrode material during the SPS process. Owing to the incorporation of the low‐cost Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> material, the overall module cost was reduced to approximately one‐third of that of conventional Bi<sub>2</sub>Te<sub>3</sub>‐based devices [<xref rid="anie74495-bib-0008" ref-type="bibr">8</xref>]. In power‐generation mode, the device delivered an output power exceeding 40 µW under a temperature difference (Δ<italic toggle="yes">T</italic>) of 85 K, demonstrating the basic power‐generation functionality and preliminary application potential of MRAS‐derived thermoelectric materials.</p><p>To validate the effectiveness of our new synthesis process, we selected a classical composition for investigation. Specifically, to enhance the near‐room‐temperature thermoelectric performance, we adopted a Bi‐rich Mg<italic toggle="yes">
+<sub>x</sub>
+</italic>Bi<sub>1.5</sub>Sb<sub>0.5</sub> system (<italic toggle="yes">x</italic> ≥ 3) based on Mg<sub>3</sub>Bi<sub>2</sub> [<xref rid="anie74495-bib-0023" ref-type="bibr">23</xref>, <xref rid="anie74495-bib-0079" ref-type="bibr">79</xref>, <xref rid="anie74495-bib-0080" ref-type="bibr">80</xref>, <xref rid="anie74495-bib-0081" ref-type="bibr">81</xref>] and introduced a small amount of Te to further fine‐tune the initial thermoelectric properties (Mg<italic toggle="yes">
+<sub>x</sub>
+</italic>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub>) [<xref rid="anie74495-bib-0082" ref-type="bibr">82</xref>]. No additional doping, alloying, or other performance‐enhancement strategies reported in the literature were employed, thereby enabling a direct and fair comparison between our new synthesis approach and conventional methods. The <italic toggle="yes">x</italic> values were set to 3, 3.1, 3.15, and 3.2 to identify the optimal Mg content for maximizing thermoelectric performance. In addition, to verify that the new synthesis process is compatible with conventional performance‐enhancement strategies such as doping, we also prepared Ba‐doped samples (Mg<sub>3.15‐</sub>
+<italic toggle="yes">
+<sub>y</sub>
+</italic>Ba<italic toggle="yes">
+<sub>y</sub>
+</italic>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub>) to demonstrate both the universality of the MRAS method and the effectiveness of the doping approach. Notably, Ba doping in Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based thermoelectric systems remains relatively less explored, particularly within the framework of MRAS, and its potential influence on transport behavior and defect regulation will be discussed below. Furthermore, the MRAS strategy was applied to several additional Mg‐based thermoelectric systems, including MgCu<sub>2</sub> and MgAgSb, demonstrating its potential adaptability to multiple Mg‐containing compounds.</p><p>To verify that the MRAS process enables the synthesis of phase‐pure materials and to evaluate its suitability for preparing co‐doped compositions, XRD measurements were conducted on samples with varying Mg contents (<italic toggle="yes">x</italic>) and Ba doping levels (<italic toggle="yes">y</italic>), as shown in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S3</xref>. No major impurity peaks (such as elemental Bi) were observed within the XRD detection limit for the MRAS‐prepared samples with varying <italic toggle="yes">x</italic> and <italic toggle="yes">y</italic> values. The phase constitution of the <italic toggle="yes">x</italic> = 3.15 sample was first examined by XRD combined with Rietveld refinement (Figure <xref rid="anie74495-fig-0002" ref-type="fig">2a</xref>). The experimental diffraction pattern can be reasonably described using the Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based structural model (PDF Card No. 04‐024‐1426), confirming the dominant Zintl phase without detectable secondary phases within the resolution of XRD. The refinement‐derived coherent diffraction domain size is approximately 4.3 µm. This value represents the diffraction‐based coherent domain size and should not be directly interpreted as the physical grain size observed by microscopy. To further evaluate the structural compatibility of MRAS with subsequent Ba incorporation, XRD refinement was also performed for the Ba‐doped Mg<sub>3.144</sub>Ba<sub>0.006</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> sample (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S4</xref>). The Ba‐containing sample retains the same dominant Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐type phase without detectable secondary phases within the resolution of XRD, suggesting that the introduction of a small amount of Ba does not induce an observable phase transformation under the investigated conditions. X‐ray photoelectron spectroscopy (XPS) was further performed on the <italic toggle="yes">x</italic> = 3.15 sample, as shown in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S5</xref>. In addition to the characteristic Mg<sup>2+</sup> peaks, a minor low‐binding‐energy contribution potentially associated with metallic Mg was detected. This interpretation is further supported by the Mg KLL Auger spectra (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S6</xref>), suggesting the possible presence of partially metallic Mg‐related features in the material [<xref rid="anie74495-bib-0083" ref-type="bibr">83</xref>]. The incorporation of a small amount of elemental Mg in the Mg‐rich samples synthesized via MRAS effectively suppresses the formation of Mg vacancies, thereby stabilizing n‐type conduction and enhancing <italic toggle="yes">σ</italic> [<xref rid="anie74495-bib-0081" ref-type="bibr">81</xref>]. Meanwhile, these Mg‐rich regions may also serve as sacrificial components that partially mitigate the oxidation of Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> during processing and storage. To evaluate the applicability of the MRAS process to other Mg‐based systems, additional alloys, including MgCu<sub>2</sub>, Mg<sub>2</sub>Ge, Mg<sub>2</sub>Sn, and MgAgSb were synthesized using the same strategy. XRD analysis of these samples (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S7</xref>) indicates successful formation of the dominant target phases in all systems. In particular, Mg<sub>2</sub>Ge and Mg<sub>2</sub>Sn exhibit largely phase‐pure characteristics within the XRD detection limit, whereas MgCu<sub>2</sub> and MgAgSb contain minor secondary phases. These results suggest the potential applicability of the MRAS strategy to multiple Mg‐based thermoelectric materials.</p><fig position="float" fig-type="FIGURE" id="anie74495-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Multiscale structural characterization of the MRAS‐derived Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based thermoelectric material. (a) Rietveld refinement of the x‐ray diffraction (XRD) pattern for the Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> sample, showing the experimental and calculated diffraction profiles. (b) Scanning electron microscopy (SEM)‐based energy‐dispersive x‐ray spectroscopy (EDS) elemental mapping of the <italic toggle="yes">x</italic> = 3.15 sample. (c) Electron backscatter diffraction (EBSD) inverse‐pole‐figure mapping of the <italic toggle="yes">x</italic> = 3.15 sample. (d) Low‐magnification transmission electron microscopy (TEM) image of the <italic toggle="yes">x</italic> = 3.15 sample prepared using focused ion beam (FIB) milling. (e, f) Medium‐ and high‐magnification high‐resolution TEM (HRTEM) images show representative local structural features. (g) Scanning transmission electron microscopy (STEM) image and corresponding EDS elemental mapping of a representative grain‐boundary area. (h) Atomic‐resolution STEM image of a representative crystalline region showing local lattice distortion and defect‐related contrast. (i) Pseudocolor STEM image of a crystalline region and the corresponding strain analysis.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ANIE-65-e9935383-g005.webp"><?image-name ANIE-65-e9935383-g005.webp?><?image-size 146934?><?image-md5 10bb8118691280f72344a5302fc865b1?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 768?><?image-original-width 820?><?image-scaled-height 768?><?image-scaled-width 820?><?image-cloudpmc-urn urn:cdn:blobs/91e2/13676423/10bb81186912/ANIE-65-e9935383-g005.webp?><?thumb-name ANIE-65-e9935383-g005.gif?><?thumb-size 19971?><?thumb-md5 1995a6c151301c3725f42a2a22e30602?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 187?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/91e2/13676423/1995a6c15130/ANIE-65-e9935383-g005.gif?></graphic></fig><p>To assess the influence of the MRAS process and Mg content (<italic toggle="yes">x</italic>) on compositional homogeneity, scanning electron microscopy (SEM) was conducted on bulk samples with <italic toggle="yes">x</italic> = 3, 3.1, 3.15, and 3.2 (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S8</xref>), with the insets showing the corresponding backscattered electron (BSE) images. Both the SEM and BSE images reveal no discernible phase aggregation or segregation for samples with <italic toggle="yes">x</italic> &lt; 3.2, indicating that materials synthesized via the MRAS process exhibit macroscopically compositional uniformity. In contrast, for <italic toggle="yes">x</italic> = 3.2, localized Mg‐rich regions become apparent in the BSE images, suggesting that excessive Mg leads to the formation of Mg‐rich clusters within the material. Furthermore, Figure <xref rid="anie74495-fig-0002" ref-type="fig">2b</xref> presents the energy‐dispersive x‐ray spectroscopy (EDS) elemental mapping of the <italic toggle="yes">x</italic> = 3.15 composition. Together with the BSE observations, the EDS results confirm that the MRAS‐synthesized sample at this optimal composition possesses a macroscopically uniform elemental distribution. These findings demonstrate the strong effectiveness of the MRAS process in producing compositionally relatively homogeneous materials at the optimized Mg content. Additional electron backscatter diffraction (EBSD) inverse‐pole‐figure mapping (Figure <xref rid="anie74495-fig-0002" ref-type="fig">2c</xref>) reveals relatively large orientation domains without pronounced crystallographic texture. This observation is broadly consistent with the large‐grain microstructural characteristics suggested by the XRD refinement and low‐magnification TEM analyses.</p><p>To examine the microstructural features of the material, focused ion beam (FIB) milling was used to prepare lamellae from the Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> sample, followed by aberration‐corrected scanning transmission electron microscopy (Cs‐STEM) characterization. A low‐magnification TEM image (Figure <xref rid="anie74495-fig-0002" ref-type="fig">2d</xref>) indicates several large grains separated by well‐defined grain boundaries, with grain sizes consistent with those obtained from XRD refinement. High‐resolution TEM (HRTEM) images acquired at the grain boundaries and within the grain interiors (Figure <xref rid="anie74495-fig-0002" ref-type="fig">2e,f</xref>) show aggregated Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> nanocrystallites in both regions. Notably, the nanocrystallites located at grain boundaries are larger than those within the interiors, indicating the formation of abundant three‐dimensional defects throughout the material. Such defect structures are expected to effectively suppress the <italic toggle="yes">κ</italic>
+<sub>l</sub>. Figure <xref rid="anie74495-fig-0002" ref-type="fig">2g</xref> and Figure <xref rid="anie74495-supinfo-0001" ref-type="">S9</xref> present EDS elemental mapping at the grain boundaries and the qualitative Mg‐related compositional variation within the grain interiors, respectively. These observations suggest that the nanocrystallites accumulated at grain boundaries are relatively Mg‐deficient, while regions with relatively enhanced Mg‐related signals are observed within the grain interiors. Because Mg is a relatively light element and the local compositional contrast is subtle, the STEM‐EDS mapping is primarily intended to provide qualitative compositional information rather than rigorous nanoscale phase identification. Additionally, the selected‐area electron diffraction (SAED) pattern collected from a large‐grain region exhibits a diffuse outer ring corresponding to a real‐space spacing of ∼0.14 nm (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S10</xref>), comparable to the first diffraction maximum characteristic of Mg‐based amorphous or highly disordered phases [<xref rid="anie74495-bib-0084" ref-type="bibr">84</xref>]. Together with the XPS analysis (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S5</xref>), these observations collectively suggest the existence of Mg‐rich interconnected features within the grains. Such Mg‐related features are likely correlated with the enhanced electrical transport behavior observed in the MRAS‐synthesized materials, together with the evolution of <italic toggle="yes">n</italic> and <italic toggle="yes">μ</italic> revealed by the Hall measurements.</p><p>Importantly, MRAS is not interpreted as uniformly suppressing all defects. Instead, the material exhibits relatively large orientation domains and a largely phase‐pure microscale matrix, coexisting with localized nanoscale heterogeneity. The larger domains limit carrier scattering by grain boundaries, while the localized nanocrystallites, strain fields, dislocations, point disorder, and Mg‐related heterogeneity influence short‐length‐scale phonon scattering. Because these features are spatially discontinuous, they suppress phonon transport without severely obstructing carrier transport. This combination is a reason for the coexistence of high <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> and low <italic toggle="yes">κ</italic>
+<sub>l</sub> in the present material.</p><p>To elucidate whether the Mg‐rich regions originate during MRAS melting or only during SPS, SEM and EDS were conducted on the as‐melted ingot before consolidation (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S11</xref>). Pronounced Mg‐rich regions are already observed in the as‐melted precursor but are not retained to the same extent in the final SPS‐consolidated bulk, indicating that the heterogeneity is initially established during the melting stage. During subsequent grinding and short‐duration SPS, excess Mg can melt and undergo extensive redistribution; a portion may locally react with Mg‐deficient regions or residual unreacted constituents, whereas another portion is expelled from the compact under the applied SPS pressure, as indicated by Figure <xref rid="anie74495-supinfo-0001" ref-type="">S12</xref> [<xref rid="anie74495-bib-0085" ref-type="bibr">85</xref>, <xref rid="anie74495-bib-0086" ref-type="bibr">86</xref>]. This preferential reaction promotes the formation of secondary nano crystallites at grain boundaries, which grow to larger sizes than their intragranular counterparts. Owing to the high vapor pressure of Mg at the SPS temperature and the short isothermal holding time (2 min), these grain‐boundary nano crystallites become Mg‐deficient, consistent with the HRTEM observations. Annular dark‐field scanning transmission electron microscopy (ADF‐STEM) images do not reveal obvious large‐scale defect clustering or extended defect features within the grain interiors at the present imaging resolution (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S13</xref>). However, defect‐rich regions and pronounced local lattice distortions are observed elsewhere in the material. It should be noted that atomic‐scale point defects or local disorder below the current STEM detection sensitivity cannot be fully excluded. Figure <xref rid="anie74495-fig-0002" ref-type="fig">2h</xref> shows an ADF‐STEM image of a large‐grain region, displaying pronounced lattice distortion indicative of significant lattice strain and complex defect structures. The corresponding filtered image (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S14</xref>) suggests the presence of edge dislocations. Strain mapping derived from STEM images (Figure <xref rid="anie74495-fig-0002" ref-type="fig">2i</xref>) further reveals localized lattice distortions. The strain maps exhibit anisotropic tensile and compressive behavior in <italic toggle="yes">ε<sub>xx</sub>
+</italic> and <italic toggle="yes">ε<sub>yy</sub>
+</italic> arising from microstructural heterogeneity, while pronounced shear strain (<italic toggle="yes">ε<sub>xy</sub>
+</italic>/<italic toggle="yes">ε<sub>yx</sub>
+</italic>) indicates lattice deformation associated with local defects or dislocation structures.</p><p>Because relatively Mg‐deficient nanocrystallites were observed near the grain boundaries, localized Mg‐deficient regions may exist in these areas. In such cases, the valence band maximum (VBM) in these localized regions may shift upward, potentially inducing local carrier compensation effects that influence the <italic toggle="yes">S</italic>. However, because these relatively Mg‐deficient regions are mainly confined to grain‐boundary nanocrystallites rather than uniformly distributed throughout the grains, their influence on the overall carrier transport remains limited. In contrast, the highly conductive grain interiors together with Mg‐related compositional heterogeneity are likely important contributors to the overall electronic transport behavior, thereby maintaining relatively high <italic toggle="yes">μ</italic> and <italic toggle="yes">σ</italic>, as schematically illustrated in Figure <xref rid="anie74495-fig-0003" ref-type="fig">3a</xref>. To further elucidate the effect of Mg content (<italic toggle="yes">x</italic>) on thermoelectric performance, transport properties were systematically measured for Mg<italic toggle="yes">
+<sub>x</sub>
+</italic>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> samples with <italic toggle="yes">x</italic> = 3, 3.1, 3.15, and 3.2. Figure <xref rid="anie74495-fig-0003" ref-type="fig">3b</xref> presents the <italic toggle="yes">T</italic>‐dependent <italic toggle="yes">S</italic> for each composition. A clear decreasing trend in |<italic toggle="yes">S</italic>| is observed with increasing <italic toggle="yes">x</italic>: at 323 K, <italic toggle="yes">S</italic> decreases from −164.3 ± 3.3 µV K<sup>−1</sup> (<italic toggle="yes">x</italic> = 3) to −151.7 ± 3.0 µV K<sup>−1</sup> (<italic toggle="yes">x</italic> = 3.2), while the <italic toggle="yes">x</italic> = 3.15 sample exhibits an intermediate value of −159.2 ± 3.2 µV K<sup>−1</sup>. This trend aligns with the microstructural features observed by TEM and the mechanism proposed in Figure <xref rid="anie74495-fig-0003" ref-type="fig">3a</xref>. Increasing <italic toggle="yes">x</italic> implies that a larger amount of liquid Mg is expelled during SPS, promoting the formation of Mg‐deficient nanocrystallites at grain boundaries, which in turn gradually suppresses <italic toggle="yes">S</italic>. Spatially resolved <italic toggle="yes">S</italic> mapping of the <italic toggle="yes">x</italic> = 3.15 sample (Figure <xref rid="anie74495-fig-0003" ref-type="fig">3c</xref>) reveals no obvious sharp spikes or isolated discontinuities, indicating a macroscopically uniform transport distribution across the sample surface. Although STEM analysis suggests the presence of localized Mg‐rich and relatively Mg‐deficient regions at the nanoscale, these features are highly dispersed and remain below the spatial resolution of the thermoelectric mapping system, resulting in spatially averaged transport behavior at the microscale. Figure <xref rid="anie74495-fig-0003" ref-type="fig">3d</xref> shows the <italic toggle="yes">σ</italic> as a function of <italic toggle="yes">T</italic> for different <italic toggle="yes">x</italic> values. In contrast to the <italic toggle="yes">S</italic> trend, <italic toggle="yes">σ</italic> increases with increasing <italic toggle="yes">x</italic>, rising from 1380.6 ± 69.0 S cm<sup>−1</sup> at 323 K (<italic toggle="yes">x</italic> = 3) to 1649.1 ± 82.5 S cm<sup>−1</sup> for <italic toggle="yes">x</italic> = 3.15. When <italic toggle="yes">x</italic> reaches 3.2, however, <italic toggle="yes">σ</italic> decreases slightly to 1579.1 ± 79.0 S cm<sup>−1</sup>. These trends are generally consistent with enhanced <italic toggle="yes">n</italic> behavior associated with increased Mg retention at higher <italic toggle="yes">x</italic> values, which contributes to improved electronic transport. However, excessive Mg‐rich regions together with a high intensity of nanocrystallites and defect structures may introduce additional carrier scattering, thereby leading to the slight reduction in <italic toggle="yes">σ</italic> at <italic toggle="yes">x</italic> = 3.2.</p><fig position="float" fig-type="FIGURE" id="anie74495-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Electrical transport properties of Mg<sub>3</sub>(Bi, Sb)<sub>2</sub> synthesized via the MRAS process. (a) Schematic illustration of the possible band structure evolution in the grain‐interior and grain‐boundary regions. Here, CBM denotes the conduction band minimum, and VBM denotes the valence band maximum. (b) Temperature (<italic toggle="yes">T</italic>)‐dependent Seebeck coefficients (<italic toggle="yes">S</italic>) for samples with <italic toggle="yes">x</italic> = 3, 3.1, 3.15, and 3.2. (c) Spatially resolved <italic toggle="yes">S</italic> mapping of the <italic toggle="yes">x</italic> = 3.15 sample. (d) <italic toggle="yes">T</italic>‐dependent electrical conductivity (<italic toggle="yes">σ</italic>) of samples with different <italic toggle="yes">x</italic>. (e, f) Electronic band structure and corresponding Fermi surface calculated for the representative Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> reference model used for qualitative analysis. (g) <italic toggle="yes">T</italic>‐dependent power factor (<italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic>) for samples with different <italic toggle="yes">x</italic>. Error bars represent estimated relative measurement uncertainties of approximately ±2% for <italic toggle="yes">S</italic>, ±5% for <italic toggle="yes">σ</italic>, and ±6.4% for <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ANIE-65-e9935383-g006.webp"><?image-name ANIE-65-e9935383-g006.webp?><?image-size 102150?><?image-md5 cdf4ad5074d2a034d984842e6ab9bc97?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 801?><?image-original-width 820?><?image-scaled-height 801?><?image-scaled-width 820?><?image-cloudpmc-urn urn:cdn:blobs/91e2/13676423/cdf4ad5074d2/ANIE-65-e9935383-g006.webp?><?thumb-name ANIE-65-e9935383-g006.gif?><?thumb-size 19181?><?thumb-md5 6af6b93a5241bd205488645f205f3fa8?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 195?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/91e2/13676423/6af6b93a5241/ANIE-65-e9935383-g006.gif?></graphic></fig><p>To elucidate the origin of the high <italic toggle="yes">σ</italic> observed in the <italic toggle="yes">x</italic> = 3.15 sample, electronic band structure and Fermi‐surface calculations were performed (Figure <xref rid="anie74495-fig-0003" ref-type="fig">3e,f</xref>). Relative to Mg<sub>3</sub>Bi<sub>2</sub>, the incorporation of Sb transforms the electronic structure from semi‐metallic to narrow‐bandgap semiconducting behavior [<xref rid="anie74495-bib-0079" ref-type="bibr">79</xref>], yielding a bandgap of 0.57 eV that ensures a sufficient carrier population. Moreover, a large Fermi‐surface pocket with high Fermi velocity appears near the Brillouin‐zone center, indicating a dominant conduction channel with inherently high <italic toggle="yes">μ</italic>. The calculated electronic features provide qualitative insight into the intrinsically favorable transport characteristics of the Mg<italic toggle="yes">
+<sub>x</sub>
+</italic>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> system, including the presence of a narrow bandgap and high‐Fermi‐velocity conduction states. However, because all experimentally investigated samples possess similar Bi/Sb/Te compositions, the observed <italic toggle="yes">x</italic>‐dependent transport evolution is more likely associated with differences in Mg retention behavior, <italic toggle="yes">n</italic>, defect structures, and local compositional heterogeneity induced by the MRAS process. The <italic toggle="yes">n</italic> and <italic toggle="yes">μ</italic> were further evaluated for samples with different <italic toggle="yes">x</italic> values, as shown in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S15</xref>. The <italic toggle="yes">n</italic> increases substantially with increasing <italic toggle="yes">x</italic>, reaching 4.25 × 10<sup>19</sup> cm<sup>−3</sup> at <italic toggle="yes">x</italic> = 3.2, while the <italic toggle="yes">x</italic> = 3.15 sample exhibits <italic toggle="yes">n</italic> = 3.95 × 10<sup>19</sup> cm<sup>−3</sup>. In contrast, <italic toggle="yes">μ</italic> is highest for <italic toggle="yes">x</italic> = 3 (327.9 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>) and decreases as <italic toggle="yes">x</italic> increases, reaching 301.2 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup> at <italic toggle="yes">x</italic> = 3.15. These trends are consistent with a scenario in which increased Mg retention contributes to enhanced <italic toggle="yes">n</italic>, while the concurrent introduction of additional defects and secondary nanocrystalline regions increases carrier scattering and thereby reduces <italic toggle="yes">μ</italic>. Together with the structural characterization discussed above, these results suggest that the optimized <italic toggle="yes">x</italic> = 3.15 composition represents a balance between the increased <italic toggle="yes">n</italic> associated with the calibrated Mg supply and the additional carrier scattering introduced by localized structural or compositional heterogeneity.</p><p>To interpret the variations in <italic toggle="yes">n</italic> and <italic toggle="yes">μ</italic>, the apparent density‐of‐states effective mass (<italic toggle="yes">m</italic>
+<sup>*</sup>) was calculated using the single parabolic band (SPB) model [<xref rid="anie74495-bib-0079" ref-type="bibr">79</xref>, <xref rid="anie74495-bib-0087" ref-type="bibr">87</xref>]. As shown in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S16</xref>, the extracted <italic toggle="yes">m</italic>
+<sup>*</sup> increases with increasing <italic toggle="yes">x</italic> and reaches its maximum at <italic toggle="yes">x</italic> = 3.15. Beyond this composition, excessive defect formation and increased carrier scattering may contribute to the reduction in <italic toggle="yes">m</italic>
+<sup>*</sup>. The evolution of the apparent <italic toggle="yes">m</italic>
+<sup>*</sup> is generally consistent with the modified transport behavior associated with Mg retention and compositional evolution induced by the MRAS process. It should be noted that the SPB‐derived <italic toggle="yes">m</italic>
+<sup>*</sup> values represent phenomenological transport parameters obtained under specific model assumptions rather than direct evidence of specific electronic‐structure modifications. Although multivalley band convergence can potentially increase <italic toggle="yes">m</italic>
+<sup>*</sup> and benefit <italic toggle="yes">S</italic>, the corresponding enhancement is likely offset by the elevated <italic toggle="yes">n</italic>. As a result, MRAS‐synthesized materials exhibit a characteristic high‐<italic toggle="yes">σ</italic> transport profile. Benefiting from the enhanced <italic toggle="yes">σ</italic>, the <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> increases significantly, reaching a maximum value of 41.7 ± 2.7 µW cm<sup>−1</sup> K<sup>−2</sup> at 323 K for the <italic toggle="yes">x</italic> = 3.15 sample, as shown in Figure <xref rid="anie74495-fig-0003" ref-type="fig">3g</xref>. Additional measurements show the reproducibility of this <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> value (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S17</xref>). The near‐room‐temperature <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> (41.7 ± 2.7 µW cm<sup>−1</sup> K<sup>−2</sup>) of the present <italic toggle="yes">x</italic> = 3.15 sample is comparable to values reported for Bi‐rich Mg<sub>3</sub>Sb<sub>0.5</sub>Bi<sub>1.5</sub> single crystals (≈ 40 µW cm<sup>−1</sup> K<sup>−2</sup> along the <italic toggle="yes">ab</italic> plane and ≈ 35 µW cm<sup>−1</sup> K<sup>−2</sup> along the <italic toggle="yes">c</italic> direction) [<xref rid="anie74495-bib-0088" ref-type="bibr">88</xref>], and is also competitive with representative high‐performance polycrystalline Mg<sub>3</sub>(Sb, Bi)<sub>2</sub>‐based materials [<xref rid="anie74495-bib-0089" ref-type="bibr">89</xref>]. The present electrical transport performance is therefore competitive with the best reported values for Mg<sub>3</sub>(Sb, Bi)<sub>2</sub>‐based thermoelectrics.</p><p>Beyond electrical transport, the thermal conductivity of the MRAS‐derived materials is also strongly influenced by the microstructural features discussed above. The observed grain‐boundary nanocrystallites, local lattice‐strain fields, dislocation‐related features, point disorder, and Mg‐related compositional heterogeneity can provide phonon‐scattering features over different length scales, leading to relatively low <italic toggle="yes">κ</italic>, as illustrated in Figure <xref rid="anie74495-fig-0004" ref-type="fig">4a</xref>. The low <italic toggle="yes">κ</italic>
+<sub>l</sub> should therefore be associated with the overall defect landscape generated during Mg‐rich processing rather than being attributed directly to a Mg‐related local compositional heterogeneity. To further examine the compositional dependence of thermal transport, Figure <xref rid="anie74495-fig-0004" ref-type="fig">4b</xref> shows the <italic toggle="yes">T</italic>‐dependent <italic toggle="yes">κ</italic> for samples with different <italic toggle="yes">x</italic> values. The measured bulk densities used in calculating <italic toggle="yes">κ</italic> for all compositions are summarized in Table <xref rid="anie74495-supinfo-0001" ref-type="">S4</xref>. At 323 K, <italic toggle="yes">κ</italic> increases slightly from 1.14 ± 0.03 W m<sup>−1</sup> K<sup>−1</sup> (<italic toggle="yes">x</italic> = 3) to 1.16 ± 0.04 W m<sup>−1</sup> K<sup>−1</sup> (<italic toggle="yes">x</italic> = 3.15), then decreases to 1.12 ± 0.03 W m<sup>−1</sup> K<sup>−1</sup> for <italic toggle="yes">x</italic> = 3.2. This trend mirrors the behavior of <italic toggle="yes">σ</italic> and reflects the competing effects of suppressed <italic toggle="yes">κ</italic>
+<sub>l</sub> due to defect scattering and enhanced <italic toggle="yes">κ</italic>
+<sub>e</sub> arising from higher <italic toggle="yes">σ</italic>. The spatial <italic toggle="yes">κ</italic> mapping of the <italic toggle="yes">x</italic> = 3.15 sample (Figure <xref rid="anie74495-fig-0004" ref-type="fig">4c</xref>) displays no discernible stripes, clusters, or gradients, indicating macroscopically thermal uniformity, consistent with the spatial <italic toggle="yes">S</italic> mapping shown in Figure <xref rid="anie74495-fig-0003" ref-type="fig">3c</xref>. To more accurately evaluate the respective contributions of the Mg‐rich interconnected regions and defect structures, the <italic toggle="yes">κ</italic>
+<sub>l</sub> and <italic toggle="yes">κ</italic>
+<sub>e</sub> were separated using Lorenz numbers derived from the SPB model based on the measured thermoelectric transport parameters of samples with different <italic toggle="yes">x</italic> values (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S18</xref>). The remaining contribution, <italic toggle="yes">κ</italic> − <italic toggle="yes">κ</italic>
+<sub>e</sub>, is denoted as <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub> (bipolar thermal conductivity). All samples exhibit <italic toggle="yes">κ</italic>
+<sub>e</sub>‐dominated heat transport. With increasing <italic toggle="yes">x</italic>, <italic toggle="yes">κ</italic>
+<sub>e</sub> increases because of the enhanced <italic toggle="yes">σ</italic>, while <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub> decreases owing to the increased defect density and the formation of interconnected Mg‐rich regions. For the <italic toggle="yes">x</italic> = 3.15 sample, the room‐temperature <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub> is approximately 0.22 W m<sup>−1</sup> K<sup>−1</sup>, consistent with the strong phonon scattering indicated by the structural characterization. Only a limited high‐temperature increase in the <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub> is observed over the investigated temperature range. This relatively weak <italic toggle="yes">κ</italic>
+<sub>bip</sub> is likely associated with the high majority‐electron concentration maintained in the MRAS‐derived samples, which suppresses the relative contribution of thermally activated minority carriers [<xref rid="anie74495-bib-0090" ref-type="bibr">90</xref>]. Localized structural and compositional heterogeneity may also enhance the scattering of minority carriers and phonons. The combination of high <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> and low <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub> in the MRAS‐derived material therefore reflects the distinct <italic toggle="yes">n</italic> and microstructure produced by MRAS.</p><fig position="float" fig-type="FIGURE" id="anie74495-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Thermal transport properties of Mg<sub>3</sub>(Bi, Sb)<sub>2</sub> synthesized via the MRAS process. (a) Schematic illustration of the Mg‐retention‐associated local compositional heterogeneity and multiscale defect structures contributing to phonon scattering in the MRAS‐derived material. (b) <italic toggle="yes">T</italic>‐dependent thermal conductivity (<italic toggle="yes">κ</italic>) of samples with <italic toggle="yes">x</italic> = 3, 3.1, 3.15, and 3.2. (c) Spatial <italic toggle="yes">κ</italic> mapping of the <italic toggle="yes">x</italic> = 3.15 sample. d) Phonon dispersion calculated from first‐principles simulations. (e, f) Spectral lattice thermal conductivity (<italic toggle="yes">κ</italic>
+<sub>υ</sub>) as a function of reduced phonon frequency (<italic toggle="yes">υ</italic>), and <italic toggle="yes">T</italic>‐dependent lattice thermal conductivity (<italic toggle="yes">κ</italic>
+<sub>l</sub>) calculated using the Debye model while incorporating Umklapp (<italic toggle="yes">U</italic>), Normal (<italic toggle="yes">N</italic>), grain‐boundary (GB), stacking‐fault (SF), dislocation (<italic toggle="yes">D</italic>), point‐defect (PD), and additional scattering mechanisms, including porosity, carrier, van der Waals gap, nanoprecipitate, and domain‐boundary scattering. (g) <italic toggle="yes">T</italic>‐dependent thermoelectric <italic toggle="yes">ZT</italic> for samples with different <italic toggle="yes">x</italic>. Error bars represent estimated relative measurement uncertainties of approximately ±3% for <italic toggle="yes">κ</italic>, and ±7.1% for <italic toggle="yes">ZT</italic>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ANIE-65-e9935383-g001.webp"><?image-name ANIE-65-e9935383-g001.webp?><?image-size 67566?><?image-md5 245df05a0bf294557ad93887e5836235?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 787?><?image-original-width 820?><?image-scaled-height 787?><?image-scaled-width 820?><?image-cloudpmc-urn urn:cdn:blobs/91e2/13676423/245df05a0bf2/ANIE-65-e9935383-g001.webp?><?thumb-name ANIE-65-e9935383-g001.gif?><?thumb-size 16488?><?thumb-md5 b643891195ba7f75607d37d00709bf5c?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 192?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/91e2/13676423/b643891195ba/ANIE-65-e9935383-g001.gif?></graphic></fig><p>To elucidate the microscopic origin of the ultralow <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub>, phonon dispersion, frequency‐dependent spectral lattice thermal conductivity (<italic toggle="yes">κ</italic>
+<sub>υ</sub>), and <italic toggle="yes">T</italic>‐dependent <italic toggle="yes">κ</italic>
+<sub>l</sub> were calculated for the <italic toggle="yes">x</italic> = 3.15 sample (Figure <xref rid="anie74495-fig-0004" ref-type="fig">4d–f</xref>). The phonon‐related calculations were performed using a Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based reference structure with Sb/Te substitution incorporated according to the nominal experimental composition. The experimentally observed Mg‐related compositional heterogeneity and defect structures were not explicitly included in the atomistic structural model but were instead considered phenomenologically through the additional phonon‐scattering contributions introduced in the <italic toggle="yes">κ</italic>
+<sub>l</sub> analysis. Accordingly, the phonon‐related calculations are intended primarily to provide qualitative insight into the intrinsic phonon‐transport characteristics of the Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based system, whereas the experimentally observed MRAS‐induced defect structures and compositional heterogeneity are incorporated phenomenologically through the additional scattering terms. The phonon dispersion (Figure <xref rid="anie74495-fig-0004" ref-type="fig">4d</xref>) exhibits pronounced band softening and extensive acoustic‐optical coupling across the Brillouin zone, which is generally consistent with suppressed lattice heat transport. Together with the waterfall‐like phonon density of states (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S19</xref>), the strong fluctuations and accumulation of vibrational states in the low‐to‐mid frequency range suggest enhanced anharmonicity and possible mode localization associated with structural disorder.</p><p>As shown in Figure <xref rid="anie74495-fig-0004" ref-type="fig">4e</xref>, when only three‐phonon Umklapp (<italic toggle="yes">U</italic>) and Normal (<italic toggle="yes">N</italic>) processes are considered, residual low‐frequency heat‐carrying phonon modes remain. The introduction of grain‐boundary (GB) scattering suppresses <italic toggle="yes">κ</italic>
+<sub>υ</sub> at low reduced frequencies, while stacking‐fault (SF) scattering further reduces the overall <italic toggle="yes">κ</italic>
+<sub>υ</sub> spectrum. When additional scattering mechanisms associated with strain‐related defects, dislocations (<italic toggle="yes">D</italic>), point defects (PD), and defect‐rich nanocrystalline regions are incorporated, together with other possible secondary scattering contributions, a pronounced suppression of low‐frequency heat transport is observed in the reduced phonon frequency range of υ &lt; 0.2. This behavior qualitatively suggests strong multiscale suppression of phonon transport.</p><p>The spectral behavior is further reflected in the <italic toggle="yes">T</italic>‐dependent <italic toggle="yes">κ</italic>
+<sub>l</sub> shown in Figure <xref rid="anie74495-fig-0004" ref-type="fig">4f</xref>. With increasing <italic toggle="yes">T</italic>, strong anharmonicity associated with U and N processes continuously suppresses <italic toggle="yes">κ</italic>
+<sub>l</sub>, whereas conventional GB scattering is expected to play a comparatively smaller role because of the relatively large average grain size (&gt; 4000 nm), consistent with the XRD refinement results. In contrast, strain‐related defects, dislocation structures, and defect‐rich nanocrystalline regions are likely important contributors to the suppression of low‐frequency acoustic phonons across the measured <italic toggle="yes">T</italic> range, thereby maintaining <italic toggle="yes">κ</italic>
+<sub>l</sub> below 0.3 W m<sup>−1</sup> K<sup>−1</sup>. This interpretation is consistent with the STEM‐observed local lattice distortion, strain fields, and dislocation‐related features. When all scattering mechanisms are considered simultaneously, <italic toggle="yes">κ</italic>
+<sub>l</sub> exhibits relatively weak <italic toggle="yes">T</italic> dependence, suggesting strong multiscale suppression of phonon transport by the combined scattering mechanisms. Combining the microstructural analysis and transport properties discussed above, the material exhibits relatively large orientation domains and a predominantly phase‐pure microscale matrix, coexisting with localized nanoscale heterogeneity. The larger domains limit carrier scattering at grain boundaries, while the localized nanocrystallites, strain fields, dislocations, point disorder, and Mg‐related heterogeneity influence short‐length‐scale phonon scattering. Because these features are spatially discontinuous, they suppress phonon transport without severely obstructing carrier transport.</p><p>Benefiting from this combination of high electrical performance and low <italic toggle="yes">κ</italic>, the <italic toggle="yes">x</italic> = 3.15 sample exhibits the highest <italic toggle="yes">ZT</italic> across the entire <italic toggle="yes">T</italic> range, achieving <italic toggle="yes">ZT</italic> = 1.2 ± 0.1 at 323 K, a peak <italic toggle="yes">ZT</italic> of 1.8 ± 0.1 at 523 K, and an average <italic toggle="yes">ZT</italic> of 1.6 between 323 and 573 K (Figure <xref rid="anie74495-fig-0004" ref-type="fig">4g</xref>). Beyond its thermoelectric properties, we also evaluated the mechanical deformability of the material. The three‐point‐bending test (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S20</xref>) shows that the sample reaches a flexural strain of approximately 7% before the load begins to decrease. This behavior differs from previous reports, possibly because of fabrication‐dependent microstructural variations.</p><p>To evaluate the doping flexibility enabled by the MRAS process, Ba was introduced into the <italic toggle="yes">x</italic> = 3.15 composition at doping levels of <italic toggle="yes">y</italic> = 0.004, 0.006, and 0.008. The <italic toggle="yes">T</italic>‐dependent <italic toggle="yes">S</italic> and <italic toggle="yes">σ</italic> of the Mg<sub>3.15−</sub>
+<italic toggle="yes">
+<sub>y</sub>
+</italic>Ba<italic toggle="yes">
+<sub>y</sub>
+</italic>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> samples are shown in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S21</xref>. While <italic toggle="yes">S</italic> remains nearly unchanged for <italic toggle="yes">y</italic> = 0.004 and 0.006, <italic toggle="yes">σ</italic> decreases noticeably with increasing Ba content. To elucidate this trend, electronic band structure calculations were performed for the <italic toggle="yes">y</italic> = 0.006 sample, and the corresponding <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> after accounting for σ degradation was evaluated (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S22</xref>). Relative to the undoped sample, the Ba‐doped samples exhibit only modest changes in the transport behavior. Although the Seebeck coefficient remains nearly unchanged, a gradual reduction in electrical conductivity is observed with increasing Ba content, resulting in a slight suppression of the room‐temperature power factor. The corresponding electronic‐structure calculations suggest that Ba incorporation may introduce subtle modifications to the electronic states. Meanwhile, Ba addition slightly alters the high‐temperature transport behavior, leading to a modest shift in the temperature corresponding to the maximum <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> and <italic toggle="yes">ZT</italic>. A small reduction in <italic toggle="yes">κ</italic> is also observed, which may be associated with additional point‐defect‐related phonon scattering introduced by Ba incorporation, as shown in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S23</xref>. As a result, the maximum <italic toggle="yes">ZT</italic> is around 1.9 ± 0.1 at 523 K. Considering the relatively small magnitude of the improvement, these results should be regarded as preliminary evidence that the MRAS process is compatible with conventional doping‐based optimization strategies rather than definitive proof of substantial Ba‐induced thermoelectric enhancement.</p><p>In contrast to our MRAS strategy, current state‐of‐the‐art optimization of Mg<sub>3</sub>Bi<sub>2</sub>‐based thermoelectrics largely relies on suppressing thermal transport, both <italic toggle="yes">κ</italic>
+<sub>e</sub> and <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub>, to raise <italic toggle="yes">ZT</italic> [<xref rid="anie74495-bib-0037" ref-type="bibr">37</xref>, <xref rid="anie74495-bib-0091" ref-type="bibr">91</xref>]. While effective, this approach inevitably reduces the <italic toggle="yes">κ</italic>
+<sub>e</sub> and thus the <italic toggle="yes">σ</italic>, leading to diminished current generation under a fixed temperature gradient. This limitation becomes particularly pronounced in near‐room‐temperature operation or when an efficient heat sink is applied, where device power output is strongly constrained by the reduced electrical transport. The MRAS process provides an alternative strategy for balancing electrical transport and <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub> in Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based thermoelectric materials. By forming Mg‐rich transport‐associated regions, MRAS enhances the electronic transport and markedly boosts the <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S24a</xref>) [<xref rid="anie74495-bib-0036" ref-type="bibr">36</xref>, <xref rid="anie74495-bib-0037" ref-type="bibr">37</xref>, <xref rid="anie74495-bib-0071" ref-type="bibr">71</xref>, <xref rid="anie74495-bib-0091" ref-type="bibr">91</xref>]. Simultaneously, the dense population of defects introduced during MRAS robustly suppresses the <italic toggle="yes">κ</italic>
+<sub>l</sub> + <italic toggle="yes">κ</italic>
+<sub>bip</sub>. As a result, although the <italic toggle="yes">κ</italic>
+<sub>e</sub> increases with the improved carrier transport, the overall rise in <italic toggle="yes">κ</italic> remains modest and acceptable (Figure <xref rid="anie74495-supinfo-0001" ref-type="">S24b</xref>) [<xref rid="anie74495-bib-0036" ref-type="bibr">36</xref>, <xref rid="anie74495-bib-0037" ref-type="bibr">37</xref>, <xref rid="anie74495-bib-0071" ref-type="bibr">71</xref>, <xref rid="anie74495-bib-0091" ref-type="bibr">91</xref>]. This cooperative evolution of electrical transport and phonon‐scattering behavior contributes to the simultaneously enhanced <italic toggle="yes">σ</italic> and suppressed <italic toggle="yes">κ</italic>
+<sub>l</sub> observed in MRAS‐derived Mg<sub>3</sub>(Bi, Sb)<sub>2</sub>‐based materials, thereby contributing to improved thermoelectric performance, rather than relying on κ suppression alone. Such a transport paradigm renders MRAS particularly advantageous for thermoelectric applications operating near room temperature or under enhanced heat sink conditions. Moreover, other thermoelectric systems synthesized via the MRAS process, such as MgAgSb, exhibit a room‐temperature <italic toggle="yes">S</italic> of ∼100 µV K<sup>−1</sup> even without further optimization. This performance is comparable to reports [<xref rid="anie74495-bib-0092" ref-type="bibr">92</xref>, <xref rid="anie74495-bib-0093" ref-type="bibr">93</xref>], underscoring the generality and cross‐material applicability of the MRAS strategy.</p><p>For the MRAS‐derived Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> composition specifically, the engineering dimensionless figure of merit (<italic toggle="yes">ZT</italic>
+<sub>eng</sub>) was calculated by integrating the measured <italic toggle="yes">T</italic>‐dependent <italic toggle="yes">S</italic>, <italic toggle="yes">σ</italic>, and <italic toggle="yes">κ</italic> values [<xref rid="anie74495-bib-0094" ref-type="bibr">94</xref>]. The resulting <italic toggle="yes">ZT</italic>
+<sub>eng</sub> is approximately 0.876, corresponding to an estimated ideal maximum conversion efficiency (<italic toggle="yes">η</italic>) of approximately 11.64%. Based on this material‐level evaluation, the power‐generation capability was further examined at the device level using a proof‐of‐concept single‐couple prototype (Figure <xref rid="anie74495-fig-0005" ref-type="fig">5a</xref>). During testing, the prototype was placed on a temperature‐controlled hot plate with two thermocouples fixed at its lower and upper surfaces to monitor lower‐side temperature (<italic toggle="yes">T</italic>
+<sub>h</sub>) and upper‐side temperature (<italic toggle="yes">T</italic>
+<sub>c</sub>). Different Δ<italic toggle="yes">T</italic> values were established by progressively adjusting the hot‐plate temperature, and the electrical output was recorded after both thermocouple readings and Δ<italic toggle="yes">T</italic> had stabilized. The prototype consisted of one MRAS‐derived n‐type leg and one p‐type (Bi, Sb)<sub>2</sub>Te<sub>3</sub> leg Figures <xref rid="anie74495-supinfo-0001" ref-type="">S25–S29</xref>. The legs were electrically connected using Sn‐Pb solder and Cu electrodes. Encapsulated with polydimethylsiloxane (PDMS) to enhance mechanical durability and prolong prototype lifetime. Figure <xref rid="anie74495-fig-0005" ref-type="fig">5b</xref> presents the COMSOL‐simulated heat‐flux distribution together with a photograph of the fabricated prototype. Figure <xref rid="anie74495-fig-0005" ref-type="fig">5c,d</xref> display the output current (<italic toggle="yes">I</italic>), output voltage (<italic toggle="yes">V</italic>), output power (<italic toggle="yes">P</italic>), and power density (<italic toggle="yes">ω</italic>) generated under various Δ<italic toggle="yes">T</italic>, Insets show photographs of the prototype and the measurement setup. Heat‐flux analysis indicates that, in the absence of active heat dissipation, the prototype achieves its maximum Δ<italic toggle="yes">T</italic> at a hot‐side temperature of 380 K. At Δ<italic toggle="yes">T</italic> = 85 K, the prototype delivers a maximum <italic toggle="yes">I</italic> of 5.1 mA, a <italic toggle="yes">V</italic> of 34.4 mV, a <italic toggle="yes">P</italic> of 43.2 µW, and a <italic toggle="yes">ω</italic> of 135 µW cm<sup>−2</sup>, demonstrating stable proof‐of‐concept power‐generation functionality. In the present work, the single‐couple device was fabricated as a proof‐of‐concept demonstration rather than an optimized device architecture. Due to measurement limitations, the device performance was evaluated using a heater and thermocouple‐based setup rather than a four‐probe configuration, and no systematic optimization of electrode materials, contact interfaces, or bonding conditions was performed. Therefore, the measured output power and open‐circuit voltage may be affected by additional losses arising from non‐optimized contacts and temperature measurement uncertainties. Similar deviations between material‐level predictions and device‐level output have been widely reported when contact resistance and interface engineering are not specifically optimized [<xref rid="anie74495-bib-0095" ref-type="bibr">95</xref>, <xref rid="anie74495-bib-0096" ref-type="bibr">96</xref>, <xref rid="anie74495-bib-0097" ref-type="bibr">97</xref>]. Despite these device‐level limitations, the durability of the prototype was significantly enhanced by the PDMS encapsulation. After exposure to ambient air for 1, 2, 3, and 4 weeks, the encapsulated prototype exhibited less than 4% power degradation under a Δ<italic toggle="yes">T</italic> of 85 K, as shown in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S30</xref>. These results show that PDMS encapsulation effectively suppresses material oxidation. In addition, repeated heating‐cooling cycling tests were conducted to evaluate the operational stability of the prototype under thermal fluctuations. As shown in Figure <xref rid="anie74495-supinfo-0001" ref-type="">S31</xref>, the normalized output power retains approximately 94% of its initial value after 50 heating‐cooling cycles under a Δ<italic toggle="yes">T</italic> of 85 K, indicating good operational stability and interfacial reliability of the MRAS‐derived thermoelectric prototype. These results collectively confirm the significant potential of MRAS‐derived materials and prototypes for real‐world thermoelectric applications. Further optimization of device geometry, interfacial contact quality, thermal management, and p/n‐leg matching will be necessary to fully evaluate the practical scalability and real‐device applicability of the present MRAS‐derived thermoelectric system.</p><fig position="float" fig-type="FIGURE" id="anie74495-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Structure, thermal simulation, and power‐generation characteristics of the MRAS‐based single‐couple thermoelectric prototype. (a) Schematic illustration of the single‐couple thermoelectric prototype, consisting of one pair of n‐type and p‐type legs sandwiched between Al<sub>2</sub>O<sub>3</sub> substrates with Cu electrodes and encapsulated by polydimethylsiloxane (PDMS). (b) COMSOL‐simulated temperature distribution under the specified boundary conditions, together with a photograph of the fabricated prototype. (c) Output voltage (<italic toggle="yes">V</italic>) and output power (<italic toggle="yes">P</italic>) as a function of current (<italic toggle="yes">I</italic>) under different thermocouple‐measured temperature differences (Δ<italic toggle="yes">T</italic> = 20, 45, 65, and 85 K). (d) Power density (<italic toggle="yes">ω</italic>) as a function of thermocouple‐measured Δ<italic toggle="yes">T</italic>, demonstrating enhanced output performance at higher temperature gradients; inset shows the actual experimental configuration.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ANIE-65-e9935383-g002.webp"><?image-name ANIE-65-e9935383-g002.webp?><?image-size 26762?><?image-md5 48ac787829c798906193ea52993359e2?><?image-image-server-status NEVER_LOAD?><?image-original-height 507?><?image-original-width 600?><?image-scaled-height 507?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/91e2/13676423/48ac787829c7/ANIE-65-e9935383-g002.webp?><?thumb-name ANIE-65-e9935383-g002.gif?><?thumb-size 10311?><?thumb-md5 4cd7166b968232672981ce80e57c3186?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 169?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/91e2/13676423/4cd7166b9682/ANIE-65-e9935383-g002.gif?></graphic></fig></sec><sec id="anie74495-sec-0030"><label>3</label><title>Conclusion</title><p>This work introduces an MRAS strategy that effectively addresses the long‐standing challenges associated with Mg volatilization and high reactivity during high‐temperature alloying. By integrating a sacrificial Mg reservoir with an inert‐gas‐controlled environment, MRAS enables the scalable synthesis of high‐purity Mg‐based thermoelectric materials with precisely controlled compositions. Using this approach, Mg<sub>3.15</sub>Bi<sub>1.5</sub>Sb<sub>0.49</sub>Te<sub>0.01</sub> achieves exceptional near‐room‐temperature thermoelectric performance, supported by an ultralow <italic toggle="yes">κ</italic>
+<sub>l</sub> associated with multiscale defect engineering together with Mg‐related compositional heterogeneity correlated with enhanced transport behavior. The versatility of MRAS is further demonstrated through its successful application in thermoelectric generators, yielding competitive power output and high device efficiency at substantially reduced cost. Beyond this specific materials system, MRAS implies a general, low‐cost, and scalable pathway for stabilizing volatile‐metal alloys, providing a potentially scalable pathway for the practical deployment of next‐generation thermoelectric technologies.</p></sec><sec id="anie74495-sec-0040"><label>4</label><title>Experimental Details</title><p>The experimental details are provided in Supporting Information.</p></sec><sec id="anie74495-sec-0050"><title>Author Contributions</title><p>
+<bold>Boxuan Hu</bold>: methodology, software, data curation, visualization, writing – original draft. <bold>Xiao‐Lei Shi</bold>: conceptualization, data curation, supervision, resources, project administration, formal analysis, validation, funding acquisition, investigation, writing – review and editing. <bold>Tianyi Cao</bold>: methodology, software, data curation, formal analysis, validation, visualization. <bold>Nanhai Li</bold>: methodology, software, formal analysis, validation. <bold>Chao Zhang</bold>: methodology, formal analysis, resources. <bold>Sen Wang</bold>: software. <bold>Siqi Liu</bold>: methodology, formal analysis. <bold>Meng Li</bold>: software, formal analysis. <bold>Dmitri Golberg</bold>: supervision, resources. <bold>Zhi‐Gang Chen</bold>: conceptualization, resources, supervision, formal analysis, project administration, validation, investigation, funding acquisition, writing – review and editing.</p></sec><sec sec-type="COI-statement" id="anie74495-sec-0070"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="anie74495-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="anie74495-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting File</bold>: anie74495‐sup‐0001‐SuppMat.docx.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ANIE-65-e9935383-s001.docx" position="float" orientation="portrait"><?suppdata-name ANIE-65-e9935383-s001.docx?><?suppdata-size 61957773?><?suppdata-md5 3e88dca1300c64a772da05356bd1da46?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.wordprocessingml.document?><?suppdata-cloudpmc-urn urn:app:91e2/13676423/3e88dca1300c/ANIE-65-e9935383-s001.docx?></media></supplementary-material></sec></body><back><ack id="anie74495-sec-0060"><title>Acknowledgments</title><p>This work was financially supported by the Australian Research Council, the HBIS‐UQ Innovation Centre for Sustainable Steel project, and the QUT Capacity Building Professor Program. The calculations were conducted in the National Computational Infrastructure, supported by the Australian government, for providing computational resources and service. This work was enabled using the Central Analytical Research Facility hosted by the Institute for Future Environments at QUT.</p><p>Open access publishing facilitated by Queensland University of Technology, as part of the Wiley ‐ Queensland University of Technology agreement via the Council of Australasian University Librarians.</p></ack><sec sec-type="data-availability" id="anie74495-sec-0090"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="anie74495-bibl-0001"><title>References</title><ref id="anie74495-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="anie74495-cite-0002">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Plasticity in Single‐Crystalline Mg<sub>3</sub>Bi<sub>2</sub> Thermoelectric Material</article-title>,” <source>Nature</source>
+<volume>631</volume> (<year>2024</year>): <fpage>777</fpage>–<lpage>782</lpage>, <pub-id pub-id-type="doi">10.1038/s41586-024-07621-8</pub-id>.<pub-id pub-id-type="pmid">38987600</pub-id></mixed-citation></ref><ref id="anie74495-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="anie74495-cite-0003">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cui</surname>
+</string-name>, et al., “<article-title>High‐Entropy‐Stabilized Chalcogenides With High Thermoelectric Performance</article-title>,” <source>Science</source>
+<volume>371</volume> (<year>2021</year>): <fpage>830</fpage>–<lpage>834</lpage>, <pub-id pub-id-type="doi">10.1126/science.abe1292</pub-id>.<pub-id pub-id-type="pmid">33602853</pub-id></mixed-citation></ref><ref id="anie74495-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="anie74495-cite-0004">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hong</surname>
+</string-name>, et al., “<article-title>Lattice Plainification Advances Highly Effective SnSe Crystalline Thermoelectrics</article-title>,” <source>Science</source>
+<volume>380</volume> (<year>2023</year>): <fpage>841</fpage>–<lpage>846</lpage>, <pub-id pub-id-type="doi">10.1126/science.adg7196</pub-id>.<pub-id pub-id-type="pmid">37228203</pub-id></mixed-citation></ref><ref id="anie74495-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="anie74495-cite-0005">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Roychowdhury</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ghosh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Arora</surname>
+</string-name>, et al., “<article-title>Enhanced Atomic Ordering Leads to High Thermoelectric Performance in AgSbTe<sub>2</sub>
+</article-title>,” <source>Science</source>
+<volume>371</volume> (<year>2021</year>): <fpage>722</fpage>–<lpage>727</lpage>, <pub-id pub-id-type="doi">10.1126/science.abb3517</pub-id>.<pub-id pub-id-type="pmid">33574210</pub-id></mixed-citation></ref><ref id="anie74495-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="anie74495-cite-0006">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Qiu</surname>
+</string-name>, et al., “<article-title>Flexible Thermoelectrics Based on Ductile Semiconductors</article-title>,” <source>Science</source>
+<volume>377</volume> (<year>2022</year>): <fpage>854</fpage>–<lpage>858</lpage>, <pub-id pub-id-type="doi">10.1126/science.abq0682</pub-id>.<pub-id pub-id-type="pmid">35981042</pub-id></mixed-citation></ref><ref id="anie74495-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="anie74495-cite-0007">
+<string-name name-style="western">
+<given-names>Z.‐H.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.‐W.</given-names>
+<surname>Ao</surname>
+</string-name>, et al., “<article-title>Harvesting Waste Heat With Flexible Bi<sub>2</sub>Te<sub>3</sub> Thermoelectric Thin Film</article-title>,” <source>Nature Sustainability</source>
+<volume>6</volume> (<year>2023</year>): <fpage>180</fpage>–<lpage>191</lpage>, <pub-id pub-id-type="doi">10.1038/s41893-022-01003-6</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="anie74495-cite-0008">
+<string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.‐H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Toward Efficient Thermoelectric Materials and Devices: Advances, Challenges, and Opportunities</article-title>,” <source>Chemical Reviews</source>
+<volume>125</volume> (<year>2025</year>): <fpage>7525</fpage>–<lpage>7724</lpage>, <pub-id pub-id-type="doi">10.1021/acs.chemrev.5c00060</pub-id>.<pub-id pub-id-type="pmid">40737123</pub-id></mixed-citation></ref><ref id="anie74495-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="anie74495-cite-0009">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ding</surname>
+</string-name>, et al., “<article-title>High Thermoelectric Cooling Performance of n‐Type Mg<sub>3</sub>Bi<sub>2</sub>‐Based Materials</article-title>,” <source>Science</source>
+<volume>365</volume> (<year>2019</year>): <fpage>495</fpage>–<lpage>498</lpage>, <pub-id pub-id-type="doi">10.1126/science.aax7792</pub-id>.<pub-id pub-id-type="pmid">31320557</pub-id></mixed-citation></ref><ref id="anie74495-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="anie74495-cite-0010">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. F.</given-names>
+<surname>Haile</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Band Degeneracy and Convergence in High Performing Thermoelectric Materials</article-title>,” <source>Applied Energy</source>
+<volume>404</volume> (<year>2026</year>): <elocation-id>127182</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.apenergy.2025.127182</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="anie74495-cite-0011">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, “<article-title>Band Engineering of Thermoelectric Materials</article-title>,” <source>Advanced Materials</source>
+<volume>24</volume> (<year>2012</year>): <fpage>6125</fpage>–<lpage>6135</lpage>, <pub-id pub-id-type="doi">10.1002/adma.201202919</pub-id>.<pub-id pub-id-type="pmid">23074043</pub-id></mixed-citation></ref><ref id="anie74495-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="anie74495-cite-0012">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>Defect Engineering Advances Thermoelectric Materials</article-title>,” <source>ACS Nano</source>
+<volume>18</volume> (<year>2024</year>): <fpage>31660</fpage>–<lpage>31712</lpage>, <pub-id pub-id-type="doi">10.1021/acsnano.4c11732</pub-id>.<pub-id pub-id-type="pmid">39499807</pub-id></mixed-citation></ref><ref id="anie74495-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="anie74495-cite-0013">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mori</surname>
+</string-name>, “<article-title>Leveraging Carrier Mobility Enables High‐Performance Mg<sub>3</sub>(Sb, Bi)<sub>2</sub> Thermoelectrics</article-title>,” <source>National Science Review</source>
+<volume>13</volume> (<year>2026</year>): <elocation-id>nwaf507</elocation-id>, <pub-id pub-id-type="doi">10.1093/nsr/nwaf507</pub-id>.<pub-id pub-id-type="pmcid">PMC12796818</pub-id><pub-id pub-id-type="pmid">41536293</pub-id></mixed-citation></ref><ref id="anie74495-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="anie74495-cite-0014">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hong</surname>
+</string-name>, et al., “<article-title>Grid‐Plainification Enables Medium‐Temperature PbSe Thermoelectrics to Cool Better Than Bi<sub>2</sub>Te<sub>3</sub>
+</article-title>,” <source>Science</source>
+<volume>383</volume> (<year>2024</year>): <fpage>1204</fpage>–<lpage>1209</lpage>, <pub-id pub-id-type="doi">10.1126/science.adk9589</pub-id>.<pub-id pub-id-type="pmid">38484057</pub-id></mixed-citation></ref><ref id="anie74495-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="anie74495-cite-0015">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xie</surname>
+</string-name>, et al., “<article-title>Pseudo‐Nanostructure and Trapped‐Hole Release Induce High Thermoelectric Performance in PbTe</article-title>,” <source>Science</source>
+<volume>384</volume> (<year>2024</year>): <fpage>81</fpage>–<lpage>86</lpage>, <pub-id pub-id-type="doi">10.1126/science.adj8175</pub-id>.<pub-id pub-id-type="pmid">38574137</pub-id></mixed-citation></ref><ref id="anie74495-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="anie74495-cite-0016">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.‐D.</given-names>
+<surname>Zhao</surname>
+</string-name>, “<article-title>The Development and Impact of Tin Selenide on Thermoelectrics</article-title>,” <source>Science</source>
+<volume>386</volume> (<year>2024</year>): <elocation-id>eadp2444</elocation-id>, <pub-id pub-id-type="doi">10.1126/science.adp2444</pub-id>.<pub-id pub-id-type="pmid">39418358</pub-id></mixed-citation></ref><ref id="anie74495-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="anie74495-cite-0017">
+<string-name name-style="western">
+<given-names>R.‐C.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐J.</given-names>
+<surname>Kang</surname>
+</string-name>, et al., “<article-title>A Critical Review on Medium‐ and High‐Entropy Thermoelectric Alloys</article-title>,” <source>Materials Today</source>
+<volume>90</volume> (<year>2025</year>): <fpage>815</fpage>–<lpage>837</lpage>, <pub-id pub-id-type="doi">10.1016/j.mattod.2025.09.017</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="anie74495-cite-0018">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Liu</surname>
+</string-name>, et al., “<article-title>High Figure‐of‐Merit and Power Generation in High‐Entropy GeTe‐Based Thermoelectrics</article-title>,” <source>Science</source>
+<volume>377</volume> (<year>2022</year>): <fpage>208</fpage>–<lpage>213</lpage>, <pub-id pub-id-type="doi">10.1126/science.abq5815</pub-id>.<pub-id pub-id-type="pmid">35857539</pub-id></mixed-citation></ref><ref id="anie74495-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="anie74495-cite-0019">
+<string-name name-style="western">
+<given-names>Q.‐Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.‐Y.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Advances and Challenges in Inorganic Bulk‐Based Flexible Thermoelectric Devices</article-title>,” <source>Progress in Materials Science</source>
+<volume>150</volume> (<year>2025</year>): <elocation-id>101420</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.pmatsci.2024.101420</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="anie74495-cite-0020">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐L.</given-names>
+<surname>Zhuang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Li</surname>
+</string-name>, “<article-title>Bi<sub>2</sub>Te<sub>3</sub>‐Based Applied Thermoelectric Materials: Research Advances and New Challenges</article-title>,” <source>National Science Review</source>
+<volume>7</volume> (<year>2020</year>): <fpage>1856</fpage>–<lpage>1858</lpage>, <pub-id pub-id-type="doi">10.1093/nsr/nwaa259</pub-id>.<pub-id pub-id-type="pmcid">PMC8290941</pub-id><pub-id pub-id-type="pmid">34691527</pub-id></mixed-citation></ref><ref id="anie74495-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="anie74495-cite-0021">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Horta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lawal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Maji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lorion</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, “<article-title>Interfacial Bonding Enhances Thermoelectric Cooling in 3D‐Printed Materials</article-title>,” <source>Science</source>
+<volume>387</volume> (<year>2025</year>): <fpage>845</fpage>–<lpage>850</lpage>, <pub-id pub-id-type="doi">10.1126/science.ads0426</pub-id>.<pub-id pub-id-type="pmid">39977506</pub-id></mixed-citation></ref><ref id="anie74495-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="anie74495-cite-0022">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Hu</surname>
+</string-name>, et al., “<article-title>Advancing Ag<sub>2</sub>Se Thin‐Film Thermoelectrics via Selenization‐Driven Anisotropy Control</article-title>,” <source>Nature Communications</source>
+<volume>16</volume> (<year>2025</year>): <fpage>1555</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-025-56671-7</pub-id>.<pub-id pub-id-type="pmcid">PMC11814352</pub-id><pub-id pub-id-type="pmid">39934123</pub-id></mixed-citation></ref><ref id="anie74495-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="anie74495-cite-0023">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Duan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Liu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.‐G.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Advances in Ag<sub>2</sub>Se‐Based Thermoelectrics From Materials to Applications</article-title>,” <source>Energy &amp; Environmental Science</source>
+<volume>16</volume> (<year>2023</year>): <fpage>1870</fpage>–<lpage>1906</lpage>, <pub-id pub-id-type="doi">10.1039/D3EE00378G</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="anie74495-cite-0024">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kang</surname>
+</string-name>, et al., “<article-title>Advances and Challenges for Mg<sub>3</sub>(Sb,Bi)<sub>2</sub>‐Based Thermoelectric Materials and Devices</article-title>,” <source>Journal of Materials Chemistry A</source>
+<volume>14</volume> (<year>2026</year>): <fpage>9065</fpage>–<lpage>9087</lpage>, <pub-id pub-id-type="doi">10.1039/D5TA07320K</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="anie74495-cite-0025">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Improved Figure of Merit (<italic toggle="yes">z</italic>) at Low Temperatures for Superior Thermoelectric Cooling in Mg<sub>3</sub>(Bi,Sb)<sub>2</sub>
+</article-title>,” <source>Nature Communications</source>
+<volume>14</volume> (<year>2023</year>): <fpage>4932</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-023-40648-5</pub-id>.<pub-id pub-id-type="pmcid">PMC10427716</pub-id><pub-id pub-id-type="pmid">37582957</pub-id></mixed-citation></ref><ref id="anie74495-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="anie74495-cite-0026">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Song</surname>
+</string-name>, et al., “<article-title>Anomalous Electrical Conductivity of n‐Type Te‐Doped Mg<sub>3.2</sub>Sb<sub>1.5</sub>Bi<sub>0.5</sub>
+</article-title>,” <source>Materials Today Physics</source>
+<volume>3</volume> (<year>2017</year>): <fpage>1</fpage>–<lpage>6</lpage>, <pub-id pub-id-type="doi">10.1016/j.mtphys.2017.08.001</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="anie74495-cite-0027">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Pedersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. T.</given-names>
+<surname>Hung</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. B.</given-names>
+<surname>Iversen</surname>
+</string-name>, “<article-title>Discovery of High‐Performance Low‐Cost n‐Type Mg<sub>3</sub>Sb<sub>2</sub>‐Based Thermoelectric Materials With Multi‐Valley Conduction Bands</article-title>,” <source>Nature Communications</source>
+<volume>8</volume> (<year>2017</year>): <elocation-id>13901</elocation-id>, <pub-id pub-id-type="doi">10.1038/ncomms13901</pub-id>.<pub-id pub-id-type="pmcid">PMC5227096</pub-id><pub-id pub-id-type="pmid">28059069</pub-id></mixed-citation></ref><ref id="anie74495-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="anie74495-cite-0028">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tamaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. K.</given-names>
+<surname>Sato</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kanno</surname>
+</string-name>, “<article-title>Isotropic Conduction Network and Defect Chemistry in Mg<sub>3+</sub>
+<italic toggle="yes">
+<sub>δ</sub>
+</italic>Sb<sub>2</sub>‐Based Layered Zintl Compounds With High Thermoelectric Performance</article-title>,” <source>Advanced Materials</source>
+<volume>28</volume> (<year>2016</year>): <fpage>10182</fpage>–<lpage>10187</lpage>, <pub-id pub-id-type="doi">10.1002/adma.201603955</pub-id>.<pub-id pub-id-type="pmid">27690372</pub-id></mixed-citation></ref><ref id="anie74495-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="anie74495-cite-0029">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Imasato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ohno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Kang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, “<article-title>Improving the Thermoelectric Performance in Mg<sub>3+</sub>
+<italic toggle="yes">
+<sub>x</sub>
+</italic>Sb<sub>1.5</sub>Bi<sub>0.49</sub>Te<sub>0.01</sub> by Reducing Excess Mg</article-title>,” <source>APL Materials</source>
+<volume>6</volume> (<year>2018</year>): <elocation-id>016106</elocation-id>, <pub-id pub-id-type="doi">10.1063/1.5011379</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="anie74495-cite-0030">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhou</surname>
+</string-name>, “<article-title>High‐Performance Magnesium‐Based Thermoelectric Materials: Progress and Challenges</article-title>,” <source>Journal of Magnesium and Alloys</source>
+<volume>10</volume> (<year>2022</year>): <fpage>1719</fpage>–<lpage>1736</lpage>, <pub-id pub-id-type="doi">10.1016/j.jma.2022.05.021</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="anie74495-cite-0031">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Realizing Excellent Structural and Thermoelectric Performance in Mg<sub>3</sub>Sb<sub>2</sub>‐Based Alloys by Manipulating Mg Intrinsic Migration Kinetics With Interstitial Ni Doping</article-title>,” <source>ACS Applied Materials &amp; Interfaces</source>
+<volume>15</volume> (<year>2023</year>): <fpage>23447</fpage>–<lpage>23456</lpage>, <pub-id pub-id-type="doi">10.1021/acsami.3c02351</pub-id>.<pub-id pub-id-type="pmid">37134190</pub-id></mixed-citation></ref><ref id="anie74495-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="anie74495-cite-0032">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Sato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Gao</surname>
+</string-name>, et al., “<article-title>Demonstration of Ultrahigh Thermoelectric Efficiency of ∼7.3% in Mg<sub>3</sub>Sb<sub>2</sub>/MgAgSb Module for Low‐Temperature Energy Harvesting</article-title>,” <source>Joule</source>
+<volume>5</volume> (<year>2021</year>): <fpage>1196</fpage>–<lpage>1208</lpage>, <pub-id pub-id-type="doi">10.1016/j.joule.2021.03.017</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="anie74495-cite-0033">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Kuo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Griffith</surname>
+</string-name>, et al., “<article-title>Nb‐Mediated Grain Growth and Grain‐Boundary Engineering in Mg<sub>3</sub>Sb<sub>2</sub>‐Based Thermoelectric Materials</article-title>,” <source>Advanced Functional Materials</source>
+<volume>31</volume> (<year>2021</year>): <elocation-id>2100258</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202100258</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="anie74495-cite-0034">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Sato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Peng</surname>
+</string-name>, et al., “<article-title>Realizing High Thermoelectric Performance in N‐Type Mg<sub>3</sub>(Sb, Bi)<sub>2</sub>‐Based Materials via Synergetic Mo Addition and Sb–Bi Ratio Refining</article-title>,” <source>Advanced Energy Materials</source>
+<volume>13</volume> (<year>2023</year>): <elocation-id>2301667</elocation-id>, <pub-id pub-id-type="doi">10.1002/aenm.202301667</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="anie74495-cite-0035">
+<string-name name-style="western">
+<given-names>J.‐S.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Peng</surname>
+</string-name>, et al., “<article-title>Synergistic Effect of Band and Nanostructure Engineering on the Boosted Thermoelectric Performance of n‐Type Mg<sub>3+</sub>
+<italic toggle="yes">
+<sub>δ</sub>
+</italic>(Sb, Bi)<sub>2</sub> Zintls</article-title>,” <source>Advanced Energy Materials</source>
+<volume>12</volume> (<year>2022</year>): <elocation-id>2201086</elocation-id>, <pub-id pub-id-type="doi">10.1002/aenm.202201086</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="anie74495-cite-0036">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Kuo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Imasato</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, “<article-title>Improvement of Low‐Temperature <italic toggle="yes">zT</italic> in a Mg<sub>3</sub>Sb<sub>2</sub>–Mg<sub>3</sub>Bi<sub>2</sub> Solid Solution via Mg‐Vapor Annealing</article-title>,” <source>Advanced Materials</source>
+<volume>31</volume> (<year>2019</year>): <elocation-id>1902337</elocation-id>, <pub-id pub-id-type="doi">10.1002/adma.201902337</pub-id>.<pub-id pub-id-type="pmid">31273874</pub-id></mixed-citation></ref><ref id="anie74495-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="anie74495-cite-0037">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Back</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Sato</surname>
+</string-name>, et al., “<article-title>Outstanding Room‐Temperature Thermoelectric Performance of n‐Type Mg<sub>3</sub>Bi<sub>2</sub>‐Based Compounds Through Synergistically Combined Band Engineering Approaches</article-title>,” <source>Advanced Functional Materials</source>
+<volume>34</volume> (<year>2024</year>): <elocation-id>2407017</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202407017</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="anie74495-cite-0038">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xie</surname>
+</string-name>, et al., “<article-title>Achieving High Thermoelectric Performance Through Ultra‐Low Lattice Thermal Conductivity Based on Phonon Localization</article-title>,” <source>Joule</source>
+<volume>8</volume> (<year>2024</year>): <fpage>2667</fpage>–<lpage>2680</lpage>, <pub-id pub-id-type="doi">10.1016/j.joule.2024.06.020</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="anie74495-cite-0039">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Shu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Elsukova</surname>
+</string-name>, et al., “<article-title>Solid‐State Janus Nanoprecipitation Enables Amorphous‐Like Heat Conduction in Crystalline Mg<sub>3</sub>Sb<sub>2</sub>‐Based Thermoelectric Materials</article-title>,” <source>Advanced Science</source>
+<volume>9</volume> (<year>2022</year>): <elocation-id>2202594</elocation-id>, <pub-id pub-id-type="doi">10.1002/advs.202202594</pub-id>.<pub-id pub-id-type="pmcid">PMC9443448</pub-id><pub-id pub-id-type="pmid">35851767</pub-id></mixed-citation></ref><ref id="anie74495-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="anie74495-cite-0040">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Improving Thermal Stability and Revealing Physical Mechanism in n‐Type Mg<sub>3</sub>Sb<sub>2</sub>‐Bi for Practical Applications</article-title>,” <source>Nano Energy</source>
+<volume>109</volume> (<year>2023</year>): <elocation-id>108270</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.nanoen.2023.108270</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="anie74495-cite-0041">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yao</surname>
+</string-name>, et al., “<article-title>High‐Performance N‐Type Mg<sub>3</sub>Sb<sub>2</sub> Towards Thermoelectric Application Near Room Temperature</article-title>,” <source>Advanced Functional Materials</source>
+<volume>30</volume> (<year>2020</year>): <elocation-id>1906143</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.201906143</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="anie74495-cite-0042">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Mao</surname>
+</string-name>, et al., “<article-title>Simultaneously Boosting Thermoelectric and Mechanical Properties of n‐Type Mg<sub>3</sub>Sb<sub>1.5</sub>Bi<sub>0.5</sub>‐Based Zintls Through Energy‐Band and Defect Engineering</article-title>,” <source>ACS Nano</source>
+<volume>18</volume> (<year>2024</year>): <fpage>1678</fpage>–<lpage>1689</lpage>, <pub-id pub-id-type="doi">10.1021/acsnano.3c09926</pub-id>.<pub-id pub-id-type="pmid">38164927</pub-id></mixed-citation></ref><ref id="anie74495-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="anie74495-cite-0043">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Mao</surname>
+</string-name>, et al., “<article-title>Advancing n‐Type Mg<sub>3+</sub>
+<italic toggle="yes">
+<sub>δ</sub>
+</italic>Sb<sub>1.5</sub>Bi<sub>0.47</sub>Te<sub>0.03</sub>‐Based Thermoelectric Zintls via SC‐Doping‐Driven Band and Defect Engineering</article-title>,” <source>Chemical Engineering Journal</source>
+<volume>482</volume> (<year>2024</year>): <elocation-id>149051</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.cej.2024.149051</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="anie74495-cite-0044">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Jia</surname>
+</string-name>, et al., “<article-title>Point Defect Engineering and Machinability in n‐Type Mg<sub>3</sub>Sb<sub>2</sub>‐Based Materials</article-title>,” <source>Materials Today Physics</source>
+<volume>15</volume> (<year>2020</year>): <elocation-id>100269</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.mtphys.2020.100269</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="anie74495-cite-0045">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhu</surname>
+</string-name>, et al., “<article-title>Next‐Generation Thermoelectric Cooling Modules Based on High‐Performance Mg<sub>3</sub>(Bi,Sb)<sub>2</sub> Material</article-title>,” <source>Joule</source>
+<volume>6</volume> (<year>2022</year>): <fpage>193</fpage>–<lpage>204</lpage>, <pub-id pub-id-type="doi">10.1016/j.joule.2021.11.008</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="anie74495-cite-0046">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Oshima</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nagase</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐H.</given-names>
+<surname>Lee</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mori</surname>
+</string-name>, “<article-title>Maximizing the Performance of n‐Type Mg<sub>3</sub>Bi<sub>2</sub> Based Materials for Room‐Temperature Power Generation and Thermoelectric cooling</article-title>,” <source>Nature Communications</source>
+<volume>13</volume> (<year>2022</year>): <fpage>1120</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-022-28798-4</pub-id>.<pub-id pub-id-type="pmcid">PMC8891317</pub-id><pub-id pub-id-type="pmid">35236865</pub-id></mixed-citation></ref><ref id="anie74495-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="anie74495-cite-0047">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ying</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wilkens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Reith</surname>
+</string-name>, et al., “<article-title>A Robust Thermoelectric Module Based on MgAgSb/Mg<sub>3</sub>(Sb,Bi)<sub>2</sub> With a Conversion Efficiency of 8.5% and a Maximum Cooling of 72 K</article-title>,” <source>Energy &amp; Environmental Science</source>
+<volume>15</volume> (<year>2022</year>): <fpage>2557</fpage>–<lpage>2566</lpage>, <pub-id pub-id-type="doi">10.1039/D2EE00883A</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="anie74495-cite-0048">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Hu</surname>
+</string-name>, et al., “<article-title>Mg<sub>3</sub>(Bi,Sb)<sub>2</sub>‐Based Thermoelectric Modules for Efficient and Reliable Waste‐Heat Utilization Up to 750 K</article-title>,” <source>Energy &amp; Environmental Science</source>
+<volume>15</volume> (<year>2022</year>): <fpage>3265</fpage>–<lpage>3274</lpage>, <pub-id pub-id-type="doi">10.1039/D2EE01038K</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="anie74495-cite-0049">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hu</surname>
+</string-name>, et al., “<article-title>A Record Thermoelectric Efficiency in Tellurium‐Free Modules for Low‐Grade Waste Heat Recovery</article-title>,” <source>Nature Communications</source>
+<volume>13</volume> (<year>2022</year>): <fpage>237</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-021-27916-y</pub-id>.<pub-id pub-id-type="pmcid">PMC8752736</pub-id><pub-id pub-id-type="pmid">35017505</pub-id></mixed-citation></ref><ref id="anie74495-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="anie74495-cite-0050">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liao</surname>
+</string-name>, et al., “<article-title>Approaching Crystal's Limit of Thermoelectrics by Nano‐Sintering‐Aid at Grain Boundaries</article-title>,” <source>Nature Communications</source>
+<volume>15</volume> (<year>2024</year>): <fpage>6588</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-024-50946-1</pub-id>.<pub-id pub-id-type="pmcid">PMC11297969</pub-id><pub-id pub-id-type="pmid">39097581</pub-id></mixed-citation></ref><ref id="anie74495-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="anie74495-cite-0051">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yin</surname>
+</string-name>, et al., “<article-title>Realizing an Excellent Conversion Efficiency of 14.5% in the Mg<sub>3</sub>Sb<sub>2</sub>/GeTe‐Based Thermoelectric Module for Waste Heat Recovery</article-title>,” <source>Energy &amp; Environmental Science</source>
+<volume>16</volume> (<year>2023</year>): <fpage>6147</fpage>–<lpage>6154</lpage>, <pub-id pub-id-type="doi">10.1039/D3EE02587J</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="anie74495-cite-0052">
+<string-name name-style="western">
+<given-names>J.‐W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xu</surname>
+</string-name>, et al., “<article-title>Bi‐Deficiency Leading to High‐Performance in Mg<sub>3</sub>(Sb,Bi)<sub>2</sub>‐Based Thermoelectric Materials</article-title>,” <source>Advanced Materials</source>
+<volume>35</volume> (<year>2023</year>): <elocation-id>2209119</elocation-id>, <pub-id pub-id-type="doi">10.1002/adma.202209119</pub-id>.<pub-id pub-id-type="pmid">36929018</pub-id></mixed-citation></ref><ref id="anie74495-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="anie74495-cite-0053">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Back</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Kawamoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Nguyen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mori</surname>
+</string-name>, “<article-title>High‐Performance Mg<sub>3</sub>Sb<sub>2</sub>‐Based Thermoelectrics With Reduced Structural Disorder and Microstructure Evolution</article-title>,” <source>Nature Communications</source>
+<volume>15</volume> (<year>2024</year>): <fpage>6800</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-024-51120-3</pub-id>.<pub-id pub-id-type="pmcid">PMC11316108</pub-id><pub-id pub-id-type="pmid">39122724</pub-id></mixed-citation></ref><ref id="anie74495-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="anie74495-cite-0054">
+<string-name name-style="western">
+<given-names>J.‐W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yu</surname>
+</string-name>, et al., “<article-title>Wide‐Temperature‐Range Thermoelectric n‐Type Mg<sub>3</sub>(Sb,Bi)<sub>2</sub> With High Average and Peak <italic toggle="yes">zT</italic> Values</article-title>,” <source>Nature Communications</source>
+<volume>14</volume> (<year>2023</year>): <fpage>7428</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-023-43228-9</pub-id>.<pub-id pub-id-type="pmcid">PMC10654674</pub-id><pub-id pub-id-type="pmid">37973881</pub-id></mixed-citation></ref><ref id="anie74495-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="anie74495-cite-0055">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.‐M.</given-names>
+<surname>Wu</surname>
+</string-name>, “<article-title>Enhancing Near‐Room‐Temperature Thermoelectric Performance of n‐Type Mg<sub>3</sub>(Bi,Sb)<sub>2</sub>‐Based Materials Through Induction Sintering and Mg Evaporation Control</article-title>,” <source>Advanced Functional Materials</source>
+<volume>35</volume> (<year>2025</year>): <elocation-id>2416861</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202416861</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="anie74495-cite-0056">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, “<article-title>Robust Room Temperature Thermoelectric Performance of Mg<sub>3</sub>(Sb, Bi)<sub>2</sub>‐Based Alloys via Multivalent Mn Doping</article-title>,” <source>Advanced Functional Materials</source>
+<volume>34</volume> (<year>2024</year>): <elocation-id>2315886</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202315886</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="anie74495-cite-0057">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shang</surname>
+</string-name>, et al., “<article-title>Near‐Room‐Temperature Thermoelectric Performance Enhancement Via Phonon Spectra Mismatch in Mg<sub>3</sub>(Sb, Bi)<sub>2</sub>‐Based Material by Incorporating Multi‐Walled Carbon Nanotubes</article-title>,” <source>Advanced Energy Materials</source>
+<volume>13</volume> (<year>2023</year>): <elocation-id>2301107</elocation-id>, <pub-id pub-id-type="doi">10.1002/aenm.202301107</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="anie74495-cite-0058">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Nie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gao</surname>
+</string-name>, et al., “<article-title>Thermo‐Electro‐Magnetic Interactions and ≈1 nm Fe Interfacial Layer Realize High Average <italic toggle="yes">ZT</italic> in Fe/Mg<sub>3</sub>(Sb,Bi)<sub>2</sub> Below 300°C</article-title>,” <source>Advanced Functional Materials</source>
+<volume>35</volume> (<year>2025</year>): <elocation-id>2418041</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202418041</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="anie74495-cite-0059">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, et al., “<article-title>Topological Electronic Transition Contributing to Improved Thermoelectric Performance in p‐Type Mg<sub>3</sub>Sb<sub>2−</sub>
+<italic toggle="yes">
+<sub>x</sub>
+</italic>Bi<italic toggle="yes">
+<sub>x</sub>
+</italic> Solid Solutions</article-title>,” <source>Advanced Materials</source>
+<volume>36</volume> (<year>2024</year>): <elocation-id>2400845</elocation-id>, <pub-id pub-id-type="doi">10.1002/adma.202400845</pub-id>.<pub-id pub-id-type="pmid">38651256</pub-id></mixed-citation></ref><ref id="anie74495-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="anie74495-cite-0060">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Na/Bi‐Co‐Doping and Heterogeneous Interfaces Leading to Enhanced Thermoelectric Performance of p‐Type Mg<sub>3</sub>Sb<sub>2</sub>‐Based Zintls</article-title>,” <source>Chemical Engineering Journal</source>
+<volume>498</volume> (<year>2024</year>): <elocation-id>155147</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.cej.2024.155147</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="anie74495-cite-0061">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sui</surname>
+</string-name>, “<article-title>Enhanced Thermoelectric Performance of P‐Type CaMg<sub>2</sub>Bi<sub>1.98</sub> and Optimized CaAl<sub>2</sub>Si<sub>2</sub>‐Type Zintl Phase Module With Equal Cross‐Section Area</article-title>,” <source>Materials Today Physics</source>
+<volume>15</volume> (<year>2020</year>): <elocation-id>100270</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.mtphys.2020.100270</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="anie74495-cite-0062">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Imasato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, et al., “<article-title>Metallic n‐Type Mg<sub>3</sub>Sb<sub>2</sub> Single Crystals Demonstrate the Absence of Ionized Impurity Scattering and Enhanced Thermoelectric Performance</article-title>,” <source>Advanced Materials</source>
+<volume>32</volume> (<year>2020</year>): <elocation-id>1908218</elocation-id>, <pub-id pub-id-type="doi">10.1002/adma.201908218</pub-id>.<pub-id pub-id-type="pmid">32115799</pub-id></mixed-citation></ref><ref id="anie74495-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="anie74495-cite-0063">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Song</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. B.</given-names>
+<surname>Iversen</surname>
+</string-name>, “<article-title>Probing Efficient N‐Type Lanthanide Dopants for Mg<sub>3</sub>Sb<sub>2</sub> Thermoelectrics</article-title>,” <source>Advanced Science</source>
+<volume>7</volume> (<year>2020</year>): <elocation-id>2002867</elocation-id>, <pub-id pub-id-type="doi">10.1002/advs.202002867</pub-id>.<pub-id pub-id-type="pmcid">PMC7739952</pub-id><pub-id pub-id-type="pmid">33344138</pub-id></mixed-citation></ref><ref id="anie74495-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="anie74495-cite-0064">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Song</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. B.</given-names>
+<surname>Iversen</surname>
+</string-name>, “<article-title>Rapid One‐Step Synthesis and Compaction of High‐Performance n‐Type Mg<sub>3</sub>Sb<sub>2</sub> Thermoelectrics</article-title>,” <source>Angewandte Chemie International Edition</source>
+<volume>59</volume> (<year>2020</year>): <fpage>4278</fpage>–<lpage>4282</lpage>, <pub-id pub-id-type="doi">10.1002/anie.201912909</pub-id>.<pub-id pub-id-type="pmid">31850591</pub-id></mixed-citation></ref><ref id="anie74495-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="anie74495-cite-0065">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>He</surname>
+</string-name>, et al., “<article-title>Demonstration of Valley Anisotropy Utilized to Enhance the Thermoelectric Power Factor</article-title>,” <source>Nature Communications</source>
+<volume>12</volume> (<year>2021</year>): <fpage>5408</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-021-25722-0</pub-id>.<pub-id pub-id-type="pmcid">PMC8448840</pub-id><pub-id pub-id-type="pmid">34535648</pub-id></mixed-citation></ref><ref id="anie74495-bib-0065"><label>65</label><mixed-citation publication-type="journal" id="anie74495-cite-0066">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wuliji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Ren</surname>
+</string-name>, et al., “<article-title>Exceptional Thermoelectric Performance in AB<sub>2</sub>Sb<sub>2</sub>‐Type Zintl Phases Through Band Shaping</article-title>,” <source>Energy &amp; Environmental Science</source>
+<volume>17</volume> (<year>2024</year>): <fpage>1416</fpage>–<lpage>1425</lpage>, <pub-id pub-id-type="doi">10.1039/D3EE04164F</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0066"><label>66</label><mixed-citation publication-type="journal" id="anie74495-cite-0067">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Ren</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ren</surname>
+</string-name>, “<article-title>Enhanced Thermoelectric Performance of p‐Type Mg<sub>3</sub>Sb<sub>2</sub> for Reliable and Low‐Cost all‐Mg<sub>3</sub>Sb<sub>2</sub>‐Based Thermoelectric Low‐Grade Heat Recovery</article-title>,” <source>Advanced Functional Materials</source>
+<volume>33</volume> (<year>2023</year>): <elocation-id>2210016</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202210016</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0067"><label>67</label><mixed-citation publication-type="journal" id="anie74495-cite-0068">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, et al., “<article-title>All‐Mg<sub>3</sub>Sb<sub>2</sub>‐Based Module for Thermoelectric Power Generation</article-title>,” <source>Advanced Functional Materials</source>
+<volume>35</volume> (<year>2025</year>): <elocation-id>2418244</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202418244</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0068"><label>68</label><mixed-citation publication-type="journal" id="anie74495-cite-0069">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Hu</surname>
+</string-name>, et al., “<article-title>Indium‐Doping Advances High‐Performance Flexible Ag<sub>2</sub>Se Thin Films</article-title>,” <source>Advanced Science</source>
+<volume>12</volume> (<year>2025</year>): <elocation-id>2500364</elocation-id>, <pub-id pub-id-type="doi">10.1002/advs.202500364</pub-id>.<pub-id pub-id-type="pmcid">PMC12079533</pub-id><pub-id pub-id-type="pmid">40091750</pub-id></mixed-citation></ref><ref id="anie74495-bib-0069"><label>69</label><mixed-citation publication-type="journal" id="anie74495-cite-0070">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>Flexible Ag<sub>2</sub>Se‐Based Thin‐Film Thermoelectrics for Sustainable Energy Harvesting and Cooling</article-title>,” <source>Nature Communications</source>
+<volume>16</volume> (<year>2025</year>): <fpage>7579</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-025-62336-2</pub-id>.<pub-id pub-id-type="pmcid">PMC12354781</pub-id><pub-id pub-id-type="pmid">40813366</pub-id></mixed-citation></ref><ref id="anie74495-bib-0070"><label>70</label><mixed-citation publication-type="journal" id="anie74495-cite-0071">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Nanobinders Advance Screen‐Printed Flexible Thermoelectrics</article-title>,” <source>Science</source>
+<volume>386</volume> (<year>2024</year>): <fpage>1265</fpage>–<lpage>1271</lpage>, <pub-id pub-id-type="doi">10.1126/science.ads5868</pub-id>.<pub-id pub-id-type="pmid">39666792</pub-id></mixed-citation></ref><ref id="anie74495-bib-0071"><label>71</label><mixed-citation publication-type="journal" id="anie74495-cite-0072">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Hong</surname>
+</string-name>, et al., “<article-title>Mg<sub>3</sub>(Bi,Sb)<sub>2</sub> Single Crystals Towards High Thermoelectric Performance</article-title>,” <source>Energy &amp; Environmental Science</source>
+<volume>13</volume> (<year>2020</year>): <fpage>1717</fpage>–<lpage>1724</lpage>, <pub-id pub-id-type="doi">10.1039/D0EE00838A</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0072"><label>72</label><mixed-citation publication-type="journal" id="anie74495-cite-0073">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, et al., “<article-title>Enhanced Thermoelectric Performance of PbTe Bulk Materials With Figure of Merit <italic toggle="yes">zT</italic> &gt;2 by Multi‐Functional Alloying</article-title>,” <source>Journal of Materiomics</source>
+<volume>2</volume> (<year>2016</year>): <fpage>141</fpage>–<lpage>149</lpage>, <pub-id pub-id-type="doi">10.1016/j.jmat.2016.05.005</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0073"><label>73</label><mixed-citation publication-type="journal" id="anie74495-cite-0074">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>High‐Performance GeTe Thermoelectrics in Both Rhombohedral and Cubic Phases</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>140</volume> (<year>2018</year>): <fpage>16190</fpage>–<lpage>16197</lpage>, <pub-id pub-id-type="doi">10.1021/jacs.8b09147</pub-id>.<pub-id pub-id-type="pmid">30360620</pub-id></mixed-citation></ref><ref id="anie74495-bib-0074"><label>74</label><mixed-citation publication-type="journal" id="anie74495-cite-0075">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ying</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Fu</surname>
+</string-name>, et al., “<article-title>High Performance α‐MgAgSb Thermoelectric Materials for Low Temperature Power Generation</article-title>,” <source>Chemistry of Materials</source>
+<volume>27</volume> (<year>2015</year>): <fpage>909</fpage>–<lpage>913</lpage>, <pub-id pub-id-type="doi">10.1021/cm5041826</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0075"><label>75</label><mixed-citation publication-type="journal" id="anie74495-cite-0076">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ju</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yu</surname>
+</string-name>, et al., “<article-title>Highly Stabilized and Efficient Thermoelectric Copper Selenide</article-title>,” <source>Nature Materials</source>
+<volume>23</volume> (<year>2024</year>): <fpage>527</fpage>–<lpage>534</lpage>, <pub-id pub-id-type="doi">10.1038/s41563-024-01815-1</pub-id>.<pub-id pub-id-type="pmid">38454027</pub-id></mixed-citation></ref><ref id="anie74495-bib-0076"><label>76</label><mixed-citation publication-type="journal" id="anie74495-cite-0077">
+<string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Lo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Ultralow Thermal Conductivity and High Thermoelectric Figure of Merit in SnSe Crystals</article-title>,” <source>Nature</source>
+<volume>508</volume> (<year>2014</year>): <fpage>373</fpage>–<lpage>377</lpage>, <pub-id pub-id-type="doi">10.1038/nature13184</pub-id>.<pub-id pub-id-type="pmid">24740068</pub-id></mixed-citation></ref><ref id="anie74495-bib-0077"><label>77</label><mixed-citation publication-type="journal" id="anie74495-cite-0078">
+<string-name name-style="western">
+<given-names>W.‐H.</given-names>
+<surname>Tsai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. K.</given-names>
+<surname>Vankayala</surname>
+</string-name>, et al., “<article-title>Enhancement of <italic toggle="yes">ZT</italic> in Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> Thin Film Through Lattice Orientation Management</article-title>,” <source>Nanomaterials</source>
+<volume>14</volume> (<year>2024</year>): <elocation-id>747</elocation-id>, <pub-id pub-id-type="doi">10.3390/nano14090747</pub-id>.<pub-id pub-id-type="pmcid">PMC11085152</pub-id><pub-id pub-id-type="pmid">38727342</pub-id></mixed-citation></ref><ref id="anie74495-bib-0078"><label>78</label><mixed-citation publication-type="journal" id="anie74495-cite-0079">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zheng</surname>
+</string-name>, et al., “<article-title>Thermal Conductivity in Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3+</sub>
+<italic toggle="yes">
+<sub>x</sub>
+</italic> and the Role of Dense Dislocation Arrays at Grain Boundaries</article-title>,” <source>Science Advances</source>
+<volume>4</volume> (<year>2018</year>): <elocation-id>eaar5606</elocation-id>, <pub-id pub-id-type="doi">10.1126/sciadv.aar5606</pub-id>.<pub-id pub-id-type="pmcid">PMC5983911</pub-id><pub-id pub-id-type="pmid">29868641</pub-id></mixed-citation></ref><ref id="anie74495-bib-0079"><label>79</label><mixed-citation publication-type="journal" id="anie74495-cite-0080">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Cao</surname>
+</string-name>, et al., “<article-title>Realizing High Performance in Flexible Mg<sub>3</sub>Sb<sub>2−</sub>
+<italic toggle="yes">
+<sub>x</sub>
+</italic>Bi<italic toggle="yes">
+<sub>x</sub>
+</italic> Thin‐Film Thermoelectrics</article-title>,” <source>Advanced Science</source>
+<volume>12</volume> (<year>2025</year>): <elocation-id>2502683</elocation-id>, <pub-id pub-id-type="doi">10.1002/advs.202502683</pub-id>.<pub-id pub-id-type="pmcid">PMC12097004</pub-id><pub-id pub-id-type="pmid">40112224</pub-id></mixed-citation></ref><ref id="anie74495-bib-0080"><label>80</label><mixed-citation publication-type="journal" id="anie74495-cite-0081">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Shu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>Mg<sub>3+</sub>
+<italic toggle="yes">
+<sub>δ</sub>
+</italic>Sb<italic toggle="yes">
+<sub>x</sub>
+</italic>Bi<sub>2−</sub>
+<italic toggle="yes">
+<sub>x</sub>
+</italic> Family: A Promising Substitute for the State‐of‐the‐Art n‐Type Thermoelectric Materials Near Room Temperature</article-title>,” <source>Advanced Functional Materials</source>
+<volume>29</volume> (<year>2019</year>): <elocation-id>1807235</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.201807235</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0081"><label>81</label><mixed-citation publication-type="journal" id="anie74495-cite-0082">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhu</surname>
+</string-name>, “<article-title>High‐Performance Mg<sub>3</sub>Sb<sub>2‐</sub>
+<italic toggle="yes">
+<sub>x</sub>
+</italic>Bi<italic toggle="yes">
+<sub>x</sub>
+</italic> Thermoelectrics: Progress and Perspective</article-title>,” <source>Research</source>
+<volume>2020</volume> (<year>2020</year>): <elocation-id>1934848</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.34133/2020/1934848</pub-id><pub-id pub-id-type="pmcid">PMC7877388</pub-id><pub-id pub-id-type="pmid">33623901</pub-id></mixed-citation></ref><ref id="anie74495-bib-0082"><label>82</label><mixed-citation publication-type="journal" id="anie74495-cite-0083">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bai</surname>
+</string-name>, “<article-title>Plastic Mg<sub>3</sub>(Sb,Bi)<sub>2</sub>‐Based Thermoelectric Compounds With Enhanced Texture via Cold‐Deformation</article-title>,” <source>Journal of Materials Chemistry A</source>
+<volume>12</volume> (<year>2024</year>): <fpage>8893</fpage>–<lpage>8899</lpage>, <pub-id pub-id-type="doi">10.1039/D4TA00161C</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0083"><label>83</label><mixed-citation publication-type="journal" id="anie74495-cite-0084">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hoogewijs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Fiermans</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Vennik</surname>
+</string-name>, “<article-title>Electronic Relaxation Processes in the <italic toggle="yes">KLL′</italic> Auger Spectra of the Free Magnesium Atom, Solid Magnesium and MgO</article-title>,” <source>Journal of Electron Spectroscopy and Related Phenomena</source>
+<volume>11</volume> (<year>1977</year>): <fpage>171</fpage>–<lpage>183</lpage>, <pub-id pub-id-type="doi">10.1016/0368-2048(77)85108-6</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0084"><label>84</label><mixed-citation publication-type="journal" id="anie74495-cite-0085">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Inoue</surname>
+</string-name>, “<article-title>Stabilization of Metallic Supercooled Liquid and Bulk Amorphous Alloys</article-title>,” <source>Acta Materialia</source>
+<volume>48</volume> (<year>2000</year>): <fpage>279</fpage>–<lpage>306</lpage>, <pub-id pub-id-type="doi">10.1016/S1359-6454(99)00300-6</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0085"><label>85</label><mixed-citation publication-type="journal" id="anie74495-cite-0086">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gavras</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Willumeit‐Römer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Hort</surname>
+</string-name>, “<article-title>A Short Review on Diffusion Coefficients in Magnesium Alloys and Related Applications</article-title>,” <source>Journal of Magnesium and Alloys</source>
+<volume>10</volume> (<year>2022</year>): <fpage>3289</fpage>–<lpage>3305</lpage>, <pub-id pub-id-type="doi">10.1016/j.jma.2022.12.003</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0086"><label>86</label><mixed-citation publication-type="journal" id="anie74495-cite-0087">
+<string-name name-style="western">
+<given-names>K. J. M.</given-names>
+<surname>Papis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Löffler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Uggowitzer</surname>
+</string-name>, “<article-title>Interface Formation Between Liquid and Solid Mg Alloys—An Approach to Continuously Metallurgic Joining of Magnesium Parts</article-title>,” <source>Materials Science and Engineering: A</source>
+<volume>527</volume> (<year>2010</year>): <fpage>2274</fpage>–<lpage>2279</lpage>, <pub-id pub-id-type="doi">10.1016/j.msea.2009.11.066</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0087"><label>87</label><mixed-citation publication-type="journal" id="anie74495-cite-0088">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Cao</surname>
+</string-name>, et al., “<article-title>High‐Performing Flexible Mg<sub>3</sub>Bi<sub>2</sub> Thin‐Film Thermoelectrics</article-title>,” <source>Advanced Science</source>
+<volume>11</volume> (<year>2024</year>): <elocation-id>2409788</elocation-id>, <pub-id pub-id-type="doi">10.1002/advs.202409788</pub-id>.<pub-id pub-id-type="pmcid">PMC11600257</pub-id><pub-id pub-id-type="pmid">39352315</pub-id></mixed-citation></ref><ref id="anie74495-bib-0088"><label>88</label><mixed-citation publication-type="journal" id="anie74495-cite-0089">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yang</surname>
+</string-name>, et al., “<article-title>Elevating Thermoelectric Performance in the Sub‐Ambient Temperature Range for Electronic Refrigeration</article-title>,” <source>Innovation</source>
+<volume>6</volume> (<year>2025</year>): <elocation-id>100864</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.xinn.2025.100864</pub-id>.<pub-id pub-id-type="pmcid">PMC12105525</pub-id><pub-id pub-id-type="pmid">40432769</pub-id></mixed-citation></ref><ref id="anie74495-bib-0089"><label>89</label><mixed-citation publication-type="journal" id="anie74495-cite-0090">
+<string-name name-style="western">
+<given-names>J.‐W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Han</surname>
+</string-name>, et al., “<article-title>In Situ Engineering of Grain Boundary Phase Toward Superior Thermoelectric Performance in Mg<sub>3</sub>(Sb,Bi)<sub>2</sub>
+</article-title>,” <source>Advanced Materials</source>
+<volume>37</volume> (<year>2025</year>): <elocation-id>2503665</elocation-id>, <pub-id pub-id-type="doi">10.1002/adma.202503665</pub-id>.<pub-id pub-id-type="pmid">40259820</pub-id></mixed-citation></ref><ref id="anie74495-bib-0090"><label>90</label><mixed-citation publication-type="journal" id="anie74495-cite-0091">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Qu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>, et al., “<article-title>High Performance of Mg<sub>3</sub>Bi<sub>1.5</sub>Sb<sub>0.5</sub> Based Materials for Power Generation: Revealing the Counter‐Intuitive Effect of Tuning Bi Content on the Thermoelectric Properties</article-title>,” <source>Journal of Magnesium and Alloys</source>
+<volume>12</volume> (<year>2024</year>): <fpage>4538</fpage>–<lpage>4546</lpage>, <pub-id pub-id-type="doi">10.1016/j.jma.2023.01.003</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0091"><label>91</label><mixed-citation publication-type="journal" id="anie74495-cite-0092">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Jiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tong</surname>
+</string-name>, et al., “<article-title>Heavy Doping Driven Ultra‐Low Lattice Thermal Conductivity and Mechanical Enhancement in Mg<sub>3</sub>(Bi, Sb)<sub>2</sub> for Efficient Power Generation</article-title>,” <source>Acta Materialia</source>
+<volume>300</volume> (<year>2025</year>): <elocation-id>121451</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.actamat.2025.121451</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0092"><label>92</label><mixed-citation publication-type="journal" id="anie74495-cite-0093">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wu</surname>
+</string-name>, et al., “<article-title>Semiconductor‐Metal Transition Powers High‐Efficiency MgAgSb Thermoelectrics</article-title>,” <source>Science Advances</source>
+<volume>11</volume> (<year>2025</year>): <elocation-id>eadx7115</elocation-id>, <pub-id pub-id-type="doi">10.1126/sciadv.adx7115</pub-id>.<pub-id pub-id-type="pmcid">PMC12227046</pub-id><pub-id pub-id-type="pmid">40614184</pub-id></mixed-citation></ref><ref id="anie74495-bib-0093"><label>93</label><mixed-citation publication-type="journal" id="anie74495-cite-0094">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Oueldna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Portavoce</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bertoglio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Descoins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kammouni</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hoummada</surname>
+</string-name>, “<article-title>Seebeck Coefficient Variations of α‐MgAgSb in Crystalline Mg‐Ag‐Sb Thin Films</article-title>,” <source>Journal of Alloys and Compounds</source>
+<volume>932</volume> (<year>2023</year>): <elocation-id>167692</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.jallcom.2022.167692</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0094"><label>94</label><mixed-citation publication-type="journal" id="anie74495-cite-0095">
+<string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐W.</given-names>
+<surname>Chu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ren</surname>
+</string-name>, “<article-title>Relationship Between Thermoelectric Figure of Merit and Energy Conversion Efficiency</article-title>,” <source>Proceedings of the National Academy of Sciences</source>
+<volume>112</volume> (<year>2015</year>): <fpage>8205</fpage>–<lpage>8210</lpage>, <pub-id pub-id-type="doi">10.1073/pnas.1510231112</pub-id>.<pub-id pub-id-type="pmcid">PMC4500231</pub-id><pub-id pub-id-type="pmid">26100905</pub-id></mixed-citation></ref><ref id="anie74495-bib-0095"><label>95</label><mixed-citation publication-type="journal" id="anie74495-cite-0096">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Bjørk</surname>
+</string-name>, “<article-title>The Universal Influence of Contact Resistance on the Efficiency of a Thermoelectric Generator</article-title>,” <source>Journal of Electronic Materials</source>
+<volume>44</volume> (<year>2015</year>): <fpage>2869</fpage>–<lpage>2876</lpage>.</mixed-citation></ref><ref id="anie74495-bib-0096"><label>96</label><mixed-citation publication-type="journal" id="anie74495-cite-0097">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bai</surname>
+</string-name>, “<article-title>Thermoelectric Interface Materials: A Perspective to the Challenge of Thermoelectric Power Generation Module</article-title>,” <source>Journal of Materiomics</source>
+<volume>5</volume> (<year>2019</year>): <fpage>321</fpage>–<lpage>336</lpage>, <pub-id pub-id-type="doi">10.1016/j.jmat.2019.04.004</pub-id>.</mixed-citation></ref><ref id="anie74495-bib-0097"><label>97</label><mixed-citation publication-type="journal" id="anie74495-cite-0098">
+<string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. C.</given-names>
+<surname>Wei</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Interfacial Reactions in Thermoelectric Modules</article-title>,” <source>Materials Research Letters</source>
+<volume>6</volume> (<year>2018</year>): <fpage>244</fpage>–<lpage>248</lpage>, <pub-id pub-id-type="doi">10.1080/21663831.2018.1436092</pub-id>.</mixed-citation></ref></ref-list></back></article>

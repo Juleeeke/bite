@@ -1,0 +1,183 @@
+Scanning 50 XML files...
+
+=== BST XMLs with quantitative zT or device efficiency (30) ===
+
+[2026] PMC13271610.xml |  | 10.1002/advs.74899 | Advanced Science
+  TITLE: Manipulating Atomic Disorder and Mesoscale Architectures for High‐Efficiency Thermoelectric Modules
+  ZT:    Consequently, we achieved a peak zT of 1.47 at 333 K.
+  ZT:    The 0.5 mol% PTO/BST composite achieves a peak zT of 1.47 at 333 K, representing a ∼36% improvement over pristine BST (Figure 5g ).
+  EFF:   Translating this material‐level breakthrough into a device, we fabricated a thermoelectric module that delivers a conversion efficiency of ∼7% and an output power of 13.1 mW under a temperature difference of 180 K.
+  EFF:   Ultimately, a single thermoelectric module was fabricated to achieve a competitive efficiency of ∼7% at 180 K temperature difference.
+
+[2026] PMC13335593.xml |  | 10.1002/advs.75408 | Advanced Science
+  TITLE: Defect Driven Electronic Structure Reconfiguration and Hierarchical Phonon Suppression in Ag 2 Se Thermoelectr
+  DIR:   Thermoelectric measurements performed along directions parallel and perpendicular to the pressing direction show nearly identical transport behavior (Figure S9 ), suggesting negligible direc
+  ZT:    Benefiting from this synergistic phonon‐electron optimization, Ag 1.9287 In 0.0713 Se achieves a high power factor of ∼3100 µW m − 1 K − 2 and a peak ZT of ∼1.2 at 398 K.
+  ZT:    These synergistic effects enable Ag 1.9287 In 0.0713 Se to achieve a peak ZT of ∼1.2 at 398 K, together with robust mechanical properties.
+
+[2026] PMC13335580.xml |  | 10.1002/advs.75529 | Advanced Science
+  TITLE: Coupled Vacancy and Phonon‐Scattering Engineering Drive Defect Evolution Toward Multifunctional High‐Performan
+  DIR:   To further assess the intrinsic anisotropy of (Bi, Sb) 2 Te 3 , transport measurements were performed perpendicular to the hot‐pressing direction (Figure S8 ).
+  ZT:    The optimized Bi 0.4 Sb 1.6 Te 2.97 Se 0.04 + 0.15% ZnSb achieves a peak zT of ∼1.51 at 353 K and an average zT of ∼1.47 below 403 K, together with high Vickers hardness (∼97 Hv) and compressive strength (∼188 MPa).
+  ZT:    As a result, the optimal sample achieves an ultra‐high zT ∼1.51, cooling temperature difference of ∼70 K, power‐generation efficiency of ∼7.1%, and robust room‐temperature power output.
+  EFF:   A finite‐element‐optimized multifunctional device further delivers a maximum cooling temperature difference of ∼70 K at 303 K and a power‐generation efficiency of ∼7.1% under a 208 K temperature gradient, with exceptiona
+  EFF:   A multifunctional TE device fabricated from this material achieves a maximum temperature difference (Δ T max ) of ∼70 K at a hot‐side temperature ( T h ) of 303 K and a conversion efficiency ( η ) of ∼7.1% under a 208 K 
+
+[2026] PMC13672693.xml |  | 10.1002/advs.78266 | Advanced Science
+  TITLE: Interfacial Reconstruction Enables Enhanced Thermoelectric Performance in Bismuth Telluride‐Based Alloys
+  DIR:   Owing to the pronounced crystallographic texture of the spark plasma‐sintered samples, all transport properties were measured along the in‐plane direction, perpendicular to the pressing dire
+  ZT:    As a result, the optimized composite achieves a peak dimensionless figure of merit ( ZT ) of ∼1.38 at 363 K and an average ZT of ∼1.25 across 303–423 K.
+  ZT:    Here, SnSe‐induced interfacial reconstruction simultaneously optimizes carrier and phonon transport in Bi 0.4 Sb 1.6 Te 3 , achieving a peak ZT of ∼1.38 at 363 K and a device efficiency of ∼6.47%, providing an effective 
+  EFF:   Moreover, a single‐leg thermoelectric device fabricated from this material delivers an energy conversion efficiency of ∼6.47% under a temperature difference of 200 K.
+  EFF:   Here, SnSe‐induced interfacial reconstruction simultaneously optimizes carrier and phonon transport in Bi 0.4 Sb 1.6 Te 3 , achieving a peak ZT of ∼1.38 at 363 K and a device efficiency of ∼6.47%, providing an effective 
+
+[2026] PMC12954368.xml |  | 10.1002/smll.202511503 | Small (Weinheim an Der Bergstrasse, Germany)
+  TITLE: Interface‐Engineered Bi 0.5 Sb 1.5 Te 3 /WSe 2 Heterostructures for Enhanced Thermoelectric Performance
+  ZT:    Concurrent surface reconstruction reduces the lattice thermal conductivity ( κ l ) to ∼0.97 W m − 1 K − 1 , achieving a ZT of ∼1.54 at 373 K [ 23 , 24 ].
+  ZT:    For instance, LaFeSi/BST nanocomposites exploit vacancy‐induced phonon scattering and interfacial interactions to achieve ZT = 1.11 at 380 K [ 32 ].
+
+[2026] PMC13568885.xml |  | 10.1002/smll.74188 | Small (Weinheim an Der Bergstrasse, Germany)
+  TITLE: Mechanically Robust Dicing‐Free Thermoelectric Module Fabrication Using Anion‐Cation co‐Doped Bismuth Tellurid
+  ZT:    Consequently, a maximum ZT ≈ 1.49 at 350 K and an average ZT avg ≈ 1.4(300–425 K) were achieved.
+  ZT:    Consequently, the optimized BST–NaCl composition achieves a peak ZT of ∼1.49 and a high average ZT (∼1.4), enabling a thermoelectric module efficiency of ∼3.4%, comparable to commercial devices.
+  EFF:   Consequently, the optimized BST–NaCl composition achieves a peak ZT of ∼1.49 and a high average ZT (∼1.4), enabling a thermoelectric module efficiency of ∼3.4%, comparable to commercial devices.
+  EFF:   The 31 pair TE module using the cost‐effective new process showed that the module efficiency of the power generation is 3.4%, which is comparable to the commercial Bismuth Telluride thermoelectric module (3.9%).
+
+[2026] PMC13091770.xml |  | 10.1016/j.isci.2026.115544 | iScience
+  TITLE: Cold-press sintering and particle-size engineering of Bi 0.3 Sb 1.7 Te 3 for enhanced thermoelectric performan
+  DIR:   This isotropic behavior was validated through electrical property measurements performed in two orthogonal directions (parallel and perpendicular to the pressing axis).
+  ZT:    The sample with an average particle size of ∼200 nm achieved a high ZT of 1.18 at 300 K, attributed to the enhancement of the Seebeck coefficient by filtering of low energy charge carriers and the reduction of thermal co
+  ZT:    The HP and HPS samples achieved peak ZT values of 0.78 and 1.0 at 325 K and 300 K, respectively.
+
+[2026] PMC13083250.xml |  | 10.1038/s41586-026-10223-1 | Nature
+  TITLE: Composable neural emulators accelerate thermoelectric generator design
+  DIR:   The Sb/MgAgSb/Sb piece was cut parallel to the pressing direction, whereas Bi 0.4 Sb 1.6 Te 3 was cut perpendicular to the pressing direction.
+  EFF:   Using TEGNet, we experimentally optimize MgAgSb/Bi 0.4 Sb 1.6 Te 3 segmented and Mg 3 Bi 1.4 Sb 0.6 –MgAgSb n–p paired TE generators, achieving conversion efficiencies of 9.3% and 8.7%, respectively, ranking competitivel
+
+[2026] PMC13433936.xml | Poojitha | 10.1038/s41598-026-54090-2 | Scientific Reports
+  TITLE: Defect-mediated n-type to p-type transition and enhanced thermoelectric performance in Bi 1.8− x Ni x Sb 0.2 T
+  ZT:    The optimal composition ( x = 0.04) unveiled a maximum PF and ZT of 335 μW/mK 2 and 0.09 respectively at 350 K, ZT has 125% increment over the pristine sample.
+  ZT:    The pristine sample achieves a maximum ZT of 0.04 at 350 K.
+
+[2026] PMC12829564.xml |  | 10.1126/sciadv.aed3783 | Science Advances
+  TITLE: Negative-thermal-expansion particles enable high-performance and ultradurable thermoelectric modules
+  EFF:   Notably, the NTE-modified Mg 3 (Sb,Bi) 2 /Bi 0.4 Sb 1.6 Te 3 two-pair module achieves a record-high conversion efficiency (η) of 8.4% at Δ T = 350 K with a 71% interfacial thermal stress reduction, maintaining a stable i
+  EFF:   Then, eventually, the NTE-modified Mg 3 (Sb,Bi) 2 single-leg device demonstrates a maximum power generation efficiency of 8.8% at a temperature difference of 350 K, which is comparable to that of the NTE-free device (fig
+
+[2025] PMC12622560.xml |  | 10.1002/advs.202512417 | Advanced Science
+  TITLE: Cu 3 SbSe 3 ‐Alloying‐Induced High Thermoelectric Performance and Mechanical Robustness in Bi 2 Te 3 ‐Based Th
+  ZT:    As a result, the optimized sample achieves a peak zT of ≈1.45 at 378 K and an average zT of ≈1.3 over 303–503 K.
+  ZT:    Combining microstructural engineering with Cu 3 SbSe 3 alloying significantly improves the performance of Bi 2 Te 3 ‑based thermoelectric materials, yielding a high zT of ≈1.45 (average zT ≈1.3 over 303–503 K), excellent
+  EFF:   A 7‑pair thermoelectric device fabricated from the optimized material delivers a maximum conversion efficiency of ≈6.9% at a temperature difference of 182 K.
+  EFF:   A 1 cm × 1 cm thermoelectric device, composed of this p ‐type sample and an n ‐type hot‐extruded Bi 2 Te 2.7 Se 0.3 leg, demonstrated a maximum conversion efficiency ( η max ) of ≈6.9% under a temperature gradient (Δ T )
+
+[2025] PMC12357899.xml | Pei | 10.1038/s41467-025-62611-2 | Nature Communications
+  TITLE: Ultrahigh thermoelectricity obtained in classical BiSbTe alloy processed under super-gravity
+  DIR:   2 ) and perpendicular (in-plane) (Fig.
+  ZT:    Peak zT value of 0.91 is obtained for Cu 0.008 Bi 1.99 Au 0.01 Te 2.7 Se 0.3 (320 K) 15 .
+  ZT:    However, no significant increase in zT values was realized until Science published another work, which obtained a high zT of 1.86 in (Bi,Sb) 2 Te 3 compounds via liquid phase sintering with excess Te 27 .
+  EFF:   The strong enhancement of thermoelectric properties was validated in a thermoelectric module with high conversion efficiency of 6.4% and corresponding output power density of 0.34 W/cm 2 when subjected to a temperature d
+  EFF:   When the temperature difference across the module increased to 184 K (T cold = 289 K, T hot = 473 K), the measured maximum conversion efficiency ( η ) was 6.4%, which was about 52% higher than that of the commercial modu
+
+[2025] PMC12480754.xml | Guo | 10.1038/s41598-025-18143-2 | Scientific Reports
+  TITLE: Output performance of Bi-Sb-Te based thermoelectric-transistor model on parallel temperature gradient
+  EFF:   Numerical simulations demonstrated that under a 50 K thermal gradient, the optimized single device configuration achieves 102.14 µW output power ( P out ) with 1.04% energy conversion efficiency ( η ), showcasing its via
+
+[2025] PMC12232290.xml |  | 10.1039/d5ee01151e | Energy & Environmental Science
+  TITLE: Milliwatt-scale 3D thermoelectric generators via additive screen printing †
+  DIR:   While some in-plane printed TEGs exhibit high power densities, they generate less than 100 μW, which is insufficient for practical applications.
+  ZT:    The highest ZT values of 0.53 for the p-type material and 0.59 for the n-type material were achieved at 400 K ( cf.
+
+[2024] PMC11187870.xml |  | 10.1002/advs.202400870 | Advanced Science
+  TITLE: Synergistic Combination of Sb 2 Si 2 Te 6 Additives for Enhanced Average ZT and Single‐Leg Device Efficiency o
+  DIR:   Transport Property Measurements All electrical and thermal transport measurements of the pellet samples were performed in the direction perpendicular to the pressing direction (in‐plane).
+  ZT:    In this work, a ≈38% enhancement of the average ZT (300−473 K) to 1.21 is achieved by mixing Bi 0.4 Sb 1.6 Te 3 with an emerging thermoelectric material Sb 2 Si 2 Te 6 , which is significantly higher than that of most Bi
+  ZT:    Through the decoupling of charge‐phonon transport, the Bi 0.4 Sb 1.6 Te 3 +1% Sb 2 Si 2 Te 6 composite achieved a high average ZT (300−473 K) of 1.21 and a single‐leg device efficiency of 5.4% at Δ T = 164 K.
+  EFF:   A single‐leg device is fabricated with a high efficiency of 5.4% at Δ T = 164 K further demonstrating the efficacy of the Sb 2 Si 2 Te 6 compositing strategy and the importance of the precipitate‐matrix interface microst
+  EFF:   Through the decoupling of charge‐phonon transport, the Bi 0.4 Sb 1.6 Te 3 +1% Sb 2 Si 2 Te 6 composite achieved a high average ZT (300−473 K) of 1.21 and a single‐leg device efficiency of 5.4% at Δ T = 164 K.
+
+[2024] PMC11549465.xml |  | 10.1038/s41467-024-54017-3 | Nature Communications
+  TITLE: Oriented Bi 2 Te 3 -based films enabled high performance planar thermoelectric cooling device for hot spot eli
+  DIR:   The high mobility stem from high orientation and low lattice thermal conductivity resulting from excess Te induced staggered stacking faults leads to high in-plane zT values ~1.53 and ~1.10 
+  ZT:    The high mobility stem from high orientation and low lattice thermal conductivity resulting from excess Te induced staggered stacking faults leads to high in-plane zT values ~1.53 and ~1.10 for P-type Bi 0.4 Sb 1.6 Te 3 
+  ZT:    S1 ) which is comparable to reported single crystal sheets 13 , and superior in-plane zT values of 1.53 for P-type Bi 0.4 Sb 1.6 Te 3 and 1.10 for N-type Bi 2 Te 3 , respectively (Fig.
+
+[2024] PMC11642318.xml |  | 10.3390/ma17235751 | Materials
+  TITLE: Modulation of Bi x Sb 2− x Te 3 Alloy Application Temperature via Optimizing Material Composition
+  ZT:    The maximum ZT of Bi 0.3 Sb 1.7 Te 3 with a Bi content equal to 0.3 reaches 1.14 at 400 K, and the average ZT is 1.06 in the range of 300–500 K, which is suitable for both power generation and refrigeration.
+  ZT:    The corresponding maximum ZT values for Bi x Sb 2− x Te 3 ( x = 0.2, 0.3, 0.4, 0.5, and 0.6) specimens are 0.94 at 430 K, 1.14 at 400 K, 1.16 at 360 K, 1.08 at 300 K, and 0.24 at 300 K, respectively.
+
+[2023] PMC12245077.xml |  | 10.1002/smsc.202300082 | Small Science
+  TITLE: Unraveling the Origin of Donor‐Like Effect in Bismuth–Telluride‐Based Thermoelectric Materials
+  ZT:    Eventually, the zT value only reaches 0.44 owing to the high electronic thermal conductivity and the unoptimized power factor (Figure S6, Supporting Information).
+  ZT:    When x = 0.07 and 0.09, their electron concentration lies in the optimal range and the zT values at 300 K greatly improve to 0.8 (Figure 6c ).
+
+[2023] PMC10427716.xml | Chen | 10.1038/s41467-023-40648-5 | Nature Communications
+  TITLE: Improved figure of merit ( z ) at low temperatures for superior thermoelectric cooling in Mg 3 (Bi,Sb) 2
+  DIR:   Measurement of thermoelectric properties For high-temperature (>300 K) measurement, both electrical and thermal transport properties were measured at the same direction.
+  EFF:   As for the power generations of CGBi1.25/Bi 0.5 Sb 1.5 Te 3 modules, a conversion efficiency as high as 5.8% was demonstrated within the temperature range of 280–450 K, as shown in Fig.
+  EFF:   Additionally, a ∆T of 25 K in this module could produce an output power of 4 mW with a conversion efficiency >1%, which can use the tiny temperature difference between human skin and the environment to support the operat
+
+[2022] PMC9108614.xml |  | 10.1002/advs.202200432 | Advanced Science
+  TITLE: Nanotwins Strengthening High Thermoelectric Performance Bismuth Antimony Telluride Alloys
+  DIR:   The measurement directions of electrical and thermal properties were all perpendicular to the sintering pressure.
+  ZT:    proposed the method of liquid‐phase compaction to improve the zT value of p‐type Bi 0.5 Sb 1.5 Te 3 alloy up to an unprecedented value of 1.85.
+
+[2022] PMC8965406.xml |  | 10.1098/rsos.210714 | Royal Society Open Science
+  TITLE: Time-dependent investigation of a mechanochemical synthesis of bismuth telluride-based materials and their str
+  DIR:   Finally, the samples were cut into rectangular pieces (10 × 10 × 1.4 mm) parallel (‖, called out-of-plane) and perpendicular (⊥, called in plane) to the FAST pressing direction.
+  ZT:    Electrical conductivity ( a ), Seebeck coefficient ( b ), thermal conductivity ( c ) and ZT ( d ) dependence of the temperature parallel and perpendicular to the pressing direction of 7_p Pb 0.01 Bi 0.49 Sb 1.5 Te 3 .
+  ZT:    Between 400 and 450 K, the sample 1_n reaches the highest values for ZT at around 0.71.
+
+[2021] PMC8432709.xml |  | 10.3390/ma14174870 | Materials
+  TITLE: Development of High-Performance Thermoelectric Materials by Microstructure Control of P-Type BiSbTe Based Allo
+  DIR:   All thermoelectric transport properties were measured in the direction perpendicular to the pressing.
+  ZT:    The 75–125 μm powder specimen exhibited a relatively high thermoelectric figure of merit, ZT of 1.257 due to this higher electric conductivity.
+  ZT:    argued that 0.03 wt% Ga excess BiSbTe alloys exhibited a high ZT of 1.13 due to a significant decrease in lattice thermal conductivity owing to phonon scattering [ 16 ] at the interfaces.
+
+[2020] PMC7369584.xml |  | 10.1016/j.isci.2020.101340 | iScience
+  TITLE: Bismuth Telluride Thermoelectrics with 8% Module Efficiency for Waste Heat Recovery Application
+  ZT:    The average zT of 1.08 for p-type and 0.84 for n-type bismuth telluride alloys is obtained between 25 and 250°C.
+  ZT:    The (zT) peak of Type (I)-p and Type (II)-p is 1.3 and 1.25, respectively.
+  EFF:   Here we provide fundamental breakthrough in design of BiTe-based TE materials and utilize them to demonstrate modules with outstanding conversion efficiency of 8%, which is 40% higher compared with state-of-the-art comme
+  EFF:   In ideal conditions, at a ΔT of 230°C, the η max of a module with (zT) avg equal to 0.8, 1, 1.2, and 1.4 is 7.9%, 9.3%, 10.4%, and 11.5%, respectively.
+
+[2020] PMC7064820.xml | Han | 10.34133/2020/1672051 | Research
+  TITLE: The Electronic Transport Channel Protection and Tuning in Real Space to Boost the Thermoelectric Performance o
+  ZT:    Considering both efficiency and power density, Mg 3+ δ Sb 1.0 Bi 1.0 with a high average ZT of 1.13 and an average power factor of 3184 μ W m −1 K −2 in the temperature range of 50-250°C would be a strong candidate to re
+  ZT:    In our previous report, we have shown that the Mn-doped Mg 3+ δ Sb 1.5 Bi 0.5 ((ZT) avg = 1.05, K IC = 2.2‐3.0 MPa m 1/2 ) would be a very promising candidate for substituting the Bi 2 Te 3− x Se x family ((ZT) avg = 0.9
+
+[2018] PMC5983911.xml |  | 10.1126/sciadv.aar5606 | Science Advances
+  TITLE: Thermal conductivity in Bi 0.5 Sb 1.5 Te 3+ x and the role of dense dislocation arrays at grain boundaries
+  DIR:   Instead, we can reproduce the purported high ZT through a favorable but impractical and incorrect combination of thermal conductivity measured along the pressing direction of anisotropy whil
+  ZT:    ( 16 ) recently claimed a record ZT ~ 1.85 at 320 K, which has the potential to revolutionize the thermoelectric industry.
+  ZT:    Despite the record-high value of ZT ~ 1.85 reported for the (Bi 1− x Sb x ) 2 Te 3 -based structure, the result has so far not been reproduced or confirmed.
+
+[2017] PMC5524901.xml | Serrano-Sánchez | 10.1038/s41598-017-05428-4 | Scientific Reports
+  TITLE: Enhanced figure of merit in nanostructured (Bi,Sb) 2 Te 3 with optimized composition, prepared by a straightfo
+  DIR:   (root mean square displacements, expressed in Å), corresponding to their semi-axes: the major axis, labelled MSD 11–0 , lies in-plane, making 30 degrees with the a and b directions (Fig.
+  ZT:    We present a straightforward and fast method to synthesize already nanostructured pellets that show an enhanced ZT due to a remarkably low thermal conductivity and unusually high Seebeck coefficient for a nominal composi
+  ZT:    achieved a zT = 0.51 in optimized Bi 0.5 Sb 1.5 Te 3 by a controlled synthesis of nanoplatelets and its sintering through SPS to form bulk nanocomposites, as a scalable bottom-up process 24 .
+
+[2017] PMC5503401.xml |  | 10.3390/ma10030251 | Materials
+  TITLE: Roles of Cu in the Enhanced Thermoelectric Properties in Bi 0.5 Sb 1.5 Te 3
+  DIR:   In this manuscript, we will just show the electrical and thermal transports along the direction parallel to the sintering press because this direction shows better TE properties.
+  ZT:    High zT s, about 1.4 at 400–500 K, have been successfully obtained in Cu 0.005 Bi 0.5 Sb 1.495 Te 3 .
+  ZT:    Cu x Bi 0.5 Sb 1.5- x Te 3 x = 0 x = 0.01 d (µm) 2.05 1.52 P (10 -41 s 3 ) 8.06 7.09 U (10 -18 sK -1 ) 9.14 23.50 Figure 6 shows the temperature dependence of TE figure of merit zT for Cu-doped Cu x Bi 0.5 Sb 1.5- x Te 3
+  EFF:   Furthermore, the TE modules based on the developed Cu 0.005 Bi 0.5 Sb 1.495 Te 3 material show a high energy conversion efficiency, about 6% under a temperature gradient of 217 K, superior to the modules using undoped ma
+
+[2017] PMC5553525.xml | Zheng | 10.3390/ma10060617 | Materials
+  TITLE: Thermal Stability of P-Type BiSbTe Alloys Prepared by Melt Spinning and Rapid Sintering
+  DIR:   The bending test was performed with the loading direction parallel to the sintering pressure for the MS10 samples, while the compressive testing was perpendicular to the press direction.
+  ZT:    As a consequence, the overall ZT of the MS10-573 samples significantly decreased, with a maximum value of 0.75 at 300 K.
+
+[2016] PMC4823787.xml |  | 10.1038/srep24123 | Scientific Reports
+  TITLE: Modelling of segmented high-performance thermoelectric generators with effects of thermal radiation, electrica
+  ZT:    created p-type K-doped PbTe 0.7 S 0.3 bulk materials with a minimum and maximum ZT ~ 1.56 at 550 K and 2.2 at 800 K, respectively 12 .
+  ZT:    introduced multiple-filled skutterudites with ZT = 1.7 at 850 K 27 and silicon germanium alloys (Si 80 Ge 20 ) with ZT ~ 1.84 at 1073 K 28 , respectively.
+  EFF:   Some prototype TE devices adopt TE materials with an average ZT below 1 over its operating temperature range, making the overall efficiencies of the devices far below 10%.
+  EFF:   For Δ T = 200 K, 500 K and 700 K, the TEG leg efficiencies are around 10.0%, 18.6% and 24.7%, respectively.
+
+[2012] PMC3265405.xml |  | 10.1186/1556-276x-7-2 | Nanoscale Research Letters
+  TITLE: Thermoelectric properties of Cu-dispersed bi 0.5 sb 1.5 te 3
+  ZT:    The maximum ZT of 1.1 was obtained at 373-423 K for the 0.05 wt.% Cu(OAc) 2 added Bi 0.5 Sb 1.5 Te 3 nanocomposite.

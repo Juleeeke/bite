@@ -1,0 +1,13 @@
+﻿step,gate,n_RT_primary,n_peak_secondary
+0,Bulk corpus,57,57
+1,Paired ctrl,53,53
+2,Valid endpoint,46,50
+3,RT alg. OK,43,46
+4,Co-directional,24,26
+5,Single-factor,16,18
+6,Gain > 0%,13,17
+7,Gain > 15%,7,13
+8,Gain > 20%,7,12
+9,Ctrl ≥ 0.90,5,10
+10,Ctrl ≥ 1.00,1,8
+11,Repeatable,1,6

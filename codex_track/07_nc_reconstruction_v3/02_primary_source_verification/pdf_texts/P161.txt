@@ -1,0 +1,1055 @@
+=== P161 | DOI: 10.1039/d4ee04930f | BST_2025_10.1039_d4ee04930f.pdf | 14 pages ===
+
+--- PAGE 1 ---
+This journal is © The Royal Society of Chemistry 2025
+Energy Environ. Sci., 2025, 18, 2485–2498 | 2485
+Cite this: Energy Environ. Sci.,
+2025, 18, 2485
+Introducing atomistic dynamics at van der Waals
+surfaces for enhancing the thermoelectric
+performance of layered Bi0.4Sb1.6Te3†
+Adil Mansoor,‡a Bushra Jabar,‡b Syed Shoaib Ahmad Shah,
+c
+Muhammad Sufyan Javed,
+d Tayyaba Najam,
+a Muhammad Ishaq,
+a
+Shuo Chen,
+a Fu Li,
+a Xiao-Lei Shi,e Yue-Xing Chen,
+a
+Guang-Xing Liang,
+a Zhi-Gang Chen
+e and Zhuang-Hao Zheng
+*a
+Thermoelectrics (TEs) enable the direct conversion of heat into electricity, but the thermoelectric
+performance of the state-of-the-art layered materials has been limited owing to the restricted appro-
+aches available for decoupling the carrier and phonon transport. Herein, a unique and novel feature of
+the intralayer van der Waals bonds/interactions is explored for improving the structural evolution and
+transport properties of a layered TE material. The atomistic dynamics governing inversion in van der
+Waals layers/bonds is established as an innovative material engineering paradigm. We selected the
+layered state-of-the-art Bi0.4Sb1.6Te3 material as a representative prototype to identify the transformative
+role of the intralayer in realizing high TE performance. The induced atomic diﬀusion at the van der
+Waals layers and prevailed crystal-amorphicity duality optimized the electronic and chemical environ-
+ments with an elevated carrier concentration and maintained the Seebeck coeﬃcient, which led to an
+improved power factor of E49 mW cm1 K2. Besides, the atomistic surface reconstruction/defects
+caused a reduction in the thermal conductivity to E0.97 W m1 K1, which led to an ultra-high figure of
+merit (ZTmax) of E1.54 at B373 K. Thus, the present work provides a generic and practical strategy via
+the unique doping-dependent atomistic engineering, which can also be implemented in other layered
+structures to tailor the TE properties.
+Broader context
+The global energy setup is undergoing a transformative shift towards sustainable energy solutions, with researchers exploring eco-friendly energy conversion
+methods. Thermoelectric is a promising and eco-friendly avenue to convert waste heat into electricity and holds significant interest within the energy
+community. However, the conversion eﬃciency of these electricity generators remains limited owing to their unraveled complex atomistic dynamics, the
+knowledge of which is crucial for designing next generation thermoelectric (TE) layered materials. The main barrier is the limitation of conventional elemental
+doping approach, which has not been able to reveal the intralayer transformative advantages in realizing high-performance TE materials. In this study, a
+unique and novel feature of atomistic dynamics governing inversion in van der Waals (vdW) layers is established as a paradigm-shifting material designing
+approach to develop high-performance TE materials. Results established and identified the way in which atomistic dynamics govern vdW layer inversion and
+lattice distortion in the state-of-the-art TE Bi0.4Sb1.6Te3 alloy. Furthermore, tailoring of the interlayer bonding/surface of vdW structures for attaining tunable
+thermoelectric properties through a unique route of doping in a layered material system was also elucidated. The prevailed crystal-amorphicity duality in doped
+Bi0.4Sb1.6Te3 achieved through complex structural evolutions that optimized electronic and chemical environments to decoupling of carrier and phonon
+transport led to an ultra-high ZTmax of E1.54 at 373 K. Thus, this work opens a unique pathway for the doping-dependent atomistic engineering strategy that
+can be implemented in other layered structures to tailor their TE properties.
+a Shenzhen Key Laboratory of Advanced Thin Films and Applications, Key Laboratory of Optoelectronic Devices and Systems of Ministry of Education and Guangdong
+Province, State Key Laboratory of Radio Frequency Heterogeneous Integration, College of Physics and Optoelectronic Engineering, Shenzhen University, Shenzhen,
+Guangdong 518060, China. E-mail: zhengzh@szu.edu.cn
+b Institute for Metallic Materials, Leibniz Institute for Solid State and Materials Research Dresden, 01069 Dresden, Germany
+c Department of Chemistry, School of Natural Sciences, National University of Sciences and Technology, Islamabad, 44000, Pakistan
+d School of Physical Science and Technology, Lanzhou University, Lanzhou, 730000, China
+e School of Chemistry and Physics and Centre for Materials Science, Queensland University of Technology, Brisbane, Queensland 4001, Australia
+† Electronic supplementary information (ESI) available. See DOI: https://doi.org/10.1039/d4ee04930f
+‡ These authors contributed equally to this work.
+Received 24th October 2024,
+Accepted 21st January 2025
+DOI: 10.1039/d4ee04930f
+rsc.li/ees
+Energy &
+Environmental
+Science
+PAPER
+Published on 22 January 2025
+Licence and permissions
+
+--- PAGE 2 ---
+2486 | Energy Environ. Sci., 2025, 18, 2485–2498
+This journal is © The Royal Society of Chemistry 2025
+1. Introduction
+Thermoelectrics oﬀers a straightforward and eco-friendly method
+to convert waste heat into electricity from radiative sources,
+automotive and industrial emissions or even from the human
+body.1 The material-level performance scale for a thermoelectric
+(TE) device is demonstrated by the figure of merit (ZT = sS2T/k),
+where s, S, k and T are electrical conductivity, Seebeck coeﬃcient,
+thermal conductivity, and temperature, respectively. The full poten-
+tial of a state-of-the-art TE material can be achieved by working
+in tandem with overcoming the persistent trade-oﬀbetween high
+s, S and k.2 Despite the interdependence relationship, a high ZT
+requires an optimization in enhanced structural regularity to
+facilitate electronic transport or/and reduced structural equilibrium
+to suppress thermal transport.3–5
+The chemical bonding/environment can help in understand-
+ing the structure and properties of layered TE composites. The
+modulation in weak van der Waals (vdW) interactions substan-
+tially influences the surficial,6,7 symmetry,8,9 structural,6,10
+and physical properties11 of layered materials. Furthermore,
+the quantification of vdW interactions has been extensively
+studied in 2D material systems.4,6,12,13 However, the atomistic
+dynamics, particularly the details on intralayer bonding, are
+still largely unknown for TE-layered materials. Previously, vdW
+bilayer defects,14 reversible transitions,15 and crystalline-to-
+amorphous eﬀects16 in layered materials have been successfully
+exploited in optical and nanophotonic devices,16,17 which were
+mainly activated via thermal annealing,18 fast crystallization,8,19
+beam irradiation, and external/pressure eﬀects.20,21 However, the
+atomistic dynamics and vdW bonding in the intralayer and their
+underlying driving mechanisms of TE materials have not yet
+been reported. Moreover, it remains unclear whether the surface
+reconstruction/rearrangement of these local vdW layers can
+account for thermoelectricity.
+In the present work, we demonstrated a practical and
+operative strategy to rationally engineer the performance of a
+TE material based on the atomistic dynamics governing inver-
+sion in intralayer van der Waals surfaces. It is worth noting that
+previous works have not reported the role of local vdW intra-
+layer surface reconstruction in thermoelectrics. Thus far,
+the role of the vdW gap has mainly focused on tailoring the
+performance enhancement in TE materials via intercalation,
+quantum gaps, and defects.22–26 The main barrier is the limita-
+tion of conventional elemental doping, which has not been able
+to establish the vdW intralayer dynamics-based transformative
+advantages in realizing the high performance of TE materials.
+Notably, a unique and unexplored feature of organic doping
+in a crystalline material, that can be attributable to an uncon-
+ventional bonding mechanism, has not yet been realized.
+Herein, the design of an appropriate combination of the host
+and the dopant provides insights into crystal-amorphous
+duality as a transformative material design approach for high
+TE performance. Our approach relies on the doping of self-
+assembled poly(diaminopyridine)
+(PDAP) derived N-doped
+mesoporous carbon (N–C) materials into layered Bi0.4Sb1.6Te3
+under a doping-designed environment (Fig. 1a and Fig. S1, ESI†).
+The doping-induced structural variations involve amorphous
+grain boundaries at the bulk scale and atomistic interaction-
+induced vdW layers inversion at the nano-scale in the layered
+host (Fig. 1b–d). The detected local structural distortions
+associated with the vdW layer transition contribute a motif
+to the bonding reordering accompanying the layer inversion
+(Fig. 1e and f). Herein, the optimized electronic states with
+Fermi energy decouple the carrier and phonon transport, where
+the charge carriers can perfectly transmit, but the phonons are
+strongly scattered. Hence, the optimal chemical environment
+with improved carrier concentration (p) and Seebeck coefficient
+(S) under local structural distortion leads to an improved
+thermoelectric performance (Fig. 1g–i). The maximum figure-
+of-merit ZTmax in our material is among the highest compared
+to that previously reported in high-performance BixSb2xTe3
+based polycrystalline TE materials (Fig. 1j).27–53 Furthermore,
+the thermoelectric module demonstrates a high conversion
+efficiency of 6.1% at a temperature gradient of B200 K,
+which is among the best Sb2Te3-based TE modules in the
+literature.36,39,46,50–54 Thus, our work establishes a close chem-
+istry
+between
+the
+structural
+disorder
+and
+the
+atomistic
+dynamics in the layered Bi0.4Sb1.6Te3 alloy, which is beneficial
+for developing the TE properties of other layered materials.
+2. Result and discussion
+2.1.
+Complex atomistic dynamic and structural distortion
+This research clarifies how atomistic dynamics at the intralayer
+govern inversion in vdW layers via bonding variations, and how
+interlayer bonding/surface of the vdW layers can be eﬀectively
+tailored for tunable thermoelectric properties through unique
+doping in the state-of-the-art thermoelectric Bi0.4Sb1.6Te3 alloy.
+In this work, a self-assembled nitrogen-doped mesoporous
+carbon (N–C) material was selectively doped in the layered
+Bi0.4Sb1.6Te3 material (doping methodology and sample pre-
+paration are detailed in the ESI†) to investigate the formation
+mechanism of vdW atomistic dynamics with the detectable
+structural variations besides amorphous grain boundaries at
+the bulk scale. The realization of bonding and defects-induced
+inversion in vdW layers is unambiguously evidenced by detailed
+crystallography and microstructural analyses with the support of
+structural simulations (see Fig. S1–S7 for a detailed description,
+ESI†). The doping induces variations in the structural and
+chemical environment in the Bi0.4Sb1.6Te3 system. Upon doping,
+a change in the lattice parameters reveals the variation in crystal
+structure (Fig. S2–S4, ESI†). An apparent peak shift to a lower
+angle (Fig. S2b, ESI†) and a fluctuation along a- and c-axis
+(Fig. S4a–c, ESI†) demonstrate the variations in the lattice
+environment of the host Bi0.4Sb1.6Te3 material under N–C doping
+(Fig. 2 and 3 and Fig. S6 and S7, ESI†). The presence of an
+impurity peak (red symbol) indicates that a part of C atoms is
+present in the form of a pure C phase (Fig. S2, ESI†). Further,
+Rietveld refinement indicates an increase in the C phase in the
+matrix upon N–C doping (Fig. 2q). Herein, C atoms below the
+solubility limit of doping (x o 0.10) are preferentially doped in
+Paper
+Energy & Environmental Science
+
+--- PAGE 3 ---
+This journal is © The Royal Society of Chemistry 2025
+Energy Environ. Sci., 2025, 18, 2485–2498 | 2487
+the matrix. It confirms that the appropriate solubility limit (at
+x o 0.10) of C doping does variations inside the crystal lattice.
+However, the weak and broad peaks at x Z 0.05 indicate the
+presence of nitrogen in the lattice (Fig. S2a, b and Fig. S4, ESI†).
+Due to the relatively small atomic radius of the nitrogen atom
+(rN = 0.071 nm), in comparison to other atoms (rSb = 0.141 nm,
+rTe = 0.137 nm), nitrogen atoms can readily access the lattice
+interstitial position, thereby facilitating the formation of an
+interstitial solid solution. This, in turn, results in an increase
+in lattice distortion.
+Furthermore, the microscopic analysis explains the behavior
+of N and C doping in the lattice of the host Bi0.4Sb1.6Te3
+material. The presence of nano-scale grain boundaries (GBs)
+(about r20 nm) is observed in the doped system (Fig. 2 and
+Fig. S5, ESI†). As evident, the GBs are sharply defined with clear
+interfaces (Fig. 2). The matrix grains exhibit a strong polycrys-
+talline texture; however, the GBs exhibit partial amorphicity
+(Fig. S5a–h, ESI†). Interestingly, an observable strong strain
+contrast between the amorphous grain boundaries (AGBs)
+and matrix indicates the highly strained GBs (Fig. 2f, g and
+Fig. S5i–k, ESI†). On the other hand, the crystallographic study
+also reveals the presence of lattice strain in the doped system
+that increases with an increase in doping and reaches up to
+0.64% at x = 0.25 (Fig. 2q). The reason behind the AGBs is that
+the formed interfaces can stabilize and localize the diffusion of
+extra C (above the solubility limit) upon doping in the matrix.
+Herein, DFT simulations show that C atoms are more inclined
+to stay at the grain boundaries (x Z 0.10) in the form of
+C molecular clusters (Fig. 2r).
+In addition, the spherical aberration corrected high angle
+annular dark field (HAADF) scanning transmission elec-
+tron microscope (STEM) images show numerous nano-sized
+regions with slightly stronger contrasts (Fig. 2h–i and 3e, f and
+Fig. S6, ESI†). These distorted N and C doped nano-regions
+Fig. 1
+Structural distortions at the vdW surface and their role in improving the performance of Bi0.4Sb1.6Te3 alloy: (a) doping of N-doped mesoporous
+carbon materials into layered Bi0.4Sb1.6Te3; (b) schematic of the structural modulation in the doped system; (c) and (d) structural model of an interlayer
+and intralayer disparity in the doped alloy and elemental substitution inside a host layered material; (e) high-resolution HAADF-STEM micrograph
+representing the doping-induced structural modulation in an intralayer environment; (f)–(h) presence of Peierls distortion and electronic states
+decoupling carrier and phonon transport; (i) doping-dependent electrical conductivity (s) and Peierls distortion parameter (lPD); and (j) ZTmax of the
+present N–C doped BixSb2xTe3-based material compared with those of the previously reported ones for high-performance BixSb2xTe3-based
+polycrystalline TE materials.27–53
+Energy & Environmental Science
+Paper
+
+--- PAGE 4 ---
+2488 | Energy Environ. Sci., 2025, 18, 2485–2498
+This journal is © The Royal Society of Chemistry 2025
+are in short-range order (i.e., vary within one or two QLs) in size
+(Fig. 2h–j). For detailed lattice structure variations, the con-
+ducted HAADF-STEM, high angle annular bright field (HAABF-
+STEM), differentiated differential phase contrast (dDPC), and
+integrated differential phase contrast (iDPC) based STEM
+studies reveal that the C atoms are doped as intercalations
+within the vdW gaps, while N atoms are doped at interstitial
+sites near the Sb atoms in vdW intralayers (Fig. 2 and 3 and
+Fig. S6 and S7, ESI†). The atomic distribution (Fig. 2m),
+N K-edge and C K-edge spectrum (Fig. 2n) analysis from
+Fig. 2
+Atomic-scale structural variations: (a) schematic of the distributed carbon-rich grain boundary in the doped system; (b) high-resolution
+transmission electron microscope (TEM) micrograph depicting embedded grain phase boundaries; (c) high-resolution STEM micrograph of an area [1] in
+(b) depicting embedded grain phase boundary; (d) ADF-STEM image from the area [2] in (b) showing a clear atomic image of the crystalline matrix and
+amorphous grain boundary; (e) an enlarged microscale view from the rectangle area [3] in (d) through inverse fast Fourier transforms (IFFT) approach
+depicting an amorphous grain boundary and crystalline matrix grain; (f) strain profile map calculated from (d) showing an amorphous strained phase
+inside a crystalline matrix structure; (g) high-resolution C–S corrected HAADF-STEM micrograph at the GB interface showing a clear atomic image of the
+crystalline matrix and carbon-rich grain boundary, where the inset is the calculated strain profile maps from (g) depicting the presence of an amorphous
+strain phase between the crystalline matrix grain (therein, the included color scale shows the strain scale in/around the matrix); (h) C–S HAADF-STEM
+micrograph showing a clear atomic image of the doped matrix with some contrast showing the distorted C and N-rich areas; (i) C–S corrected HAADF-
+STEM micrograph showing a clear atomic image of the crystalline matrix with nano-scale vdW variations via N and C doping in Bi0.4Sb1.6Te3 QLs; (j) C–S
+corrected HAADF-STEM image of a distorted N–C doped area in Bi0.4Sb1.6Te3 observed from the [100] direction; (k) an enlarged micrograph depicting
+the view from the corresponding marked area [1]-to-[4] in (j) through the IFFT approach; (l) iDPC-STEM micrographs from the corresponding marked
+area [1]-to-[4] in (j); (m) low-loss image [A] from the quintuple layers of the Sb (brown), and Te (red color), and VTe (green gaps) edges. The black, pink, and
+red circles indicate positions of Te/VTe, Sb and N atoms, respectively. A high-loss image [B] from the vdW gap of the C (blue) edges; (n) N K-edge EELS
+profile recorded across the quintuple layer and C K-edge EELS profile recorded across the vdW gap layer for N–C doped Bi0.4Sb1.6Te3 (x = 0.15); (o) and
+(p) XPS spectra of C 1s and N 1s for N–C doped Bi0.4Sb1.6Te3 (at x = 0.15); (q) C content as a secondary phase and induced strain derived from Rietveld
+refinement on XRD data upon doping; and (r) the calculated formation energy of the distributed C atoms in the bulk crystal, short chain/cluster and the
+long chain of C atoms in the N–C doped crystal system.
+Paper
+Energy & Environmental Science
+
+--- PAGE 5 ---
+This journal is © The Royal Society of Chemistry 2025
+Energy Environ. Sci., 2025, 18, 2485–2498 | 2489
+electron energy loss spectroscopy (EELS) provide a comprehen-
+sive explanation of the presence and nature of C and N in/
+within the quintuple layers (Fig. 2j–n). The detection of C (at
+B286 eV) and N peaks (at 402 eV) confirms the presence of
+amorphous C and N atoms in the system. In the C K-edge
+spectrum, the presence of a sharp p* peak in the vicinity of
+Fig. 3
+Atomic-scale surface reconstruction in vdW layers: (a) and (b) typical atomic arrangements in pristine and N–C doped Bi0.4Sb1.6Te3 system; (c) top
+view of the pristine crystal with standard stacking sequence and the hypothetical model structures under C intercalation and N interstitial doping;
+(d) a standard sequence for pristine (unoccupied: without any interstitial doping) and with an inverse block (occupied: with N at interstitial sites) inside one
+unit cell; (e) HAADF-STEM, (f) HAABF-STEM, (g) simulated HAADF-STEM image for vdW inversion in the N–C doped Bi0.4Sb1.6Te3 system from the marked
+area [1] and [2] in (f), where the stacking disorder can be clearly observed between normal QLs and inverted QLs; (h) and (i) C–S corrected HAADF-STEM
+micrographs for distribution/variations in the interlayer and intralayer regions; (j) doping-dependent variations of the lPD values and inter-quintuple
+Tec–Tee distance; (k) correlated interlayer-induced-intralayer distortions behavior driven by C intercalation for N–C doped Bi0.4Sb1.6Te3 system;
+(l) doping-dependent intralayer variations within the quintuple layers (Tec–Sb–Te–Sb–Tee) and bond lengths; (m) calculated intensity ratio; and (n)
+formation energy for possible positions of C and N dopants.
+Energy & Environmental Science
+Paper
+
+--- PAGE 6 ---
+2490 | Energy Environ. Sci., 2025, 18, 2485–2498
+This journal is © The Royal Society of Chemistry 2025
+286 eV is indicative of sp2 bonding, which is ascribed to
+the C 1s  p*CQC transition (Fig. 2n). Conversely, a broader
+s* peak observed at a higher energy level (at 294 eV) points
+towards sp3 hybridization, which is assigned to the C 1ss*C–C
+transition. Furthermore, a spatially resolved EELS map pro-
+vides information regarding the distribution of C and N within
+specified regions, thus offering additional evidence of their
+localized presence. Moreover, the high-resolution N 1s spec-
+trum from X-ray photoelectron spectroscopy shows higher Sb–N
+and pyridinic-N contents relative to other nitrogen bonding
+(Fig. 2o–p). The Sb–N/N-centre bonds demonstrate that N
+is successfully incorporated into the lattice (Fig. 2p), while
+the presence of pyridinic-nitrogen is indicative of the prefer-
+ential localization of N atoms at the periphery of vacancies or
+defects.
+Moreover, the C 1s spectrum provides additional evidence
+for the presence of a higher content of C–C than C–N bonds.
+It shows the separation of C and N through chemical and
+thermal reactions during the high heating/melting process.
+In addition, the sp2–CQC bonding indicates the presence of
+an amorphous cluster phase (the sp2 phase is highly disordered
+and electrically insulating), which is consistent with the XRD,
+STEM and DFT-based analysis of the carbon distribution at GBs
+in the doped system. In general, a higher temperature melting
+(B1323 K) facilitated a higher graphitization degree of the C
+phase. Basically, during high-temperature synthesis, the carbon
+atoms tend to segregate and migrate towards the grain bound-
+aries due to differences in diffusion rates of carbon and
+nitrogen atoms. Carbon atoms are more mobile at high tem-
+peratures, while nitrogen remains more localized in the crystal
+structure. The carbon-rich regions at the GBs lack the regular
+ordered structure of the carbon lattice, resulting in amorphous
+regions. The C-rich GBs provide a connection between the
+structural complexity of the interface and the arrangement of
+C and N inside the structure.
+In the doped Bi0.4Sb1.6Te3 crystal structure, the quintuple
+layer (QL) structure formed by stacking of Sb/Bi, centered by
+Te(1)/Te(2) (where the vdW gap is composed of unoccupied
+Te(1)), shows expansion in N and C doped layers (Fig. 3a–d and
+Fig. S6, ESI†). Intriguingly, the magnified and simulated STEM
+images (Fig. S7, ESI†) show that the N doped regions depict an
+inverted stacking sequence in quintuple layers.
+Moreover, the vdW gap areas look slightly brighter at the
+boundaries along the inverse blocks (Fig. 3e–i and Fig. S6 and
+S7, ESI†) than the vdW gaps between the regular stack blocks.
+In addition, enhanced interatomic distance (B3.68 Å) for
+Tee–Tec interconnects over the vdW gap and the enlarged gap
+size (B2.85 Å) are observed after N–C doping (Fig. 3b–d and j).
+Furthermore, the variations in the angle of the Tee–Tec–Sb layer
+between normal QLs (167.30  21) and inverse QLs (171  21)
+indicate a prominent deviation/misalignment in bond chains
+across the gap. The hypothetical structure models under C
+intercalation and N interstitial doping-induced ordering of
+atomic blocks show the reason behind the inversion of intra-
+layer atomic block, as given in Fig. 3b–d. The magnified and
+simulated STEM images (Fig. 3g–i and Fig. S7, ESI†) indicate
+that the wider vdW gap facilitates the intralayer reconstruction.
+An increase in vdW gaps due to C intercalation depicts that
+the chemical interaction at the gaps is unlike in ‘‘pure’’ vdW,
+and stacking order in the vdW intralayer is sensitive to the gap
+size. The wider gap induces disorders/defects affecting the
+bonding characters to facilitate the atomic reconstruction or
+the inversion of vdW layers (Fig. 3 and Fig. S6 and S7, ESI†).
+By evaluating the structural details, it is noted that such local
+structural reconstruction makes no apparent difference in the
+distribution of two Sb cations sandwiched between three anions,
+and Te(1)/Te(2) patterns in the inverted atomic blocks. The
+intensity profile analysis shows enlarged interatomic spacing in
+inverted QLs (see Fig. S6h–i, ESI†). An enlarged interatomic
+spacing along the inverse stacking indicates compositional varia-
+tions between the atomic blocks in normal and inverse QLs,
+resulting from the interstitial doping-mediated layer inversion
+(Fig. S6 and S7, ESI†).
+Upon N–C doping, interlayer bonding, and intralayer vdW
+surface are effectively tailored that govern atomistic dynamics
+driven vdW layer inversion. In the inverted QLs, a noticeable
+change in Te off-centering quantifies distortions within/across
+the quintuple layers. For instance, the increased difference
+of Tee–Tec and stacking distances (Tec–Sb–Te–Sb–Tee) upon
+doping indicate the interlayer and intralayer distortion, respec-
+tively (Fig. 3j and l). A distinct Peierls distortion (PD)-like motif
+is adopted to clarify the role of intralayer bonding/surface
+variations based on intralayer variations of quintuple blocks.55,56
+The Peierls distortion parameter (lPD) exhibits the formation and
+propagation of a non-centrosymmetric bonding/surface recon-
+struction in vdW layers. An increase in lPD due to the increased
+atomic spacing under doping indicates a rise in the intralayer
+distortion (as shown in Fig. 3j). To distinguish the impact of intra-
+quintuple distortions in the stacking reconstruction, it is essential
+to find how these variations affect the crystallographic structure. It
+is noticeable that the doping-induced structural disparity can be
+demonstrated from lattice variations (along the a and c-axis) and
+extended/weak Sb(Bi)–Te1 and Sb(Bi)–Te2 bond lengths (Fig. 3l).
+Additionally, an increase of the lattice constant (c-axis) can be
+attributable to an enhanced inter-quintuple gap, which is directly
+related to the extension in the Tee–Tec distance. Intra-quintuple
+changes can explain the dependency between gap distances and
+atomic bond lengths. The correlated interlayer-induced-intralayer
+distortion behavior is mainly driven by C intercalation and N
+diffusion (evidenced by the dDPC-STEM and iDPC-STEM pattern,
+given in Fig. S7, ESI†). The C occupancy in the vdW gap may act as
+an active agent in the intralayer surface reconstruction. The
+interaction between the inter-layers supports structural recon-
+struction by favoring interlayer commensurability, which com-
+petes with the intralayer lattice distortion within the quintuples
+(Fig. 3k). Moreover, an enhancement in the peak intensity ratios
+reveals the increase in distortion coefficients of the doped sam-
+ples (see Fig. 3m). The DFT-driven formation energy calculations
+further verify the system’s predicted C and N confinement-related
+environment (Fig. 3n). Hence, the interlayer-induced disparity and
+intralayer distortions via N-Sb disorders propagate the formation
+of the inverted QLs.
+Paper
+Energy & Environmental Science
+
+--- PAGE 7 ---
+This journal is © The Royal Society of Chemistry 2025
+Energy Environ. Sci., 2025, 18, 2485–2498 | 2491
+2.2.
+Impact of atomistic dynamics on electronic transport and
+scattering mechanism
+Electronic transport provides insight into the multifunctional-
+ity of the tailored structural properties in the N–C doped system
+for high thermoelectric performance. As depicted, in the meso-
+porous C doped Bi0.4Sb1.6Te3 + aC (a = 0.00, 0.10, 0.15, 0.20)
+system, a variation in p values from 0.90  1019 cm3 (at a = 0)
+to 0.84  1019 cm3 (at a = 0.20) shows the minor effect of C
+doping (Fig. S8a, ESI†). In a C-doped (likewise in N–C doped)
+system, only a minority of C atoms become electrically active
+and occupy intercalated sites. Attributable to favorable for-
+mation energy, dual site defects including the Te vacancy
+(due to the high vapor pressure of Te B71) and (Bi/Sb)Te,
+antisite defects are formed. It is possible that some of the
+Sb/Bi atoms might fill Te vacancies (VTe) as acceptors, increas-
+ing the concentration of holes under C doping. However, CvdW
+defects mitigate the hole generation from (Bi/Sb)Te antisite
+positions. Overall, this substance is electrically neutral and
+makes an insignificant contribution to the pool of charge
+carriers (Fig. S8, ESI†).
+Conversely, in an N–C doped system, the doping actively
+supports the formation of N interstitials (Ni) defects around the
+Sb/Bi atoms due to local stresses. The Ni and (Sb/Bi)Te antisite
+defects serve as acceptors and enhance the hole density in the
+N–C doped system competing with the CvdW effect. In the N–C
+doped system, there are two identified regimes: the regime with
+increasing s (0.05 r x r 0.10) where the carrier-dependent
+mobility m(p) reduces sharply (Fig. 4a, red-shaded region)
+and the sublinear regime with reduction in s upon doping
+(at 0.10 r x r 0.25) where m(p) decreases moderately (Fig. 4a,
+green-shaded region and Fig. S8c, ESI†). For instance, the s
+value (at T = 300 K) shows significant enhancement from 7.56 
+104 Sm1 (at x = 0) to 11.67  104 Sm1 (at x = 0.10) conforming
+to an enhanced p-value from 0.90  1019 to 3.06  1019 cm3
+Fig. 4
+Transport behaviour and electronic band structure: (a) doping dependent p(m) trend; (b) p dependent deformation potential (Edef); (c) SPB model
+driven doping dependent s(p) behaviour; (d) calculated weighted mobility (mw) and DFT driven s/t values for pristine and N–C doped systems at different
+p values as a function of T; (e) DOS profile for pristine and N–C doped Bi0.4Sb1.6Te3 systems (with vdW layer inversion); (f) comparative density of the state
+profile of pristine and N and C doped Bi0.4Sb1.6Te3 systems; (g) band gap profile and realization of impurity states under doping; (h) comparative multiple
+valence band (VB) convergence of pristine and N–C doped Bi0.4Sb1.6Te3 systems; and (i) schematic of variations in VBM and CBM profile for doped
+Bi0.4Sb1.6Te3.
+Energy & Environmental Science
+Paper
+
+--- PAGE 8 ---
+2492 | Energy Environ. Sci., 2025, 18, 2485–2498
+This journal is © The Royal Society of Chemistry 2025
+(Fig. 4c and Fig. S8a, ESI†). At high N–C content (at 0.10 r x r
+0.25), s reduces with largely enhanced p and modest m, as
+described in Fig. 4c and Fig. S8b and c (ESI†). The reduction in
+m(p) at the high p region depicts the significant effect of the
+enhanced point defect scattering and carrier–carrier scattering.
+However, at high N–C content (at x 4 0.15), s is also affected
+by the carrier mobility and the grain boundary scattering.
+Compensated m(p) and s(p) clearly depict the detrimental effect
+of enhanced valley degeneracy and alloy/grains scattering
+potential. The increased deformation potential (Edef) with
+increasing doping content (Fig. 4b) indicates the effect of
+underlying mechanisms. The enhanced angle Sb–Tee–Tec upon
+doping (inset in Fig. 4b) indicates weak translational symmetry
+of lattices, which can be ascribed to the origin of the immense
+Edef. At 0.10 r x r 0.25, the low-rate reduction in m(p) can be
+mainly ascribed to the elevated Edef causing selective carrier
+scattering through the embedded C-rich grains boundaries
+(Fig. S8c, ESI†). Moreover, in the present system, variations in
+the weighted mobility (mW) curve as a function of T and x
+(Fig. 4d and Fig. S9b, ESI†) prominently elucidate an enhance-
+ment in carrier scattering. Yet, the role of excessive AGBs as
+defective regions impedes the carrier transport (Fig. S8a, ESI†).
+The suppressed m mainly arises from built-in electrical resis-
+tance at GBs in doped samples. The DFT-driven electrical
+conductivity scaled by the relaxation time (s/t) for the N–C
+doped system shows a direct dependence of s/t on T (Fig. 4d).
+s/t(T) trend indicates the presence of the density of state (DOS)
+distortion, as predicted by an enhancement in p, and it would
+play an essential role in enhancing the carrier scattering.
+At high x, the formed platform of N interstitials and (Bi/Sb)Te
+antisite defects in the vdW layers support the increase of the
+hole-carrier concentration along with the introduced vdW
+inversion/defects. At high doping, the compensated reduction
+can be ascribed to the additional carrier transfer channels
+provided by the selective-interstitial site within the vdW
+layers or/and enhanced texturing to compensate for impeding
+carrier transport by diverse imperfections (Fig. S2d, ESI†).
+Furthermore, the reduced crystal symmetry can additionally
+introduce interband scattering and generate a high value of m
+d
+(Fig. S11e, ESI†).
+The vdW inversion is a low-dimensional transport pheno-
+menon involving electron–phonon decoupling. The vdW layer
+inversion areas (in an N–C doped system) utilize the quantum
+size effect to filter phonons by taking advantage of the mean-
+free path difference between the phonons and carriers. The
+dispersion of the phonons across a broad range of energy
+spectra makes them susceptible to scattering by all-scale
+defects (see thermal transport section). However, the carrier
+(hole) transport involves only a short energy range close to the
+Fermi level.57,58 As a result, vdW inverted/defect areas can
+effectively scatter phonons and transmit the carriers simulta-
+neously. This quantum-size feature is attributed to the low-
+dimensional impurity/defects, which induce distortion/reso-
+nance in the DOS profile within the vicinity of EF, as shown
+in Fig. 4e. Furthermore, the increased s and effective mass m
+d
+
+
+(Fig. S11e, ESI†) reflect the presence of localized states near the
+EF. As depicted, the N–C doped system contains an additional
+impurity/resonance state compared to the pristine one, and the
+overall DOS shape shows chemical differences around the EF
+(Fig. 4f). Accordingly, the localized/impurity state induces a
+sharp DOS peak centered at localized energy (ED) that conducts
+charge and scatter carriers in a resonant manner. The effec-
+tiveness of the impurity state depends on correctly positioning
+the ED concerning the EF.59 Herein, in the localized scheme for
+resonant carrier scattering, the s and p states (orbitals) of the
+impurity are more active. In a doped system, the localized states
+are not entirely constituted by the doped orbitals, instead, they
+are the hybridization of most dominant Te-p states and Sb-p
+states (Fig. S10f, ESI†). According to the projected density of
+states (PDOS) near VB (Fig. S10e and f, ESI†), the charge density
+is more overlapped with weakened crystal symmetry, facilitat-
+ing the carrier transport through the interlayers. The energy
+dependence of the relaxation time t1 has a prominent influ-
+ence on scattering, which originates from the shift of the band-
+edge across EF. Atomic substitution-induced distortion causes
+to generate a localized band in the energy gap; however, the
+salient features of the electronic structure are very different
+(Fig. 4g and Fig. S10, ESI†). The sharp impurity peaks reflected
+in the DOS for the valence band reveal the band convergence
+character (Fig. 4g). This work shows two-fold band structure
+optimization under doping. Firstly, N–C doping shifts the EF
+toward the valence band and induces the VB convergence along
+the G–B direction as a prominent change in the energy differ-
+ence between the two valence bands (denoted by DE1 and DE2
+for pristine VBMG–B, and DE01 and DE02 for N–C doped VBMG–B)
+upon doping (Fig. 4g). Heavy hole VBMG–B and light-hole
+VBMG–B in the two valence bands (marked as VB1 and VB2 in
+Fig. 4h) move closer in energy, and the convergence of these
+bands appears. This multiple valence band convergence facil-
+itates large effective mass, which is the origin of enhanced mw
+and S (see Fig. 4d). In addition, EF-induced contribution from
+an impurity state due to the Ni and SbTe antisite defects also
+contribute to band convergence to participate in electrical
+transport as evidenced by the energy offset (DE), which can
+be rationalized by the individual doping effect of C and N in
+Bi0.4Sb1.6Te3 (Fig. S10, ESI†). Furthermore, the flattened CB
+edges cause to increase in the effective mass of the minority
+carrier m
+n
+
+
+, thereby effectively suppressing kb.42 Hereafter, the
+doping-driven band convergence and the EF-induced modula-
+tion from the localized state account for remarkably high s and
+m* without significantly affecting the carrier transport in the
+doped system, which is beneficial for enhancing the material-
+level TE performance.
+2.3.
+Induced structural modulations and thermoelectric
+performance
+Typically, an increase in S is coupled with a decrease in p in a
+thermoelectric material. Herein, enhanced p with compensated
+S substantially shows weakened interdependency of the TE
+parameters, as depicted by Fig. 5 and Fig. S11a (ESI†). In
+the N–C doped system, electronic structural variations and
+Paper
+Energy & Environmental Science
+
+--- PAGE 9 ---
+This journal is © The Royal Society of Chemistry 2025
+Energy Environ. Sci., 2025, 18, 2485–2498 | 2493
+nano-scale C-rich grain boundaries can be ascribed to the
+increase in S without reducing p. In a doped system, induced
+thermal interface resistance at GBs can be inferred as energy
+filtering.60 The C-rich grain boundaries in the matrix result in
+an energy offset that makes the grain boundary zone with
+higher electrical resistivity, thus increasing the grain boundary
+thermal resistance. This increases the proportion of the inter-
+facial Seebeck coefficient (Sgb) from the induced GBs (Fig. 5a).
+The enhanced Sgb can be ascribed to the substantially induced
+energy barriers at GBs, which undeniably contributes to total S
+(Fig. 5b and c). The S values of the N–C doped samples
+elucidate a regularity with p and m. At lower doping, S (at T =
+300 K) shows reduction (at 0.05 r x r 0.10), agreeing to
+improved p where the weak carrier scattering (precisely due to
+fewer GBs) appears. At high N–C content (0.10 r x r 0.25),
+S values show noticeable enhancement (with enhanced p and
+moderate m), as shown in Fig. S8h and S11a (ESI†), and Fig. 5c.
+However, the temperature-dependent S(T) values show a
+general trend of increasing S till B400 K and then show a
+drastic decreasing behavior with a further increase in the
+temperature as intrinsic excitations begin to dominate the
+transport. For instance, S increases from 233 mV K1 (T = 300 K)
+to 242 mV K1 (BT = 400 K) and further decreases to 161 mV K1
+(BT = 550 K) in the pristine sample (Fig. 5c). In actuality,
+variations in S at the whole temperature range under doping
+show a noticeable effect of variation in the electronic structure
+and effective carrier scattering. Furthermore, the DFT-driven S(T)
+values confirm the enhancements in S across the range of p under
+doping (Fig. 5c). The S(T) curve shows doping-dependent electro-
+nic structure modulation, which can be divided into two T regions
+of 400 K Z T r 400 K; (1) dominated by DOS distortion at low
+temperatures (at T r 400 K), and (2) band convergence at high
+Fig. 5
+Interfacial grain boundary and inherit modulation in TE properties: (a) illustration of the interfacial Seebeck coeﬃcient (Sgb) due the C-rich grain
+boundaries compared to the Seebeck coeﬃcient in grain phase (Sg) (where |Sgb| 4 |Sg|) based on energy filtering eﬀect in the present system;
+(b) comparison of the calculated Sgb and experimental S values (for x = 0.15); (c) experimental S(T) values for doped samples (x = 0, 0.05, 0.10, 0.15, 0.20,
+and 0.25), and DFT based calculated S values for pristine and N–C doped Bi0.4Sb1.6Te3 systems over a specific range of p; (d) dependency of S over p (at
+300 K) derived by the SPB model; (e) Seebeck coefficient dependent effective masses m
+s
+
+
+at different doping content x; and (f) temperature-dependent
+experimental PF values, and p dependency of PF values for doped samples (x = 0, 0.05, 0.10, 0.15, 0.20 and 0.25).
+Energy & Environmental Science
+Paper
+
+--- PAGE 10 ---
+2494 | Energy Environ. Sci., 2025, 18, 2485–2498
+This journal is © The Royal Society of Chemistry 2025
+temperatures (at T 4 400 K), as shown in Fig. 5c. On the one side,
+the noticeable deviation from the Pisarenko relation in S values
+(for the doped samples, at T = 300 K) evidently indicates the
+variations in the electronic density of states under N–C doping
+(Fig. 5d and Fig. S11b, ESI†). It is likely related to the increase in
+the S values at x under T r 400 K, mainly attributable to the
+introduced localized states via doping. At low T, the resonance/
+impurity scattering causes the S to increase. The impurity states
+can constructively conduct charge and scatter phonons to con-
+tribute toward S in a nearly temperature-independent manner.
+According to Mott theory,61 the localized states induce strong
+interband carrier scattering in the overlapping energy range,
+strongly affecting S. At T 4 400 K, the variations in the doping-
+dependent Seebeck effective mass
+m
+s
+
+
+values (Fig. 5e) indicate
+multiple band behavior; a heavier valence band is populated,
+increasing m
+s, and an offset in energy indicates band conver-
+gence. A linearly decreasing trend in m
+s over the range of T can be
+related to the activation of the effective mass of carriers at elevated
+temperatures. The thermal excitation between the light hole band
+and the heavy hole valence band initiates additional carriers with
+greater effective mass. However, a higher m
+s allows a higher p,
+and therefore higher s, at the same Seebeck (Fermi Level) (see Fig.
+S9a, ESI†). In addition, a change in the values of the m
+d with
+increasing x results from the disparity in the electronic structure
+and crystal imperfections (Fig. S11e, ESI†). High m
+d  m
+s pro-
+vides more paths to scatter carriers and therefore reduces m. This
+work indicates that band convergence and DOS distortion can be
+integrated, which can be selected as an effective approach to
+realize high TE performance over a wide temperature range. The
+doped samples exhibit enhanced s and moderate S, resulting in a
+noteworthy improvement in the optimal PF range over p upon
+doping (Fig. 5f). The highest PF of B49 mW cm1 K2 at B300 K
+is achieved in the N–C doped Bi0.4Sb1.6Te3 system, which means
+that N–C doping is an effective strategy to improve the PF of the
+Bi0.4Sb1.6Te3 system.
+2.4.
+Structural distortions and multiscale phonon dispersions
+Upon N–C doping, the induced structural modulation and
+weak/extended inter-atomic bond length break the long-range
+translational symmetry, significantly influencing the anharmo-
+nicity of the lattice vibration and thermal transport. In terms of
+thermal transport, it is anticipated that the atomistic dynamic-
+induced vdW layer inversion and C-rich interfaces will drasti-
+cally suppress total thermal conductivity (kT) due to three main
+factors. Firstly, the weak local translational symmetry and the
+extended/weak bonding features strengthen the bond’s anhar-
+monicity, which enhances the anharmonic scattering rate.
+Secondly, the C-rich GBs effectively act as strong phonon
+scattering centers and reduce the lattice thermal conductivity
+(kL). Thirdly, the inverted vdW areas and C-intercalation next to
+the inverted vdW layer areas result in a large and intricate array
+that disrupts the structural environment and acts as a phonon
+scatter center. Generally, as N–C doping increases, the value of
+total thermal conductivity (kT) shows an apparent decrease
+(Fig. 6a). To obtain deeper insights, individual contributions
+of the electronic (ke), lattice (kL) as well as the bipolar con-
+tribution (kb) is extracted. kT  ke (=kL + kb) values at T = 300 K
+show a prominent reduction from 0.92 Wm1 K1 (for x = 0)
+to 0.56 Wm1 K1 (for x = 0.20) due to the strong phonon
+scattering through the induced structural disorders/defects
+(Fig. 6b–d and Fig. S12, ESI†). The high doping content (x =
+0.25) appears to bring a rebound in kL, which can be attributed
+to the mitigated scattering of mid- to short-wavelength pho-
+nons from the wider boundary regions and defects size. Since
+acoustic phonon scattering is the dominant phonon scattering
+process at low-temperature regions, kL is predicted to have a
+linear relationship with 1/T,62 plotted in Fig. S14 (ESI†). The
+doping-dependent kL shows good consistency with the calcu-
+lated kL values (details are given in ESI†). As indicated from the
+simulated kL, the doped samples (x a 0) show a prominent
+reduction in kL compared to the pristine one due to the reduced
+phonon relaxation time. It should be noted that the deviation
+between the calculated kL and the experimental data (Fig. 6b) is
+mainly due to kb in kT–ke at high temperatures. As shown, a
+reduction in kb upon doping (at high T) depicts a suppression
+of bipolar transport. Fig. 6c and d shows the computed spectral
+lattice thermal conductivity (ks) as a function of phonon
+frequency to further investigate the influence of embedded
+grain boundaries, nano-scale dislocations domains, and point
+defect on phonon scattering. Conclusively, low kT can be
+mainly ascribed to crystal anharmonicity in a crystal system.
+The anharmonicity of lattice vibration is introduced due to the
+structural variation and the weak/extended inter-atomic bond
+length. Doping-induced defects, grain-boundaries and nano-
+domain vdW inversions work simultaneously to enhance the
+mid- to short-wavelength phonon mainly related to a decrease
+in the phonon relaxation time and a modification in phonon
+frequency. As can be seen, in addition to grain boundary
+phonon scattering, intrinsic (Sb/Bi)Te antisites and Ni can
+promote short wavelength phonon scattering. All these con-
+tributive effects result in ultralow kT  ke (= kL + kb) owing to
+intensive phonon scattering initiated through crystal disparity
+and defects. On a side note, the interrelated behavior of S and
+kT obtained by adjusting the carrier concentration depicts a
+prominent carrier scattering effect. Likewise, all doped samples
+instigate to converge to a similar value at higher temperatures,
+where interfacial scattering of charged holes is less intense.
+Consequently, these realistic changes can be attributed to the
+variations in transport properties as well as thermal transport
+due to microstructural-induced interfacial defects. The in-built
+nanometer-scaled inversions come forward to scatter phonons
+effectually. In the present doped system, the subsequent grain
+boundary interface (C-rich GB regions) is particularly beneficial
+as the compromised phonon mean free path is longer than that
+in the electron counterpart, which can be efficiently not only
+managed through a proper nanophase size but can also opti-
+mize the interfacial irregularity for stronger phonon scattering
+deprived of declining electric transport (Fig. S14, ESI†). The
+doping-dependent enhancement in the Gru¨neisen parameter
+(g) (with prominent reduction in average sound velocity (va),
+Young’s modulus (E) and shear modulus (G)) quantifies the
+Paper
+Energy & Environmental Science
+
+--- PAGE 11 ---
+This journal is © The Royal Society of Chemistry 2025
+Energy Environ. Sci., 2025, 18, 2485–2498 | 2495
+influence of inter-atomic bonding in the vdW intralayer on
+lattice anharmonicity due to inverse dependence of t (as
+depicted; te
+1 B g2e2) (Fig. 6e and Fig. S13, ESI†). In short,
+the induced atomistic dynamic in vdW layers can decouple the
+transport of carriers and phonons. A reduction in kL is directly
+associated with the decline in the average sound velocity (va).
+In the present N–C doped system, strong lattice anharmonicity
+has a strong dependence on fluctuations in phonon dispersion
+(o) [via a relation of o p 2(F/M)1/2 where F, and M stand for
+force constant and atomic mass] due to the reduced force
+constant through induced lattice strains from weak bond
+length/defects (interlayer and intralayer), and low sound velo-
+city [va p (F/M)1/2] (Fig. 6d, e, h and Fig. S13, ESI†). The unique
+combination of the interfacial GB at the bulk scale and the
+interlayer dynamics-induced intralayer transformative at the
+nano-scale reveals a substantial enhancement in PF and a reduc-
+tion in kT for the optimized doping content (at x = 0.15).
+The obtained high PF (and low kL) values are among the highest
+impact works reported in p-type Bi0.4Sb1.6Te3 alloy. The out-
+comes show a high ZTmax = 1.54 at B373 K upon doping (Fig. 6f
+and g). Furthermore, to confirm the repeatability and reprodu-
+cibility for N–C doped Bi0.4Sb1.6Te3 specimens, the preparations
+and characterizations of high-performance samples (x = 0.15)
+under consistent conditions were conducted (Fig. S15, ESI†).
+The repeatability and external validation of our findings show
+high standards of reproducibility in the present work.
+Furthermore, a pair of TE modules, based on n-type Bi2Te3
+and p-type Bi0.4S1.6Te3 + x(N–C) system (x = 0.15), was fabricated
+and measured (Fig. S16a, ESI†). The voltage, output power and
+conversion efficiency were determined by varying the current (I)
+across a range of temperature differences (DT). The tempera-
+ture on the hot side was set to 350 K, 400 K, 450 K and 500 K,
+while the temperature on the cold side was maintained
+at approximately 300 K (Fig. S16b–d, ESI†). Because of the
+Fig. 6
+Structural distortions and thermal transport behavior: (a) total thermal conductivity kT; (b) a comparison plot of the experimental data set kTke
+(=kL) and simulated kTke (=kL); (c) a reduction in simulated kL for the doped Bi0.4Sb1.6Te3 system (x = 0.15) with prominent phonon scatterings;
+(d) theoretically calculated ks for the N–C doped Bi0.4Sb1.6Te3 system (x = 0.15); (e) N–C doping-dependent variations in average sound velocity (va) and
+Gru¨neisen parameter (g) values; (f) temperature-dependent ZTmax values; (g) a comparison for ZTmax enhancement under reduction in kT and distortion
+lPD (only schematically presented here) for the doped Bi0.4Sb1.6Te3 + x(N–C) system (x = 0, 0.05, 0.10, 0.15, 0.20 and 0.25 wt%); (h) schematic of doping
+variations and induced charge and phonon transportation, (i) compared energy conversion efficiency of the present reported TE module and previously
+reported values of BixSb1xTe3-based TE modules in the literature.36,39,46,50–54
+Energy & Environmental Science
+Paper
+
+--- PAGE 12 ---
+2496 | Energy Environ. Sci., 2025, 18, 2485–2498
+This journal is © The Royal Society of Chemistry 2025
+superior TE properties of the present N–C doped Bi0.4Sb1.6Te3
+sample, our module with high efficiency (6.1%, DT = 200 K) is
+among the best in comparison with the previously reported
+BixSb1xTe3-based modules (Fig. 6i).36,39,46,50–54
+3. Conclusions
+In brief, this work investigated the interlayer atomistic dynamics
+that govern inversion in the intralayer vdW surfaces via doping-
+induced local structural distortions that favorably fine-tuned the
+electronic structure and thermal transport behavior of the p-type
+Sb2Te3 alloys. The inverted intralayer vdW surface tuned the local
+lattice disparity, which had contributory eﬀects from both the
+interstitial N doping and antisite (Sb/Bi)Te defects in the QL sheet.
+However, the interlayer distortion had substantial participation
+from the intercalated C and weakened the bonding environment.
+A considerably high PF value was observed at enhanced s over
+the enhanced p and moderately reduced m. It was owing to the
+structural diversity and correlated lattice distortion across the
+vdW layers. The kL was primarily reduced owing to the blocked
+phonon propagation through the inverted vdW sheets. In parallel,
+the nano-scale atomistic surface reconstruction in a QL and AGBs
+at the bulk-scale resulted in the reduction of kT, which in turn led
+to an ultra-high ZTmax of E1.54 at 373 K, achieving a high
+conversion eﬃciency of 6.1% at DT = 200 K. This was owing to
+the several structure-related intriguing phenomena, including (i)
+robust selective carrier filtering, (ii) control of electron–phonon
+coupling, (iii) strengthening of anharmonicity induced by lattice
+distortion due to in-built heterostructure of pure and inverted
+vdW layers and AGBs, which act together to enhance the phonon
+scattering in the doped system. Therefore, this work opens a
+unique pathway for doping-dependent atomistic engineering
+strategy that can be implemented in other layered structures to
+tailor their TE properties.
+4. Experimental section
+The experimental section of this work is shown in the ESI.†
+Author contributions
+A. M., and B. J. contributed equally in experimentation, formal
+analysis and manuscript writing. S. S. A. S., M. S. J., T. N., and
+M. I. performed data curation and formal analysis. S. C., F. L.,
+X. L. S., and Y. X. C. performed data curation, and visualization.
+G. X. L., Z. G. C., and Z. H. Z. contributed to conceptualization,
+supervision and manuscript finalization.
+Data availability
+The data supporting the findings of this study are available
+within the paper and its ESI† files and from the corresponding
+author upon reasonable request.
+Conflicts of interest
+The authors declare no competing interests.
+Acknowledgements
+This work was supported by the National Natural Science,
+Foundation of China (62274112), the National Natural Science
+Foundation of Guangdong province of China (2024B151502
+0119), and the Science and Technology Plan Project of Shenz-
+hen (JCYJ20220531103601003). The authors are thankful to
+Prof. Jun Mao from Harbin Institute of Technology (Shenzhen)
+for TE measurements. The authors would like to thank to Prof.
+Zhanhua Ge (Kunming university of Science and Technology)
+for TE module fabrication and measurement. The authors are
+highly thankful for the assistance on detailed STEM observa-
+tions received from the Electron Microscope Center of Shenz-
+hen University.
+Notes and references
+1 G. J. Snyder and E. S. Toberer, Nat. Mater., 2008, 7, 105–114.
+2 Q. Zhang, K. Deng, L. Wilkens, H. Reith and K. Nielsch, Nat.
+Electron., 2022, 5, 333–347.
+3 P. Gorai, V. Stevanovic´ and E. S. Toberer, Nat. Rev. Mater.,
+2017, 2, 1–16.
+4 P. Giulia, Nat. Rev. Mater., 2017, 2, 1.
+5 A. Mansoor, B. Jabar, F. Li, S. Jamil, M. Fasehullah,
+Y. X. Chen, G. X. Liang, P. Fan and Z. H. Zheng, Adv. Funct.
+Mater., 2023, 2302770.
+6 V. V. Gobre and A. Tkatchenko, Nat. Commun., 2013, 4, 2341.
+7 Y. Liu, Y. Huang and X. Duan, Nature, 2019, 567, 323–333.
+8 Z. Li, J. Huang, L. Zhou, Z. Xu, F. Qin, P. Chen, X. Sun,
+G. Liu, C. Sui and C. Qiu, Nat. Commun., 2023, 14, 5568.
+9 B. Jabar, F. Li, Z. Zheng, A. Mansoor, Y. Zhu, C. Liang, D. Ao,
+Y. Chen, G. Liang and P. Fan, Nat. Commun., 2021, 12, 7192.
+10 S. Huang, G. Zhang, F. Fan, C. Song, F. Wang, Q. Xing,
+C. Wang, H. Wu and H. Yan, Nat. Commun., 2019, 10, 2447.
+11 Y. Wang, Z. Wan, Q. Qian, Y. Liu, Z. Kang, Z. Fan, P. Wang,
+Y. Wang, C. Li and C. Jia, Nat. Nanotechnol., 2020, 15,
+768–775.
+12 Y. Zhang, B. Feng, H. Hayashi, C.-P. Chang, Y.-M. Sheu,
+I. Tanaka, Y. Ikuhara and H. Ohta, Nat. Commun., 2018,
+9, 2224.
+13 C. Wan, X. Gu, F. Dang, T. Itoh, Y. Wang, H. Sasaki,
+M. Kondo, K. Koga, K. Yabuki and G. J. Snyder, Nat. Mater.,
+2015, 14, 622–627.
+14 H. Yoo, R. Engelke, S. Carr, S. Fang, K. Zhang, P. Cazeaux,
+S. H. Sung, R. Hovden, A. W. Tsen and T. Taniguchi, Nat.
+Mater., 2019, 18, 448–453.
+15 M. Li, H. Liu, R. Zhao, F.-S. Yang, M. Chen, Y. Zhuo,
+C. Zhou, H. Wang, Y.-F. Lin and J. J. Yang, Nat. Electron.,
+2023, 6, 491–505.
+16 Z. Lin, Y. Huang and X. Duan, Nat. Electron., 2019, 2,
+378–388.
+Paper
+Energy & Environmental Science
+
+--- PAGE 13 ---
+This journal is © The Royal Society of Chemistry 2025
+Energy Environ. Sci., 2025, 18, 2485–2498 | 2497
+17 Y. Meng, H. Zhong, Z. Xu, T. He, J. S. Kim, S. Han, S. Kim,
+S. Park, Y. Shen and M. Gong, Nanoscale Horiz., 2023, 8,
+1345–1365.
+18 B. Zhao, Z. Wan, Y. Liu, J. Xu, X. Yang, D. Shen, Z. Zhang,
+C. Guo, Q. Qian and J. Li, Nature, 2021, 591, 385–390.
+19 H. Kurebayashi, J. H. Garcia, S. Khan, J. Sinova and
+S. Roche, Nat. Rev. Phys., 2022, 4, 150–166.
+20 G. H. Han, D. L. Duong, D. H. Keum, S. J. Yun and Y. H. Lee,
+Chem. Rev., 2018, 118, 6297–6336.
+21 T. Qian, E. Emmanouilidou, C. Hu, J. C. Green, I. I. Mazin
+and N. Ni, Nano Lett., 2022, 22, 5523–5529.
+22 Y. Yu, X. Xu, Y. Wang, B. Jia, S. Huang, X. Qiang, B. Zhu,
+P. Lin, B. Jiang, S. Liu, X. Qi, K. Pan, D. Wu, H. Lu,
+M. Bosman, S. J. Pennycook, L. Xie and J. He, Nat. Commun.,
+2022, 13, 5612.
+23 X. Xu, Y. Huang, X. Liu, B. Jia, J. Cui, R. He, J. Wang, Y. Luo,
+K. Nielsch and J. He, Energy Environ. Sci., 2022, 15, 4058–4068.
+24 H. K. Ng, D. Xiang, A. Suwardi, G. Hu, K. Yang, Y. Zhao,
+T. Liu, Z. Cao, H. Liu and S. Li, Nat. Electron., 2022, 5,
+489–496.
+25 P. Dutta, S. Chandra, I. Maria, K. Debnath, D. Rawat,
+A. Soni, U. V. Waghmare and K. Biswas, Adv. Funct. Mater.,
+2023, 2312663.
+26 K. Pang, L. Miao, Q. Zhang, Q. Pan, Y. Liu, H. Shi, J. Li,
+W. Zhou, Z. Zhang, Y. Zhang, G. Wu, X. Tan, J. G. Noudem,
+J. Wu, P. Sun, H. Hu, G.-Q. Liu and J. Jiang, Adv. Funct.
+Mater., 2024, 2315591.
+27 K. Pang, M. Yuan, Q. Zhang, Y. Li, Y. Zhang, W. Zhou,
+G. Wu, X. Tan, J. G. Noudem, C. Cui, H. Hu, J. Wu, P. Sun,
+G.-Q. Liu and J. Jiang, Small, 2024, 2306701.
+28 Y. Zhang, K. Pang, Q. Zhang, Y. Li, W. Zhou, X. Tan, J. G.
+Noudem, G. Wu, L. Chen, H. Hu, P. Sun, J. Wu, G.-Q. Liu
+and J. Jiang, Small Methods, 2024, 2301256.
+29 H.-L. Zhuang, J. Pei, B. Cai, J. Dong, H. Hu, F.-H. Sun,
+Y. Pan, G. J. Snyder and J.-F. Li, Adv. Funct. Mater., 2021,
+31, 2009681.
+30 B. Jabar, A. Mansoor, Y.-X. Chen, S. Jamil, S. Chen,
+G.-X. Liang, F. Li, P. Fan and Z.-H. Zheng, Chem. Eng. J.,
+2022, 435, 135062.
+31 G. Yang, R. Niu, L. Sang, X. Liao, D. R. G. Mitchell, N. Ye,
+J. Pei, J.-F. Li and X. Wang, Adv. Energy Mater., 2020, 10,
+2000757.
+32 X. Lu, Q. Zhang, J. Liao, H. Chen, Y. Fan, J. Xing, S. Gu,
+J. Huang, J. Ma, J. Wang, L. Wang and W. Jiang, Adv. Energy
+Mater., 2020, 10, 1902986.
+33 C. Li, S. Ma, P. Wei, W. Zhu, X. Nie, X. Sang, Z. Sun, Q. Zhang
+and W. Zhao, Energy Environ. Sci., 2020, 13, 535–544.
+34 G. Yang, L. Sang, F. F. Yun, D. R. G. Mitchell, G. Casillas,
+N. Ye, K. See, J. Pei, X. Wang, J.-F. Li, G. J. Snyder and
+X. Wang, Adv. Funct. Mater., 2021, 31, 2008851.
+35 X. Wang, J. Cheng, L. Yin, Z. Zhang, X. Wang, J. Sui, X. Liu,
+J. Mao, F. Cao and Q. Zhang, Adv. Funct. Mater., 2022,
+32, 2200307.
+36 Q. Zhang, M. Yuan, K. Pang, Y. Zhang, R. Wang, X. Tan,
+G. Wu, H. Hu, J. Wu, P. Sun, G.-Q. Liu and J. Jiang, Adv.
+Mater., 2023, 35, 2300338.
+37 Y. Sun, H. Wu, X. Dong, L. Xie, Z. Liu, R. Liu, Q. Zhang,
+W. Cai, F. Guo and J. Sui, Adv. Funct. Mater., 2023,
+33, 2301423.
+38 Y. Pan, Y. Qiu, I. Witting, L. Zhang, C. Fu, J.-W. Li, Y. Huang,
+F.-H. Sun, J. He, G. J. Snyder, C. Felser and J.-F. Li, Energy
+Environ. Sci., 2019, 12, 624–630.
+39 R. Deng, X. Su, S. Hao, Z. Zheng, M. Zhang, H. Xie, W. Liu,
+Y. Yan, C. Wolverton and C. Uher, Energy Environ. Sci., 2018,
+11, 1520–1535.
+40 Y. Pan, U. Aydemir, J. A. Grovogui, I. T. Witting, R. Hanus,
+Y. Xu, J. Wu, C. F. Wu, F. H. Sun and H. L. Zhuang, Adv.
+Mater., 2018, 30, 1802016.
+41 T. Zhu, Z. Xu, J. He, J. Shen, S. Zhu, L. Hu, T. M. Tritt and
+X. Zhao, J. Mater. Chem. A, 2013, 1, 11589–11594.
+42 L. Hu, F. Meng, Y. Zhou, J. Li, A. Benton, J. Li, F. Liu,
+C. Zhang, H. Xie and J. He, Adv. Funct. Mater., 2020, 30,
+2005202.
+43 R. Deng, X. Su, Z. Zheng, W. Liu, Y. Yan, Q. Zhang,
+V. P. Dravid, C. Uher, M. G. Kanatzidis and X. Tang, Sci.
+Adv., 2018, 4, eaar5606.
+44 J.-J. Shen, T.-J. Zhu, X.-B. Zhao, S.-N. Zhang, S.-H. Yang and
+Z.-Z. Yin, Energy Environ. Sci., 2010, 3, 1519–1523.
+45 K. T. Kim, T. S. Min, S.-D. Kim, E.-A. Choi, D. W. Kim and S.-
+Y. Choi, Nano Energy, 2019, 55, 486–493.
+46 F. Hao, P. Qiu, Y. Tang, S. Bai, T. Xing, H.-S. Chu, Q. Zhang,
+P. Lu, T. Zhang, D. Ren, J. Chen, X. Shi and L. Chen, Energy
+Environ. Sci., 2016, 9, 3120–3127.
+47 S. I. Kim, K. H. Lee, H. A. Mun, H. S. Kim, S. W. Hwang,
+J. W. Roh, D. J. Yang, W. H. Shin, X. S. Li, Y. H. Lee,
+G. J. Snyder and S. W. Kim, Science, 2015, 348, 109–114.
+48 Y. Xiao, G. Chen, H. Qin, M. Wu, Z. Xiao, J. Jiang, J. Xu,
+H. Jiang and G. Xu, J. Mater. Chem. A, 2014, 2, 8512–8516.
+49 C.-h Lee, P. Dharmaiah, D. H. Kim, D. K. Yoon, T. H. Kim,
+S. H. Song and S.-J. Hong, ACS Appl. Mater. Interfaces, 2022,
+14, 10394–10406.
+50 Q. Pan, K. Pang, Q. Zhang, Y. Liu, H. Shi, J. Li, W. Zhou,
+Q. Sun, Y. Zhang, X. Tan, P. Sun, J. Wu, G.-Q. Liu and
+J. Jiang, J. Mater. Chem. A, 2024, 12, 8785–8795.
+51 Y.-C. Shi, J. Yang, Y. Wang, Z.-G. Li, T.-Y. Zhong, Z.-H. Ge,
+J. Feng and J. He, Energy Environ. Sci., 2024, 17, 2326–2335.
+52 W. Zhang, B. A. Al-Maythalony, F. Gao, F. Wu, W. Zhao,
+P. Xu, W. Zhang, C. Chen, Z. Shi, X. Wang, Y. Lou and B. Xu,
+Energy Environ. Sci., 2024, 17, 5679–5690.
+53 X. Hu, K. Nagase, P. Jood, M. Ohta and A. Yamamoto,
+J. Electron. Mater., 2015, 44, 1785–1790.
+54 C. Zhang, Q. Lai, W. Wang, X. Zhou, K. Lan, L. Hu, B. Cai,
+M. Wuttig, J. He, F. Liu and Y. Yu, Adv. Sci., 2023, 10,
+2302688.
+55 T. Fu, K. Bu, X. Sun, D. Wang, X. Feng, S. Guo, Z. Sun,
+Y. Fang, Q. Hu and Y. Ding, J. Am. Chem. Soc., 2023, 145,
+16828–16834.
+56 Q. Guo, X.-Z. Qi, L. Zhang, M. Gao, S. Hu, W. Zhou, W. Zang,
+X. Zhao, J. Wang, B. Yan, M. Xu, Y.-K. Wu, G. Eda, Z. Xiao,
+S. A. Yang, H. Gou, Y. P. Feng, G.-C. Guo, W. Zhou,
+X.-F. Ren, C.-W. Qiu, S. J. Pennycook and A. T. S. Wee,
+Nature, 2023, 613, 53–59.
+Energy & Environmental Science
+Paper
+
+--- PAGE 14 ---
+2498 | Energy Environ. Sci., 2025, 18, 2485–2498
+This journal is © The Royal Society of Chemistry 2025
+57 G. J. Snyder, A. H. Snyder, M. Wood, R. Gurunathan, B. H.
+Snyder and C. Niu, Adv. Mater., 2020, 32, 2001537.
+58 D. Akinwande, C. Huyghebaert, C.-H. Wang, M. I. Serna,
+S. Goossens, L.-J. Li, H. S. P. Wong and F. H. L. Koppens,
+Nature, 2019, 573, 507–518.
+59 J. P. Heremans, B. Wiendlocha and A. M. Chamoire, Energy
+Environ. Sci., 2012, 5, 5510–5530.
+60 Y. Lin, M. Wood, K. Imasato, J. J. Kuo, D. Lam, A. N.
+Mortazavi, T. J. Slade, S. A. Hodge, K. Xi and M. G.
+Kanatzidis, Energy Environ. Sci., 2020, 13, 4114–4121.
+61 N. Mott, Proc. Phys. Soc., 1935, 47, 571.
+62 Y. Xiao, H. Wu, J. Cui, D. Wang, L. Fu, Y. Zhang, Y. Chen,
+J. He, S. J. Pennycook and L.-D. Zhao, Energy Environ. Sci.,
+2018, 11, 2486–2495.
+Paper
+Energy & Environmental Science

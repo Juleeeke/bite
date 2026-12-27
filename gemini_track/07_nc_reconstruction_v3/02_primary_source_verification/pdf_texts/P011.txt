@@ -1,0 +1,1312 @@
+=== P011 | DOI: 10.1039/c7ee02677c | BST_2017_10.1039_c7ee02677c.pdf | 15 pages ===
+
+--- PAGE 1 ---
+2638 | Energy Environ. Sci., 2017, 10, 2638--2652
+This journal is ©The Royal Society of Chemistry 2017
+Cite this: Energy Environ. Sci.,
+2017, 10, 2638
+High thermoelectric performance of p-BiSbTe
+compounds prepared by ultra-fast thermally
+induced reaction†
+Gang Zheng,a Xianli Su,*ab Hongyao Xie,a Yuejiao Shu,a Tao Liang,a Xiaoyu She,a
+Wei Liu,a Yonggao Yan,a Qingjie Zhang,a Ctirad Uher,c Mercouri G. Kanatzidis
+*b
+and Xinfeng Tang
+*a
+The traditional zone melting (ZM) method for the fabrication of state of the art Bi2Te3-based
+thermoelectric materials has long been considered a time and energy intensive process. Herein, a
+combustion synthesis known as the thermally induced flash synthesis (TIFS) is employed to synthesize high
+performance p-type BiSbTe alloys within 20 min compared to tens of hours for the ZM samples. The
+thermodynamic parameters and phase transformation mechanism during the TIFS process
+were
+systematically studied for the first time. TIFS combined with plasma activated sintering (PAS) results in a
+single phase homogeneous material with excellent repeatability, high thermoelectric performance
+(maximum ZT B 1.2 at 373 K) and robust mechanical properties in a very short time of less than 20 min.
+The technologically relevant average ZT value of TIFS-PAS fabricated Bi0.5Sb1.5Te3 from 298 K to 523 K is
+0.86, about a 46% improvement over the ZM sample. The compressive and bending strength of TIFS-PAS
+Bi0.5Sb1.5Te3 are also improved by about 5 fold compared with those of the ZM samples. Thermoelectric
+power generation modules assembled using the TIFS-based high performance n and p type materials
+show the largest thermoelectric conversion eﬃciency of 5.2% when subjected to a temperature gradient
+of 250 K, representing about 42% enhancement compared with the commercial ZM-based module.
+Because of the simplicity and scalability of the process and short synthesis time, the TIFS-PAS technology
+provides a new and eﬃcient way for large-scale, economical fabrication of Bi2Te3-based thermoelectrics.
+Broader context
+Bismuth telluride based thermoelectric materials have been commercialized for a wide range of applications in power generation and refrigeration. However,
+the traditional zone melting (ZM) method used for preparing the materials has long been considered a time and energy intensive process. Herein, a combustion
+synthesis known as the thermally induced flash synthesis (TIFS) is described to synthesize high performance p-type BiSbTe alloys within 20 min compared to
+tens of hours for the ZM samples. TIFS combined with plasma activated sintering (PAS) results in a single phase homogeneous material with excellent
+repeatability, high thermoelectric performance (maximum ZT B 1.2 at 373 K) and robust mechanical properties. Moreover, the excellent performance of the
+TIFS p-type and n-type materials synthesized by TIFS-PAS is demonstrated in a fabricated thermoelectric module. With the temperature diﬀerence of about 250 K,
+the thermoelectric conversion eﬃciency of the TIFS-PAS-based device is 5.2%, some 42% higher than the eﬃciency of a commercial ZM device (3.65%). The
+TIFS-PAS technology provides an eﬃcient way for large scale, economical fabrication of Bi2Te3-based thermoelectrics.
+Introduction
+With increasing concerns regarding energy conservation, man-
+agement and environmental protection, thermoelectricity has
+attracted a worldwide interest as a means of directly converting
+heat into electricity through the Seebeck eﬀect. Owing to distinct
+advantages, such as low environmental impact, vibration-free
+operation, and exceptionally high reliability, thermoelectric con-
+version can be useful in a wide range of applications.1–4 As is well
+known, the efficiency of thermoelectric conversion depends on
+a State Key Laboratory of Advanced Technology for Materials Synthesis and
+Processing, Wuhan University of Technology, Wuhan 430070, China.
+E-mail: suxianli@whut.edu.cn, tangxf@whut.edu.cn
+b Department of Chemistry, Northwestern University, Evanston, Illinois 60208, USA.
+E-mail: m-kanatzidis@northwestern.edu
+c Department of Physics, University of Michigan, Ann Arbor, Michigan 48109, USA
+† Electronic supplementary information (ESI) available. See DOI: 10.1039/
+c7ee02677c
+Received 18th September 2017,
+Accepted 17th November 2017
+DOI: 10.1039/c7ee02677c
+rsc.li/ees
+Energy &
+Environmental
+Science
+PAPER
+Published on 21 November 2017
+Licence and permissions
+
+--- PAGE 2 ---
+This journal is ©The Royal Society of Chemistry 2017
+Energy Environ. Sci., 2017, 10, 2638--2652 | 2639
+the material’s dimensionless figure of merit ZT defined as
+ZT = a2sT/k, where a, s, k, and T are the Seebeck coefficient,
+the electrical conductivity, the thermal conductivity, and the
+absolute temperature, respectively.5–7 Therefore, an excellent
+thermoelectric material should simultaneously have high elec-
+trical conductivity, large Seebeck coefficient and relatively low
+thermal conductivity.
+Bi2Te3-based compounds are the best room temperature
+thermoelectric materials with the peak ZT value around
+unity.8,9 Along the c-axis, Bi2Te3 (space group R%3m) is typified
+by quintuple sets of parallel layers with the sequence: –Te(1)–Bi–
+Te(2)–Bi–Te(1)–. The most prominent feature of the structure is
+its weak van der Waals bonding between Te(1)–Te(1) layers.10,11
+Commercial Bi2Te3-based materials are typically prepared by a
+zone melting (ZM) mature process. While convenient, the ZM
+process is also rather time and energy intensive. Moreover, an
+easy cleavage of the ZM ingots along the basal plane results in
+poor mechanical properties, thereby making their fabrication
+into module, especially the micro-devices, difficult.
+In the past ten years, numerous investigations have shown
+that polycrystalline BiSbTe bulk materials synthesized by alter-
+native routes, such as ball-milling,12–15 hot deformation,16–20
+and melt-spinning,21–25 yield a higher ZT values (p-type BiSbTe
+alloys) while the samples also possess excellent mechanical
+properties. Unfortunately, these synthesis techniques are highly
+energy intensive and require specialized equipment. It is thus of
+great interest and urgency to develop simple, inexpensive and
+time-saving fabrication methods that result in high performance
+and mechanically robust Bi2Te3-based materials and that are
+easily transitioned for large-scale industrial processing.
+Combustion Synthesis (CS), which can be easily scalable
+with minimum energy input and which does not rely on any
+complex apparatus, has been successfully used for the com-
+mercial synthesis of high temperature ceramic materials and
+intermetallic.26,27 Most recently, our team has shown that the
+combustion synthesis can be also applied to eﬀective and rapid
+processing of a wide range of thermoelectric materials.28–34 CS
+can be subdivided into several modes according to the ignition
+method, including the self-propagating high temperature
+synthesis (SHS) and thermally induced flash synthesis (TIFS).
+In SHS, a wave of exothermic reactions sweeps through the
+material once the reaction is initiated at a bottom or top section
+of a cold-pressed pellet of elemental powders by a point-
+heating source. In the TIFS process, the entire compact is
+rapidly heated to the ignition temperature at which point all
+chemical constituents of the pellet simultaneously and rapidly
+react into a final product. In our previous investigation,28,29
+we have shown that Bi2Te3 and Bi2Se3 can be synthesized by
+SHS while Sb2Te3 cannot, and we have systematically studied
+the SHS process in n-type BiTeSe alloys.29 The obtained bulk
+material possessed better thermoelectric and mechanical
+properties than the commercial ZM ingot. As is well known,
+a thermoelectric device requires both n-type and p-type
+materials with excellent performance. However, there is no
+report on the flash synthesis of p-type BiSbTe using combus-
+tion synthesis.
+In this work, the correlation between the thermodynamic
+parameters, the phase transformation and the microstructure
+evolution during the TIFS process of p-type BiSbTe were inves-
+tigated for the first time. A single phase homogeneous large
+size bulk sample is obtained with excellent repeatability, state
+of the art thermoelectric performance and mechanical proper-
+ties using TIFS combined with plasma activated sintering (PAS)
+in less than 20 min. In order to further confirm the applicability
+of TIFS for Bi2Te3-based materials, the excellent performance is
+also demonstrated in the thermoelectric module which was
+fabricated with both p type and n type materials synthesized by
+TIFS-PAS. With the temperature diﬀerence of about 250 K
+across the modules, the thermoelectric conversion eﬃciency
+of the TIFS-PAS-based device is 5.2%, some 42% higher than
+the eﬃciency of the commercial ZM device (3.65%). Because of
+the simplicity of the process and the short synthesis time, the
+TIFS-PAS technology provides a new and low cost way for the
+mass production of high performance Bi2Te3-based materials
+and facilitates their large-scale industrial production.
+Experimental section
+Sample preparation
+Commercial high purity powders of 99.99% Bi (under 200 mesh),
+99.999% Sb (under 200 mesh) and 99.99% Te (under 200 mesh)
+were used as raw materials. The powders with the stoichiometry
+of BixSb2xTe3 (x = 0–0.75) were weighed, mixed uniformly in an
+agate mortar for 10 min in air, and cold-pressed in air into a
+pellet using a steel die with a diameter of 12.7 mm under the
+pressure 7 MPa. The formation process is sensitive to the heating
+rate, in which the size of the pellet and the size of the quartz tube
+are all critical parameters determined the heating rate. There-
+fore, the detailed synthesis conditions are illustrated here. The
+pellet with the height 10–12 mm was then sealed in a quartz tube
+under vacuum of B104 Torr, and the inner diameter and wall
+thickness of quartz tube was 15 mm and 1 mm respectively.
+The TIFS process was initiated by directly putting the fused silica
+tube into a muffle furnace already holding at 823–923 K. The
+holding time for the TIFS process was 1–3 min. Then the tube
+was directly taken out from the furnace and naturally cooled
+down to room temperature in air. The reacted product was then
+ground to a fine powder and sintered using PAS (Ed-PAS-III,
+Elenix, Japan) under 30 MPa of applied pressure at 723 K for
+5 min with the heating rate of 80–100 K min1. The PAS
+processing resulted in disk-shaped samples with the diameter
+of 15 mm and the height of 12 mm. The commercial ZM ingot
+with a composition of Bi0.5Sb1.5Te3 was provided by Guangdong
+Fuxin Technology Co., Ltd, and the thermoelectric modules were
+fabricated with the assistance of the company as well. The
+temperature profiles during the reaction were recorded in a
+custom-made apparatus which includes a vacuum chamber, an
+electrical resistance furnace, thermocouple, sample holder and a
+transmission agent. The schematic diagram of an apparatus to
+measure the temperature profile is shown in Fig. S1 (ESI†). First,
+the temperature of the furnace needs to be calibrated in order to
+Paper
+Energy & Environmental Science
+
+--- PAGE 3 ---
+2640 | Energy Environ. Sci., 2017, 10, 2638--2652
+This journal is ©The Royal Society of Chemistry 2017
+get the relationship between the temperature and current.
+A small hole with a diameter of 1 mm was drilled to a depth
+of about 5 mm at the bottom of the pellet with a diameter of
+12.7 mm and height around 10–12 mm to accommodate a
+thermocouple measuring the combustion temperature. Next
+the current to the electrical resistance furnace is set to raise
+the temperature to the target value. After the temperature
+stabilized (for example 873 K), the cold pressed pellet with an
+inserted thermocouple at the bottom was rapidly lifted into the
+electrical resistance furnace via a sample translation unit. The
+temperature of the pellet was recorded every 0.2 second.
+Sample characterization
+Phase identification of the ingots was performed by powder
+X-ray diﬀraction using Cu Ka radiation (XRD, PANalytical
+Empyrean, Netherlands). The X-ray source was operated at
+40 kV and 40 mA. Raman spectra were collected with a confocal
+laser Raman spectrometer (LabRAM HR800, HORIBA Jobin Yvon,
+France). The backscattered electron images and the actual ingot
+composition were obtained by electron-probe microanalysis
+(EPMA, JXA-8230, JEOL, Japan). Microstructures of the ingots were
+investigated by field-emission scanning electron microscopy
+(FESEM, Hitachi SU-8020, Japan) and by high-resolution trans-
+mission electron microscopy (HRTEM, JEM-2100F, JEOL, Japan).
+The electrical conductivity and the Seebeck coeﬃcient were
+measured simultaneously by a commercial equipment (ZEM-3,
+Ulvac Riko, Inc.) under a low pressure of the inert gas (He) from
+298 K to 523 K. The thermal conductivity k was calculated from
+the relationship k = DCpd, where D is the thermal diﬀusivity
+obtained by a laser flash method (LFA-457, Netzsch, German),
+Cp is the specific heat measured by a diﬀerential scanning
+calorimeter (DSC Q20, TA Instrument, USA), and d is the
+density measured by the Archimedes method. The comparison
+of the thermoelectric performances along diﬀerent directions
+(perpendicular to the pressure direction and parallel to the
+pressure direction) is shown in Fig. S5 (ESI†). Thermoelectric
+properties perpendicular to the direction of the sintering
+pressure were measured in the manuscript without any special
+explanation.
+The Hall coeﬃcient RH and the electrical conductivity at low
+temperatures from 10 K to 300 K were determined using a
+physical properties measurements system (PPMS-9T, Quantum
+Design, USA) with the magnetic field of 1 T. The corresponding
+carrier concentration n and the carrier mobility mH were calcu-
+lated from n = 1/eRH and mH = sH/ne. In addition, the heat
+capacity at temperatures from 2 K to 300 K was obtained using
+the PPMS-9T. The combined uncertainty in the determination
+of ZT, based on all measurements, is B15%. The compressive
+and bending strengths were measured on a MTS universal
+test instrument (E44.104, MTS, China). The sample size was
+6  3  3 mm3 for the compressive strength and 15  2  2 mm3
+for the bending strength. The average of 10 samples was used to
+evaluate the compressive and bending strengths. The hardness
+was measured by a Vickers hardness tester (Tukon 1202, Wilson,
+USA), and the loading force was 0.49 N. The distribution of
+Seebeck coeﬃcients over a cross section of large size samples
+was measured with a Potential Seebeck Microprobe device
+(PSM, Panco, Germany). The output performance of the thermo-
+electric module was evaluated using a commercial thermoelectric
+conversion eﬃciency test system (PEM-1, Ulvac, Japan).
+Results and discussion
+TIFS process and structural studies
+Initially, we tried to ignite the SHS reaction at the bottom of the
+cold-pressed powder pellets having the stoichiometric ratio
+BixSb2xTe3 (x = 0–2). For samples with the high content of
+Sb, BixSb2xTe3 (x = 0–0.75), the reaction can be ignited by point
+heating, but the combustion wave cannot self-propagate and is
+quickly extinguished once the point-heating source is removed.
+For samples with the low content of Sb, BixSb2xTe3 (x = 1–1.5),
+although the SHS reaction can be self-sustained, the resulting
+compound contains traces of unreacted Sb and Te indicating
+incomplete reaction, as shown in Fig. 1. Consequently, the high
+performing p-type composition Bi0.5Sb1.5Te3 cannot be synthe-
+sized as a single phase compound by SHS with a room tempera-
+ture as the initial starting temperature. Therefore, we attempted
+to make a single phase Bi0.5Sb1.5Te3 material by TIFS.
+As shown in Fig. S2–S4 (ESI†), we succeeded to synthesize
+single phase Bi0.5Sb1.5Te3 with homogeneous elemental distri-
+butions when the TIFS was carried out at 873 K and the holding
+time was 1 min. To clarify the conditions for a successful TIFS
+synthesis resulting in a single phase Bi0.5Sb1.5Te3 material, we
+collected temperature profiles of the TIFS reaction started at
+temperatures of 773 K, 823 K and 873 K, see Fig. 2(a). When the
+TIFS was initiated at temperatures of 823 K and 873 K, we
+observed a steep temperature rise above 750 K and the highest
+temperature the pellet reached was 834 K and 851 K, respec-
+tively. When starting the TIFS at 823 K and holding the
+temperature for at least 3 min the final product was single
+phase Bi0.5Sb1.5Te3, while a shorter holding time of 2 min was
+Fig. 1
+XRD patterns of BixSb2xTe3 powders synthesized by SHS.
+Energy & Environmental Science
+Paper
+
+--- PAGE 4 ---
+This journal is ©The Royal Society of Chemistry 2017
+Energy Environ. Sci., 2017, 10, 2638--2652 | 2641
+insufficient to achieve a single phase Bi0.5Sb1.5Te3 when the
+TIFS temperature was 823 K, in the latter case traces of Te were
+detected, as shown in Fig. S6 (ESI†). In fact, even a shorter
+holding time of only 1 min was sufficient to yield single phase
+Bi0.5Sb1.5Te3 when the reaction was initiated at 873 K. In
+contrast, when the TIFS was initiated at only 773 K, no sharp
+increase was observed on the temperature profile above 650 K,
+the highest temperature achieved was merely 739 K, and the
+resulting structure was a mixture of phases even when the
+holding time at 773 K was increased to 10 min. We deduced
+that the intense heat released above 750 K is the key to
+achieving single phase Bi0.5Sb1.5Te3. As the pellet’s temperature
+reaches 750 K within 1 min, the single phase of Bi0.5Sb1.5Te3
+must form in less than 1 min when the TIFS is initiated at
+873 K. As shown in Fig. 2(b), the temperature profile of the
+ternary compound Bi0.5Sb1.5Te3 during the process of TIFS is a
+combination of thermal profiles of two binary compounds,
+Bi2Te3 and Sb2Te3, chiefly affected by the TIFS process in
+Sb2Te3. We measured the temperature profile of the cold-
+pressed pellet of pre-synthesized Bi0.5Sb1.5Te3 for comparison.
+It should be noted that the heating rate (slope of the line) for
+pre-synthesized Bi0.5Sb1.5Te3 is lower than that of the Bi2Te3,
+Sb2Te3 and Bi0.5Sb1.5Te3 especially above the temperature
+which trigger the reactions. Also, the heating rate (slope of
+the line) for pre-synthesized Bi0.5Sb1.5Te3 decreases with the
+increase of the temperature due to the decrease of the tem-
+perature difference between the pellet and the environment.
+The rate of heating during the TIFS process, primarily
+determined by the temperature diﬀerence between the pellet
+and the muﬄe furnace, has a great impact on the reaction.
+Since the pellet is a room temperature prior to entering the
+muﬄe furnace, the higher the temperature of the muﬄe
+furnace, the higher the heating rate. At low heating rates, the
+heat generated per unit time is smaller, leading to a mild increase
+of the pellet’s temperature, and slow solid state reactions lead to
+the formation of undesirable intermediate phases. In this case,
+the TIFS process may be interrupted or even aborted, leading
+behind a multi-phase mixture. When the heating rate is high
+enough, the rate of heat released by the reaction is far greater than
+the rate of heat exchanged with the environment and the pellet’s
+temperature rises quickly, speeding up the reaction instead of
+forming intermediate phases. However, there is an upper limit on
+the temperature of the muﬄe furnace; it must not exceed the
+melting point of Bi0.5Sb1.5Te3 around 923 K. Hence, a temperature
+range between 823 K and 923 K is appropriate for the TIFS
+synthesis of Bi0.5Sb1.5Te3. At its lower end it requires about
+140 s to obtain single phase Bi0.5Sb1.5Te3, while 60 s is perfectly
+enough for the TIFS synthesis initiated at the upper range of
+temperatures. We selected four diﬀerent TIFS conditions (823 K
+for 3 min, 873 K for 1 min, 873 K for 2 min and 923 K for 1 min)
+and studied their influence on the thermoelectric properties, the
+data shown in Fig. S7 (ESI†). As follows from this figure, the initial
+reaction conditions have very little eﬀect on the electrical con-
+ductivity, the Seebeck coeﬃcient and the thermal conductivity, as
+well as on the dimensionless thermoelectric figure of merit where
+peak ZT values of all four structures fall within 1.05–1.15. All
+samples for transport properties measurement were synthesized
+by TIFS at 873 K for the duration of 1 min.
+To gain more insight into the phase transformation mecha-
+nism during the TIFS process in BixSb2xTe3, we carried out
+DSC measurements shown in Fig. S8 (ESI†). Mixed powders of
+Bi, Sb and Te in the stoichiometric ratio of Bi0.5Sb1.5Te3 were
+heated to 823 K in our DSC Q20 instrument at heating rates of
+2, 5, 10, 20, 30 and 50 K min1, and the heat flow curves were
+collected, see Fig. S8 (ESI†). Two endothermic peaks and two
+exothermic peaks are detected in the range from 300 K to 823 K.
+With the increasing rate of heating, all endothermic and
+exothermic peaks shift towards higher temperatures and the
+exothermic reactions become more and more intense. When
+the heating rate is only 2 K min1, the reaction is very mild,
+representing a conventional solid state reaction process. When
+the heating rate increases to 30 and to 50 K min1, however, a
+large amount of heat is released in a short period of time,
+manifesting the combustion synthesis (CS) process. The heat-
+ing rate of 30 K min1 was selected to investigate in depth
+each endothermic and exothermic peak in the CS process.
+Fig. 2
+(a) Temperature profiles of thermally induced flash synthesis with diﬀerent initial temperature for Bi0.5Sb1.5Te3; (b) temperature profiles of
+thermally induced flash synthesis carried out at 873 K for Bi2Te3, Sb2Te3 and Bi0.5Sb1.5Te3 respectively (for comparison, the temperature profile of the pre-
+synthesized Bi0.5Sb1.5Te3 was also recorded and shown in the dash line in (b)).
+Paper
+Energy & Environmental Science
+
+--- PAGE 5 ---
+2642 | Energy Environ. Sci., 2017, 10, 2638--2652
+This journal is ©The Royal Society of Chemistry 2017
+The endothermic peak at 550 K in Fig. 3 corresponds to the
+process of Bi melting, and the endothermic peak at 693 K
+corresponds to a eutectic composition of Te and Bi2Te3. To
+investigate each exothermic reaction at its specific temperature,
+we heated a new stoichiometric mixture of Bi, Sb and Te
+powders to 573 K, 673 K, 723 K and 823 K at the heating rate
+of 30 K min1, and then quickly cooled the mixture to room
+temperature and analyzed the product. When heating to 573 K,
+the product consists of pure elemental Bi, Sb and Te. Heating to
+673 K, elemental Bi disappeared completely, and a small
+amount of Bi2Te3 and Sb2Te3 was detected, indicating that
+the small exothermic peak at 613 K represents the formation
+of Bi2Te3 and Sb2Te3. When heating to 723 K, the product is
+Bi0.5Sb1.5Te3 with a small amount of Te. Finally, upon heating
+to 823 K, only single phase Bi0.5Sb1.5Te3 was present. Based on
+the above analysis, we conclude that in the process of heating,
+small amounts of Bi2Te3 and Sb2Te3 form first and, as the
+temperature increases, the two compounds combine to form
+single phase Bi0.5Sb1.5Te3. As already noted, at the heating rate
+of 30 K min1 and staring the TIFS process at 823 K and at
+873 K, the highest temperature measured on the pellet was
+834 K and 851 K, respectively. The actual heating rate thus must
+have been somewhat greater than 30 K min1.
+Structural and microstructural evolution was examined by
+preparing 6 pellets of elemental powder mixture of Bi, Sb and
+Te corresponding to the stoichiometric ratio of Bi0.5Sb1.5Te3.
+The pellets were individually sealed in quartz tubes and placed
+in the muﬄe furnace with the temperature of 823 K for variable
+times of 10 s, 30 s, 40 s, 60 s, 100 s and 140 s. FESEM
+observations of each product were helpful to understand the
+phase transformation mechanism and microstructure evolu-
+tion during the TIFS process. As shown in Fig. 4 and Fig. S9
+(ESI†), the pellet exposed to 823 K for 10 s is composed of only
+elemental Bi, Sb and Te randomly shaped grains of several
+micrometers in size. The pellet exposed to 823 K for 30 s consists
+of Bi2Te3 and a small amount of Sb2Te3. During exposure times
+Fig. 3
+(a) Heat flow curves of Bi2Te3, Sb2Te3 and Bi0.5Sb1.5Te3 between 500 K and 850 K at the heating rate of 30 K min1 (the upper peak and valley are
+corresponding to exothermic and endothermic process respectively); (b) XRD patterns of the nominal Bi0.5Sb1.5Te3 product after heating it to diﬀerent
+temperatures with the heating rate of 30 K min1.
+Fig. 4
+(a) Temperature profiles of thermally induced flash synthesis carried out at 823 K for Bi0.5Sb1.5Te3; (b) XRD patterns of the nominal Bi0.5Sb1.5Te3
+product after thermally induced flash synthesis carried out at 823 K for diﬀerent time duration.
+Energy & Environmental Science
+Paper
+
+--- PAGE 6 ---
+This journal is ©The Royal Society of Chemistry 2017
+Energy Environ. Sci., 2017, 10, 2638--2652 | 2643
+of 40 s and 60 s, Sb2Te3 combines with Bi2Te3 to form
+(Bi,Sb)2Te3. Extending the exposure to 100 s, Te and Bi0.5Sb1.5Te3
+are the major constituents. The fully developed single phase of
+Bi0.5Sb1.5Te3 is observed in the pellet exposed to 823 K for 140 s.
+The results thus mimic observations based on the DSC tempera-
+ture scans. We should also point out that FESEM images bring
+into attention the appearance and disappearance of a liquid
+phase. Therefore, the TIFS process is likely based on a dissolu-
+tion reaction precipitation mechanism that proceeds as follows:
+when the pellet’s temperature reaches the melting point of Bi at
+544 K, some fraction of Sb and Te dissolves in molten Bi and
+forms Bi2Te3 and a small amount of Sb2Te3. As the pellet’s
+temperature rises, more Sb and Te dissolve in Bi and form
+BiSbTe3. When the pellet reaches the eutectic temperature of
+Te and Sb2Te3 at 693 K, more pre-formed Sb2Te3 combines with
+BiSbTe3 giving rise to a single phase Bi0.5Sb1.5Te3 material.
+High Sb content BixSb2xTe3 (x = 0.2–0.6) compounds were
+synthesized by TIFS at 873 K for 1 min. The phase composition
+of the products was characterized by powder XRD presented in
+Fig. 5. All peaks in the XRD patterns can be indexed to a
+standard card JCPDS # 98-000-2084, indicating that all products
+are single phases with the crystal structure of the BixSb2xTe3
+compound. This demonstrates that ternary solid solutions of
+BixSb2xTe3 can be synthesized by TIFS in a very short time. An
+expanded angular range between 571 and 651 shown in Fig. 5(b)
+depicts an obvious peak shift to low angles with the increasing
+content of Bi. This is due to a larger atomic radius of Bi (1.60 Å)
+compared to that of Sb (1.45 Å). The shift also demonstrates
+that Bi atoms are incorporated in the crystal lattice of Sb2Te3
+and ternary solid solutions form during the TIFS process. This
+is further confirmed by the Raman spectra shown in Fig. 6. In
+spite of the average mass of Bi and Te being larger than the
+average mass of Sb and Te, bonding between Bi and Te is much
+stronger than bonding between Sb and Te. This leads to a red
+shift in the spectra as the content of Bi increases, in accord with
+the literature data.35 The resulting ternary solid solution
+remains a single phase structure following densification by
+PAS processing. The relative density of all structures is
+above 98%.
+The crystallographic orientation of Bi2Te3-based materials
+has a crucial impact on their thermoelectric and mechanical
+properties. The orientation or texturing is conveniently judged
+by introducing the F factor along the crystallographic c-axis
+([00l] direction) defined as below.
+F ¼ P  P0
+1  P0
+(1)
+P0 ¼
+P I0ð00lÞ
+P I0ðhklÞ
+(2)
+P ¼
+P Ið00lÞ
+P IðhklÞ:
+(3)
+Here I(hkl) is the intensity of the (hkl) peak of the TIFS-PAS
+processed bulk sample and similarly so for the ZM sample, and
+I0(hkl) is the intensity of the (hkl) peak of the powdered
+specimens.36,37 A sample has no preferred orientation when
+the orientation factor F equals to 0, and it is fully oriented when
+the orientation factor F equals to 1. XRD peak positions for
+TIFS-PAS and ZM processed samples are shown in Fig. 7, and
+from them we calculate the orientation factor using eqn (1)–(3).
+The reference surface for XRD measurements of the TIFS-PAS
+processed samples is chosen as perpendicular to the direction
+of the applied sintering pressure, while for the ZM sample the
+reference surface is taken parallel to the zone melting direction,
+i.e., perpendicular to the c-axis. The orientation factor F of the
+ZM sample is 0.96, indicating an almost fully oriented crystal
+structure. The orientation factor for BixSb2xTe3 solid solutions
+processed by TIFS-PAS was about 0.14, corresponding to a very weak
+preferred orientation compared to the ZM sample, see Fig. 7(b). The
+orientation factor is essentially constant for the TIFS-PAS processed
+solid solutions as the content of Bi increases. The bulk material is a
+homogeneous structure as shown in Fig. S3 and S4 (ESI†). The
+entire synthesis, including the TIFS process and PAS sintering takes
+Fig. 5
+XRD patterns of various compositions of BixSb2xTe3 synthesized by thermal explosion. (a) 2y in the range of 101–801; (b) 2y in the range
+of 571–651.
+Paper
+Energy & Environmental Science
+
+--- PAGE 7 ---
+2644 | Energy Environ. Sci., 2017, 10, 2638--2652
+This journal is ©The Royal Society of Chemistry 2017
+about 20 min. In comparison with the traditional ZM method, the
+synthesis period is thus dramatically shortened from tens of hours
+to a fraction of an hour. Moreover, the TIFS synthesis is very easy to
+scale up, and hence, the TIFS-PAS processing shows a great
+potential for mass production of high performance BixSb2xTe3.
+Transport measurements
+Measurements of the Hall coeﬃcient and the electrical con-
+ductivity served to obtain the carrier concentration and the
+carrier mobility using relations n = 1/eRH and mH = s/ne. The
+results are shown in Fig. 8 and Table 1. With the increasing
+content of Bi, the carrier concentration of TIFS-PAS processed
+samples decreases monotonically from 5.5  1019 cm3 to
+0.82  1019 cm3. This monotonic decrease may be a consequence
+of the decreasing number of anti-site defects SbTe.38,39 All samples
+show a weak temperature dependence of the carrier concentration.
+The hole mobility in the TIFS-PAS samples decreases monotonically
+with the increasing x from 273 cm2 V1 s1 down to 197 cm2 V1 s1
+due to enhanced alloy scattering, see Table 1. As the temperature
+approaches 300 K, except for the Bi0.6Sb1.4Te3 sample, the
+carrier mobility of the TIFS-PAS samples obeys a power law
+dependence of the form T 3/2, indicating the dominance of
+acoustic phonon scattering.
+Fig. 9 shows the temperature dependence of the electrical
+conductivity and of the Seebeck coeﬃcient for BixSb2xTe3
+(x = 0.2–0.6) samples. The electrical conductivity, see Fig. 9(a),
+decreases monotonically with the increasing temperature, indi-
+cating a degenerate semiconducting transport behavior. How-
+ever, the rate with which the conductivity decreases becomes
+progressively smaller as the content of Bi increases and the
+sample with the highest content of Bi, Bi0.6Sb1.4Te3, reverses
+the trend and its conductivity increases with temperature. The
+overall decrease in the electrical conductivity with the increasing
+content of Bi is due to the progressively smaller carrier
+concentration and the diminished carrier mobility. The Seebeck
+coefficient of all TIFS-PAS processed samples is large and
+positive in the entire temperature range, Fig. 9(b), indicating
+the dominance of holes in the transport process, in agreement
+with the positive Hall coefficient. With the increasing content
+of Bi, the Seebeck coefficient at room temperature increases
+Fig. 6
+(a) Raman spectra and peak assignment for samples of BixSb2xTe3; (b) relationship between the Raman shift and the content of Bi for samples
+processed by TIFS-PAS.
+Fig. 7
+(a) Peak assignment and the orientation factor calculation for Bi0.5Sb1.5Te3 and ZM samples; (b) relationship between the orientation factor and
+the content of Bi for samples processed by TIFS-PAS.
+Energy & Environmental Science
+Paper
+
+--- PAGE 8 ---
+This journal is ©The Royal Society of Chemistry 2017
+Energy Environ. Sci., 2017, 10, 2638--2652 | 2645
+monotonically from 122.3 mV K1 to 243.2 mV K1. As shown in
+Fig. S10 (ESI†), except for Bi0.55Sb1.45Te3 and Bi0.6Sb1.4Te3 com-
+pounds, all other TIFS-PAS processed structures conform to the
+Pisarenko curve with the effective mass 0.9me. This suggests that the
+electronic properties of BixSb2xTe3 compounds can be basically
+described by a single band model.40 Using the room temperature
+value of the transport parameters, the carrier effective mass m* and
+the Lorenz number L was calculated assuming a single parabolic
+band model under relaxation time approximation,41 and the values
+are listed in Table 1. With the increasing content of Bi, the carrier
+effective mass m* of the TIFS-PAS synthesized samples initially
+increases and then decreases. The Bi0.5Sb1.5Te3 composition attains
+the largest effective mass of 1.21me due to the valence band
+convergence, as reported in the literature.42
+Further input into the thermoelectric transport mechanism
+was gained by including measurements of the low temperature
+Table 1
+Carrier concentration pH, carrier mobility mH, reduced Fermi level xF, carrier eﬀective mass m*, and the Lorenz number L at 300 K for BixSb2xTe3
+(x = 0.2–0.6) and the ZM sample
+Samples
+pH (1019 cm3)
+mH (cm2 V1 s1)
+a (mV K1)
+xF (eV)
+m*/me
+L (108 V2 K2)
+x = 0.20
+5.51
+273
+122.3
+1.70
+0.94
+1.82
+x = 0.25
+4.74
+256
+138.4
+1.29
+1.00
+1.76
+x = 0.30
+4.31
+251
+150.6
+1.01
+1.06
+1.73
+x = 0.35
+3.7
+243
+166.9
+0.67
+1.11
+1.69
+x = 0.40
+3.21
+234
+177.5
+0.47
+1.11
+1.66
+x = 0.45
+2.62
+222
+200
+0.07
+1.19
+1.62
+x = 0.50
+2.28
+213
+213.2
+0.14
+1.21
+1.60
+x = 0.55
+1.46
+204
+237
+0.50
+1.10
+1.58
+x = 0.60
+0.82
+197
+243.2
+0.59
+0.79
+1.57
+ZM
+1.30
+389.6
+218.2
+0.22
+0.87
+1.60
+Fig. 8
+(a) Temperature dependence of the carrier concentration for BixSb2xTe3 samples processed by TIFS-PAS; (b) temperature dependence of the
+carrier mobility for BixSb2xTe3 samples processed by TIFS-PAS.
+Fig. 9
+(a) Temperature dependence of the electrical conductivity for BixSb2xTe3 samples processed by TIFS-PAS; (b) temperature dependence of the
+Seebeck coeﬃcient for BixSb2xTe3 samples processed by TIFS-PAS.
+Paper
+Energy & Environmental Science
+
+--- PAGE 9 ---
+2646 | Energy Environ. Sci., 2017, 10, 2638--2652
+This journal is ©The Royal Society of Chemistry 2017
+heat capacity at liquid helium temperatures. As shown in
+Fig. S11 (ESI†), the intercept of the usual Cp/T versus T 2 plot
+is negative, indicating that the failure in fitting the heat
+capacities with the simple Debye model that takes into account
+only long wavelength acoustic phonon modes and other excita-
+tions. The Debye–Einstein model was used to fit the data in the
+temperature range of 2–10 K using eqn (4).43–45 The first term is
+a contribution of electrons given by eqn (5), where Vmol is the
+molar volume, nr is the electronic quantity in chemical unit, m*
+is the density of states effective mass and me is the mass of a
+free electron. The second term in eqn (4) is a contribution of
+the Debye model and the third term represents the Einstein
+model where n is the number of Einstein modes, Ai and YEi are
+the corresponding intensity and Einstein temperature. As
+shown in Fig. 10, the experimental data are particularly well fitted
+when the number of Einstein modes is 2. The fitting parameters
+for the TIFS-PAS synthesized BixSb2xTe3 compounds are given in
+Table S1 (ESI†). The Debye temperature yD turns out to be about
+160 K, a slightly higher value than for Bi2Te3. The fitted effective
+mass is about me, close to the theoretical result obtained using a
+single parabolic band model. The Einstein temperatures are about
+35 K and 62 K, corresponding to two Einstein oscillators with
+oscillation frequencies of 0.73 THz and 1.29 THz, respectively in
+the Debye host. One possible reason is the presence of the high
+frequency phonon modes that freeze out at the suitably low
+temperature which couple with the long wavelength acoustic
+phonon modes, resulting in an intrinsically low thermal con-
+ductivity in BiSbTe alloys. This phenomenon has already been
+observed in many materials with intrinsically low thermal con-
+ductivity such as the MgAgSb43, Cu3SbSe3
+46 and TlInTe2.47
+Cp=T ¼ a þ bT2 þ
+X
+n
+i¼1
+Ai YEi
+ð
+Þ2 T2
+
+ð3=2Þ
+eYEi=T
+eYEi=T  1
+ð
+Þ2
+(4)
+a ¼ 1:36  104  Vmol
+2=3nr
+1=3m
+me
+(5)
+b ¼ 12p4NkB
+5yD3
+(6)
+Fig. 11 shows the temperature dependent power factor of
+BixSb2xTe3 compounds synthesized by TIFS-PAS. The power
+factor decreases monotonically with the increasing temperature,
+Fig. 10
+Temperature dependence of the heat capacity Cp of Bi0.2Sb1.8Te3 synthesized by TIFS-PAS and presented as a plot of (a) Cp/T versus T2 and
+(b) Cp/T2 versus T.
+Fig. 11
+(a) Temperature dependence of the power factor for BixSb2xTe3 samples synthesized by TIFS-PAS; (b) relationship between the power factor
+and the content of Bi in BixSb2xTe3 samples synthesized by TIFS-PAS.
+Energy & Environmental Science
+Paper
+
+--- PAGE 10 ---
+This journal is ©The Royal Society of Chemistry 2017
+Energy Environ. Sci., 2017, 10, 2638--2652 | 2647
+and its maximum value is obtained at room temperature. With
+increasing Bi content, the power factor at room temperature first
+increases and then decreases. The maximum power factor of
+about 4 mW m1 K2 is obtained in Bi0.35Sb1.65Te3.
+Fig. 12 shows the temperature dependent thermal conduc-
+tivity of BixSb2xTe3 compounds synthesized by TIFS-PAS. The
+total thermal conductivity consists of three contributions:
+k = kL + kB + ke, where kL is the lattice thermal conductivity,
+kB is the bipolar thermal conductivity representing the diﬀu-
+sion of electron–hole pairs down the thermal gradient, and ke is
+the electronic contribution estimated by the Wiedemann–Franz
+relation ke = LsT. Here L is the Lorenz number. Room tem-
+perature values of the Lorenz number are given in Table 1.
+According to the Seebeck coefficient results discussed above,
+intrinsic excitations in BixSb2xTe3 compounds set in at about
+400 K, except for the two highest Bi content compounds
+Bi0.55Sb1.45Te3 and Bi0.6Sb1.4Te3 that are already in the intrinsic
+range at room temperature. Thus, for most of the compounds
+the bipolar contribution can be ignored at a room temperature.
+Since the Debye temperature yD of the BixSb2xTe3 compounds
+is around 160 K, considerably lower than 300 K, the scattering
+of phonons at room temperature is dominated by Umklapp
+processes and one expects a linear relationship between the
+lattice thermal conductivity kL and 1/T. The bipolar thermal
+conductivity contribution kB is, as shown in Fig. S12 (ESI†), the
+difference between the experimental k–ke and the calculated kL.
+The thermal conductivity of the low Bi content samples
+(x o 0.55) initially decreases with the rising temperature until
+the bipolar contribution reverses the trend and the thermal
+conductivity starts to increase. Because the two highest Bi content
+compounds (x = 0.55 and x = 0.6) are already in the intrinsic range
+of conduction at room temperature, their thermal conductivity
+increases immediately above 300 K. The lowest thermal conduc-
+tivity of about 1.0 W m1 K1 at 348 K is obtained in Bi0.5Sb1.5Te3.
+At room temperature, the thermal conductivity of BixSb2xTe3
+compounds synthesized by TIFS-PAS decreases monotonically
+with the increasing content of Bi. Upon subtracting the electronic
+thermal conductivity contribution from the total thermal
+conductivity, the term k–ke is plotted as a function of tempera-
+ture in Fig. 12(b). It attains its lowest room temperature value of
+0.65 W m1 K1 in Bi0.35Sb1.65Te3, consistent with reported
+results.48
+According to Fig. 13, the fast non-equilibrium TIFS-PAS
+synthesis introduces dislocations into the structure and gives
+rise to various nanostructures. Point defects (interatomic sub-
+stitution), dislocations and nanograins scatter high frequency,
+intermediate frequency and low frequency phonons, respec-
+tively, leading to a greater reduction of the lattice thermal
+conductivity than in ZM derived samples, essentially presenting
+near full frequency phonon scattering.
+In BixSb2xTe3 solid solutions, the trend in the lattice
+thermal conductivity as a function of Bi fraction reflects the
+importance of mass and size diﬀerence between Bi and Sb
+atoms. Here we rely on the theory of Callaway for the lattice
+thermal conductivity of disordered crystals expressed through
+eqn (7)–(14).49–54 Assuming that the grain structure of all
+BixSb2xTe3 samples is similar, the difference in the thermal
+conductivity of various solid solutions comes from contribu-
+tions of the Umklapp and the point defects scattering terms.
+The ratio of the lattice thermal conductivity of the disordered
+BixSb2xTe3 to that of the ordered Sb2Te3 crystal can be
+expressed via eqn (7), where the quantity u is the disorder
+scaling parameter. The average atomic volume O of Sb2Te3 is
+31.93  1030 m3, and G is the disorder scattering parameter
+that includes the mass fluctuation scattering parameter GM and
+the strain field fluctuation scattering parameter GS. The
+chemical composition of a material can be expressed as A1c1,
+A2c2, A3c3, A4c4,. . .,Ancn, where the Ai stands for the crystallo-
+graphic sublattice in the structure and the ci represents the
+relative degeneracy of the respective site. The compound Sb2Te3
+has n = 2, A1 = Sb, A2 = Te, and c1 = 2, c2 = 3. In general, there will
+be several different types of atoms that can occupy each
+sublattice, and the kth atom of the ith sublattice has mass
+M k
+i, radius r k
+i, and fractional occupancy f k
+i. The average mass
+and radius of atoms on the ith sublattice is expressed via
+eqn (12) and (13), respectively. The average atomic mass is
+Fig. 12
+(a) Temperature dependence of the thermal conductivity for BixSb2xTe3 samples synthesized by TIFS-PAS; (b) temperature dependence of k–ke
+for the same samples; (c) relationship between the k–ke and the content of Bi for BixSb2xTe3 samples synthesized by TIFS-PAS.
+Paper
+Energy & Environmental Science
+
+--- PAGE 11 ---
+2648 | Energy Environ. Sci., 2017, 10, 2638--2652
+This journal is ©The Royal Society of Chemistry 2017
+given by eqn (14). The mass fluctuation scattering parameter
+GM and the strain field fluctuation scattering parameter GS are
+given in eqn (10) and (11), respectively, where ei is a phenom-
+enological adjustable parameter for the ith sublattice. The
+results are shown in Table 2.
+The strain field fluctuation scattering is the main cause of
+variations in the lattice thermal conductivity of BixSb2xTe3
+solid solutions. However, one should keep in mind that some
+diﬀerence may exist between the experimental and theoreti-
+cally calculated strain field fluctuation scattering parameters,
+especially when the content of Bi is above 0.35. This arises due
+to changes in the inter-atomic coupling force as the content of
+Bi increases since the electro-negativity diﬀerence between Bi
+and Te is not the same as that between Sb and Te. As a
+consequence, the minimum in the lattice thermal conductivity
+sets in at a surprisingly low Bi content around x = 0.35, rather
+than at x = 0.60 where one would expect the maximum
+disorder.
+kL
+kP
+L
+¼ tan1ðuÞ
+ðuÞ
+(7)
+u = 3.635  106yD
+1/2(O)1/6(kP
+L)1/2G1/2
+(8)
+G = GM + GS
+(9)
+GM ¼
+P
+n
+i¼1
+ci
+Mi
+M
+
+2
+f 1
+i f 2
+i
+M1
+i  M2
+i
+Mi
+
+2
+P
+n
+i¼1
+ci
+(10)
+Fig. 13
+(a) TEM image of a sample cut from Bi0.5Sb1.5Te3 processed by TIFS-PAS; (b and c) HRTEM images of a sample cut from Bi0.5Sb1.5Te3 processed
+by TIFS-PAS; (d) IFFT image of grain 1 in figure (b) with the inset showing the FFT image.
+Table 2
+Lattice thermal conductivity kL, disorder scaling parameter u, dis-
+order scattering parameters GM, GS(expt), GS(calc), and the strain field related
+adjustable parameter for the Te sublattice e1 of Bi2Sb2xTe3 (x = 0–0.6)
+compounds
+Compound
+kL (W m1 K1)
+u
+GM
+GS (expt)
+GS (calc)
+e1
+x = 0.00
+1.017
+x = 0.20
+0.803
+0.984
+0.0165
+0.0214
+0.0214
+174
+x = 0.25
+0.740
+1.555
+0.0198
+0.0638
+0.0265
+174
+x = 0.30
+0.696
+1.734
+0.0228
+0.0812
+0.0313
+174
+x = 0.35
+0.640
+1.990
+0.0255
+0.1115
+0.0361
+174
+x = 0.40
+0.670
+1.849
+0.0278
+0.0904
+0.0406
+174
+x = 0.45
+0.673
+1.834
+0.0299
+0.0863
+0.0449
+174
+x = 0.50
+0.683
+1.791
+0.0318
+0.0792
+0.0490
+174
+x = 0.55
+0.806
+1.317
+0.0334
+0.0266
+0.0529
+174
+x = 0.60
+0.881
+1.073
+0.0347
+0.0051
+0.0565
+174
+Energy & Environmental Science
+Paper
+
+--- PAGE 12 ---
+This journal is ©The Royal Society of Chemistry 2017
+Energy Environ. Sci., 2017, 10, 2638--2652 | 2649
+GS ¼
+P
+n
+i¼1
+ci
+Mi
+M
+
+2
+f 1
+i f 2
+i ei
+r1
+i  r2
+i
+ri
+
+2
+P
+n
+i¼1
+ci
+(11)
+Mi ¼
+X
+k
+f k
+i Mk
+i
+(12)
+ri ¼
+X
+k
+f k
+i rk
+i
+(13)
+M ¼
+P
+n
+i¼1
+ciMi
+P
+n
+i¼1
+ci
+(14)
+Fig. 14(a) shows the figure of merit ZT for BixSb2xTe3 solid
+solutions synthesized by TIFS-PAS and the values are compare
+with those for the ZM sample.23 ZT values of the TIFS-PAS
+synthesized structures initially increase with the increasing
+temperature, approach their maxima, and then decrease. The
+highest ZT value of 1.15 is reached near 373 K for Bi0.4Sb1.6Te3,
+while the maximum ZT value of the ZM sample is 0.98 at 323 K.
+It should be noted that the ZT value of Bi0.5Sb1.5Te3 synthesized
+by TIFS-PAS is larger than that of the ZM sample in the entire
+range of temperatures. Moreover, due to its low carrier concen-
+tration, the ZT value of the ZM sample peaks at a much lower
+temperature of 320 K and becomes distinctly inferior to that of
+the TIFS-PAS synthesized samples at higher temperatures. We
+have also calculated the operationally relevant average ZT value
+over the temperature range from 298 K to 523 K. The average ZT
+value of the ZM sample is 0.59, while the average ZT of the TIFS-
+PAS synthesized Bi0.5Sb1.5Te3 solid solution is 0.86, and that of
+the TIFS-PAS synthesized Bi0.4Sb1.6Te3 is 1.02, representing
+about a 46% and a 72% enhancement compared with the ZM
+sample, see Fig. 14(b).
+We point out that Bi0.5Sb1.5Te3 synthesized by TIFS-PAS
+shows excellent repeatability, documented in Fig. S13 (ESI†).
+Moreover, the homogeneity of large size samples including
+both n-type and p-type (Bi,Sb)2(Te,Se)3 is also a very crucial
+issue for large scale commercial application and module fabri-
+cation. Here we use the TIFS-PAS as reported in our previous
+publication to synthesize n-type Bi2Te3xSex and the detailed
+synthesis process and thermoelectric performance of TIFS-PAS
+synthesized n-type Bi2Te3xSex can be referred to our previous
+publication.29 Fig. S14 (ESI†) shows the distribution of the
+Seebeck coeﬃcient values over the cross section for both
+n-type Bi2Te2.4Se0.6 and p-type Bi0.5Sb1.5Te3 synthesized by
+TIFS-PAS with the size F 30  12 mm3. Room temperature
+Seebeck coeﬃcient for both p-type and n-type samples distri-
+butes homogeneously. The standard deviation of the Seebeck
+coeﬃcient are 6.9 mV K1 and 6.2 mV K1 for both p-type and
+n-type samples respectively. We can conclude that homo-
+geneous large sized samples including both p-type and n-type
+(Bi,Sb)2(Te,Se)3 are achieved by TIFS-PAS with excellent repeat-
+ability, which can be large scale commercialized.
+Mechanical properties
+Mechanical properties are a very important factor in the opera-
+tion of thermoelectric device. Modules with excellent mechan-
+ical properties can better withstand applied stresses and have
+exceptional reliability. We studied the mechanical properties at
+room temperature on TIFS-PAS synthesized Bi0.5Sb1.5Te3 as well
+as on the ZM sample. Average values from 10 samples consti-
+tute a data point. As shown in Fig. 15, the compressive strength
+of the ZM sample is 14 MPa. This is to be compared to the
+much larger compressive strength of 80 MPa measured on
+Bi0.5Sb1.5Te3 synthesized by TIFS-PAS. Likewise the superiority
+of the TIFS-PAS synthesis process is reflected in the values of
+the bending strength, 64 MPa for the TIFS-PAS synthesized
+Bi0.5Sb1.5Te3 versus merely 10 MPa for the ZM sample. Excellent
+values of the compressive and bending strengths of TIFS-PAS
+synthesized solid solutions are due to their fine grain structure,
+consistent with the Hall–Petch relationship.55 Moreover, the
+Vickers hardness of the ZM sample is about 0.45 GPa, while it is
+0.53 GPa for Bi0.5Sb1.5Te3 synthesized by TIFS-PAS, an advan-
+tage of 18%. It is clear that the BixSb2xTe3 solid solutions
+synthesized by TIFS-PAS have excellent mechanical properties
+Fig. 14
+(a) Temperature dependence of ZT values for the ZM sample and for BixSb2xTe3 samples processed by TIFS-PAS; (b) ZTmax and ZTav of the ZM
+sample and BixSb2xTe3 samples processed by TIFS-PAS.
+Paper
+Energy & Environmental Science
+
+--- PAGE 13 ---
+2650 | Energy Environ. Sci., 2017, 10, 2638--2652
+This journal is ©The Royal Society of Chemistry 2017
+and a distinct advantage over ZM fabricated structures. This
+bodes well for large-scale commercial applications of modules
+assembled from BixSb2xTe3 materials synthesized by the
+TIFS-PAS process.
+Module performance
+In confirm benefits of the TIFS-PAS synthesis, a thermoelectric
+module including both n and p-type was fabricated with large-
+size homogeneous TIFS-PAS samples as indicated in Fig. S14
+(ESI†). A module with the size 30  30  3.8 mm3 and a total of
+71 pairs of n–p (Bi,Sb)2(Te,Se)3 based materials both synthe-
+sized by TIFS-PAS was assembled with the assistance of Guang-
+dong Fuxin Technology Co., Ltd (see Fig. S15, ESI†). The size for
+the legs is 1.4  1.4  2 mm3. The detailed synthesis process
+and thermoelectric performance of TIFS-PAS synthesized n-type
+Bi2Te3xSex can be referred to our previous publication.29 The
+performance of this module together with the performance of a
+commercial ZM-based module is shown in Fig. S16, S17 and
+Table S2 (ESI†). With the increasing temperature gradient, the
+open circuit voltage and the maximum output power increase.
+When the temperature difference across the commercial ZM
+module is 241 K (Tcold = 38 1C, Thot = 279.2 1C), the open circuit
+voltage reads 4.5 V, and the maximum output power is 2.35 W.
+For the TIFS-PAS-based module, the temperature difference of
+216 K (Tcold = 30.2 1C, Thot = 246.1 1C) results in the open circuit
+voltage of 5.1 V and the maximum output power of 2.75 W.
+When the temperature difference increased to 250 K (Tcold = 34.6 1C,
+Thot = 285.2 1C), the open circuit voltage and the maximum output
+voltage reached 5.7 V and 3.40 W, respectively. The performance of
+the module that used TIFS-PAS synthesized elements was clearly
+superior to the commercial ZM-based module. As shown in Fig. 16,
+with the temperature difference of about 250 K across the modules,
+the thermoelectric conversion efficiency of the TIFS-PAS-based
+device is 5.2%, some 42% higher than the efficiency of the
+commercial ZM device (3.65%).
+Conclusions
+High performing Bi2Te3-based compounds can be prepared
+very rapidly using the TIFS process. Thermodynamic para-
+meters relevant to the TIFS synthesis of Bi0.5Sb1.5Te3 were
+systematically studied for the first time. TIFS combined with
+plasma assisted sintering has been used to prepare p-type
+BixSb2xTe3 alloys within 20 min, much faster and with con-
+siderably less energy than is expended in the zone melting
+process of Bi0.5Sb1.5Te3. The resulting material is a single
+phase, homogeneous structure with no preferred orientation,
+high thermoelectric performance and excellent mechanical
+properties. Bi0.5Sb1.5Te3 synthesized by TIFS-PAS has the peak
+ZT value of 1.1 at 348 K. Moreover, the technologically relevant
+average ZT value between 298 K and 523 K is 0.86, about a 46%
+improvement over samples fabricated by zone melting. The
+compressive strength and the bending strength of Bi0.5Sb1.5Te3
+synthesized by TIFS-PAS are 80 MPa, respectively 64 MPa,
+representing an improvement by a factor of 5 compared with
+the corresponding values of the ZM sample. Moreover, a
+module fabricated with TIFS-PAS synthesized Bi0.5Sb1.5Te3
+material achieved the thermoelectric conversion eﬃciency of
+5.2% when the temperature diﬀerence between its hot and cold
+sides was 250 K, about a 42% enhancement compared with the
+performance of a commercial ZM-based module. Because of the
+Fig. 15
+(a) Compressive and bending strength of the ZM sample and the Bi0.5Sb1.5Te3 sample processed by TIFS-PAS; (b) Vicker’s hardness of the ZM
+sample and of the TIFS-PAS processed Bi0.5Sb1.5Te3 sample.
+Fig. 16
+Conversion eﬃciency of a device fabricated using Bi0.5Sb1.5Te3
+material processed by TIFS-PAS and compared with a device made from
+the ZM material.
+Energy & Environmental Science
+Paper
+
+--- PAGE 14 ---
+This journal is ©The Royal Society of Chemistry 2017
+Energy Environ. Sci., 2017, 10, 2638--2652 | 2651
+simplicity of the process, very short synthesis time, and scal-
+ability of the operation, the TIFS-PAS technology provides a new
+and eﬃcient way for large-scale, economical fabrication of
+Bi2Te3-based compounds.
+Author contribution
+G. Z., X. S., H. X., Y. S., T. L., X. She, M. G. K. and X. T. prepared
+the samples, designed and carried out thermoelectric experi-
+ments. G. Z., W. L. and Y. Y. measured the conversion eﬃciency
+of the devices. G. Z., X. S., Q. Z., C. U., M. G. K. and X. T.
+analysed the electrical and thermal transport data, wrote and
+edited the manuscript. All authors have reviewed, discussed
+and approved the results and conclusions of this article.
+Conflicts of interest
+There are no conflicts to declare.
+Acknowledgements
+The authors thank Rong Jiang and Tingting Luo for help with
+the HRTEM analysis. The authors wish to acknowledge support
+from the National Basic Research Program of China (973 program)
+under project 2013CB632502, the Natural Science Foundation of
+China (Grant No. 51402222, 51172174, 51521001, and 51632006)
+and the 111 Project of China (Grant No. B07040). C. U. and X. T.
+also acknowledge support provided by CERC-CVC under the Award
+Number DE-PI0000012. At Northwestern University work is sup-
+ported by the Department of Energy, Oﬃce of Science Basic Energy
+Sciences grant DE-SC000105 (material synthesis and transport
+characterization, X. S, M. G. K.).
+References
+1 X. Su, P. Wei, H. Li, W. Liu, Y. Yan, P. Li, C. Su, C. Xie,
+W. Zhao, P. Zhai, Q. Zhang, X. Tang and C. Uher, Adv.
+Mater., 2017, 29, 1602013.
+2 L. E. Bell, Science, 2008, 321, 1457–1461.
+3 C. J. Vineis, A. Shakouri, A. Majumdar and M. G. Kanatzidis,
+Adv. Mater., 2010, 22, 3970–3980.
+4 Y. Pei, X. Shi, A. LaLonde, H. Wang, L. Chen and
+G. J. Snyder, Nature, 2011, 473, 66–69.
+5 G. S. Nolas, Science, 1999, 29, 89–116.
+6 T. C. Harman, P. J. Taylor, M. P. Walsh and B. E. LaForge,
+Science, 2002, 297, 2229–2232.
+7 M. S. Dresselhaus, G. Chen, M. Y. Tang, R. G. Yang, H. Lee,
+D. Z. Wang, Z. F. Ren, J. P. Fleurial and P. Gogna, Adv.
+Mater., 2007, 19, 1043–1053.
+8 J. Jiang, L. Chen, S. Bai, Q. Yao and Q. Wang, J. Cryst.
+Growth, 2005, 277, 258–263.
+9 Y. Zheng, H. Xie, S. Shu, Y. Yan, H. Li and X. Tang,
+J. Electron. Mater., 2014, 43, 2017–2022.
+10 D. L. Greenaway and G. Harbeke, J. Phys. Chem. Solids, 1965,
+26, 1585–1604.
+11 S. Nakajima, J. Phys. Chem. Solids, 1963, 24, 479–485.
+12 X. A. Fan, J. Y. Yang, W. Zhu, S. Q. Bao, X. K. Duan,
+C. J. Xiao, Q. Q. Zhang and Z. Xie, J. Phys. D: Appl. Phys.,
+2006, 39, 5069–5073.
+13 B. Poudel, Q. Hao, Y. Ma, Y. Lan, A. Minnich, B. Yu, X. Yan,
+D.
+Wang,
+A.
+Muto,
+D.
+Vashaee,
+X.
+Chen,
+J.
+Liu,
+M. S. Dresselhaus, G. Chen and Z. Ren, Science, 2008, 320,
+634–638.
+14 L. D. Zhao, B. P. Zhang, J. F. Li, M. Zhou, W. S. Liu and
+J. Liu, J. Alloys Compd., 2008, 455, 259–264.
+15 J. Li, Q. Tan, J. F. Li, D. W. Liu, F. Li, Z. Y. Li, M. Zou and
+K. Wang, Adv. Funct. Mater., 2013, 23, 4317–4323.
+16 J. Shen, T. Zhu, X. Zhao, S. Zhang, S. Yang and Z. Yin, Energy
+Environ. Sci., 2010, 3, 1519–1523.
+17 L. Hu, T. Zhu, X. Liu and X. Zhao, Adv. Funct. Mater., 2014,
+24, 5211–5218.
+18 L.-P. Hu, T.-J. Zhu, Y.-G. Wang, H.-H. Xie, Z.-J. Xu and
+X.-B. Zhao, NPG Asia Mater., 2014, 6, e88.
+19 Z. Xu, H. Wu, T. Zhu, C. Fu, X. Liu, L. Hu, J. He, J. He and
+X. Zhao, NPG Asia Mater., 2016, 8, e302.
+20 Z. J. Xu, L. P. Hu, P. J. Ying, X. B. Zhao and T. J. Zhu, Acta
+Mater., 2015, 84, 385–392.
+21 W. Xie, X. Tang, Y. Yan, Q. Zhang and T. M. Tritt, Appl. Phys.
+Lett., 2009, 94, 102111.
+22 W. Xie, J. He, H. J. Kang, X. Tang, S. Zhu, M. Laver, S. Wang,
+J. R. D. Copley, C. M. Brown, Q. Zhang and T. M. Tritt, Nano
+Lett., 2010, 10, 3283–3289.
+23 Y. Zheng, Q. Zhang, X. Su, H. Xie, S. Shu, T. Chen, G. Tan,
+Y. Yan, X. Tang, C. Uher and G. J. Snyder, Adv. Energy Mater.,
+2015, 5, 1401391.
+24 W. Xie, D. A. Hitchcock, H. J. Kang, J. He, X. Tang, M. Laver
+and B. Hammouda, Appl. Phys. Lett., 2012, 101, 113902.
+25 G. Zheng, X. Su, X. Li, T. Liang, H. Xie, X. She, Y. Yan,
+C. Uher, M. G. Kanatzidis and X. Tang, Adv. Energy Mater.,
+2016, 6, 1600595.
+26 A. Merzhanov, Ceram. Int., 1995, 21, 371–379.
+27 J. J. Moore and H. Feng, Prog. Mater. Sci., 1995, 39, 243–273.
+28 X. Su, F. Fu, Y. Yan, G. Zheng, T. Liang, Q. Zhang, X. Cheng,
+D. Yang, H. Chi, X. Tang, Q. Zhang and C. Uher, Nat.
+Commun., 2014, 5, 5908.
+29 G. Zheng, X. Su, T. Liang, Q. Lu, Y. Yan, C. Uher and
+X. Tang, J. Mater. Chem. A, 2015, 3, 6603–6613.
+30 T. Liang, X. Su, Y. Yan, G. Zheng, Q. Zhang, H. Chi, X. Tang
+and C. Uher, J. Mater. Chem. A, 2014, 2, 17914–17918.
+31 T. Liang, X. Su, X. Tan, G. Zheng, X. She, Y. Yan, X. Tang and
+C. Uher, J. Mater. Chem. C, 2015, 3, 8550–8558.
+32 Q. Zhang, X. Su, Y. Yan, H. Xie, T. Liang, Y. You, X. Tang and
+C. Uher, ACS Appl. Mater. Interfaces, 2016, 8, 3268–3276.
+33 D. Yang, X. Su, Y. Yan, T. Hu, H. Xie, J. He, C. Uher,
+M. G. Kanatzidis and X. Tang, Chem. Mater., 2016, 28,
+4628–4640.
+34 X. She, X. Su, H. Du, T. Liang, G. Zheng, Y. Yan, R. Akram,
+X.
+Tang
+and C.
+Uher,
+J.
+Mater.
+Chem.
+C,
+2015,
+3,
+12116–12122.
+35 W. Richter, H. Kohler and C. R. Becker, Phys. Status Solidi B,
+1977, 84, 619–628.
+Paper
+Energy & Environmental Science
+
+--- PAGE 15 ---
+2652 | Energy Environ. Sci., 2017, 10, 2638--2652
+This journal is ©The Royal Society of Chemistry 2017
+36 F. K. Lotgering, J. Inorg. Nucl. Chem., 1959, 9, 113–123.
+37 Y. Saito, H. Takao, T. Tani, T. Nonoyama, K. Takatori,
+T. Homma, T. Nagaya and M. Nakamura, Nature, 2004,
+432, 84–87.
+38 J. Jiang, L. Chen, S. Bai, Q. Yao and Q. Wang, Scr. Mater.,
+2005, 52, 347–351.
+39 L. D. Zhao, B. P. Zhang, W. S. Liu, H. L. Zhang and J. F. Li,
+J. Alloys Compd., 2009, 467, 91–97.
+40 G. J. Snyder and E. S. Toberer, Nat. Mater., 2008, 7,
+105–114.
+41 Thermoelectrics Basic Principles and New Materials Develop-
+ments, ed. G. S. Nolas, J. Sharp and H. J. Goldsmid, Springer,
+2001.
+42 H.-S. Kim, N. A. Heinz, Z. M. Gibbs, Y. Tang, S. D. Kang and
+G. J. Snyder, Mater. Today, 2017, 20, 452–459.
+43 P. Ying, X. Li, Y. Wang, J. Yang, C. Fu, W. Zhang, X. Zhao
+and T. Zhu, Adv. Funct. Mater., 2017, 27, 1604145.
+44 W. Qiu, L. Xi, P. Wei, X. Ke, J. Yang and W. Zhang, Proc. Natl.
+Acad. Sci. U. S. A., 2014, 111, 15031–15035.
+45 J. He, D. Hitchcock, I. Bredeson, N. Hickman, T. M. Tritt
+and S. N. Zhang, Phys. Rev. B: Condens. Matter Mater. Phys.,
+2010, 81, 134302.
+46 E. J. Skoug and D. T. Morelli, Phys. Rev. Lett., 2011,
+107, 235901.
+47 M. K. Jana, K. Pal, A. Warankar, P. Mandal, U. V. Waghmare
+and K. Biswas, J. Am. Chem. Soc., 2017, 139, 4350.
+48 H. J. Goldsmid, Introduction to Thermoelectricity, Springer,
+Heidelberg, 2010.
+49 J. Callaway, Phys. Rev., 1960, 120, 1149–1154.
+50 B. Abeles, Phys. Rev., 1963, 131, 1906–1911.
+51 E. F. Steigmeier, Appl. Phys. Lett., 1963, 3, 6–8.
+52 M. Zhou, L. Chen, W. Zhang and C. Feng, J. Appl. Phys.,
+2005, 98, 013708.
+53 G. A. Slack, Phys. Rev., 1957, 105, 832–842.
+54 J. Yang, G. P. Meisner and L. Chen, Appl. Phys. Lett., 2004,
+85, 1140–1142.
+55 C. E. Carlton and P. J. Ferreira, Acta Mater., 2007, 55,
+3749–3756.
+Energy & Environmental Science
+Paper

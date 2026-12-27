@@ -1,0 +1,236 @@
+
+=== Qiu2019_EES ===
+  [DEV] However, the conventional fabrication of p- and n-type legs for TE modules generally requires complicated secondary processing, especially the cutting process.32 Due to their poor mechanical properties and inferior machinability, single crystal bars get readily damaged, bringing about a tremendous waste of raw material, rising production costs, and difficulties in assembling TE modules.
+  [DEV] We also designed, assembled, and tested two TE modules that utilized the SLM-fabricated p-type BiSbTe as p-type legs of the modules.
+  [DEV] As n-type legs we used the n- type BiTeSe ZM material (larger module) and the SPS-prepared material (micro-module).
+  [DEV] They ultimately determine the excellent mechanical properties and machinability so important for the fabrication of micro-TE modules with leg sizes down to at least 0.2 mm.
+  [DEV] The size and the number of pairs of the legs in the conventional and micro TE modules were chosen as 1.4 mm  1.4 mm  1.6 mm, 127; and 0.36 mm  0.36 mm  0.53 mm, 28, respectively.
+  [DEV] We note that for the n-legs in macro and micro module were Bi2Te2.7Se0.3 prepared by ZM and SPS, respectively.
+
+=== Zheng2017_EES ===
+  [ZTA] The technologically relevant average ZT value of TIFS-PAS fabricated Bi0.5Sb1.5Te3 from 298 K to 523 K is 0.86, about a 46% improvement over the ZM sample.
+  [ZTA] The average ZT value of the ZM sample is 0.59, while the average ZT of the TIFS- PAS synthesized Bi0.5Sb1.5Te3 solid solution is 0.86, and that of the TIFS-PAS synthesized Bi0.4Sb1.6Te3 is 1.02, representing about a 46% and a 72% enhancement compared with the ZM sample, see Fig.
+  [ZTA] Moreover, the technologically relevant average ZT value between 298 K and 523 K is 0.86, about a 46% improvement over samples fabricated by zone melting.
+  [DEV] Thermoelectric power generation modules assembled using the TIFS-based high performance n and p type materials show the largest thermoelectric conversion eﬃciency of 5.2% when subjected to a temperature gradient of 250 K, representing about 42% enhancement compared with the commercial ZM-based module.
+  [DEV] With the temperature diﬀerence of about 250 K across the modules, the thermoelectric conversion eﬃciency of the TIFS-PAS-based device is 5.2%, some 42% higher than the eﬃciency of the commercial ZM device (3.65%).
+  [DEV] The total thermal conductivity consists of three contributions: k = kL + kB + ke, where kL is the lattice thermal conductivity, kB is the bipolar thermal conductivity representing the diﬀu- sion of electron–hole pairs down the thermal gradient, and ke is the electronic contribution estimated by the Wiedemann–Franz relation ke = LsT.
+  [DEV] A module with the size 30  30  3.8 mm3 and a total of 71 pairs of n–p (Bi,Sb)2(Te,Se)3 based materials both synthe- sized by TIFS-PAS was assembled with the assistance of Guang- dong Fuxin Technology Co., Ltd (see Fig.
+  [DEV] When the temperature difference across the commercial ZM module is 241 K (Tcold = 38 1C, Thot = 279.2 1C), the open circuit voltage reads 4.5 V, and the maximum output power is 2.35 W.
+  [DEV] For the TIFS-PAS-based module, the temperature difference of 216 K (Tcold = 30.2 1C, Thot = 246.1 1C) results in the open circuit voltage of 5.1 V and the maximum output power of 2.75 W.
+
+=== Deng2018_EES ===
+  [ZTA] As shown in Figure 17(a), the average ZT value of the pure zone-melted (ZM) Bi0.46Sb1.54Te3 sample is around 0.65.
+  [ZTA] The average ZT of Bi0.46Sb1.54Te3 with the ZnTe content x = 0.06 prepared by the traditional melting/quenching/annealing synthesis is 1.10.
+  [ZTA] The highest average ZTAvg = 1.20 is achieved in melt-spun Bi0.46Sb1.54Te3 with the ZnTe content x = 0.015.
+  [DEV] Thermoelectric modules fabricated with the melt-spun p-legs and conventional zone-melt n-legs exhibited 40% performance enhancement compared with the commercial ZM-based module.
+  [DEV] Specifically a thermoelectric conversion efficiency of 5.0% was achieved under a temperature gradient of 250 K.
+  [DEV] To further confirm the significantly enhanced maximum and average ZT value of MS samples, a thermoelectric module with 71 pairs of p-n legs was fabricated with the assistance of Guangdong Fuxin Technology Co., Ltd., as shown in Figure 18(a)-(b).
+  [DEV] The compositions of p-legs are materials prepared in this study (melt-spun samples with ZnTe content x=0.01), the n-type counterparts are commercial zone-melt Bi2Te2.7Se0.3 single crystal provided by Guangdong Fuxin Technology Co., Ltd., its thermoelectric properties shown in Figure S5 and the performance of MS module and commercial ZM module is summarized in Figure S6 and Table S2.
+  [DEV] When the temperature difference across the module reaches 250 K (Tcold = 33 ℃, Thot = 283 ℃), the ZM module exhibits a maximum power output of 2.40 W and Page 22 of 47 Energy & Environmental Science 23 a maximum thermoelectric conversion efficiency of 3.6%, whereas the MS module shows a maximum power output of 3.25 W, which is about 35% higher than that of ZM module.
+  [DEV] Accordingly, high thermoelectric conversion efficiencies up to 5.0% are obtained in MS module, representing a 40% improvement in comparison to that of ZM module.
+
+=== Tong2022_AMI ===
+  [ZTA] As a consequence, the peak ZT of the Bi0.5Sb1.5Te3-0.08 wt % Cu8GeSe6 composite reaches 1.30 at 375 K and the average ZT between 300 and 500 K is improved to 1.13.
+  [ZTA] As a consequence, the peak ZT of the x = 0.08 composite reaches 1.30 at 375 K and the average ZT between 300 and 500 K is 1.13.
+  [DEV] A thermoelectric module comprised of this composite and commercial Bi2Te2.5Se0.5 exhibits a conversion efficiency of 5.3% with a temperature difference of 250 K, demonstrating the promising applications in low-grade energy recovery.
+  [DEV] With a temperature difference of 250 K, the energy conversion efficiency of the TE module reaches 5.3%, which is 53% higher than that of the TE module based on the zone-melted p-type material.42 ■EXPERIMENTAL DETAILS Material Synthesis.
+  [DEV] The TE module was 15 × 15 × 5 mm3, containing 17 pairs of legs.
+  [DEV] The optimized material and commercial Bi2Te2.5Se0.5 are used as basic materials to fabricate TE devices, whose conversion efficiency reaches 5.3% while the temperature difference maintains 250 K.
+
+=== Liu2024_SCM ===
+  [DEV] The fabricated p-type Bi0.5Sb1.5Te3/Ti/Ni single-leg devices show a conversion efficiency over 6%, at a temperature dif- ference of 200 K, without observable degradation for 1860 cycles of measurements lasting for 10 days.
+  [DEV] ARTICLES SCIENCE CHINA Materials 290 January 2024 | Vol.67 No.1 © Science China Press 2023 exemplary p-type Bi0.5Sb1.5Te3/Ti/Ni single-leg devices were fabricated to show a high conversion efficiency with a good chemical and thermal stability.
+  [DEV] Ni/Ti/Bi0.5Sb1.5Te3 single legs were fabricated by one-step hot pressing of Bi0.5Sb1.5Te3, Ti and Ni powders at a pressure of 90 MPa at 723 K for 40 min.
+  [DEV] SCIENCE CHINA Materials ARTICLES January 2024 | Vol.67 No.1 291 © Science China Press 2023 fabricated Ni/Ti/Bi0.5Sb1.5Te3 single-leg devices to illustrate the validity of the strategy for efficient and robust power generation applications.
+  [DEV] With a fixed cold-side temperature of ~298 K, the measured output voltage V, conversion efficiency η and output power P versus current I at different temperature gradients (ΔT) for the device are shown in Fig.
+  [DEV] P and η increase with increasing I and ΔT, reaching up to ~16 mW (Pmax) and 6.2% (ηmax), respectively, at ΔT = 208 K (hot-side temperature Th = 506 K and cold-side temperature Tc = 298 K) as shown in Fig.
+
+=== Tan2024_AdvSci ===
+  [ZTA] In this work, a ≈38% enhancement of the average ZT (300−473 K) to 1.21 is achieved by mixing Bi0.4Sb1.6Te3 with an emerging thermoelectric material Sb2Si2Te6, which is signiﬁcantly higher than that of most BiySb2−yTe3-based composites.
+  [ZTA] Such a decoupled modulation of carrier and thermal transport led to an enhanced power factor, reduced lat- tice thermal conductivity, and an improved average ZT of 1.21 over a temperature range of 300 to 473 K.
+  [ZTA] Moreover, the average ZT over a temperature range of 300 to 473 K (ZTavg, 300 – 473 K) was also enhanced from 0.88 for the pris- tine sample to a rather high value of 1.21 for the x = 1% sample.
+  [DEV] A single-leg device is fabricated with a high eﬃciency of 5.4% at 𝚫T = 164 K further demonstrating the eﬃcacy of the Sb2Si2Te6 compositing strategy and the importance of the precipitate-matrix interface microstructure in improving the performance of materials for relatively low-temperature applications.
+  [DEV] The eﬀectiveness of the Sb2Si2Te6 compositing strategy was proven again with a high single-leg device eﬃciency of 5.4% achieved by the x = 1% sam- ple at ΔT = 164 K.
+  [DEV] In order to assess the potential ability of the x = 1% sample to be used in thermoelectric device modules to harvest energy from low thermal gradient waste heat sources, a single-leg de- vice was fabricated from the same bar-shaped sample after all the electrical resistivity and Seebeck coeﬃcient measurements.
+  [DEV] From Figure 6a, a maximum output power of 6.96 mW, which corresponds to a power density of 0.133 W cm−2, was measured from the single-leg device at ΔT = 164 K.
+  [DEV] Thermoelectric power conversion eﬃciencies (𝜂TE) of the x = 1% single-leg device was plotted together with other reported BST-based devices as a func- tion of ΔT in Figure 6b.
+  [DEV] A peak 𝜂TE of ≈5.4% was realized by the x = 1% single-leg device at ΔT = 164 K, which is almost double the reported commercial BST single-leg device eﬃciency (𝜂TE ≈2.8% Adv.
+
+=== Zhao2024_NanoLett ===
+  [ZTA] As a result, our 0.1 mol % PW/Bi0.4Sb1.6Te3 composite exhibits a maximum zT of 1.46 at 348 K and an average zT of 1.28 from 298 to 473 K, achieving a maximum TE conversion efficiency of 6.0% under a temperature gradient of 222 K (Figure 1d).
+  [ZTA] (a) The comparison of zTmax and zTavg values of our 0.1 mol % PW/Bi0.4Sb1.6Te3 composite with those of other recently reported (Bi,Sb)2Te3 materials.
+  [ZTA] (f) zTmax and zTavg values of POM/Bi0.4Sb1.6Te3 composites with different types of POM clusters.
+  [DEV] Consequently, the introduction of a mere 0.1 mol % of POM into the Bi0.4Sb1.6Te3 matrix realizes a state-of-the-art zT value of 1.46 at 348 K, a 45% enhancement over Bi0.4Sb1.6Te3 (1.01), along with a maximum thermoelectric- conversion efficiency of the integrated module of 6.0%.
+  [DEV] As a result, our 0.1 mol % PW/Bi0.4Sb1.6Te3 composite exhibits a maximum zT of 1.46 at 348 K and an average zT of 1.28 from 298 to 473 K, achieving a maximum TE conversion efficiency of 6.0% under a temperature gradient of 222 K (Figure 1d).
+  [DEV] The excellent performance of this material was further confirmed through the demonstration of a thermoelectric power-generation performance, which achieved a maximum conversion efficiency of 6.0% with a ΔT of 222 K.
+
+=== Jin2024_ACSNano ===
+  [ZTA] Ultimately, a peak ZT of 1.5 at 398 K with a higher average ZT (ZTavg) of 1.4 from RT to 523 K was obtained in the CsPbI3-BST sample, which was mainly attributed to its low lattice thermal conductivity, high Seebeck coefficient and low bipolar thermal conductivity (Figure 7d).
+  [ZTA] To further confirm our high level of ZTavg in BST-based nanocomposites (Figure 8a), we tested 0.5 mol % CsPbI3/ BST-Mg3Sb0.8Bi1.2 module (see Figure S24 and Supplementary Section 3 for measurement details and Figure S25 and S26 for TE performance of Mg3Sb0.8Bi1.2).
+  [ZTA] A record-high ZTavg of 1.4 from RT to 523 K for 0.5 mol % CsPbI3/Bi0.4Sb1.6Te3 sample were achieved.
+  [DEV] The two-pair TE module demonstrates a superior conversion efficiency of 7.3%.
+  [DEV] Furthermore, the fabricated TEC module can achieve a cooling temperature difference of 64 and 81 K when the hot-side temperature is fixed at 298 and 347 K, as shown in Figure 1f.
+  [DEV] Above all, the two-pair TEG module fabricated by our material and Mg3Sb0.8Bi1.2 reaches high conversion efficiency of 7.3% at ΔT = 225 K, as shown in Figure 1g.
+  [DEV] 7-pair thermoelectric cooling module is fabricated by combining p-type 0.5 mol % CsPbI3/BST with commercial n-type Bi2Te2.7Se0.3, with the size of 10 × 10 × 4.5 mm.
+  [DEV] When the hot-side temperature is maintained at 298, 323, and 347 K, the cooling temperature difference reaches 64, 71, and 81 K, which is 30% higher than the device prepared from pristine samples (Figure 1f).
+  [DEV] Figure 8b plots a 3D color mapping on the maximum conversion efficiency (ηmax) versus p/n sectional area (Ap/An) and height to sectional area ratio (H/Apn) calculated by the finite element method for a temperature difference (ΔT) of 225 K.
+
+=== Zhou2025_NC ===
+  [ZTA] 1g) and average zT of 1.63–1.66 (Fig.
+  [DEV] The strong enhancement of ther- moelectric properties was validated in a thermoelectric module with high conversion efﬁciency of 6.4% and corresponding output power density of 0.34 W/cm2 when subjected to a temperature difference of 185 K.
+  [DEV] Thermoelectric modules with 127 pairs of p-n legs (inset in Fig.
+  [DEV] When the temperature difference across the module Article https://doi.org/10.1038/s41467-025-62611-2 Nature Communications| (2025) 16:7645 5 [110] ~2.22Å 5 nm 5 nm Dislocation [ 55 1] a b c d e f g h i j k l 20% -20% 20% -20% Fig.
+  [DEV] Article https://doi.org/10.1038/s41467-025-62611-2 Nature Communications| (2025) 16:7645 6 increased to 184 K (Tcold = 289 K, Thot = 473 K), the measured max- imum conversion efﬁciency (η) was 6.4%, which was about 52% higher than that of the commercial module (≈4.2%).
+  [DEV] And, high output power of 5.5 W was obtained, representing 83% improvement in comparison to that of commercial module.
+  [DEV] A high-performance thermoelectric device (ηmax = 6.4%) further demonstrated the enhanced thermoelectric properties and the potential applications in the power generation devices.
+
+=== Mansoor2025_EES ===
+  [DEV] Furthermore, a pair of TE modules, based on n-type Bi2Te3 and p-type Bi0.4S1.6Te3 + x(N–C) system (x = 0.15), was fabricated and measured (Fig.
+  [DEV] Sci., 2025, 18, 2485–2498 This journal is © The Royal Society of Chemistry 2025 superior TE properties of the present N–C doped Bi0.4Sb1.6Te3 sample, our module with high efficiency (6.1%, DT = 200 K) is among the best in comparison with the previously reported BixSb1xTe3-based modules (Fig.
+
+=== Ma2026_NanoRes ===
+  [ZTA] Consequently, the optimized BST/0.8 wt.% 573 K PB composite achieves a peak zT of approximately 1.56 over 325–375 K, an average zT of approximately 1.27 over 300–500 K, and a measured prototype- module conversion efficiency of about 7.0% at ΔT = 231 K.
+  [ZTA] The resulting zTavg values are approximately 1.01, 1.19, 1.10, and 1.27 for pristine BST, BST/0.8 wt.% 423 K PB, BST/0.8 wt.% 523 K PB, and BST/0.8 wt.% 573 K PB, respectively.
+  [ZTA] The optimized BST/0.8 wt.% 573 K PB composite reaches a peak zT of approximately 1.56 and an average zT of approximately 1.27 over 300–500 K.
+  [DEV] Consequently, the optimized BST/0.8 wt.% 573 K PB composite achieves a peak zT of approximately 1.56 over 325–375 K, an average zT of approximately 1.27 over 300–500 K, and a measured prototype- module conversion efficiency of about 7.0% at ΔT = 231 K.
+  [DEV] The 10 wt.% composites are structural/spectroscopic model samples used to enhance weak framework-related signals, whereas BST/0.8 wt.% 573 K PB is the transport-optimized composite and the p-type leg material used in the thermoelectric module.
+  [DEV] The X-ray diffraction (XRD), Fourier transform infrared (FTIR), Raman, pair distribution function (PDF), electron- diffraction, and N2 adsorption results are therefore considered together to establish the crystalline-to-amorphous structural evolution.
+  [DEV] The total pair distribution functions G(r) provide complementary evidence for this crystalline-to-amorphous evolution.
+  [DEV] (c) Total pair distribution functions G(r) of isolated PB at 300, 523, and 573 K.
+  [DEV] A two-pair module was designed using BST/0.8 wt.% 573 K PB as the p-type leg material and Mg3(Bi,Sb)2 as the n-type leg material.
+
+=== Nozar2020_iSci ===
+  [ZTA] The average zT of 1.08 for p-type and 0.84 for n-type bismuth telluride alloys is obtained between 25 and 250°C.
+  [DEV] There is demand for BiTe materials with high figure of merit (zT) and TEG modules with high conversion efficiency over intermediate temperatures (25°C–250°C).
+  [DEV] Here we provide fundamental breakthrough in design of BiTe-based TE materials and utilize them to demonstrate modules with outstanding conversion efficiency of 8%, which is 40% higher compared with state-of-the-art commercial modules.
+  [DEV] We demonstrate p- and n-type bismuth telluride (BiTe) alloys with high (zT) avg leading to efficient module performance for waste heat recovery application in the temperature range of 25 to 250°C.
+  [DEV] In ideal conditions, at a ΔT of 230°C, the η max of a module with (zT) avg equal to 0.8, 1, 1.2, and 1.4 is 7.9%, 9.3%, 10.4%, and 11.5%, respectively.
+  [DEV] Type (II) module demonstrates 8% efficiency and 2.1 W/cm 2 power density at ΔT = 230°C, which is among the highest values reported in the literature for BiTe modules ( Figures 1 C and 1D).
+  [DEV] The efficiency and power of Type (I) module is found to be 6.7% and 0.92 W/cm 2 , respectively.
+
+=== Hao2017_Mat ===
+  [DEV] Furthermore, the TE modules based on the developed Cu 0.005 Bi 0.5 Sb 1.495 Te 3 material show a high energy conversion efficiency, about 6% under a temperature gradient of 217 K, superior to the modules using undoped materials.
+  [DEV] Because Bi 0.5 Sb 1.5 Te 3 has a very narrow band gap, around 0.2 eV, electrons are easily excited from the valence band to conduction band to form hole–electron pairs.
+  [DEV] The recombination of these hole–electron pairs releases extra heat and induces the remarkable κ b in the Cu-free Bi 0.5 Sb 1.5 Te 3 sample above 350 K.
+
+=== Zhang2023_AdvSci ===
+  [ZTA] By further optimizing the Bi/Sb ratio, the sample (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 shows a maximum ZT of ≈1.3 at 350 K and an average ZT of 1.1 within 300–473 K.
+  [ZTA] Further optimizing the Bi/Sb ratio, a higher ZT of 1.3 at 350 K and an average ZT of 1.1 within 300–473 K can be obtained in the sample (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 .
+  [ZTA] Therefore, owing to the optimization of carrier density and suppressed bipolar transport, the optimal (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 sample exhibits the highest ZT of ≈1.3 at 350 K and an average ZT of 1.1 within 300–473 K (Figure 6f ), which are higher than the corresponding commercial ZM ingots and comparable to other reports.
+  [DEV] As a consequence, robust TE devices with an energy conversion efficiency of 4.2% at a temperature difference of 215 K are fabricated.
+  [DEV] An average figure of merit of 1.1 within 300–473 K can be obtained in (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 , and an energy conversion efficiency of 4.2% at a temperature difference of 215 K can be achieved in an eight‐pair device.
+  [DEV] A robust TE device with an energy conversion efficiency ( η ) of 4.2% at a temperature difference of 215 K using (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 as p‐legs and (Bi 2 Te 2.7 Se 0.3 ) 0.995 (MgB 2 ) 0.005 as n‐legs is thus fabricated.
+  [DEV] [ 47 ] As shown in Figure 7 a , to further demonstrate the MgB 2 ‐doped Bi 2 Te 3 samples for practical applications, the MgB 2 ‐modified n‐type (Bi 2 Te 2.65 Se 0.35 ) 0.995 (MgB 2 ) 0.005 (TE properties listed in Figure S10 in the Supporting Information) and p‐type (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 are used to fabricate the eight‐pair TE devices.
+  [DEV] a) Schematic structure of an eight‐pair (Bi 0.4 Sb 1.6 Te 3 ) 0.97 (MgB 2 ) 0.03 /(Bi 2 Te 2.65 Se 0.35 ) 0.995 (MgB 2 ) 0.005 TE device.
+  [DEV] c) Theoretical modeling of the maximum energy conversion efficiency ( η ) at temperature differences (Δ T ) of 215 K (cold‐site temperature fixed at 283 K), where the section area ratio of p‐type versus n‐type leg ( A p / A n ) and the ratio of leg height versus total section area ( H / A np ) are varied.
+
+=== Sun2023_NC ===
+  [DEV] Highly competitive conversion efficiency of 6.2% and power density of 0.51 W cm −2 are achieved for a module with leg length of 2 mm at the hot-side temperature of 523 K, and no degradation is observed following operation for 360 h, a record for stable service at this temperature, paving the way for its application in low-grade waste heat recovery.
+  [DEV] Here, the authors construct a kind of Ti barrier layer with high strength and low resistivity with a module exhibiting high thermal stability during the service at 523 K.
+  [DEV] In summary, due to the lack of ideal barrier layers, the highest temperature for long-term stable service of BiTe devices is limited to below 473 K, restricting the improvement of conversion efficiency.
+  [DEV] More excitingly, there was no noticeable deterioration among the output properties of the fabricated module after 30 thermal shocks over a total service time of 360 h at T h of 523 K, demonstrating its service stability and reliability (Fig.
+  [DEV] b Comparison of conversion efficiency and power density between the BiTe module studied here and other reported modules of similar leg length 20 , 21 , 39 – 44 .
+  [DEV] c Long-term measurement of output voltage ( U ), internal resistance ( R in ), and efficiency ( η ) of this module at the hot-side temperature of 523 K.
+
+=== Chen2023_NC ===
+  [DEV] Considering the dimensions (~1.3 × 1.3 × 3 mm 3 ) of thermoelectric legs in our cooling device, ideally the transport of electrons in one single leg can be scattered by only two grain boundaries, which is analogy to the scenarios in a single crystal.
+  [DEV] A 7-pair thermoelectric cooling module was fabricated based on above CGBi1.5 and the commercial p-type Bi 0.5 Sb 1.5 Te 3 .
+  [DEV] b The cooling power density ( q c ) as a function of current for CGBi1.5/Bi 0.5 Sb 1.5 Te 3 based modules, in comparison to the 7-pair SPS Mg 3 Bi 1.5 Sb 0.5 /Bi 0.5 Sb 1.5 Te 3 cooling module with the normalized cross-section.
+  [DEV] As for the power generations of CGBi1.25/Bi 0.5 Sb 1.5 Te 3 modules, a conversion efficiency as high as 5.8% was demonstrated within the temperature range of 280–450 K, as shown in Fig.
+  [DEV] At the ∆T of 100 K, both Mg 3 Bi 2- x Sb x /Bi 0.5 Sb 1.5 Te 3 ( x = 0.5, 0.75) modules exhibit similarly high conversion efficiencies, which is originated from their comparable average z values in the temperature range of 280–390 K, as indicated in Fig.
+  [DEV] The efficiencies at a variety of ∆T from 20 to 170 K was the highest among those of reported modules based on Bi 2 Te 3 system 42 – 44 , Mg 3 (Bi,Sb) 2 /MgAgSb 35 , 36 , 45 , SnSe/Bi 2 Te 3 37 and so on 46 , 47 .
+
+=== Liu2024_NSR ===
+  [ZTA] Consequently, the BTS + 0.2%Cu achieves a room-temperature ZT of ∼1.3 with an average ZT ave of ∼1.2 at 300–523 K.
+  [ZTA] Ultimately, the ZT value approaches ∼1.3 at 300 K, with a high average ZT ( ZT ave ) of ∼1.2 at 300–523 K.
+  [ZTA] At 300 K, the optimal ZT value reached ∼1.3, with an average ZT ave of ∼1.2 (300–523 K), outperforming those of other high-performance n-type BTS thermoelectrics (Fig.
+  [DEV] Finally, we fabricate a full-scale device that achieves an excellent conversion efficiency of ∼6.4% and a high cooling Δ T max of ∼70.1 K, both of which outperform commercial devices.
+  [DEV] Furthermore, the 7-pair thermoelectric device, utilizing the optimized n-type BTS + 0.2%Cu in conjunction with commercial p-type (Bi, Sb) 2 Te 3 (BST), exhibits a maximum cooling temperature difference (Δ T max ) of ∼70.1 K at a hot-side temperature ( T h ) of ∼303 K.
+  [DEV] For power generation, the as-fabricated 7-pair thermoelectric device exhibits a maximum conversion efficiency η max of ∼6.4% at a temperature difference (Δ T ) of ∼223 K, which significantly outperforms the commercial device with a η max of ∼4.5% (Fig.
+  [DEV] (c) Maximum conversion efficiency η max for the BTS + 0.2%Cu/BST-based device and the commercial BTS/BST-based device.
+  [DEV] The red dashed line represents the theoretical η max for the BTS + 0.2%Cu/BST-based device.
+  [DEV] (f) Maximum conversion efficiency η max as a function of temperature difference Δ T for the BTS + 0.2%Cu/BST-based device compared with other reported high-performance thermoelectric devices [ 45 , 46 , 48–50 ].
+
+=== Li2025_AdvSci ===
+  [ZTA] As a result, the optimized sample achieves a peak zT of ≈1.45 at 378 K and an average zT of ≈1.3 over 303–503 K.
+  [ZTA] As a result, the optimized sample achieved a maximum figure of merit ( zT max ) of ≈1.45 at 378 K and an average zT ( zT ave ) of ≈1.3 over the range of 303–503 K (Figure 1b ).
+  [ZTA] Figures 5c,1b compare the zT and zT ave of the x = 0.04 sample with recent reports.
+  [DEV] A 7‑pair thermoelectric device fabricated from the optimized material delivers a maximum conversion efficiency of ≈6.9% at a temperature difference of 182 K.
+  [DEV] Combining microstructural engineering with Cu 3 SbSe 3 alloying significantly improves the performance of Bi 2 Te 3 ‑based thermoelectric materials, yielding a high zT of ≈1.45 (average zT ≈1.3 over 303–503 K), excellent mechanical robustness (Vickers hardness of 96 Hv and compressive strength of 187 MPa), and an impressive conversion efficiency of ≈6.9% at a Δ T of 182 K.
+  [DEV] A 1 cm × 1 cm thermoelectric device, composed of this p ‐type sample and an n ‐type hot‐extruded Bi 2 Te 2.7 Se 0.3 leg, demonstrated a maximum conversion efficiency ( η max ) of ≈6.9% under a temperature gradient (Δ T ) of 182 K (Figure 1c ).
+  [DEV] As shown in Figure 6 a,b , the η max and maximum output power ( P max ) were analyzed as functions of H / A pn (with A pn = A p + A n , where A p and A n are the cross‐sectional areas of the p ‐ and n ‐type legs, respectively, and H is their leg height) and A p / A n .
+  [DEV] a) Calculated 3D map projections of the η max as a function of H / A pn and A p / A n , where H , A p , and A n are their leg height and the cross‐sectional areas of the p ‐ and n ‐type legs, respectively (with A pn = A p + A n ).
+  [DEV] Variation of e) output power ( P ), and f) conversion efficiency ( η ) with current ( I ) at different Δ T for the 7 pairs of modules prepared.
+
+=== Xin2026_AdvSci ===
+  [ZTA] Importantly, the performance enhancement is broad: the average zT ave reaches 1.43 within the critical near‐room‐temperature range of 300–400 K (Figure 5i ).
+  [DEV] Translating this material‐level breakthrough into a device, we fabricated a thermoelectric module that delivers a conversion efficiency of ∼7% and an output power of 13.1 mW under a temperature difference of 180 K.
+  [DEV] Ultimately, a single thermoelectric module was fabricated to achieve a competitive efficiency of ∼7% at 180 K temperature difference.
+  [DEV] The fabricated thermoelectric module demonstrates a conversion efficiency of ∼7%, establishing a competitive performance among state‐of‐the‐art Bi 2 Te 3 ‐based technologies [ 24 , 25 , 26 , 27 , 28 , 29 , 30 , 31 , 32 ] (Figure 1d ).
+  [DEV] The fabricated single‐stage thermoelectric module achieves a competitive efficiency of ∼7% at a temperature difference (ΔT) of 180 K.
+  [DEV] Module Fabrication and Evaluation A thermoelectric unicouple was assembled using the optimized p‐type BST/0.5%PTO composite (height: 13.5 mm; cross‐sectional area: 11.84 mm 2 ) and an n‐type Bi 2 Te 2.7 Se 0.3 leg (height: 13.5 mm; cross‐sectional area: 8.91 mm 2 ).
+  [DEV] Thermoelectric Module Design and Power Generation Performance To maximize the output power density, we rationalized the geometric design of the thermoelectric (TE) module to accommodate the intrinsic transport asymmetry between the p‐type PTO/BST and n‐type Bi 2 Te 2.7 Se 0.3 legs (Figure S7 and Note S5 ).
+
+=== Li2026_AdvSci ===
+  [ZTA] The optimized Bi 0.4 Sb 1.6 Te 2.97 Se 0.04 + 0.15% ZnSb achieves a peak zT of ∼1.51 at 353 K and an average zT of ∼1.47 below 403 K, together with high Vickers hardness (∼97 Hv) and compressive strength (∼188 MPa).
+  [ZTA] Benefiting from the synergistic ZnSb–Se regulation, the optimized Bi 0.4 Sb 1.6 Te 2.97 Se 0.04 + 0.15% ZnSb exhibits a peak zT of ∼1.51 (average zT ave ∼1.47 below 403 K), high Vickers hardness (∼97 Hv), and compressive strength (∼188 MPa) (Figure 1a ).
+  [ZTA] Notably, zT ave reaches ∼1.47 below 403 K, effectively overcoming the inherent low‐temperature limitations of commercial p‐type Bi‐Sb‐Te materials.
+  [DEV] A multifunctional TE device fabricated from this material achieves a maximum temperature difference (Δ T max ) of ∼70 K at a hot‐side temperature ( T h ) of 303 K and a conversion efficiency ( η ) of ∼7.1% under a 208 K temperature gradient, maintaining stable power output at room temperature with a power density of 27.3 µW cm −2 at T h = 312 K (Figure 1b ).
+  [DEV] (b2) Measured TE conversion efficiency ( η ) of the Bi 0.4 Sb 1.6 Te 2.97 Se 0.04 + 0.15% ZnSb/Bi 2 Te 2.7 Se 0.3 device at different temperature gradients T h ‐ T c ( T c is the cold‐side temperature), benchmarked against representative literature reports.
+  [DEV] As shown in Figure 1b(b1) , the experimentally measured cooling Δ T at T h = 303 K follows the trend predicted by simulation, with the deviation mainly arising from the limited vacuum level of the test chamber, parasitic electrical losses, interfacial resistance/thermal resistance, and dimensional tolerances during leg machining.
+  [DEV] As shown in Figure 8c , the output power ( P ) increases with I and reaches a maximum ( P max = 0.13 W) under the condition that the R in equals the load resistance at T h ‐ T c = 208 K.
+  [DEV] Owing to the reduced heat flux ( Q ) enabled by the intrinsically low κ of the materials (Figure S11b ), the compact 10 mm × 10 mm device containing seven p‐n couples achieves an ultra‐high maximum power conversion efficiency ( η max ) of ∼7.1% at T h ‐ T c = 208 K (Figure 8d ).
+  [DEV] Both parameters increase monotonically with rising T h , reaching a P max / A of 27.3 µW cm −2 at T h = 312 K and T a = 293 K under windless conditions ( v w = 0 m/s).
+
+=== Chen2026_AdvSci ===
+  [ZTA] As a result, the optimized composite achieves a peak dimensionless figure of merit ( ZT ) of ∼1.38 at 363 K and an average ZT of ∼1.25 across 303–423 K.
+  [ZTA] Benefiting from the simultaneous enhancement of the S 2 σ and suppression of the κ l , the optimized Bi 0.4 Sb 1.6 Te 3 + 0.5 wt.% SnSe composite achieves a maximum ZT of ∼1.38 at 363 K (Figure 4h ) and an average ZT ( ZT avg ) of ∼1.25 over the temperature range of 303–423 K (Figure 4i ).
+  [ZTA] Consequently, the optimized Bi 0.4 Sb 1.6 Te 3 + 0.5 wt.% SnSe composite achieves a maximum ZT of ∼1.38 at 363 K and a ZT avg of ∼1.25 over the temperature range of 303–423 K.
+  [DEV] Moreover, a single‐leg thermoelectric device fabricated from this material delivers an energy conversion efficiency of ∼6.47% under a temperature difference of 200 K.
+  [DEV] Device Performance of Single‐Leg Module Fabricated by Optimized Bi 0.4 Sb 1.6 Te 3 To evaluate the practical performance of the optimized Bi 0.4 Sb 1.6 Te 3 material, a single‐leg TED was designed through a combination of finite‐element simulations and experimental validation (Figure S17 ).
+
+=== Thoravat2026_Small ===
+  [ZTA] Consequently, a maximum ZT ≈ 1.49 at 350 K and an average ZT avg ≈ 1.4(300–425 K) were achieved.
+  [ZTA] Consequently, the optimized BST–NaCl composition achieves a peak ZT of ∼1.49 and a high average ZT (∼1.4), enabling a thermoelectric module efficiency of ∼3.4%, comparable to commercial devices.
+  [ZTA] The material results showed a maximum ZT value of 1.2 at 323 K and an average ZT avg of 1.1 below 400 K via reducing the bandgap and increasing the density of states (DOS) at the Fermi level [ 12 ].
+  [DEV] A 31‐pair module fabricated with optimized p‐type (BST) 1 − x (NaCl) x and n‐type (CuI) 0.3 Bi 2 Te 2.7 Se 0.3 materials exhibit competitive thermoelectric performance to that of commercial Bi 2 Te 3 ‐based modules.
+  [DEV] Consequently, the optimized BST–NaCl composition achieves a peak ZT of ∼1.49 and a high average ZT (∼1.4), enabling a thermoelectric module efficiency of ∼3.4%, comparable to commercial devices.
+  [DEV] The 31 pair TE module using the cost‐effective new process showed that the module efficiency of the power generation is 3.4%, which is comparable to the commercial Bismuth Telluride thermoelectric module (3.9%).
+  [DEV] The multipair (31 pairs) thermoelectric module was fabricated by using high figure of merit (ZT) p‐type (BST) 1‐x (NaCl) x (x = 0.5) and n‐type (CuI) 0.3 Bi 2 Te 2.7 Se 0.3 materials.
+  [DEV] TE module fabrication involves connecting multiple n‐type and p‐type semiconductor legs electrically in series and thermally in parallel to create a module that can generate the required power or provide the necessary heating/cooling capacity.
+  [DEV] The 31‐pair thermoelectric module is fabricated by combining the p‐type Bi 0.4 Sb 1.6 Te 3.4 and n‐type CuI 0.3 Bi 2 Te 2.7 Se 0.3 materials with a substrate size of 40 × 40 mm 2 .
+
+=== NTE2026_SciAdv ===
+  [DEV] Notably, the NTE-modified Mg 3 (Sb,Bi) 2 /Bi 0.4 Sb 1.6 Te 3 two-pair module achieves a record-high conversion efficiency (η) of 8.4% at Δ T = 350 K with a 71% interfacial thermal stress reduction, maintaining a stable interface and unchanged η throughout 1000-hour (42 days) thermal cycling.
+  [DEV] Then, experimentally, the CTE of Mg 3 (Sb,Bi) 2 modified by the FeZr 2 NTE particle is notably lower than that of the NTE-free sample, precisely matching the CTE of the Mg 2 Cu interface layer in the range of 323 to 673 K.Moreover, we fabricate an NTE-modified Mg 3 (Sb,Bi) 2 /Bi 0.4 Sb 1.6 Te 3 two-pair module, in which the interfacial thermal stress is reduced by 71%.
+  [DEV] The η max (8.4%) meets a record-high level and remains almost unchanged after 1000 hours of thermal cycling from 323 to 648 K.
+  [DEV] ( E ) Visualized distribution of von Mises stress in the NTE-free and NTE-modified Mg 3 (Sb,Bi) 2 /Mg 2 Cu and Bi 0.4 Sb 1.6 Te 3 /Cu two-pair module after the hot side was heated from 298 to 648 K [on the right side is a long-term annealing SEM image of the interface of the NTE-free and NTE-modified Mg 3 (Sb,Bi) 2 module].
+  [DEV] When evaluating the thermal stress of multiple module pairs, it is important to consider the CTE of both p-type and n-type materials.
+  [DEV] Therefore, we designed and manufactured a CTE-matched two-pair module with NTE-optimized p-(Bi,Sb) 2 Te 3 and n-Mg 3 (Sb,Bi) 2 legs.
+
+=== MXene2024_AMT ===
+  [ZTA] 𝑍𝑍𝑍𝑍𝐴𝐴𝐴𝐴𝐴𝐴= (𝑆𝑆𝑝𝑝−𝑆𝑆𝑛𝑛)2𝑇𝑇ൣ ඥ𝜌𝜌𝑛𝑛𝜅𝜅𝑛𝑛−ඥ𝜌𝜌𝑝𝑝𝜅𝜅𝑝𝑝൧ 2 (1) 𝜂𝜂𝑚𝑚𝑚𝑚𝑚𝑚= 𝑇𝑇ℎ−𝑇𝑇𝑐𝑐 𝑇𝑇ℎ ඥ1+𝑍𝑍𝑍𝑍𝑎𝑎𝑎𝑎𝑎𝑎−1 ඥ1+𝑍𝑍𝑍𝑍𝑎𝑎𝑎𝑎𝑎𝑎+𝑇𝑇𝑐𝑐𝑇𝑇ℎ ⁄ (2) As shown in Figure 3f, we attained a maximum ZT average of ~1.12 and theoretical power conversion efficiency of ~7% at 250°C from the combination of n- and p-type composite materials.
+  [DEV] 15-0863 BST f d a b c e observed from the infrared thermal image shown in Figure 1f, with the hot-side temperature of 184°C.
+  [DEV] 𝑍𝑍𝑍𝑍𝐴𝐴𝐴𝐴𝐴𝐴= (𝑆𝑆𝑝𝑝−𝑆𝑆𝑛𝑛)2𝑇𝑇ൣ ඥ𝜌𝜌𝑛𝑛𝜅𝜅𝑛𝑛−ඥ𝜌𝜌𝑝𝑝𝜅𝜅𝑝𝑝൧ 2 (1) 𝜂𝜂𝑚𝑚𝑚𝑚𝑚𝑚= 𝑇𝑇ℎ−𝑇𝑇𝑐𝑐 𝑇𝑇ℎ ඥ1+𝑍𝑍𝑍𝑍𝑎𝑎𝑎𝑎𝑎𝑎−1 ඥ1+𝑍𝑍𝑍𝑍𝑎𝑎𝑎𝑎𝑎𝑎+𝑇𝑇𝑐𝑐𝑇𝑇ℎ ⁄ (2) As shown in Figure 3f, we attained a maximum ZT average of ~1.12 and theoretical power conversion efficiency of ~7% at 250°C from the combination of n- and p-type composite materials.
+  [DEV] As shown in the inset of Figure 3f and supporting information in Figure S3, we demonstrated the uniform temperature gradients in both composite TEG legs with the cold-side and hot-side temperatures of 20°C and 250°C, respectively, as a result of the similar thermal conductivities of the p- and n-legs.
+  [DEV] The maximum voltage generated is 0.34 V at the hot-side temperature of 250°C.
+  [DEV] A maximum open-circuit voltage of 0.32 V and short-circuit current of 14 mA are obtained at the hot-side temperature of 250°C.
+  [DEV] We achieved a maximum power output of 1.14 mW from our fabricated 8-leg TEG generator at the hot-side temperature of 250°C.
+
+=== Liu2022_NC_Mg3Bi2 ===
+  [DEV] A high conversion efficiency of ~2.8% at the temperature difference of 95 K and a maximum temperature difference of 56.5 K are experimentally achieved.
+  [DEV] 1a ), we demonstrated a remarkably high thermoelectric performance of non-Bi 2 Te 3 and 8-pairs module for room-temperature power generation and thermoelectric cooling.
+  [DEV] Meanwhile, for cooling applications, when working at the optimum electric current I with a hot-side temperature T h of 323 K, the ΔT max and the maximum cooling power P max could reach 56.5 K and 3.0 W (Fig.
+  [DEV] Here it should be noted that since the cooling-performance measurement of SnSe/Bi 2 Te 3 module was performed at the T h of 300 K, we used the normalized method to calculate the ΔT max at the T h of 323 K ( ΔT max-323 K = 1.1 × ΔT max-300 K ) for a reasonable comparison, where the multiplying factor 1.1 is obtained based on the data collection from Marlow Industries, Inc.
+  [DEV] To further evaluate the potential of our synthesized material for the room-temperature thermoelectric application, an 8-pairs thermoelectric module, consisting of n-type Mg 3.2 Bi 1.5 Sb 0.498 Te 0.002 Cu 0.01 (sintered at 973 K) and p-type α-Mg 0.99 Cu 0.01 Ag 0.97 Sb 0.99 , was designed and successfully fabricated.
+  [DEV] First, we performed the three-dimensional finite-element simulations of both power-generation and cooling performance with COMSOL Multiphysics ® software in the Heat Transfer Module to optimize the leg geometry and length, shown in Figs.
+
+=== SciAdv2026_vdW ===
+  [ZTA] In particular, Bi 1.997 Ga 0.003 Te 2.7 Se 0.3 + 0.08 wt % CuI achieves a peak zT of 1.43 at 350 K and a high average zT ave of 1.21 over 300 to 500 K ( Fig.
+  [ZTA] 4I , Bi 1.997 Ga 0.003 Te 2.7 Se 0.3 + 0.08%CuI achieves a peak zT of 1.43 at 350 K, with average zT surpassing recent reported values (fig.
+  [DEV] As a result, the material reaches a peak zT of 1.43 at 350 kelvin, while the fabricated module delivers a conversion efficiency of 7.5% under a 250-kelvin temperature gradient—both representing state-of-the-art performances for n-type Bi 2 Te 3 systems.
+  [DEV] Furthermore, a 17-pair module constructed from this material delivers a conversion efficiency η of 7.5% under a temperature difference Δ T of 250 K ( Fig.
+  [DEV] TE module performance To further evaluate the enhanced performance of the optimized Bi 2 (Te,Se) 3 material, 17-pair TE modules were fabricated (details in fig.
+  [DEV] S32), which suggested that the maximum efficiency η max becomes nearly constant when the leg area ratio A p / A n lies between 0.9 and 1.2 ( Fig.
+  [DEV] TE module performance of Bi 1.997 Ga 0.003 Te 2.7 Se 0.3 + 0.08%CuI alloy.
+  [DEV] ( A ) The maximum efficiency η max as a function of the cross-sectional area ratio of the p- and n-type legs ( A p / A n ) and the ratio of height to the total cross-sectional area of the legs ( H / A pn ) as simulated by finite element calculations.

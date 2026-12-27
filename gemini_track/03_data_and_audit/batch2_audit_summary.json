@@ -1,0 +1,10 @@
+{
+  "total_benchmark_rows": 23,
+  "unique_papers": 20,
+  "with_zt_avg": 15,
+  "with_compressive_strength": 8,
+  "with_vickers_hardness": 5,
+  "with_device_cooling_or_eta": 7,
+  "flagged_anomalies": 1,
+  "median_zt_retention_verified": 0.857
+}

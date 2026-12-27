@@ -1,0 +1,524 @@
+=== BST_2012_10.1007_s11664-012-1913-0.pdf | 5 pages ===
+
+--- PAGE 1 ---
+Enhancement of Thermoelectric Figure of Merit
+for Bi0.5Sb1.5Te3 by Metal Nanoparticle Decoration
+KYU-HYOUNG LEE,1 HYUN-SIK KIM,1 SANG-IL KIM,1 EUN-SUNG LEE,1
+SANG-MOCK LEE,1,5 JONG-SOO RHYEE,2 JAE-YONG JUNG,3
+IL-HO KIM,3 YIFENG WANG,4 and KUNIHITO KOUMOTO4
+1.—Functional Material Group, Samsung Advanced Institute of Technology, Yong-In 446-712,
+Korea. 2.—Department of Applied Physics, Kyung Hee University, Yong-In 446-701, Korea.
+3.—Department of Materials Science and Engineering, Chungju National University, Chungju
+380-702, Korea. 4.—Graduate School of Engineering, Nagoya University, Nagoya 464-8603,
+Japan. 5.—e-mail: sangmocklee@samsung.com
+Introducing nanoinclusions in thermoelectric (TE) materials is expected to
+lower the lattice thermal conductivity by intensifying the phonon scattering
+effect, thus enhancing their TE ﬁgure of merit ZT. We report a novel method
+of fabricating Bi0.5Sb1.5Te3 nanocomposite with nanoscale metal particles by
+using metal acetate precursor, which is low cost and facile to scale up for mass
+production. Ag and Cu particles of 40 nm were successfully near-monodi-
+spersed at grain boundaries of Bi0.5Sb1.5Te3 matrix. The well-dispersed metal
+nanoparticles reduce the lattice thermal conductivity extensively, while
+enhancing the power factor. Consequently, ZT was enhanced by more than
+25% near room temperature and by more than 300% at 520 K compared with a
+Bi0.5Sb1.5Te3 reference sample. The peak ZT of 1.35 was achieved at 400 K for
+0.1 wt.% Cu-decorated Bi0.5Sb1.5Te3.
+Key words: Nanoinclusions, thermoelectric, lattice thermal conductivity,
+Bi0.5Sb1.5Te3, metal acetate
+INTRODUCTION
+The efﬁciency of thermoelectric (TE) materials is
+evaluated using a dimensionless ﬁgure of merit (ZT)
+that can be expressed as
+ZT ¼ S2rT=j;
+(1)
+where Z, T, S, r, and j are the ﬁgure of merit,
+absolute temperature, Seebeck coefﬁcient, electrical
+conductivity,
+and
+total
+thermal
+conductivity,
+respectively. The total thermal conductivity (j or
+jtot) consists of electronic (jele) and lattice contribu-
+tions (jlat). According to Eq. 1, the requirements for
+high-performance TE materials are as follows: (i) a
+large Seebeck coefﬁcient to induce a high voltage, (ii)
+a high electrical conductivity to reduce the internal
+resistance, and (iii) a low thermal conductivity to
+allow a large temperature difference between the
+two different ends of the TE material.
+Among the aforementioned routes to high ZT, the
+low thermal conductivity approach was realized in
+Bi2Te3/Sb2Te3 superlattice thin ﬁlm, enabling a ZT
+value higher than 2.4.1 The large number of inter-
+faces in the superlattice structure plays a key role in
+reducing jlat by interface phonon scattering. The
+phonon glass–electron crystal (PGEC)2 effect, engi-
+neered in the superlattice structure, suggests the
+potential of nanostructure with phonon scattering
+interfaces for high TE performance.
+Nanostructure can also be realized in bulk TE
+materials,
+based
+on
+the
+‘‘nanoparticle-in-alloy’’
+approach.3 There are three main approaches to
+forming the nanoparticle-in-alloy microstructure: (i)
+solid-state phase transformations such as precipita-
+tion, decomposition, and eutectic transformation, (ii)
+nanostructured powder synthesis, and (iii) nanopar-
+ticle dispersion into the TE matrix. A high ZT value
+of 1.7 at 700 K has been reported for bulk LAST-m
+(Received July 12, 2011; accepted January 5, 2012;
+published online February 10, 2012)
+Journal of ELECTRONIC MATERIALS, Vol. 41, No. 6, 2012
+DOI: 10.1007/s11664-012-1913-0
+ 2012 TMS
+1165
+
+--- PAGE 2 ---
+(Ag1xPbm+ySb1+zTe2+m, m = 18 to 22) by approach
+(i),4,5 and a peak ZT of 1.4 at 373 K, which is
+approximately 50% higher than that of commercial
+Bi2Te3
+materials,
+has
+been
+obtained
+in
+bulk
+BixSb2xTe3 via approach (ii).6,7 Nanoinclusions in
+the ﬁrst two approaches were well dispersed and
+sufﬁciently small to intensify phonon scattering
+without increasing charge carrier scattering. Hence,
+the nanoinclusions reduce jlat effectively, while
+maintaining a high power factor (S2r). However, the
+nanoparticle-in-alloy embodied by approach (iii) has
+raised ZT by only 20% so far.8,9 This is because the
+reduction in jlat by phonon scattering in this case is
+accompanied by r reduction due to charge carrier
+scattering from the inhomogeneous distribution and
+agglomeration of nanoparticles. Conventional mixing
+processes such as ball milling cannot provide an
+appropriate microstructure to effectively realize the
+PGEC effect in nanocomposites. A novel approach to
+uniformly introduce nanoparticles in matrix TE
+materials is highly needed.
+Recently, a demonstration of a metal nanoparticle-
+decorated carbon nanotube (CNT) was reported by
+Yi Lin et al. via dry mixing of a metal precursor salt
+and CNTs followed by heating of the mixture in an
+inert atmosphere.10 A CNT surface with monodi-
+spersed Ag nanoparticles was successfully achieved
+by a simple metal precursor mixing technique.
+Using this technique, we have fabricated metal
+nanoparticle-dispersed Bi0.5Sb1.5Te3 composite and
+observed a signiﬁcant improvement in ZT, espe-
+cially at temperatures higher than 350 K. The peak
+ZT of 1.35 was achieved at 400 K. The nanoscale
+metal inclusions were nearly monodispersed in the
+TE matrix, resulting in a signiﬁcant decrease in jlat
+(phonon scattering). r was enhanced by the con-
+ductive metal addition, while the corresponding
+decrease in S was relatively moderate.
+EXPERIMENTAL PROCEDURES
+High-purity (>99.999%) Bi, Sb, and Te granules
+were
+weighed
+according
+to
+the
+composition
+Bi0.5Sb1.5Te3 and loaded into a quartz tube of 10 mm
+diameter, the inside wall of which had been coated
+with carbon by acetone cracking. The tube was vac-
+uum-sealed at 104 Torr, and the contents were
+melted and homogeneously mixed in a rocking fur-
+nace for 10 h at 1073 K. Contents were then cooled
+at a rate of 1 K min1. The Bi0.5Sb1.5Te3 polycrystal
+ingots were crushed into powder at 200 rpm for 10 h
+in an N2 atmosphere using a planetary ball mill.
+Stainless-steel vessel and balls (/ = 5 mm) were
+used, and the weight ratio of ball to powder was 10:1.
+Milled powder was separated by sieving to obtain
+<45-lm-diameter particles. Metal nanoparticles on
+the Bi0.5Sb1.5Te3 surface were formed by a simple
+mixing and heating process. In the mixing process,
+Bi0.5Sb1.5Te3 powder was dry-mixed with powdered
+metal acetate [silver(I) acetate, CH3COOAg; cop-
+per(II) acetate, (CH3COO)2Cu] using conventional
+ball milling for 10 h (0.1 wt.% to 0.2 wt.% metal
+loading). The mixture of Bi0.5Sb1.5Te3 and metal
+acetate was then transferred to an alumina crucible
+and heated at 300C for 3 h under an N2 atmo-
+sphere. Upon heating the mixture above the salt
+decomposition temperature, the metal acetate was
+converted into corresponding metal and formed
+metal nanoparticles, which were chemically bonded
+to the surface of the Bi0.5Sb1.5Te3 powders, forming
+metal nanoparticle-decorated Bi0.5Sb1.5Te3 powders.
+Then, disk-shaped dense bulk samples (10 mm in
+diameter and 13 mm in thickness) were fabricated
+by spark plasma sintering (SPS, under 70 MPa and
+at 380C for 10 min in a vacuum) of the powders
+(metal
+nanoparticle-decorated
+Bi0.5Sb1.5Te3
+bulk
+sample). The sample densities for those compounds
+were about 98% to 99% of the theoretical densities.
+Disks (10 mm in diameter and 1 mm in thickness)
+for
+thermal
+diffusivity
+measurement
+and
+bars
+(2 mm by 2 mm by 8 mm height) for carrier trans-
+port property (r and S) measurements were cut in a
+plane parallel and perpendicular to the press direc-
+tion, respectively. In this manner, the thermal dif-
+fusivity and the carrier transport properties can be
+measured in the same direction.
+Phase analysis of the samples was carried out by
+x-ray diffraction (XRD) using a diffractometer with
+Cu Ka radiation. The r and S values were measured
+from 320 K to 520 K by a four-point probe method
+using a TE measurement system (ZEM-2, ULVAC,
+Japan). The Hall resistivity qxy was measured in van
+der Pauw conﬁguration under vacuum. The Hall
+mobility (lHall) and effective carrier concentration
+(neff) were estimated by the one-band model using
+neff = 1/(RHe) and r = neffelHall, where RH and e are
+the Hall coefﬁcient (RH = qxy/B) and elementary
+charge of the electron (e = 1.602 9 1019 C), respec-
+tively. j values (j = qsCpk) were calculated from
+measurements taken separately; sample density (qs)
+and heat capacity (Cp, inset of Fig. 3c) were calcu-
+lated via thermal relaxation method, and thermal
+diffusivity (k) was measured under vacuum by laser-
+ﬂash method (TC-9000, ULVAC, Japan).
+RESULTS AND DISCUSSION
+Thermal decomposition of metal acetate (e.g.,
+CH3COOAg) yields corresponding metal nanoparti-
+cles (e.g., Ag) in a reducing atmosphere. Because the
+decomposed
+metal
+nanoparticles
+have
+positive
+charge, these nanoparticles chemically bond with
+natively negative-charged Bi0.5Sb1.5Te3 powders to
+form nanohybrids. In this work, Ag and Cu acetate
+were
+chosen
+to
+form
+Ag-
+and
+Cu-decorated
+Bi0.5Sb1.5Te3 nanohybrids; metal nanoparticle-dec-
+orated Bi0.5Sb1.5Te3 bulk samples were prepared by
+spark plasma sintering (SPS). The short sintering
+time of SPS prevents grain growth between the
+nanoparticles, preserving the initial nanostructure.
+A scanning electron microscopy (SEM) image of
+the CH3COOAg-mixed Bi0.5Sb1.5Te3 powders for
+K.-H. Lee, H.-S. Kim, S.-I. Kim, E.-S. Lee, S.-M. Lee, Rhyee, Jung, I.-L.Kim, Wang, and Koumoto
+1166
+
+--- PAGE 3 ---
+0.2 wt.% Ag is shown in Fig. 1a. The average size of
+the CH3COOAg is approximately 50 nm, and the
+CH3COOAg
+nanoparticles
+are
+bonded
+to
+the
+Bi0.5Sb1.5Te3 powder surface without any observed
+aggregation. A surface image of the (CH3COO)2Cu-
+mixed Bi0.5Sb1.5Te3 powder for 0.2 wt.% Cu load-
+ing
+(Fig. 1b)
+shows
+well-separated
+50-nm
+(CH3COO)2Cu also. Figure 1c, d shows the surface
+of the Ag-decorated Bi0.5Sb1.5Te3 powder after heat
+treatment at 300C for 3 h under an N2 atmosphere;
+40-nm-sized well-dispersed nanoparticles can be
+seen on the surface. The heat treatment of 50-nm
+CH3COOAg vaporized the radical ions of the ace-
+tate, resulting in 40-nm Ag. Even after the heat
+treatment, no aggregation among the Ag nanopar-
+ticles occurred. Transmission electron microscopy
+(TEM)
+images
+of
+the
+0.2 wt.%
+Ag-decorated
+Bi0.5Sb1.5Te3 bulk sample are shown in Fig. 1e, f. Ag
+nanoparticles were observed at the grain bound-
+aries, and their size remained at 40 nm, conﬁrm-
+ing that Bi0.5Sb1.5Te3 bulk with Ag nanoparticles
+was successfully synthesized. The carrier transport
+properties of the Ag- and Cu-decorated Bi0.5Sb1.5Te3
+bulk samples, and those of a reference Bi0.5Sb1.5Te3
+sample, were measured to clarify the effect of metal
+nanoparticle decoration on TE properties.
+Figure 2a shows the temperature dependence of
+the value of r for 0.1 wt.%, 0.15 wt.%, and 0.2 wt.%
+Ag- and Cu-decorated Bi0.5Sb1.5Te3 and, for com-
+parison, of Bi0.5Sb1.5Te3. The value of r increases
+systematically with increasing amount of Ag and Cu
+decoration, while the value of r always decreases
+with temperature. To examine the behavior of r, we
+evaluated the effective carrier concentration (neff)
+and the Hall mobility (lHall), as shown in Fig. 2b.
+The neff values were raised by the conductive metal
+decoration, indicating that some of the Cu or Ag is
+substituting for Bi or Sb. During the sintering pro-
+cess at 380C, the decorated Cu or Ag nanoparticles
+of size smaller than 40 nm may be molten (Tm(Ag,
+35 nm)  350C,11 Tm(Cu, 45 nm)  350C12), and
+the molten metal diffuses into the matrix, substi-
+tuting for Bi/Sb, while the larger nanoparticles
+remain at the grain boundaries, as seen in Fig. 1e, f.
+Detailed study of the possible substitution of Cu/Ag
+for Bi/Sb will be reported in future publications. The
+lHall values at room temperature did not change
+signiﬁcantly with the decoration; however, lHall
+values were found to have deteriorated with tem-
+perature, presumably due to carrier scattering at
+the surfaces of the nanoparticles. These results
+suggest that control of the size and dispersion of the
+nanoparticles is essential for improving the perfor-
+mance of TE materials.
+Figure 3a, b shows the temperature dependence
+of S and the power factor (PF, S2r) for Ag- and
+Fig. 1. SEM images of (a) CH3COOAg and Bi0.5Sb1.5Te3 mixed
+powder (for 0.2 wt.% Ag), (b) (CH3COO)2Cu and Bi0.5Sb1.5Te3
+mixed powder (for 0.2 wt.% Cu), (c, d) 0.2 wt.% Ag-decorated
+Bi0.5Sb1.5Te3 powder, and (e, f) TEM images of 0.2 wt.% Ag-deco-
+rated Bi0.5Sb1.5Te3 bulk sample: near-monodispersed Ag nanopar-
+ticles are observed in Ag-decorated Bi0.5Sb1.5Te3 bulk sample.
+Fig. 2. Temperature dependence of (a) the electrical conductivity (r)
+and (b) the effective carrier concentration (neff) and Hall mobility
+(lHall) of 0.1 wt.%, 0.15 wt.%, 0.2 wt.% Ag- and Cu-decorated
+Bi0.5Sb1.5Te3 and Bi0.5Sb1.5Te3 bulk samples.
+Enhancement of Thermoelectric Figure of Merit for Bi0.5Sb1.5Te3 by Metal Nanoparticle Decoration
+1167
+
+--- PAGE 4 ---
+Cu-decorated Bi0.5Sb1.5Te3. The S values of the Ag-
+and Cu-decorated Bi0.5Sb1.5Te3 were found to be
+rather constant or to increase slightly with tem-
+perature in the range of 320 K to 520 K; the S value
+of Bi0.5Sb1.5Te3 falls steeply with increasing tem-
+perature. The PF values for Ag- and Cu-decorated
+Bi0.5Sb1.5Te3 were higher in the whole temperature
+range, and the maximum value of PF at 320 K was
+25% larger than that of Bi0.5Sb1.5Te3. To elucidate
+this, we calculated the effective mass of the carrier
+(m*) at 320 K by assuming a degenerate parabolic-
+band semiconductor nature for these materials13:
+S ¼ 8p2k2
+B
+3eh2 mTð p
+3neff
+Þ2=3;
+(2)
+where kB, h, and e are the Boltzmann constant,
+Planck constant, and elementary charge, respec-
+tively. Large m* values, in the range of 1.01m0 to
+1.17m0
+at
+320 K,
+were
+obtained
+for
+Ag-
+and
+Cu-decorated Bi0.5Sb1.5Te3. In comparison with its
+value in the reference Bi0.5Sb1.5Te3, m* (0.82m0)
+increased by about 20%. We speculate that a charge-
+carrier energy ﬁltering effect of the nanoparticles
+causes the increase in m* values.14,15
+Figure 3c shows the temperature dependence of j
+for the Ag- and Cu-decorated Bi0.5Sb1.5Te3 samples
+and for Bi0.5Sb1.5Te3. We calculated jlat at 320 K
+using the following equation: jlat = jtot  jele, where
+the electronic contribution (jele) is estimated from
+the Wiedemann–Franz law, jele = L0 rT, and the
+Lorenz number L0 = 2 9 108 W X K2; these cal-
+culations are typical for a heavily doped semicon-
+ductor.7
+Exceptionally
+low
+values
+of
+jlat,
+0.32 W m1 K1 to 0.45 W m1 K1 at 320 K, were
+obtained for Ag- and Cu-decorated Bi0.5Sb1.5Te3. In
+comparison
+with
+its
+value
+in
+the
+reference
+Bi0.5Sb1.5Te3, jlat decreased by about 20% at 320 K,
+indicating stronger phonon scattering at the inter-
+faces between Bi0.5Sb1.5Te3 and the metal nanopar-
+ticles. It should be noted that the calculated value of
+jlat also includes the contribution from bipolar
+thermal conduction,13 and may not represent the
+true value of jlat.16 This shows that well-controlled
+interfaces can behave as effective phonon scattering
+centers.3,17 However, to obtain maximum phonon
+scattering in metal nanoparticle-decorated systems,
+the following issues remain for further investiga-
+tion: size control of the metal nanoparticles, inter-
+face reaction control to form coherent interfaces
+between the Bi-Te matrix and metal nanoparticles,
+and composition control of nanoinclusions; For
+example, metal nanoparticles with low melting
+temperature, such as Pb nanoparticles, could be
+good candidates for the interface reaction.
+Figure 4 presents the temperature dependence of
+ZT for Ag- and Cu-decorated Bi0.5Sb1.5Te3. The peak
+ZT value of 0.1 wt.% Cu-decorated Bi0.5Sb1.5Te3 is
+about 1.35 at 400 K, and the ZT value is signiﬁ-
+cantly enhanced over the wide temperature range
+(320 K–520 K), especially at temperature higher than
+350 K. In comparison with Bi0.5Sb1.5Te3, ZT was
+enhanced by more than 25% at 320 K and by 300% at
+520 K by the Ag and Cu decoration. Consequently, the
+Fig. 3. Temperature dependence of (a) the Seebeck coefﬁcient (S),
+(b) the power factor, and (c) the thermal conductivity (j) of 0.1 wt.%,
+0.15 wt.%, 0.2 wt.%
+Ag- and Cu-decorated Bi0.5Sb1.5Te3
+and
+Bi0.5Sb1.5Te3 bulk samples. Plots of heat capacity (Cp) values are
+shown inset.
+Fig. 4. Temperature dependence of dimensionless ﬁgure of merit ZT
+of 0.10.2 wt.%, 0.150.2 wt.%, and 0.2 wt.% Ag- and Cu-decorated
+Bi0.5Sb1.5Te3 and Bi0.5Sb1.5Te3 bulk samples.
+K.-H. Lee, H.-S. Kim, S.-I. Kim, E.-S. Lee, S.-M. Lee, Rhyee, Jung, I.-L.Kim, Wang, and Koumoto
+1168
+
+--- PAGE 5 ---
+ZT of Ag- and Cu-decorated Bi0.5Sb1.5Te3 can be
+engineered to be over 1.2 for a wide temperature
+range (320 K< T< 500 K). A lack of available
+materials with high ZT in this temperature range
+makes Ag- and Cu-decorated Bi0.5Sb1.5Te3 stand out
+for cooling and power generation applications for
+electronic devices.
+CONCLUSIONS
+Bi0.5Sb1.5Te3 nanocomposites including well-dis-
+persed metal nanoparticles with high ZT were fab-
+ricated by a simple and scalable metal decoration
+technique using metal acetate precursor. The lattice
+thermal conductivities were greatly reduced by
+phonon scattering, and the power factors were
+enhanced due to electrical conductivity increase and
+the
+moderate
+decrease
+in
+Seebeck
+coefﬁcient.
+Thus, the ZT of Bi0.5Sb1.5Te3-based TE materials
+was engineered to be >1.2 over a wide temperature
+range (320 K< T< 500 K). The peak ZT value
+was
+1.35
+at
+400 K
+for
+0.1 wt.%
+Cu-decorated
+Bi0.5Sb1.5Te3. Compared with other complex nano-
+structuring approaches, this metal nanoparticle
+decoration method is low cost and facile to scale up
+for mass production.
+ACKNOWLEDGEMENTS
+J.S. Rhyee was supported by Nano Material
+Technology
+Development
+Program
+through
+the
+National Research Foundation of Korea (NRF)
+funded by the Ministry of Education, Science and
+Technology (2011-0030147).
+REFERENCES
+1.
+R. Venkatasubramanian, E. Siivola, T. Colpitts, and B.
+O’Quinn, Nature 11, 597 (2001).
+2.
+G.A. Slack, CRC Handbook of Thermoelectrics, ed. D.M.
+Rowe (New York: CRC, 1995), p. 407.
+3.
+N. Mingo, D. Hauser, N.P. Kobayashi, M. Plissonnier, and
+A. Shakouri, Nano Lett. 9, 711 (2009).
+4.
+K.F. Hsu, S. Loo, F. Guo, W. Chen, J.S. Dyck, C. Uher, T.
+Hogan, E.K. Polychroniadis, and M.G. Kanatzidis, Science
+303, 818 (2004).
+5.
+B.A. Cook, M.J. Kramer, J.L. Harringa, M.K. Han, D.Y.
+Chung, and M.G. Kanatzidis, Adv. Funct. Mater. 19, 1254
+(2009).
+6.
+B. Poudel, Q. Hao, Y. Ma, Y. Lan, A. Minnich, B. Yu, X. Yan,
+D. Wang, A. Muto, D. Vashaee, X. Chen, J. Liu, M.S.
+Dresslhaus,
+G.
+Chen,
+and
+Z.
+Ren,
+Science
+320,
+634
+(2008).
+7.
+W. Xie, X. Tang, Y. Yan, Q. Zhang, and T.M. Tritt, Appl.
+Phys. Lett. 94, 102111 (2009).
+8.
+Z. He, C. Stiewe, D. Platzek, G. Karpinski, and E. Mu¨ller, J.
+Appl. Phys. 101, 043707 (2007).
+9.
+J.F. Li and J. Liu, Phys. Stat. Sol. (a) 203, 3768 (2006).
+10.
+Y. Lin, K.A. Watson, M.J. Fallbach, S. Ghose, J.G. Smith Jr,
+D.M. Delozier, W. Cao, R.E. Crooks, and J.W. Connell, ACS
+Nano 3, 871 (2009).
+11.
+O.A. Yeshchenko, I.M. Dmitruk, A.A. Alexeenko, and A.V.
+Kotko, Nanotechnology 21, 045203 (2010).
+12.
+O.A. Yeshchenko, I.M. Dmitruk, A.A. Alexeenko, and A.M.
+Dmytruk, Phys. Rev. B 75, 085434 (2007).
+13.
+G. Jeffrey Snyder and E.S. Toberer, Nat. Mater. 7, 105
+(2008).
+14.
+S.V. Faleev and F. Le´onard, Phys. Rev. B 77, 214304 (2008).
+15.
+Z. Xiong, X. Chen, X. Huang, S. Bai, and L. Chen, Acta
+Mater. 58, 3995 (2010).
+16.
+Y.C. Lan, B. Poudel, Y. Ma, D.Z. Wang, M.S. Dresselhaus,
+Z.F. Ren, and G. Chen, Nano Lett. 9, 1419 (2009).
+17.
+G. Joshi, H. Lee, Y. Lan, X. Wang, G. Zhu, D. Wang, R.W.
+Gould, D.C. Cuff, M.Y. Tang, M.S. Dresselhaus, G. Chen,
+and Z. Ren, Nano Lett. 8, 4670 (2008).
+Enhancement of Thermoelectric Figure of Merit for Bi0.5Sb1.5Te3 by Metal Nanoparticle Decoration
+1169

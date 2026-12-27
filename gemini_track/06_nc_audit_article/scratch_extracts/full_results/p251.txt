@@ -1,0 +1,188 @@
+=== PID 251 | 2022 | Fengxian Bai | 10.1002/advs.202105709 | BST_2022_10.1002_advs.202105709.pdf (8 pp) ===
+--- [Page 1] ---
+www.advancedscience.com
+pressure. Bi0.5Sb1.5Te3 is a p-type thermoelectric material which holds the
+some external parameter. With the application of pressure, it is surprisingly
+found that the power factor of this material exhibits 𝝀behavior with a high
+value of 4.8 mW m−1 K−2 at pressure of 1.8 GPa. Such an enhancement is
+found to be driven by pressure-induced electronic topological transition,
+which is revealed by multiple techniques. Together with a low thermal
+conductivity of about 0.89 W m−1 K−1 at the same pressure, a ﬁgure of merit
+Center for High Pressure Science and Technology Advanced Research
+Attribution License, which permits use, distribution and reproduction in
+the dimensionless ﬁgure of merit zT =
+trical conductivity, Seebeck coeﬃcient, ther-
+mal conductivity (including the lattice ther-
+mal conductivity 𝜅L and electronic ther-
+mal conductivity 𝜅e), and absolute temper-
+phonons retards the increase of zTs. In the
+ing carrier concentration,[12–14] and defect engineering,[15–17]
+temperature zT is still highly desired for the technological ap-
+room-temperature zTs.[8,20–27] A high room-temperature zT of
+and dense defects, an enhanced zT value of more than 1.3
+hanced room-temperature zT value to 1.4 was realized by em-
+Bi0.5Sb1.5Te3 alloy due to the carrier multiple scattering for a high
+S and magnetic moment ﬂuctuation for a low lattice thermal
+conductivity.[27]
+As a basic thermodynamic variable, pressure can change many
+contributes to the acquirement of large zTs at certain pressures.
+imposing pressure on many TE materials.[29–35] Especially, the
+--- [Page 2] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 1. Temperature-dependent a) electrical conductivity (𝜎), b) Seebeck coeﬃcient S, c) thermal conductivity 𝜅, d) PF (red, left panel) and zT value
+pressure-driven topological phase transition in Pb0.99Cr0.01Se was
+reported to give rise to a high room-temperature zT value of about
+1.7 at the pressure of 3 GPa.[31] A largely enhanced power factor
+obtained in SnSe, which was attributed to the pressure-induced
+external parameters, such as pressure or temperature. The oc-
+curring of ETT is always accompanied by anomalies in the den-
+phenomena. Since seebeck coeﬃcient is proportional to the en-
+In this work, we employ the external pressure to further im-
+prove the room-temperature zT of Bi0.5Sb1.5Te3 in view of the
+existence of the pressure-induced ETT in this alloy.[36,37] A high
+power factor of
+4.8 mW m−1 K−2 with a low 𝜅of
+0.89 Wm−1
+K−1 at 1.8 GPa is achieved at room temperature. As a result, zT is
+increased dramatically with pressure, reaching 1.6 at ≈1.8 GPa.
+measured from 2 to 525 K at ambient pressure and at tempera-
+uum environments used. The electrical conductivity decreases
+Figure 1a. The positive S indicates that the studied material is a
+p-type semiconductor (Figure 1b). Additionally, the decrease in
+Figure 1c shows the temperature-dependent 𝜅. The 𝜅increases
+sult, a maximum power factor of 3.1 mW m−1 K−2 and a zT value
+of ≈1.0 were obtained at 300 K for Bi0.5Sb1.5Te3 (Figure 1d).
+easy to be modiﬁed by the applied pressure, we investigated the
+structural behavior of Bi0.5Sb1.5Te3 at diﬀerent pressures. Fig-
+Bi0.5Sb1.5Te3 at diﬀerent pressures (see the XRD at 1 atm in Ex-
+reﬁnements of the collected XRD patterns at 2.3 GPa with a lat-
+structure can be maintained up to 10.3 GPa and then enters the
+spectra (Figure 3a). However, the C2/m phase is metallic and sup-
+--- [Page 3] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 2. High-pressure structural properties of Bi0.5Sb1.5Te3 at room temperature. a) X-ray diﬀraction patterns at various pressures up to 10.3 GPa.
+The lower panel shows the Rietveld reﬁnement of XRD pattern at pressure of 2.3 GPa. Pressure-dependent lattice parameter b) a, c) c, d) axial ratio c/a,
+parameters and volume as a function of pressure, as shown in
+Figure 2b– e. The lattice parameters along the a and c axes grad-
+ually decrease with increasing pressure, indicating the shrinkage
+of the lattice and resulting in the reduced volume (Figure 2e).
+increasing pressure, reaching a minimum near 1.8 GPa. Mean-
+shown in Figure 2e. This abnormal behavior was also reported in
+in the compressibility due to the existence of the ETT or Lifshitz
+The pressure-dependent Raman spectra are shown in Fig-
+ure 3a. The obvious phase transition occurs at pressure around 10
+GPa, consistent with the XRD results. Three Raman-active zone-
+gitudinal (A1g) modes are observed. Figure 3b– d show the vibra-
+Figure 3e,f show respectively the frequency (left panel) and full
+creasing pressure. The diﬀerent pressure coeﬃcient (the slopes
+of pressure-dependent frequency curves, see dashed lines in Fig-
+ure 3e,f) of three modes below and above 1.8 GPa is probably due
+alloys.[41,46,48] Furthermore, the pressure-dependent full width at
+haviors around 1.8 GPa.[41,45] Therefore, our Raman ﬁnding to-
+ETT around 1.8 GPa in Bi0.5Sb1.5Te3.
+Figure 4 shows the pressure-dependent electrical properties of
+Bi0.5Sb1.5Te3. As shown in Figure 4a, the room-temperature elec-
+trical resistivity decreases sharply with increasing pressure until
+≈1.8 GPa, and then decreases slowly. Since there is no structural
+transition ≈1.8 GPa (Figure 2a), the abnormal trend ≈1.8 GPa
+by ﬁrst-principles calculations.[36,49] The ambient-pressure 𝜌of
+GPa probably due to the decreased band gap with increasing
+pressure.[30,50] The decreased band gap leads to the increase in
+the Hall carrier concentration (nH), as can be seen in Figure 4b.
+--- [Page 4] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 3. High-pressure vibrational properties of Bi0.5Sb1.5Te3 at room temperature. a) Raman scattering spectra at various pressure up to 11.0 GPa.
+The vibration directions of the atoms are drawn for b) A1
+1g. Pressure-dependent frequency (red, left panel) and FWHM (blue, right
+1g. The dashed line is the ﬁtting to the experimental data to give the pressure coeﬃcient of each
+The nH increases from 2.53 × 1019 cm−3 at 0.2 GPa to 5.20 × 1019
+cm−3 at 4.85 GPa. Figure 4c presents the pressure-dependent S
+of Bi0.5Sb1.5Te3. The S in the whole pressure range is positive, in-
+dicating p-type conduction. With increasing pressure, the S grad-
+ually decreases from 233.5 𝜇V K−1 at 0 GPa to 112 𝜇V K−1 at 5
+GPa with a platform around 1.8 GPa. According to the equation
+where kB is the Boltzmann constant, e is the carrier charge, n
+is the carrier concentration, h is the Planck constant, and m∗
+Supporting Information) and presented in Figure 4d. The m∗
+creases with increasing pressure at 1–2 GPa, which contributes
+to the enhanced S in spite of the increased nH (Figure 4b). The
+change of the S with external pressure is the typical feature ex-
+zone.[32,51] With increasing pressure, the Hall mobility increases
+from 190 to 301 cm2 V−1 s−1 (Figure 4e). Figure 4f shows the
+pressure-dependent power factor of Bi0.5Sb1.5Te3. The ambient-
+pressure power factor is 3.1 mW m−1 K−2, and it increases to 5.1
+mW m−1 K−2 at around 2.4 GPa and exhibits a 𝜆behavior.
+pressure-dependent
+Bi0.5Sb1.5Te3. The high-pressure 𝜅was measured using the
+model, the 𝜅can be expressed as[29,31,34,52,53]
+--- [Page 5] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 4. Pressure-dependent a) electrical resistivity (𝜌), b) Hall carrier concentration (nH), c) Seebeck coeﬃcient (S), d) density of states eﬀective mass
+d/m0), e) Hall mobility (𝜇H), and f) PF of Bi0.5Sb1.5Te3. The red dot is measured by CTA at ambient pressure. The inset in (a) shows the electrical
+transport measurements with daphne oil 7373 as pressure transmitting medium, and the inset in (c) displays the Seebeck coeﬃcient measurements
+with NaCl as pressure transmitting medium. The error bars correspond to the uncertainties of the measured data.
+Figure 5. High-pressure thermal conductivity of Bi0.5Sb1.5Te3 at room
+temperature. (Insert: the schematic diagram for thermal conductivity mea-
+surement) The red dots indicate the data at ambient pressure measured
+Here, 𝜂is assumed to be insensitive to pressure and can be
+estimated from the comparison of the value of the ambient pres-
+pressure. Our results display that the 𝜅slightly declines with in-
+creasing pressure at 0–1.8 GPa, and then increases sharply upon
+further compression. A low 𝜅is obtained around 0.89 W m−1 K−1
+at 1.8 GPa. This slight reduction may be related to the enhanced
+The pressure dependence of zT of Bi0.5Sb1.5Te3 at room tem-
+perature is shown in Figure 6a. Beneﬁting from the enhanced
+power factor due to the existence of ETT and slightly reduced 𝜅
+at ≈1.8 GPa, the zT is signiﬁcantly enhanced from 1.0 at ambient
+--- [Page 6] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 6. a) Pressure-dependent zT of Bi0.5Sb1.5Te3 at 300 K. The red dot represents the calculated value using the data measured by CTA and LFA at
+ambient pressure. Inset: the vehicle for measuring high-pressure thermoelectric properties. The error bars correspond to the combined uncertainties
+of the power factor and total thermal conductivity. b) The comparison of our obtained peak zT at room temperature with the other high-zT p-type
+pressure to 1.6 at 1.8 GPa. An increase of ≈60 % for zT at room
+tages, we have compared our result with the representative p-type
+Bi0.5Sb1.5Te3 materials are shown in Figure 6b.[8,20,22,25–27,54–56]
+Clearly, the zT value of our Bi0.5Sb1.5Te3 material at 300 K out-
+performs almost all the best reported materials and is compara-
+ble even to the best reported by Kim et al.[20] The pressure-driven
+loy have been investigated at high pressures. By tuning the ex-
+ternal pressure, we have obtained a room-temperature record
+high zT of 1.6 at the pressure of 1.8 GPa. The pressure-driven
+an enhancement. High-pressure in situ measurements of X-ray
+diﬀerent pressures support the occurrence of electronic topo-
+ing, ball milling, and hot pressing. Elements of bismuth (Bi, 99.999%,
+obtained ingot was cleaned and ground into powder by ball milling (SPEX
+direct current-induced hot pressing under an axial pressure of 50 MPa.
+The ambient-pressure crystal structure
+PC) with a Cu K𝛼radiation source. For the high-pressure structural study,
+as the pressure transmitting medium. The Fit2D software[57] was used to
+𝜇m by ball milling to weaken the anisotropy (Extended Data Figure S1,
+Ambient-Pressure Thermoelectric Properties Characterization:
+the thermal diﬀusivity obtained by a laser ﬂash apparatus (Netzsch; LFA
+S, and 𝜅at 2–300 K were measured in a thermal transport option (TTO)
+High-Pressure Thermoelectric Properties Characterization:
+at various interesting pressures. The 𝜌and Hall eﬀect were measured on
+was loaded into the sample chamber to provide the pressure transmitting
+medium. The van der Pauw method[60] was used to determine the resis-
+tivity, conductivity, and nH. The high-pressure S was measured based on
+--- [Page 7] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+High-Pressure Raman Scattering Measurements:
+oxidation of the samples, the highest laser power of 2.8 mW was set for
+create the same pressure environments for comparisons. In all the above
+high-pressure experiments, the ﬂuorescence spectra of the ruby were col-
+lected near room temperature to calibrate the pressure level.[61]
+Bi0.5Sb1.5Te3, electronic topological transition, pressure, thermoelectric
+[5] D. M. Rowe, CRC Handbook of Thermoelectrics, CRC-Press, Boca Ra-
+--- [Page 8] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+mada, High Press. Res. 2009, 29, 245.
+Hausermann, High Press. Res. 1996, 14, 235.
+[60] L. J. Van der Pauw, Philps Res. Rep. 1958, 13, 1.

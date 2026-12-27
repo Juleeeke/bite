@@ -1,0 +1,158 @@
+=== PID 204 | 2024 | A. N. M. Tanvir | 10.1039/d4ee00866a | BST_2024_10.1039_d4ee00866a.pdf (9 pp) ===
+--- [Page 1] ---
+Despite a significant increase in thermoelectric figure of merit zT achieved in the past two decades, the
+reproducible, facile, and cost-eﬀective ink-based processing technique to fabricate thermoelectric
+composites with an exceptional room temperature zT of 1.3, which is by far the highest in materials
+not only suppresses defects but also facilitates pressureless sintering and densification, optimizing the
+Seebeck coeﬃcient and electrical conductivity while lowering thermal conductivity to achieve a high-
+performance thermoelectric device. The tuning of ink constituents leads to weighted mobility close to
+that of single-crystal BiSbTe while ensuring an optimal carrier concentration for maximizing the
+thermoelectric power factor. At a temperature diﬀerence of 97.5 1C, an in-plane thermoelectric device
+produces a high power density of 27 mW cm2. The highly scalable and inexpensive ink-based
+processing technique to manufacture devices with reproducible high thermoelectric performance near
+fabricate high-performance and low-cost thermoelectric composites and devices. We report a remarkable room-temperature figure of merit zT of 1.3 with
+excellent reproducibility, which is by far the highest among the materials made by ink-based processing methods. The versatile ink processing method
+dimensionless figure of merit zT = (S2s/k)T, where S is
+the Seebeck coefficient, s is the electrical conductivity, k is
+the thermal conductivity, and T is the absolute temperature.5,6
+Optimization of S, s, and k requires control of charge carrier
+zT
+--- [Page 2] ---
+progress, the reported high zT materials still rely upon conven-
+tional manufacturing methods, including hot pressing, arc
+cost, low reproducibility, and low scalability.11–18 Large-scale
+competitive and reproducible thermoelectric figure of merit.
+combined with careful deposition provides more control over
+reported a zT of 0.9 at a temperature of 125 1C.32 Varghese et al.
+achieved a room temperature zT of 1 for screen-printed BiSbTe
+films.33 Yang et al. reported a zT of 1.1 at 100 1C for BiSbTe, with
+the maximum zT shifting to different temperatures depending on
+Despite these advancements, the room-temperature zT remains
+inferior to the best reported zT values enabled by the optimum
+carrier concentration and high charge carrier mobility achieved in
+performance.20–22 In addition, reproducibility is another chal-
+(BiSbTe–Te) with a high zT of 1.3 at room temperature, which
+Fig. 1
+the Te-assisted liquid-phase sintering of BiSbTe. (d) Comparison of room-temperature zT between our blade-coated BiSbTe–Te sample and other
+--- [Page 3] ---
+ink-based methods (Fig. 1), and even higher than that of bulk
+carrier and weighted mobility close to those of single-crystal
+Seebeck coefficient, resulting in a B75% increase in the
+thermoelectric power factor and a three-fold increase in zT
+compared to the baseline Bi0.4Sb1.6Te3 film. The ink formula-
+cally optimized to achieve the maximum power factor. Bayesian
+demonstrated with a high power density of 27 mW cm2 under
+reproducible ink-based processing technique to manufacture
+thermoelectric films (Fig. 1(a) and (b)). The sample prepared
+effective control over the ink rheology to yield the most suitable
+(ESI†), the power factor of the BiSbTe–Te sample peaked at the
+significantly enhances the Seebeck coefficient of the sample
+(Fig. S2(a), ESI†) while decreasing the electrical conductivity,
+which results in a maximum room-temperature power factor of
+3.44 mW m1 K2 at 8 wt% excess Te. The obtained power
+factor shows high reproducibility for 18 samples prepared in 7
+processing included drying and cold pressing, followed by
+thermal sintering in a tube furnace that enhanced the density
+and electrical conductivity of the final structure. The cold
+pressing pressure, sintering time, and temperature were also
+optimized to maximize the power factor (Fig. S2(g)–(o), ESI†).
+power factor at an optimized sintering temperature of 450 1C
+confirm that the maximum power factor was obtained, we
+3.37 mW m1 K2, which is within the uncertainty of the
+already achieved 3.44 mW m1 K2. Fig. S3(d) (ESI†) shows
+higher power factor, it confirms that our optimization has
+already achieved the maximum power factor, and it provides
+We performed comprehensive analyses on both the baseline
+different states, i.e. sintered films (Fig. 2(d)), pristine powder,
+and sintered BiSbTe and BiSbTe–Te films. The pristine BiSbTe
+tal to the pressing direction) of the BiSbTe and BiSbTe–Te
+samples are shown in Fig. 2(a) and (b). BiSbTe–Te shows a
+which is favored by the low melting point of Te enhances the
+structure with aligned grains as stacked plates (Fig. 2(b) and
+--- [Page 4] ---
+mostly distributed along the grain boundaries (Fig. 2(c) and Fig.
+as free charge carriers. The lower atomic ratio of Te compared
+the evaporation of Te during the pressureless sintering.37 In
+tration of antisites in BiSbTe and low Seebeck coefficient.13,51,52
+Transport properties and zT
+BiSbTe and BiSbTe–Te samples are shown in Fig. 3(a)–(c). The
+average carrier concentrations for BiSbTe and BiSbTe–Te were
+measured to be 6.5  1019 cm3 and 7.3  1018 cm3,
+carrier concentration and enhanced Seebeck coefficient.14,33,53
+calculated effective mass (m*) from the Seebeck coefficient and
+carrier concentration for BiSbTe is 1.1me (me is the free electron
+mass), which is comparable to the literature reports.29,31,54 In
+Te samples could be well-fitted to 1.1me effective mass with a
+small deviation for BiSbTe–Te due to low carrier concentration
+The temperature- and Te concentration-dependent weighted
+mobilities were calculated from the measured Seebeck coeﬃ-
+cients and the electrical conductivities (Fig. 3(d) and Fig. S10(a)
+ESI†). The calculated weighted mobility (473 cm2 V1 s1) for
+Such high mobility ensures high electrical conductivity and
+Seebeck coefficient of BiSbTe–Te when the charge carrier
+concentration is optimized. The increased mobility of the Te
+excess sample is attributed to the reduced carrier scattering due
+Fig. 2
+--- [Page 5] ---
+(porosities and antisites).55 The high carrier concentration of
+BiSbTe leads to high conductivity despite the relatively low
+mobility. The electrical conductivity decreases with temperature
+Seebeck coefficient and moderate electrical conductivity lead to
+an almost 75% increase in the power factor at room temperature
+for the BiSbTe–Te composite compared to the BiSbTe sample. The
+weighted mobility also decreases with temperature for both the
+the BiSbTe–Te sample producing a lower power factor at high
+temperatures (Fig. 3(c)), which is typical of phonon-dominated
+showed repeatable performance with less than 5% variability
+To evaluate the zT of the samples, we measured the thermal
+thermal conductivity. The room-temperature thermal conduc-
+tivities of BiSbTe–Te and BiSbTe are 0.77 and 1.18 W m1 K1,
+respectively. The reduced thermal conductivity, in combination
+with the increased power factor in BiSbTe–Te gives rise to a
+room temperature zT of 1.3, which is appreciably higher than
+methods (Fig. 1(d)). The electronic thermal conductivities of
+both samples can be calculated using the Wiedemann–Franz
+law, ke = LsT, where L is the Lorenz number calculated using
+the equation provided by Kim et al.56 The lattice thermal
+conductivity can be calculated as the difference between the
+total thermal conductivity and the electronic thermal conduc-
+0.36 W m1 K1 and 0.53 W m1 K1 respectively, which are
+to increased zT in BiSbTe–Te.35 The removal of solvent and
+the pressureless sintering results in the structures containing
+porosity, which leads to kl reductions compared with fully
+Fig. 3
+Temperature-dependent thermoelectric measurement results for (a) Seebeck coeﬃcient, (b) electrical conductivity, (c) power factor.
+(d) Weighted mobility at varying Te concentrations.
+--- [Page 6] ---
+with the simulation results (Fig. 4(a)), which confirms the
+accuracy of the measured Seebeck coefficients. The device
+in Fig. 4(b) and (c) also match the simulation results. With a
+sides, the output power and the power density are 0.84 mW and
+27 mW cm2, respectively (Fig. 4(d)), which is significantly
+Excess Te-mediated liquid-phase sintering highly suppresses the
+defects in BiSbTe–Te to simultaneously increase the weighted
+mobility and Seebeck coefficient while reducing the carrier
+concentration and thermal conductivity, leading to a high zT
+of 1.3 at room temperature. The highly reproducible perfor-
+legs of BiSbTe–Te, delivering a power density of 27 mW cm2 at a
+Fig. 4
+--- [Page 7] ---
+hand pressing. An appropriate amount of thermoelectric ink
+along the sample (Fig. 1(b)). After removing the template from
+250 1C for 1 hour each. The dried samples are then cold-pressed
+at 25 MPa for 10 minutes in a hydraulic press for densification.
+substrate after drying and cold pressing. The dried and cold-
+pressed samples were sintered without additional pressure in a
+Temperature-based measurements of the Seebeck coeﬃcient
+and electrical conductivity were performed using an in-house
+temperature control, and two electrodes for the current supply
+method was used for the thermal diﬀusivity measurement.49
+ESI† (Fig. S11). Later, thermal conductivity was calculated based
+on the relationship k = arCp, where a is the thermal diﬀusivity, r
+pressure-specific heat capacity. The heat capacity was obtained
+from a previous publication.33 The Hall eﬀect measurements
+side temperatures were controlled by applying a voltage to the
+properties of the Seebeck coefficient and resistivity were used
+ing time) and the power factor, taking into account the inherent
+--- [Page 8] ---
+27 Q. Zhu, S. Wang, X. Wang, A. Suwardi, M. H. Chua,

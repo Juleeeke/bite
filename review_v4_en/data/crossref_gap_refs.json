@@ -1,0 +1,1264 @@
+[
+  {
+    "cat": "foundational",
+    "query": "Goldsmid Douglas 1954 use of semiconductors i",
+    "doi": "10.1088/0508-3443/5/12/513",
+    "year": 1954,
+    "authors": [
+      "Goldsmid H J",
+      "Douglas R W"
+    ],
+    "title": "The use of semiconductors in thermoelectric refrigeration",
+    "journal": "British Journal of Applied Physics",
+    "volume": "5",
+    "issue": "12",
+    "page": "458-458"
+  },
+  {
+    "cat": "foundational",
+    "query": "Hicks Dresselhaus 1993 Effect of quantum-well",
+    "doi": "10.1103/physrevb.47.12727",
+    "year": 1993,
+    "authors": [
+      "Hicks L D",
+      "Dresselhaus M S"
+    ],
+    "title": "Effect of quantum-well structures on the thermoelectric figure of merit",
+    "journal": "Physical Review B",
+    "volume": "47",
+    "issue": "19",
+    "page": "12727-12731"
+  },
+  {
+    "cat": "foundational",
+    "query": "DiSalvo 1999 Thermoelectric cooling and power",
+    "doi": "10.1126/science.285.5428.703",
+    "year": 1999,
+    "authors": [
+      "DiSalvo F J"
+    ],
+    "title": "Thermoelectric Cooling and Power Generation",
+    "journal": "Science",
+    "volume": "285",
+    "issue": "5428",
+    "page": "703-706"
+  },
+  {
+    "cat": "foundational",
+    "query": "Bell 2008 Cooling heating generating power an",
+    "doi": "10.1126/science.1158899",
+    "year": 2008,
+    "authors": [
+      "Bell L E"
+    ],
+    "title": "Cooling, Heating, Generating Power, and Recovering Waste Heat with Thermoelectric Systems",
+    "journal": "Science",
+    "volume": "321",
+    "issue": "5895",
+    "page": "1457-1461"
+  },
+  {
+    "cat": "foundational",
+    "query": "Heremans 2008 Enhancement of thermoelectric e",
+    "doi": "10.1126/science.1159725",
+    "year": 2008,
+    "authors": [
+      "Heremans J P",
+      "Jovovic V",
+      "Toberer E S",
+      "Saramat A",
+      "Kurosaki K",
+      "Charoenphakdee A"
+    ],
+    "title": "Enhancement of Thermoelectric Efficiency in PbTe by Distortion of the Electronic Density of States",
+    "journal": "Science",
+    "volume": "321",
+    "issue": "5888",
+    "page": "554-557"
+  },
+  {
+    "cat": "foundational",
+    "query": "Pei Shi LaLonde Wang Chen Snyder 2011 Converg",
+    "doi": "10.1038/nature09996",
+    "year": 2011,
+    "authors": [
+      "Pei Y",
+      "Shi X",
+      "LaLonde A",
+      "Wang H",
+      "Chen L",
+      "Snyder G J"
+    ],
+    "title": "Convergence of electronic bands for high performance bulk thermoelectrics",
+    "journal": "Nature",
+    "volume": "473",
+    "issue": "7345",
+    "page": "66-69"
+  },
+  {
+    "cat": "foundational",
+    "query": "Biswas He Blum Wu Hogan Seidman Dravid Kanatz",
+    "doi": "10.1038/nature11439",
+    "year": 2012,
+    "authors": [
+      "Biswas K",
+      "He J",
+      "Blum I D",
+      "Wu C I",
+      "Hogan T P",
+      "Seidman D N"
+    ],
+    "title": "High-performance bulk thermoelectrics with all-scale hierarchical architectures",
+    "journal": "Nature",
+    "volume": "489",
+    "issue": "7416",
+    "page": "414-418"
+  },
+  {
+    "cat": "foundational",
+    "query": "Kim Liu Chen Ren 2015 Relationship between th",
+    "doi": "10.1073/pnas.1510231112",
+    "year": 2015,
+    "authors": [
+      "Kim H S",
+      "Liu W",
+      "Chen G",
+      "Chu C W",
+      "Ren Z"
+    ],
+    "title": "Relationship between thermoelectric figure of merit and energy conversion efficiency",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "112",
+    "issue": "27",
+    "page": "8205-8210"
+  },
+  {
+    "cat": "foundational",
+    "query": "Goldsmid 2014 Bismuth telluride and its alloy",
+    "doi": "10.3390/ma7042577",
+    "year": 2014,
+    "authors": [
+      "Goldsmid H"
+    ],
+    "title": "Bismuth Telluride and Its Alloys as Materials for Thermoelectric Generation",
+    "journal": "Materials",
+    "volume": "7",
+    "issue": "4",
+    "page": "2577-2592"
+  },
+  {
+    "cat": "foundational",
+    "query": "Snyder Snyder 2017 Figure of merit ZT of a th",
+    "doi": "10.1039/c7ee02007d",
+    "year": 2017,
+    "authors": [
+      "Snyder G J",
+      "Snyder A H"
+    ],
+    "title": "Figure of merit ZT of a thermoelectric device defined from materials properties",
+    "journal": "Energy &amp; Environmental Science",
+    "volume": "10",
+    "issue": "11",
+    "page": "2280-2283"
+  },
+  {
+    "cat": "foundational",
+    "query": "Sootsman Chung Kanatzidis 2009 New and old co",
+    "doi": "10.1002/anie.200900598",
+    "year": 2009,
+    "authors": [
+      "Sootsman J R",
+      "Chung D Y",
+      "Kanatzidis M G"
+    ],
+    "title": "New and Old Concepts in Thermoelectric Materials",
+    "journal": "Angewandte Chemie International Edition",
+    "volume": "48",
+    "issue": "46",
+    "page": "8616-8639"
+  },
+  {
+    "cat": "foundational",
+    "query": "He Tritt 2017 Advances in thermoelectric mate",
+    "doi": "10.1126/science.aak9997",
+    "year": 2017,
+    "authors": [
+      "He J",
+      "Tritt T M"
+    ],
+    "title": "Advances in thermoelectric materials research: Looking back and moving forward",
+    "journal": "Science",
+    "volume": "357",
+    "issue": "6358",
+    "page": "eaak9997"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Xie Tang Yan Zhang Tritt 2009 Unique nanostru",
+    "doi": "10.1063/1.3097026",
+    "year": 2009,
+    "authors": [
+      "Xie W",
+      "Tang X",
+      "Yan Y",
+      "Zhang Q",
+      "Tritt T M"
+    ],
+    "title": "Unique nanostructures and enhanced thermoelectric performance of melt-spun BiSbTe alloys",
+    "journal": "Applied Physics Letters",
+    "volume": "94",
+    "issue": "10",
+    "page": "102111"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Xie He Kang Tang Tritt 2010 Identifying the s",
+    "doi": "10.1021/nl100804a",
+    "year": 2010,
+    "authors": [
+      "Xie W",
+      "He J",
+      "Kang H J",
+      "Tang X",
+      "Zhu S",
+      "Laver M"
+    ],
+    "title": "Identifying the Specific Nanostructures Responsible for the High Thermoelectric Performance of (Bi,Sb)\n                    <sub>2</sub>\n                    Te\n                    <sub>3</sub>\n                    Nanocomposites",
+    "journal": "Nano Letters",
+    "volume": "10",
+    "issue": "9",
+    "page": "3283-3289"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Xie Tang Yan Zhang Tritt 2009 High thermoelec",
+    "doi": "10.1063/1.3143104",
+    "year": 2009,
+    "authors": [
+      "Xie W",
+      "Tang X",
+      "Yan Y",
+      "Zhang Q",
+      "Tritt T M"
+    ],
+    "title": "High thermoelectric performance BiSbTe alloy with unique low-dimensional structure",
+    "journal": "Journal of Applied Physics",
+    "volume": "105",
+    "issue": "11",
+    "page": "113713"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Tang Xie Li Luo Zhang 2007 Preparation and th",
+    "doi": "10.1063/1.2425007",
+    "year": 2007,
+    "authors": [
+      "Tang X",
+      "Xie W",
+      "Li H",
+      "Zhao W",
+      "Zhang Q",
+      "Niino M"
+    ],
+    "title": "Preparation and thermoelectric transport properties of high-performance p-type Bi2Te3 with layered nanostructure",
+    "journal": "Applied Physics Letters",
+    "volume": "90",
+    "issue": "1",
+    "page": "012102"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Cao Zhao Zhu Zhao 2008 Syntheses and thermoel",
+    "doi": "10.1063/1.2900960",
+    "year": 2008,
+    "authors": [
+      "Cao Y Q",
+      "Zhao X B",
+      "Zhu T J",
+      "Zhang X B",
+      "Tu J P"
+    ],
+    "title": "Syntheses and thermoelectric properties of Bi2Te3∕Sb2Te3 bulk nanocomposites with laminated nanostructure",
+    "journal": "Applied Physics Letters",
+    "volume": "92",
+    "issue": "14",
+    "page": "143106"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Fan Yang Chen Li 2010 High-performance p-type",
+    "doi": "10.1201/b11869-19",
+    "year": 2018,
+    "authors": [],
+    "title": "- High-Performance Nanostructured Thermoelectric Materials Prepared by Melt Spinning and Spark Plasma Sintering",
+    "journal": "Thermoelectrics and its Energy Harvesting, 2-Volume Set",
+    "volume": "",
+    "issue": "",
+    "page": "327-360"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Hu Zhu Liu Zhao 2014 Point defect engineering",
+    "doi": "10.1002/adfm.201400474",
+    "year": 2014,
+    "authors": [
+      "Hu L",
+      "Zhu T",
+      "Liu X",
+      "Zhao X"
+    ],
+    "title": "Point Defect Engineering of High‐Performance Bismuth‐Telluride‐Based Thermoelectric Materials",
+    "journal": "Advanced Functional Materials",
+    "volume": "24",
+    "issue": "33",
+    "page": "5211-5218"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Hu Wu Zhu Zhao 2015 Tuning multiscale microst",
+    "doi": "10.1002/aenm.201500411",
+    "year": 2015,
+    "authors": [
+      "Hu L",
+      "Wu H",
+      "Zhu T",
+      "Fu C",
+      "He J",
+      "Ying P"
+    ],
+    "title": "Tuning Multiscale Microstructures to Enhance Thermoelectric Performance of n‐Type Bismuth‐Telluride‐Based Solid Solutions",
+    "journal": "Advanced Energy Materials",
+    "volume": "5",
+    "issue": "17",
+    "page": "1500411"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Pan Li 2016 Thermoelectric performance enhanc",
+    "doi": "10.1038/am.2016.67",
+    "year": 2016,
+    "authors": [
+      "Pan Y",
+      "Li J F"
+    ],
+    "title": "Thermoelectric performance enhancement in n-type Bi2(TeSe)3 alloys owing to nanoscale inhomogeneity combined with a spark plasma-textured microstructure",
+    "journal": "NPG Asia Materials",
+    "volume": "8",
+    "issue": "6",
+    "page": "e275-e275"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Lan Minnich Chen Ren 2010 Enhancement of ther",
+    "doi": "10.1002/adfm.200901512",
+    "year": 2010,
+    "authors": [
+      "Lan Y",
+      "Minnich A J",
+      "Chen G",
+      "Ren Z"
+    ],
+    "title": "Enhancement of Thermoelectric Figure‐of‐Merit by a Bulk Nanostructuring Approach",
+    "journal": "Advanced Functional Materials",
+    "volume": "20",
+    "issue": "3",
+    "page": "357-376"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Navratil Stary Plechacek 1996 Thermoelectric ",
+    "doi": "10.1016/s0025-5408(96)00149-3",
+    "year": 1996,
+    "authors": [
+      "Navrátil J",
+      "Starý Z",
+      "Plechác̆ek T"
+    ],
+    "title": "Thermoelectric properties of p-type antimony bismuth telluride alloys prepared by cold pressing",
+    "journal": "Materials Research Bulletin",
+    "volume": "31",
+    "issue": "12",
+    "page": "1559-1566"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Horak Cermak Koudelka 1986 Point defects in S",
+    "doi": "10.1016/0022-3697(86)90110-1",
+    "year": 1986,
+    "authors": [
+      "Lošťák P",
+      "Předota M",
+      "Horák J",
+      "Klikorka J"
+    ],
+    "title": "Point defects in Sb2Te3 crystals doped with Cd atoms",
+    "journal": "Journal of Physics and Chemistry of Solids",
+    "volume": "47",
+    "issue": "10",
+    "page": "971-974"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Jiang Chen Bai Yao Wang 2005 Fabrication and ",
+    "doi": "10.1016/j.mseb.2005.01.002",
+    "year": 2005,
+    "authors": [
+      "Jiang J",
+      "Chen L",
+      "Bai S",
+      "Yao Q",
+      "Wang Q"
+    ],
+    "title": "Fabrication and thermoelectric performance of textured n-type Bi2(Te,Se)3 by spark plasma sintering",
+    "journal": "Materials Science and Engineering: B",
+    "volume": "117",
+    "issue": "3",
+    "page": "334-338"
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Li Liu Zhao 2011 High thermoelectric performa",
+    "doi": "10.1021/acsami.8b11300.s001",
+    "year": null,
+    "authors": [],
+    "title": "High Thermoelectric Figure of Merit Achieved in Cu2S1xTex Alloys Synthesized by Mechanical Alloying and Spark Plasma Sintering",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "classic_08_14",
+    "query": "Liu Zhang Li Yang Uher 2013 High thermoelectr",
+    "doi": "10.1016/j.compscitech.2018.01.013",
+    "year": 2018,
+    "authors": [
+      "Wang J",
+      "Li H",
+      "Liu R",
+      "Li L",
+      "Lin Y H",
+      "Nan C W"
+    ],
+    "title": "Thermoelectric and mechanical properties of PLA/Bi0·5Sb1·5Te3 composite wires used for 3D printing",
+    "journal": "Composites Science and Technology",
+    "volume": "157",
+    "issue": "",
+    "page": "1-9"
+  },
+  {
+    "cat": "review_comp",
+    "query": "Witting Chasapis Ricci Peters Heinz Blichfeld",
+    "doi": "10.1002/aelm.201800904",
+    "year": 2019,
+    "authors": [
+      "Witting I T",
+      "Chasapis T C",
+      "Ricci F",
+      "Peters M",
+      "Heinz N A",
+      "Hautier G"
+    ],
+    "title": "The Thermoelectric Properties of Bismuth Telluride",
+    "journal": "Advanced Electronic Materials",
+    "volume": "5",
+    "issue": "6",
+    "page": "1800904"
+  },
+  {
+    "cat": "review_comp",
+    "query": "Witting Ricci Chasapis Wood Snyder 2020 The t",
+    "doi": "10.34133/2020/4361703",
+    "year": 2020,
+    "authors": [
+      "Witting I T",
+      "Ricci F",
+      "Chasapis T C",
+      "Hautier G",
+      "Snyder G J"
+    ],
+    "title": "The Thermoelectric Properties of n-Type Bismuth Telluride: Bismuth Selenide Alloys Bi2Te3−xSex",
+    "journal": "Research",
+    "volume": "2020",
+    "issue": "",
+    "page": "2020/4361703"
+  },
+  {
+    "cat": "review_comp",
+    "query": "Cao Shi Chen 2023 Advances in bismuth telluri",
+    "doi": "10.1016/j.esci.2023.100122",
+    "year": 2023,
+    "authors": [
+      "Cao T",
+      "Shi X L",
+      "Li M",
+      "Hu B",
+      "Chen W",
+      "Liu W D"
+    ],
+    "title": "Advances in bismuth-telluride-based thermoelectric devices: Progress and challenges",
+    "journal": "eScience",
+    "volume": "3",
+    "issue": "3",
+    "page": "100122"
+  },
+  {
+    "cat": "review_comp",
+    "query": "Hong Chen Zou 2018 Fundamental and progress o",
+    "doi": "10.1088/1674-1056/27/4/048403",
+    "year": 2018,
+    "authors": [
+      "Hong M",
+      "Chen Z G",
+      "Zou J"
+    ],
+    "title": "Fundamental and progress of Bi\n                    <sub>2</sub>\n                    Te\n                    <sub>3</sub>\n                    -based thermoelectric materials",
+    "journal": "Chinese Physics B",
+    "volume": "27",
+    "issue": "4",
+    "page": "048403"
+  },
+  {
+    "cat": "review_comp",
+    "query": "Mamur Bhuiyan Korkmaz Nil 2018 A review on bi",
+    "doi": "10.1016/j.rser.2017.10.112",
+    "year": 2018,
+    "authors": [
+      "Mamur H",
+      "Bhuiyan M",
+      "Korkmaz F",
+      "Nil M"
+    ],
+    "title": "A review on bismuth telluride (Bi2Te3) nanostructure for thermoelectric applications",
+    "journal": "Renewable and Sustainable Energy Reviews",
+    "volume": "82",
+    "issue": "",
+    "page": "4159-4169"
+  },
+  {
+    "cat": "review_comp",
+    "query": "Deng Su Zheng Liu Yan Tang 2022 Bi2Te3-based ",
+    "doi": "10.1016/j.jallcom.2021.163090",
+    "year": 2022,
+    "authors": [
+      "Tang H",
+      "Bai H",
+      "Yang X",
+      "Cao Y",
+      "Tang K",
+      "Zhang Z"
+    ],
+    "title": "Thermal stability and interfacial structure evolution of Bi2Te3-based micro thermoelectric devices",
+    "journal": "Journal of Alloys and Compounds",
+    "volume": "896",
+    "issue": "",
+    "page": "163090"
+  },
+  {
+    "cat": "review_comp",
+    "query": "Zhuang Pei Cai Li Sun Li 2022 Thermoelectric ",
+    "doi": "10.1093/nsr/nwaa259",
+    "year": 2020,
+    "authors": [
+      "Pei J",
+      "Cai B",
+      "Zhuang H L",
+      "Li J F"
+    ],
+    "title": "Bi2Te3-based applied thermoelectric materials: research advances and new challenges",
+    "journal": "National Science Review",
+    "volume": "7",
+    "issue": "12",
+    "page": "1856-1858"
+  },
+  {
+    "cat": "dft",
+    "query": "Larson 2003 Effect of spin-orbit coupling on ",
+    "doi": "10.1103/physrevb.79.161409",
+    "year": 2009,
+    "authors": [
+      "Rashba E I"
+    ],
+    "title": "Graphene with structure-induced spin-orbit coupling: Spin-polarized states, spin zero modes, and quantum Hall effect",
+    "journal": "Physical Review B",
+    "volume": "79",
+    "issue": "16",
+    "page": "161409"
+  },
+  {
+    "cat": "dft",
+    "query": "Hashibon Elsasser 2011 First-principles densi",
+    "doi": "10.1103/physrevb.84.144117",
+    "year": 2011,
+    "authors": [
+      "Hashibon A",
+      "Elsässer C"
+    ],
+    "title": "First-principles density functional theory study of native point defects in Bi\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mrow/>\n                        <mml:mn>2</mml:mn>\n                      </mml:msub>\n                    </mml:math>\n                    Te\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mrow/>\n                        <mml:mn>3</mml:mn>\n                      </mml:msub>\n                    </mml:math>",
+    "journal": "Physical Review B",
+    "volume": "84",
+    "issue": "14",
+    "page": "144117"
+  },
+  {
+    "cat": "dft",
+    "query": "West Sun Zhang Ma Zhang 2012 Native defects i",
+    "doi": "10.1103/physrevb.86.121201",
+    "year": 2012,
+    "authors": [
+      "West D",
+      "Sun Y Y",
+      "Wang H",
+      "Bang J",
+      "Zhang S B"
+    ],
+    "title": "Native defects in second-generation topological insulators: Effect of spin-orbit interaction on Bi<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:msub><mml:mrow/><mml:mn>2</mml:mn></mml:msub></mml:math>Se<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:msub><mml:mrow/><mml:mn>3</mml:mn></mml:msub></mml:math>",
+    "journal": "Physical Review B",
+    "volume": "86",
+    "issue": "12",
+    "page": "121201"
+  },
+  {
+    "cat": "dft",
+    "query": "Scanlon King Singh de la Torre McKeown Walker",
+    "doi": "10.1002/adma.201200187",
+    "year": 2012,
+    "authors": [
+      "Scanlon D O",
+      "King P D C",
+      "Singh R P",
+      "de la Torre A",
+      "Walker S M",
+      "Balakrishnan G"
+    ],
+    "title": "Controlling Bulk Conductivity in Topological Insulators: Key Role of Anti‐Site Defects",
+    "journal": "Advanced Materials",
+    "volume": "24",
+    "issue": "16",
+    "page": "2154-2158"
+  },
+  {
+    "cat": "dft",
+    "query": "Zhang Liu Qi Dai Fang Zhang 2009 Topological ",
+    "doi": "10.1038/nphys1270",
+    "year": 2009,
+    "authors": [
+      "Zhang H",
+      "Liu C X",
+      "Qi X L",
+      "Dai X",
+      "Fang Z",
+      "Zhang S C"
+    ],
+    "title": "Topological insulators in Bi2Se3, Bi2Te3 and Sb2Te3 with a single Dirac cone on the surface",
+    "journal": "Nature Physics",
+    "volume": "5",
+    "issue": "6",
+    "page": "438-442"
+  },
+  {
+    "cat": "dft",
+    "query": "Wang Cagin 2007 Electronic structure of the t",
+    "doi": "10.1016/j.commatsci.2019.109404",
+    "year": 2020,
+    "authors": [
+      "Zhou G",
+      "Rao G h"
+    ],
+    "title": "Electronic structure and thermoelectric properties of PbTe1−xSex from first-principles calculations",
+    "journal": "Computational Materials Science",
+    "volume": "173",
+    "issue": "",
+    "page": "109404"
+  },
+  {
+    "cat": "dft",
+    "query": "Yavorsky Hinsche Mertig Zahn 2011 Electronic ",
+    "doi": "10.1007/s11664-012-2279-z",
+    "year": 2013,
+    "authors": [
+      "Hinsche N",
+      "Mertig I",
+      "Zahn P"
+    ],
+    "title": "Lorenz Function of Bi2Te3/Sb2Te3 Superlattices",
+    "journal": "Journal of Electronic Materials",
+    "volume": "42",
+    "issue": "7",
+    "page": "1406-1410"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.5Sb1.5Te3 thermoelectric 2023 Advanced Fu",
+    "doi": "10.23889/suthesis.51916",
+    "year": null,
+    "authors": [
+      "Dunlop T O"
+    ],
+    "title": "Production of Functional Materials for Advanced Thermoelectric Applications",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.5Sb1.5Te3 thermoelectric 2023 Advanced Fu",
+    "doi": "10.1002/adfm.202301178",
+    "year": 2023,
+    "authors": [
+      "Gogoi R",
+      "Madeshwaran H",
+      "Ghosh A",
+      "Green Y",
+      "Raidongia K"
+    ],
+    "title": "Ionic Thermoelectric Properties of Reconstructed Lamellar Vanadium Pentoxide Membranes",
+    "journal": "Advanced Functional Materials",
+    "volume": "33",
+    "issue": "32",
+    "page": "2301178"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 Acta Materi",
+    "doi": "10.1016/j.actamat.2012.11.027",
+    "year": 2013,
+    "authors": [
+      "Gelbstein Y"
+    ],
+    "title": "Phase morphology effects on the thermoelectric properties of Pb0.25Sn0.25Ge0.5Te",
+    "journal": "Acta Materialia",
+    "volume": "61",
+    "issue": "5",
+    "page": "1499-1507"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 Acta Materi",
+    "doi": "10.1016/j.actamat.2023.118773",
+    "year": 2023,
+    "authors": [
+      "Zhang A",
+      "Cui Y",
+      "Yue J",
+      "Li J",
+      "Pan Y",
+      "Chen X"
+    ],
+    "title": "Pressure-induced enhancement of thermoelectric performance of CoP3 by the structural phase transition",
+    "journal": "Acta Materialia",
+    "volume": "248",
+    "issue": "",
+    "page": "118773"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 Acta Materi",
+    "doi": "10.1016/s1359-6454(23)00337-3",
+    "year": 2023,
+    "authors": [],
+    "title": "Editors for Acta Materialia",
+    "journal": "Acta Materialia",
+    "volume": "253",
+    "issue": "",
+    "page": "119006"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.5Sb1.5Te3 thermoelectric 2023 Nano Energy",
+    "doi": "10.1016/j.nanoen.2023.108246",
+    "year": 2023,
+    "authors": [
+      "Dutta J",
+      "Gong Z Y",
+      "Mitra A",
+      "Liu C P"
+    ],
+    "title": "Enormous enhancement of thermoelectric properties via piezo-gating effect",
+    "journal": "Nano Energy",
+    "volume": "108",
+    "issue": "",
+    "page": "108246"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.5Sb1.5Te3 thermoelectric 2023 Nano Energy",
+    "doi": "10.1016/j.nanoen.2022.108120",
+    "year": 2023,
+    "authors": [
+      "Seo B",
+      "Han H",
+      "Kim K",
+      "Noh D",
+      "Shim J H",
+      "Choi W"
+    ],
+    "title": "Humidity-thermoelectric bimodal energy harvester for sustainable power generation",
+    "journal": "Nano Energy",
+    "volume": "107",
+    "issue": "",
+    "page": "108120"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "BiSbTe thermoelectric 2023 Energy Environment",
+    "doi": "10.1021/acsenergylett.0c02483.s002",
+    "year": null,
+    "authors": [],
+    "title": "Triboelectric Charge-Driven Enhancement of the Output Voltage of BiSbTe-Based Thermoelectric Generators",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "query": "BiSbTe thermoelectric 2023 Energy Environment",
+    "doi": "10.1021/acsenergylett.0c02483.s003",
+    "year": null,
+    "authors": [],
+    "title": "Triboelectric Charge-Driven Enhancement of the Output Voltage of BiSbTe-Based Thermoelectric Generators",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "query": "BiSbTe thermoelectric 2023 Energy Environment",
+    "doi": "10.1039/d6ta05040a/v2/review1",
+    "year": 2026,
+    "authors": [],
+    "title": "Review for \"Defect and interfacial engineering enhanced thermoelectric transport in BiSbTe films\"",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.5Sb1.5Te3 thermoelectric 2023 Chemical En",
+    "doi": "10.1016/j.jece.2025.117579",
+    "year": 2025,
+    "authors": [
+      "Hailili R",
+      "Lu X",
+      "Chen Y"
+    ],
+    "title": "Defect engineering and size-tunable Bi0 decoration in Bi0/OVs-BiOCl: A dual strategy for enhanced visible-light photocatalysis",
+    "journal": "Journal of Environmental Chemical Engineering",
+    "volume": "13",
+    "issue": "5",
+    "page": "117579"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.5Sb1.5Te3 thermoelectric 2023 Chemical En",
+    "doi": "10.1016/j.cej.2022.138887",
+    "year": 2023,
+    "authors": [
+      "Ding Y",
+      "Fan W",
+      "Xian Q",
+      "Dan H",
+      "Zhu L",
+      "Duan T"
+    ],
+    "title": "Capture of iodine gas by Bi0 modified silica with different morphologies: Influence of pore characteristic on the stable and unstable forms of adsorption",
+    "journal": "Chemical Engineering Journal",
+    "volume": "451",
+    "issue": "",
+    "page": "138887"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 Journal of ",
+    "doi": "10.1016/j.jmat.2022.08.009",
+    "year": 2023,
+    "authors": [
+      "Gan Y X"
+    ],
+    "title": "Recent development of thermoelectric nanofibers and their composites",
+    "journal": "Journal of Materiomics",
+    "volume": "9",
+    "issue": "1",
+    "page": "99-130"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 Journal of ",
+    "doi": "10.1016/j.jmat.2022.08.001",
+    "year": 2023,
+    "authors": [
+      "Kumar A",
+      "Dragoe D",
+      "Berardan D",
+      "Dragoe N"
+    ],
+    "title": "Thermoelectric properties of high-entropy rare-earth cobaltates",
+    "journal": "Journal of Materiomics",
+    "volume": "9",
+    "issue": "1",
+    "page": "191-196"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 Journal of ",
+    "doi": "10.1016/j.jmat.2019.04.004",
+    "year": 2019,
+    "authors": [
+      "Liu W",
+      "Bai S"
+    ],
+    "title": "Thermoelectric interface materials: A perspective to the challenge of thermoelectric power generation module",
+    "journal": "Journal of Materiomics",
+    "volume": "5",
+    "issue": "3",
+    "page": "321-336"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "BiSbTe thermoelectric 2023 Advanced Energy Ma",
+    "doi": "10.1002/aenm.202202987",
+    "year": 2023,
+    "authors": [
+      "Kim S",
+      "Kim J",
+      "Park J Y",
+      "Mun J",
+      "Jung S",
+      "Yang S E"
+    ],
+    "title": "Boosted Output Voltage of BiSbTe‐Based Thermoelectric Generators via Coupled Effect between Thermoelectric Carriers and Triboelectric Charges",
+    "journal": "Advanced Energy Materials",
+    "volume": "13",
+    "issue": "4",
+    "page": "2202987"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "BiSbTe thermoelectric 2023 Advanced Energy Ma",
+    "doi": "10.1002/aenm.201401391",
+    "year": 2015,
+    "authors": [
+      "Zheng Y",
+      "Zhang Q",
+      "Su X",
+      "Xie H",
+      "Shu S",
+      "Chen T"
+    ],
+    "title": "Mechanically Robust BiSbTe Alloys with Superior Thermoelectric Performance: A Case Study of Stable Hierarchical Nanostructured Thermoelectric Materials",
+    "journal": "Advanced Energy Materials",
+    "volume": "5",
+    "issue": "5",
+    "page": "1401391"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "BiSbTe thermoelectric 2023 Advanced Energy Ma",
+    "doi": "10.1002/aenm.71947",
+    "year": 2026,
+    "authors": [
+      "Mansoor A",
+      "Jabar B",
+      "Ao D",
+      "Zhang Z",
+      "Ming H",
+      "Shi X"
+    ],
+    "title": "Meso‐to‐Atomic Dynamics Engineering Revitalizes a Classical Thermoelectric BiSbTe Alloy",
+    "journal": "Advanced Energy Materials",
+    "volume": "",
+    "issue": "",
+    "page": "e71947"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "BiSbTe thermoelectric 2023 Nature Communicati",
+    "doi": "10.1021/acsami.0c02408.s001",
+    "year": null,
+    "authors": [],
+    "title": "Precise Regulation of Carrier Concentration in Thermoelectric BiSbTe Alloys via Magnetic Doping",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.5Sb1.5Te3 thermoelectric 2023 Small",
+    "doi": "10.1007/s12034-011-0363-2",
+    "year": 2011,
+    "authors": [
+      "Kavei G",
+      "Ahmadi K",
+      "Seyyedi A"
+    ],
+    "title": "Hot pressing effect on (Bi0·25Sb0·75)2Te3 mechanical and thermoelectric properties",
+    "journal": "Bulletin of Materials Science",
+    "volume": "34",
+    "issue": "7",
+    "page": "1591-1597"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.5Sb1.5Te3 thermoelectric 2023 Small",
+    "doi": "10.1002/smll.201870063",
+    "year": 2018,
+    "authors": [
+      "Huang H",
+      "Ho G",
+      "Wei Z"
+    ],
+    "title": "Thermoelectric Devices: Thermoelectric Effects of Nanogaps between Two Tips (Small 14/2018)",
+    "journal": "Small",
+    "volume": "14",
+    "issue": "14",
+    "page": "1870063"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 ACS Applied",
+    "doi": "10.1021/acsami.2c21035",
+    "year": 2023,
+    "authors": [
+      "Le W",
+      "Yang W",
+      "Sheng W",
+      "Shuai J"
+    ],
+    "title": "Research Progress of Interfacial Design between Thermoelectric Materials and Electrode Materials",
+    "journal": "ACS Applied Materials &amp; Interfaces",
+    "volume": "15",
+    "issue": "10",
+    "page": "12611-12621"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 ACS Applied",
+    "doi": "10.1021/acsami.2c21002",
+    "year": 2023,
+    "authors": [
+      "Yue L",
+      "Bai P",
+      "Zheng S"
+    ],
+    "title": "Doping Copper Selenide for Tuning the Crystal Structure and Thermoelectric Performance of Germanium Telluride-Based Materials",
+    "journal": "ACS Applied Materials &amp; Interfaces",
+    "volume": "15",
+    "issue": "6",
+    "page": "8327-8335"
+  },
+  {
+    "cat": "bst_2023",
+    "query": "Bi0.4Sb1.6Te3 thermoelectric 2023 ACS Applied",
+    "doi": "10.1021/acsami.3c18492",
+    "year": 2023,
+    "authors": [
+      "Schanze K S"
+    ],
+    "title": "Goodbye <i>ACS Applied Materials &amp; Interfaces</i>",
+    "journal": "ACS Applied Materials &amp; Interfaces",
+    "volume": "15",
+    "issue": "51",
+    "page": "59099-59102"
+  },
+  {
+    "cat": "ntype_pair",
+    "query": "Mao Zhu Ding Liu Gamage Chen Ren 2019 High th",
+    "doi": "10.1126/science.aax7792",
+    "year": 2019,
+    "authors": [
+      "Mao J",
+      "Zhu H",
+      "Ding Z",
+      "Liu Z",
+      "Gamage G A",
+      "Chen G"
+    ],
+    "title": "High thermoelectric cooling performance of n-type Mg\n                    <sub>3</sub>\n                    Bi\n                    <sub>2</sub>\n                    -based materials",
+    "journal": "Science",
+    "volume": "365",
+    "issue": "6452",
+    "page": "495-498"
+  },
+  {
+    "cat": "ntype_pair",
+    "query": "Pan Qiu Wu Shi Chen 2021 Thermoelectric prope",
+    "doi": "10.2139/ssrn.5690790",
+    "year": 2025,
+    "authors": [
+      "Isram M"
+    ],
+    "title": "Structure and Thermoelectric Properties of Hydrothermally Grown Bi2Te3-xSex Nanocrystals",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "ntype_pair",
+    "query": "Zhu Fu Xie Liu Zhu Zhao 2021 High-performance",
+    "doi": "10.14264/uql.2018.293",
+    "year": null,
+    "authors": [
+      "Liu X"
+    ],
+    "title": "High-Performance Bi2Te3-Based Thermoelectric Materials: Fundamentals, Fabrication, and Characterisation",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "ntype_pair",
+    "query": "Wu Chen Zheng Liu Tang 2019 Textured n-type B",
+    "doi": "10.1016/j.mssp.2026.111016",
+    "year": 2026,
+    "authors": [
+      "Zuo X",
+      "Chen F",
+      "Wu S",
+      "Zheng W",
+      "Liu Y",
+      "Li J"
+    ],
+    "title": "Improved thermoelectric performance of n-type PbTe composites via incorporation of high-entropy secondary phases",
+    "journal": "Materials Science in Semiconductor Processing",
+    "volume": "215",
+    "issue": "",
+    "page": "111016"
+  },
+  {
+    "cat": "ntype_pair",
+    "query": "Liu Mao Peng Zhou Gao Wang Chen Ren 2022 Maxi",
+    "doi": "10.1038/s41467-022-28798-4",
+    "year": 2022,
+    "authors": [
+      "Liu Z",
+      "Gao W",
+      "Oshima H",
+      "Nagase K",
+      "Lee C H",
+      "Mori T"
+    ],
+    "title": "Maximizing the performance of n-type Mg3Bi2 based materials for room-temperature power generation and thermoelectric cooling",
+    "journal": "Nature Communications",
+    "volume": "13",
+    "issue": "1",
+    "page": "1120"
+  },
+  {
+    "cat": "ntype_pair",
+    "query": "Zhu Sun Zhang Liu Zhao 2020 Realizing high th",
+    "doi": "10.1063/5.0066932",
+    "year": 2021,
+    "authors": [
+      "Sun J",
+      "Shu Z",
+      "Yang J",
+      "Wang T",
+      "Zhu B",
+      "He J"
+    ],
+    "title": "Realizing high thermoelectric performance in N-type Bi2Te3 compounds by Sb nano-precipitates",
+    "journal": "Journal of Applied Physics",
+    "volume": "130",
+    "issue": "13",
+    "page": "135103"
+  },
+  {
+    "cat": "cost_recycle",
+    "query": "LeBlanc Yee Scullin Dames Goodson 2014 Materi",
+    "doi": "10.1016/j.rser.2013.12.030",
+    "year": 2014,
+    "authors": [
+      "LeBlanc S",
+      "Yee S K",
+      "Scullin M L",
+      "Dames C",
+      "Goodson K E"
+    ],
+    "title": "Material and manufacturing cost considerations for thermoelectrics",
+    "journal": "Renewable and Sustainable Energy Reviews",
+    "volume": "32",
+    "issue": "",
+    "page": "313-327"
+  },
+  {
+    "cat": "cost_recycle",
+    "query": "Yee LeBlanc Goodson Dames 2013 Dollar per wat",
+    "doi": "10.1039/c3ee41504j",
+    "year": 2013,
+    "authors": [
+      "Yee S K",
+      "LeBlanc S",
+      "Goodson K E",
+      "Dames C"
+    ],
+    "title": "$ per W metrics for thermoelectric power generation: beyond ZT",
+    "journal": "Energy Environ. Sci.",
+    "volume": "6",
+    "issue": "9",
+    "page": "2561-2571"
+  },
+  {
+    "cat": "cost_recycle",
+    "query": "Amatya Ram 2012 Trend for thermoelectric mate",
+    "doi": "10.1007/s11664-011-1839-y",
+    "year": 2012,
+    "authors": [
+      "Amatya R",
+      "Ram R J"
+    ],
+    "title": "Trend for Thermoelectric Materials and Their Earth Abundance",
+    "journal": "Journal of Electronic Materials",
+    "volume": "41",
+    "issue": "6",
+    "page": "1011-1019"
+  },
+  {
+    "cat": "cost_recycle",
+    "query": "Bustamante Gaustad 2014 Challenges in assessm",
+    "doi": "10.1016/j.apenergy.2014.01.065",
+    "year": 2014,
+    "authors": [
+      "Bustamante M L",
+      "Gaustad G"
+    ],
+    "title": "Challenges in assessment of clean energy supply-chains based on byproduct minerals: A case study of tellurium use in thin film photovoltaics",
+    "journal": "Applied Energy",
+    "volume": "123",
+    "issue": "",
+    "page": "397-414"
+  },
+  {
+    "cat": "cost_recycle",
+    "query": "recycling bismuth telluride thermoelectric mo",
+    "doi": "10.1021/acs.jpcc.1c05375.s001",
+    "year": null,
+    "authors": [],
+    "title": "Compositional Fluctuations Mediated by Excess Tellurium in Bismuth Antimony Telluride Nanocomposites Yield High Thermoelectric Performance",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "cat": "cost_recycle",
+    "query": "life cycle assessment bismuth telluride therm",
+    "doi": "10.1109/b-htc50970.2020.9297843",
+    "year": 2020,
+    "authors": [
+      "Kondaguli R",
+      "Malaji P"
+    ],
+    "title": "Analysis of Bismuth Telluride (Bi2Te3) Thermoelectric Generator",
+    "journal": "2020 IEEE Bangalore Humanitarian Technology Conference (B-HTC)",
+    "volume": "",
+    "issue": "",
+    "page": "1-5"
+  }
+]

@@ -1,0 +1,769 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="smll72287" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Small</journal-id><journal-id journal-id-type="iso-abbrev">Small</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101235338</journal-id><journal-id journal-id-type="publisher-id">SMLL</journal-id><journal-title-group><journal-title>Small (Weinheim an Der Bergstrasse, Germany)</journal-title></journal-title-group><issn pub-type="ppub">1613-6810</issn><issn pub-type="epub">1613-6829</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12954368</article-id><article-id pub-id-type="pmcid-ver">PMC12954368.1</article-id><article-id pub-id-type="pmcaid">12954368</article-id><article-id pub-id-type="pmcaiid">12954368</article-id><article-id pub-id-type="pmid">41524553</article-id><article-id pub-id-type="doi">10.1002/smll.202511503</article-id><article-id pub-id-type="publisher-id">SMLL72287</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Interface‐Engineered Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>/WSe<sub>2</sub> Heterostructures for Enhanced Thermoelectric Performance</article-title></title-group><contrib-group><contrib id="smll72287-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Giri</surname><given-names initials="K">Karan</given-names></name><xref rid="smll72287-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>karangiri575.c@nycu.edu.tw</email></address></contrib><contrib id="smll72287-cr-0002" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="YL">Yen‐Ling</given-names></name><xref rid="smll72287-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="smll72287-cr-0003" contrib-type="author"><name name-style="western"><surname>Wu</surname><given-names initials="YT">Yi‐Ting</given-names></name><xref rid="smll72287-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="smll72287-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Chen</surname><given-names initials="CH">Chun‐Hua</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1319-804X</contrib-id><xref rid="smll72287-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>chunhuachen@nycu.edu.tw</email></address></contrib></contrib-group><aff id="smll72287-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Materials Science and Engineering</named-content>
+<institution>National Yang Ming Chiao Tung University</institution>
+<city>Hsin‐Chu</city>
+<country country="TW">Taiwan</country>
+</aff><pub-date pub-type="epub"><day>12</day><month>1</month><year>2026</year></pub-date><pub-date pub-type="ppub"><day>03</day><month>3</month><year>2026</year></pub-date><volume>22</volume><issue seq="690">13</issue><issue-id pub-id-type="pmc-issue-id">508697</issue-id><issue-id pub-id-type="doi">10.1002/smll.v22.13</issue-id><elocation-id>e11503</elocation-id><history>
+<date date-type="rev-recd"><day>11</day><month>12</month><year>2025</year></date>
+<date date-type="received"><day>18</day><month>9</month><year>2025</year></date>
+<date date-type="accepted"><day>30</day><month>12</month><year>2025</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>03</day><month>03</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>03</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-03-04 00:25:13.290"><day>04</day><month>03</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Small</italic> published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="SMLL-22-e11503.pdf"><?pdf-name SMLL-22-e11503.pdf?><?pdf-size 2571823?><?pdf-md5 4d111e092c1b4fae6563fda77aa08f4d?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:93e4/12954368/4d111e092c1b/SMLL-22-e11503.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:SMLL-22-e11503.pdf"/><abstract><title>ABSTRACT</title><p>BST/WSe<sub>2</sub> heterostructures are deposited via pulsed laser deposition to examine the influence of interfacial structure and compositional heterogeneity on thermoelectric performance. X‐ray diffraction reveals high crystallinity with uniform lattice compression along both in‐plane and out‐of‐plane directions, accompanied by minor secondary phase inclusions. Cs‐STEM resolves well‐defined quintuple layers and compressed van der Waals gaps. At the same time, lattice strain is evident in structurally distorted regions, and moiré patterns arising from lattice mismatch are specifically observed within the mixed region adjacent to the BST interfaces. Temperature‐dependent transport measurements show enhanced electrical conductivity, with S3 reaching the highest values and S2 closely following, driven by thermally activated carrier generation. Positive Seebeck coefficients indicate p‐type transport, with S2 maintaining &gt;430 µV K<sup>−1</sup> from 310 to 440 K due to interfacial energy filtering. Non‐uniform WSe<sub>2</sub> domains form internal p–n junction‐like regions that locally tune carrier concentration and reinforce energy filtering. Effective mass analysis suggests band flattening due to interfacial strain and moiré reconstruction, enabling high Seebeck coefficients and thermally stable power factor (&gt;50 µW cm<sup>−1</sup> K<sup>−2</sup>).</p></abstract><abstract id="smll72287-abs-0001" abstract-type="graphical"><p>BST/WSe<sub>2</sub> heterostructures grown by pulsed laser deposition exhibit semicoherent van der Waals interfaces, characterized by lattice strain, compressed gaps, and localized moiré patterns. These interfacial features modulate carrier generation and energy filtering, yielding high Seebeck coefficients and a consistently high power factor above 50 µW cm<sup>−</sup>
+<sup>1</sup> K<sup>−</sup>
+<sup>2</sup> across the measured temperature range, demonstrating an effective route to improved thin‐film thermoelectrics.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="SMLL-22-e11503-g007.jpg"><?image-name SMLL-22-e11503-g007.jpg?><?image-size 16135?><?image-md5 5e35fe8f282257d15a55e9678ae88454?><?image-image-server-status NEVER_LOAD?><?image-original-height 180?><?image-original-width 165?><?image-scaled-height 180?><?image-scaled-width 165?><?image-cloudpmc-urn urn:cdn:blobs/93e4/12954368/5e35fe8f2822/SMLL-22-e11503-g007.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="smll72287-kwd-0001">BST/WSe<sub>2</sub> heterostructure</kwd><kwd id="smll72287-kwd-0002">energy filtering</kwd><kwd id="smll72287-kwd-0003">interface engineering</kwd><kwd id="smll72287-kwd-0004">pulsed laser deposition</kwd><kwd id="smll72287-kwd-0005">thermoelectric materials</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Taiwan's National Science and Technology Council (NSTC)</institution></institution-wrap>
+</funding-source><award-id>111‐2221‐E‐A49‐116‐MY2</award-id><award-id>113‐2221‐E‐A49‐026‐MY2</award-id></award-group></funding-group><counts><fig-count count="7"/><table-count count="1"/><page-count count="11"/><word-count count="6430"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>3 March 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.1 mode:remove_FC converted:03.03.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="smll72287-sec-0010"><label>1</label><title>Introduction</title><p>In the contemporary era, sustainable green energy solutions have attracted significant scientific interest, reflecting global efforts to reduce reliance on fossil fuels, address environmental challenges, and ensure long‐term energy security. Among these, thermoelectric power generation [<xref rid="smll72287-bib-0001" ref-type="bibr">1</xref>] offers a promising approach for energy harvesting and solid‐state refrigeration. Bi<sub>0</sub>.<sub>5</sub>Sb<sub>1</sub>.<sub>5</sub>Te<sub>3</sub> (BST), a van der Waals (vdW) layered material composed of stacked quintuple layers (QLs), remains one of the most effective thermoelectric materials for near‐room‐temperature applications. The p‐type Bi<sub>x</sub>Sb<sub>2</sub>
+<sub>−</sub>
+<sub>x</sub>Te<sub>3</sub> alloys demonstrate figure‐of‐merit (ZT) values exceeding 1.2 within 300–400 K [<xref rid="smll72287-bib-0002" ref-type="bibr">2</xref>, <xref rid="smll72287-bib-0003" ref-type="bibr">3</xref>], owing to their narrow bandgap (∼0.1 eV), high carrier mobility (<italic toggle="yes">µ</italic>), large density‐of‐states effective mass (m*), high carrier concentration (<italic toggle="yes">n</italic>), high electrical conductivity (<italic toggle="yes">σ</italic>), intrinsically high Seebeck coefficient (<italic toggle="yes">S</italic>), and low thermal conductivity (<italic toggle="yes">κ</italic>) [<xref rid="smll72287-bib-0004" ref-type="bibr">4</xref>, <xref rid="smll72287-bib-0005" ref-type="bibr">5</xref>]. These properties have enabled applications in low‐grade waste heat recovery [<xref rid="smll72287-bib-0006" ref-type="bibr">6</xref>], solid‐state cooling [<xref rid="smll72287-bib-0007" ref-type="bibr">7</xref>], electronics [<xref rid="smll72287-bib-0008" ref-type="bibr">8</xref>], biomedical devices [<xref rid="smll72287-bib-0009" ref-type="bibr">9</xref>], aerospace power generation [<xref rid="smll72287-bib-0010" ref-type="bibr">10</xref>], microelectronic energy harvesting [<xref rid="smll72287-bib-0011" ref-type="bibr">11</xref>], sensors [<xref rid="smll72287-bib-0012" ref-type="bibr">12</xref>], and wearable technologies [<xref rid="smll72287-bib-0013" ref-type="bibr">13</xref>]. Performance improvements in BST have been demonstrated through doping with Cu [<xref rid="smll72287-bib-0014" ref-type="bibr">14</xref>, <xref rid="smll72287-bib-0015" ref-type="bibr">15</xref>, <xref rid="smll72287-bib-0016" ref-type="bibr">16</xref>], Ag [<xref rid="smll72287-bib-0017" ref-type="bibr">17</xref>, <xref rid="smll72287-bib-0018" ref-type="bibr">18</xref>], C [<xref rid="smll72287-bib-0019" ref-type="bibr">19</xref>, <xref rid="smll72287-bib-0020" ref-type="bibr">20</xref>], W [<xref rid="smll72287-bib-0021" ref-type="bibr">21</xref>], and other suitable dopants. Beyond conventional doping, integrating layered materials such as transition metal dichalcogenides (TMDs) offers a strategy to enhance thermoelectric performance through interface and structural modifications. Recent studies highlight the role of intralayer vdW dynamics in Bi<sub>0</sub>.<sub>4</sub>Sb<sub>1</sub>.<sub>6</sub>Te<sub>3</sub>, where atomistic diffusion and crystal‐amorphicity duality increase <italic toggle="yes">n</italic> while maintaining <italic toggle="yes">S</italic>, boosting power factor (PF) to ∼49 µW cm<sup>−</sup>
+<sup>1</sup> K<sup>−</sup>
+<sup>2</sup> [<xref rid="smll72287-bib-0022" ref-type="bibr">22</xref>]. Concurrent surface reconstruction reduces the lattice thermal conductivity (<italic toggle="yes">κ<sub>l</sub>
+</italic>) to ∼0.97 W m<sup>−</sup>
+<sup>1</sup> K<sup>−</sup>
+<sup>1</sup>, achieving a ZT of ∼1.54 at 373 K [<xref rid="smll72287-bib-0023" ref-type="bibr">23</xref>, <xref rid="smll72287-bib-0024" ref-type="bibr">24</xref>].</p><p>In this study, we incorporate tungsten diselenide (WSe<sub>2</sub>), a vdW TMD, into the BST matrix via dual‐beam pulsed laser deposition (PLD) to improve thermoelectric performance through interface engineering. The <italic toggle="yes">ZT</italic> of a thermoelectric material is defined as 
+<disp-formula id="smll72287-disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block"><mml:mrow><mml:mrow><mml:mi>Z</mml:mi><mml:mi>T</mml:mi><mml:mo linebreak="badbreak">=</mml:mo><mml:mfrac><mml:mrow><mml:mi>σ</mml:mi><mml:msup><mml:mi>S</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mi>T</mml:mi></mml:mrow><mml:mi>k</mml:mi></mml:mfrac><mml:mo>,</mml:mo></mml:mrow></mml:mrow></mml:math>
+</disp-formula>where <italic toggle="yes">S</italic>
+<sup>2</sup>
+<italic toggle="yes">σ</italic> is the PF reflecting electrical transport, <italic toggle="yes">T</italic> is absolute temperature, and <italic toggle="yes">κ</italic> = <italic toggle="yes">κ<sub>e</sub>
+</italic>+<italic toggle="yes">κ<sub>l</sub>
+</italic> represents total thermal conductivity. While reducing <italic toggle="yes">κ<sub>l</sub>
+</italic> through interface engineering [<xref rid="smll72287-bib-0025" ref-type="bibr">25</xref>, <xref rid="smll72287-bib-0026" ref-type="bibr">26</xref>], defect incorporation, and microstructural modifications is well‐established [<xref rid="smll72287-bib-0022" ref-type="bibr">22</xref>, <xref rid="smll72287-bib-0027" ref-type="bibr">27</xref>, <xref rid="smll72287-bib-0028" ref-type="bibr">28</xref>], PF enhancement is more challenging due to the intrinsic interdependence of <italic toggle="yes">S</italic>, <italic toggle="yes">σ</italic>, and <italic toggle="yes">n</italic> [<xref rid="smll72287-bib-0029" ref-type="bibr">29</xref>]. Here, this improvement is primarily achieved through tailored interface and defect engineering [<xref rid="smll72287-bib-0030" ref-type="bibr">30</xref>] in BST/WSe<sub>2</sub> heterostructures, enabling controlled carrier transport and phonon scattering. Prior PLD‐based investigations [<xref rid="smll72287-bib-0031" ref-type="bibr">31</xref>] have demonstrated the efficacy of such approaches in enhancing thermoelectric performance, supporting the strategies adopted herein.</p><p>Interface engineering plays a crucial role in optimizing PF by enhancing <italic toggle="yes">S</italic> and modulating carrier transport while suppressing <italic toggle="yes">κ<sub>l</sub>
+</italic>. For instance, LaFeSi/BST nanocomposites exploit vacancy‐induced phonon scattering and interfacial interactions to achieve <italic toggle="yes">ZT</italic> = 1.11 at 380 K [<xref rid="smll72287-bib-0032" ref-type="bibr">32</xref>]. In contrast, nano‐TiC/BST systems achieve a ZT of 1.3 at 400 K through the combined suppression of κ<sub>l</sub> and energy filtering [<xref rid="smll72287-bib-0033" ref-type="bibr">33</xref>]. Nanocomposites with metallic nanoinclusions enhance <italic toggle="yes">S</italic> through interface potential barriers, and dense nanoinclusions (1–2 nm) further improve performance via energy‐selective carrier scattering [<xref rid="smll72287-bib-0034" ref-type="bibr">34</xref>]. Similarly, interface engineering through MAPbI<sub>3</sub> incorporation into Sb<sub>2</sub>Te<sub>3</sub> yields a maximum output power of 33.5 nW under a 10 K temperature gradient [<xref rid="smll72287-bib-0013" ref-type="bibr">13</xref>]. CuGaTe<sub>2</sub>/BST nanocomposites deliver <italic toggle="yes">ZT</italic> = 1.36 over 300–500 K via energy filtering and bipolar effect suppression [<xref rid="smll72287-bib-0035" ref-type="bibr">35</xref>], while Cu<sub>3</sub>SbSe<sub>4</sub>/BST heterostructures attain <italic toggle="yes">ZT</italic> = 1.6 at 476 K through heterojunction interfaces [<xref rid="smll72287-bib-0036" ref-type="bibr">36</xref>]. Flexible BST heterostructure films containing Te and Sb<sub>2</sub>Te<sub>3</sub> nanoinclusions exhibit improved PF and enable high‐power flexible generators [<xref rid="smll72287-bib-0037" ref-type="bibr">37</xref>]. Mixed‐grain BST achieves PF = 4.2 × 10<sup>−</sup>
+<sup>3</sup> W m<sup>−</sup>
+<sup>1</sup> K<sup>−</sup>
+<sup>2</sup> at 300 K and <italic toggle="yes">ZT</italic> = 1.16 at 350 K [<xref rid="smll72287-bib-0038" ref-type="bibr">38</xref>]. Collectively, these studies demonstrate that defect‐controlled, heterostructure‐based, and grain‐engineered interfaces can synergistically balance the intrinsic trade‐off between <italic toggle="yes">S</italic> and <italic toggle="yes">σ</italic> while optimizing their combined contribution, thereby mitigating phonon transport and enabling substantial PF enhancement.</p><p>WSe<sub>2</sub> emerges as an effective interface modifier for BST‐based systems. As a vdW layered TMD with P6<sub>3</sub>/mmc symmetry, WSe<sub>2</sub> provides favorable band alignment and high carrier mobility, enabling selective energy filtering and enhanced <italic toggle="yes">S</italic> [<xref rid="smll72287-bib-0039" ref-type="bibr">39</xref>]. Depending on thickness, it can exhibit n‐type, p‐type, or ambipolar conduction [<xref rid="smll72287-bib-0040" ref-type="bibr">40</xref>]. Incorporated into the BST matrix, nanoscale WSe<sub>2</sub> phases act as phonon‐scattering centers to suppress <italic toggle="yes">κ<sub>l</sub>
+</italic> and optimize carrier concentration through partial W<sup>4</sup>
+<sup>+</sup> substitution of Sb<sup>3</sup>
+<sup>+</sup> or Bi<sup>3</sup>
+<sup>+</sup> [<xref rid="smll72287-bib-0041" ref-type="bibr">41</xref>]. The layered nature of both BST and WSe<sub>2</sub> promotes <italic toggle="yes">c</italic>‐axis orientation on SiO<sub>2</sub>/Si substrates, facilitating coherent van der Waals interfaces [<xref rid="smll72287-bib-0042" ref-type="bibr">42</xref>]. Even small additions of WSe<sub>2</sub> can induce atomic‐scale rearrangements across vdW gaps, influencing carrier transport and phonon dynamics. Although vdW heterostructures are widely explored in electronics and optoelectronics [<xref rid="smll72287-bib-0043" ref-type="bibr">43</xref>], their application in layered thermoelectrics remains underexplored. Here, we quantify the QL thickness and van der Waals gap variation, establishing a direct link between interfacial structure and thermoelectric performance.</p><p>Building on our previous work [<xref rid="smll72287-bib-0044" ref-type="bibr">44</xref>], this study investigates the incorporation of WSe<sub>2</sub> into p‐type BST using dual‐beam PLD at four substrate temperatures, 573, 623, 673, and 723 K, designated S1–S4, under a deposition pressure of 0.1 Torr. The resulting heterostructured films consist of alternating BST and BST/WSe<sub>2</sub> regions without sharply defined boundaries (Figure <xref rid="smll72287-fig-0001" ref-type="fig">1a</xref>), generating semicoherent van der Waals–coupled interfaces. Magnified schematic illustrations (Figure <xref rid="smll72287-fig-0001" ref-type="fig">1b</xref>) and crystal models (Figure <xref rid="smll72287-fig-0001" ref-type="fig">1c</xref>) highlight the layered nature of both materials, which facilitates structural integration.</p><fig position="float" fig-type="FIGURE" id="smll72287-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Schematic representation and structural characterization of BST/WSe<sub>2</sub> thin films. (a–c) Architecture of the heterostructures on SiO<sub>2</sub>/Si substrate, illustrating the distribution of BST and WSe<sub>2</sub> phases together with their crystal structures. (d–f) XRD patterns of Samples <xref rid="smll72287-supinfo-0001" ref-type="">S1–S4</xref> compared with reference files, confirming the coexistence of BST, WSe<sub>2</sub>, and minor W‐related phases. High‐resolution scans highlight reflections from WSe<sub>2</sub> and W phases, while the extracted lattice parameters (<italic toggle="yes">a</italic> and <italic toggle="yes">c</italic>) exhibit sample‐dependent variations, indicating subtle structural modifications across the series.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="SMLL-22-e11503-g002.jpg"><?image-name SMLL-22-e11503-g002.jpg?><?image-size 58673?><?image-md5 949341097b9dbfa8b919a962c95dd186?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 435?><?image-original-width 820?><?image-scaled-height 290?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/93e4/12954368/949341097b9d/SMLL-22-e11503-g002.jpg?><?thumb-name SMLL-22-e11503-g002.gif?><?thumb-size 7590?><?thumb-md5 50af135a0f05c6781954098c887f0b53?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 150?><?thumb-cloudpmc-urn urn:cdn:blobs/93e4/12954368/50af135a0f05/SMLL-22-e11503-g002.gif?></graphic></fig><p>Importantly, this work demonstrates that non‐epitaxial PLD growth can yield localized moiré‐type registry at the BST/WSe<sub>2</sub> interfaces, an interfacial feature not previously reported. Comparison with our earlier BST/WSe<sub>2</sub> films grown at the same substrate temperature but higher pressure confirms that the nearly temperature‐invariant PF in the present films cannot be attributed to compositional variations, as the WSe<sub>2</sub> fraction at 623 K is comparable to other temperatures and does not dominate the microstructure. Instead, the stabilized PF, combined with a Seebeck coefficient of 400–430 µV K<sup>−</sup>
+<sup>1</sup>, carrier concentration of (2–4) × 10<sup>1</sup>
+<sup>9</sup> cm<sup>−</sup>
+<sup>3</sup>, modest mobility reduction (100→47 cm<sup>2</sup> V<sup>−</sup>
+<sup>1</sup> s<sup>−</sup>
+<sup>1</sup>), and EDS evidence of WSe<sub>2</sub>‐rich nanoscale domains, indicates that interface‐mediated energy filtering and band modulation primarily govern the enhanced thermoelectric response.</p></sec><sec id="smll72287-sec-0020"><label>2</label><title>Results and Discussion</title><sec id="smll72287-sec-0030"><label>2.1</label><title>Morphology and Structural Characterization</title><p>Figure <xref rid="smll72287-fig-0001" ref-type="fig">1d</xref> presents the <italic toggle="yes">θ</italic>–2<italic toggle="yes">θ</italic> X‐ray diffraction (XRD) patterns of the four samples in the 10°–70° Bragg angle range. All samples exhibit pronounced (<italic toggle="yes">001</italic>) and (<italic toggle="yes">015</italic>) reflections, indicative of a dual‐textured growth mode. The dominant (<italic toggle="yes">001</italic>) peak suggests strong <italic toggle="yes">c</italic>‐axis orientation, likely reflecting an initial epitaxial alignment with the SiO<sub>2</sub>/Si substrate. The emergence of the (<italic toggle="yes">015</italic>) reflection implies the development of a secondary crystallographic orientation, potentially arising from thickness‐dependent structural relaxation during film growth [<xref rid="smll72287-bib-0045" ref-type="bibr">45</xref>]. This evolution is consistent with our prior reports on preferential texture transitions in layered thermoelectric thin films.</p><p>The diffraction peaks are well indexed to rhombohedral BST (PDF #49‐1713), with additional minor peaks corresponding to hexagonal WSe<sub>2</sub> (PDF #38‐1388) and cubic W (PDF #88‐2339), confirming BST as the predominant phase with limited incorporation of layered WSe<sub>2</sub> and elemental W. Consistent 2<italic toggle="yes">θ</italic> positions across samples confirm structural stability, while sharp, well‐defined peaks indicate high crystallinity. Selenium volatility at elevated temperatures likely contributes to the elemental W peaks observed. The weak or absent WSe<sub>2</sub> reflections correspond to its low concentration, resulting from periodic ablation and reduced laser intensity. Two peaks nearly at 33° and 61° marked with asterisks are attributed to WO<sub>3</sub> (PDF #89‐8053), likely originating from partial pre‐oxidation of tungsten in the WSe<sub>2</sub> ingot (Figure <xref rid="smll72287-fig-0001" ref-type="fig">1e</xref>). The absence of this oxide phase in S2 and S4 suggests that tungsten oxidation is influenced by sample‐specific growth or handling conditions.</p><p>The partial overlap of W reflections near 38°, 44°, and 64° with BST peaks contributes to the broadening of the (<italic toggle="yes">10<underline underline-style="single">10</underline>
+</italic>), (<italic toggle="yes">00<underline underline-style="single">15</underline>
+</italic>), and (<italic toggle="yes">00<underline underline-style="single">21</underline>
+</italic>) reflections. This broadening is indicative of nanoscale phase coexistence, reduced grain sizes, and interfacial strain. Crystallite sizes, estimated via Scherrer's equation, range from 13 to 24 nm (S1), 18 to 34 nm (S2), 23 to 35 nm (S3), and 24 to 36 nm (S4), which are notably smaller than those of our earlier samples grown at 0.5 Torr and pristine BST (32–46 nm). Corresponding dislocation densities of 3.36 × 10<sup>−</sup>
+<sup>3</sup>, 1.44 × 10<sup>−</sup>
+<sup>3</sup>, 1.90 × 10<sup>−</sup>
+<sup>3</sup>, and 1.91 × 10<sup>−</sup>
+<sup>3</sup> nm<sup>−</sup>
+<sup>2</sup> for S1–S4 indicate moderate defect levels, with the higher density in S1 potentially stemming from localized growth variations such as nucleation dynamics or substrate‐film interactions.</p><p>Lattice parameter analysis reveals a uniform contraction relative to standard BST (<italic toggle="yes">a</italic> = 4.28 Å, <italic toggle="yes">c</italic> = 30.52 Å), with measured values of <italic toggle="yes">a</italic> = 4.18–4.19 Å (≈2.2%–2.4% reduction) and <italic toggle="yes">c</italic> ≈ 29.68–29.75 Å (≈2.5%–2.8% reduction). This contraction is primarily attributed to Te deficiency, particularly at the Te1 sites, which induces isotropic lattice compression; Te vacancies are well known to reduce both a and c lattice constants in Bi<sub>2</sub>Te<sub>3</sub>‐type structures. Grain‐size effects may also contribute, as studies on highly oriented nanocrystalline BiSbTe thin films have demonstrated a clear correlation between reduced grain size and lattice strain, consistent with grain‐boundary‐mediated perturbations of the crystal lattice [<xref rid="smll72287-bib-0046" ref-type="bibr">46</xref>]. In addition, interfacial strain arising from lattice mismatch with WSe<sub>2</sub> (<italic toggle="yes">c</italic> = 12.96 Å) perturbs epitaxial alignment and vertical growth, since lattice mismatch is a well‐established source of residual stress that influences thin‐film orientation and strain relaxation behavior [<xref rid="smll72287-bib-0047" ref-type="bibr">47</xref>].</p><p>In‐plane lattice constants remain consistent (SD ≤ 0.0077 Å) (Figure <xref rid="smll72287-fig-0001" ref-type="fig">1f</xref>), with slightly higher <italic toggle="yes">a</italic>‐values in S2 and S3, likely reflecting localized strain or compositional heterogeneity. The out‐of‐plane <italic toggle="yes">c</italic>‐parameter exhibits minimal variation, with S1 exhibiting a marginally larger value and standard deviation, possibly arising from stacking faults or anisotropic lattice relaxation. Overall, these observations confirm that the films are structurally robust, phase‐pure, and highly crystalline, with reproducible lattice characteristics across all growth temperatures.</p><p>Scanning electron microscopy (SEM) surface and cross‐sectional analyses (Figure <xref rid="smll72287-fig-0002" ref-type="fig">2</xref>) reveal pronounced microstructural variations among the samples, primarily governed by substrate temperature. While all films exhibit uniform coverage, their internal architectures differ slightly. Sample <xref rid="smll72287-supinfo-0001" ref-type="">S1</xref> shows a dense and compact surface morphology composed of vertically aligned flakes. In contrast, S2 exhibits less compact structure, lacking the pronounced vertical flake alignment observed in S3 and S4, and displays smaller vertical flake dimensions compared to previous films deposited at the same temperature under 0.5 Torr.</p><fig position="float" fig-type="FIGURE" id="smll72287-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Top‐view and cross‐sectional SEM micrographs of BST/WSe<sub>2</sub> thin films (S1–S4), highlighting the evolution of surface morphology and cross‐sectional architecture with varying deposition conditions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="SMLL-22-e11503-g001.jpg"><?image-name SMLL-22-e11503-g001.jpg?><?image-size 80494?><?image-md5 97827fe66295ba0576cfc07467f63309?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 546?><?image-original-width 820?><?image-scaled-height 364?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/93e4/12954368/97827fe66295/SMLL-22-e11503-g001.jpg?><?thumb-name SMLL-22-e11503-g001.gif?><?thumb-size 6319?><?thumb-md5 5ff89f432af22a7641e5421a836f6180?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 120?><?thumb-cloudpmc-urn urn:cdn:blobs/93e4/12954368/5ff89f432af2/SMLL-22-e11503-g001.gif?></graphic></fig><p>In both the current and earlier studies, most films display similar cross‐sectional features, with the notable exception of S2 deposited at 623 K, which exhibits a distinct morphology. At the reduced deposition pressure of 0.1 Torr, the lower frequency of gas‐phase collisions increases the kinetic energy of adatoms, thereby promoting greater surface mobility and longer migration distances before nucleation [<xref rid="smll72287-bib-0048" ref-type="bibr">48</xref>]. As a result, except for S2, samples tend to develop larger flake dimensions and lower nucleation densities with increasing substrate temperature. In particular, S3 and S4 form well‐defined, flake‐like architectures oriented perpendicular to the substrate, with lateral flake dimensions and porosity both increasing at higher substrate temperatures, likely due to shadowing effects during growth. Such porous architectures are expected to hinder carrier transport by introducing additional scattering centers.</p><p>Elemental analysis of Samples <xref rid="smll72287-supinfo-0001" ref-type="">S1–S4</xref> (Table <xref rid="smll72287-tbl-0001" ref-type="table">1</xref>) highlights S2's compositional advantages. It exhibits the most favorable stoichiometry for thermoelectric performance, with a well‐balanced distribution of Te (58.11 at.%), Sb (30.52 at.%), and Bi (10.02 at.%), accompanied by trace amounts of W (0.91 at.%) and minimal Se (0.43 at.%). These values closely correspond to the nominal composition of Bi<sub>0</sub>.<sub>5</sub>Sb<sub>1</sub>.<sub>5</sub>Te<sub>3</sub> with a minor WSe<sub>2</sub> fraction, reflecting improved dopant control and compositional uniformity relative to the other samples. This optimized composition likely underpins S2's enhanced microstructural stability, which in turn is expected to contribute to its superior thermoelectric properties. To further elucidate these correlations and probe the defect landscape at the atomic scale, a comprehensive STEM investigation of S2 is performed.</p><table-wrap position="float" id="smll72287-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Energy‐dispersive X‐ray spectroscopy results of BST/WSe<sub>2</sub> thin films deposited at different substrate temperatures (S1–S4).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Element</th><th align="center" rowspan="1" colspan="1">S1 (at. %)</th><th align="center" rowspan="1" colspan="1">S2 (at. %)</th><th align="center" rowspan="1" colspan="1">S3 (at. %)</th><th align="center" rowspan="1" colspan="1">S4 (at. %)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Bi M</td><td align="center" rowspan="1" colspan="1">8.27</td><td align="center" rowspan="1" colspan="1">10.02</td><td align="center" rowspan="1" colspan="1">10.06</td><td align="center" rowspan="1" colspan="1">9.36</td></tr><tr><td align="left" rowspan="1" colspan="1">Sb L</td><td align="center" rowspan="1" colspan="1">25.08</td><td align="center" rowspan="1" colspan="1">30.52</td><td align="center" rowspan="1" colspan="1">29.37</td><td align="center" rowspan="1" colspan="1">30.84</td></tr><tr><td align="left" rowspan="1" colspan="1">Te L</td><td align="center" rowspan="1" colspan="1">60.73</td><td align="center" rowspan="1" colspan="1">58.11</td><td align="center" rowspan="1" colspan="1">53.8</td><td align="center" rowspan="1" colspan="1">54.9</td></tr><tr><td align="left" rowspan="1" colspan="1">W M</td><td align="center" rowspan="1" colspan="1">2.45</td><td align="center" rowspan="1" colspan="1">0.91</td><td align="center" rowspan="1" colspan="1">4.03</td><td align="center" rowspan="1" colspan="1">2.24</td></tr><tr><td align="left" rowspan="1" colspan="1">Se L</td><td align="center" rowspan="1" colspan="1">3.47</td><td align="center" rowspan="1" colspan="1">0.43</td><td align="center" rowspan="1" colspan="1">2.74</td><td align="center" rowspan="1" colspan="1">2.67</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="smll72287-sec-0040"><label>2.2</label><title>Structural Analysis Using Transmission Electron Microscopy</title><p>High‐resolution Aberration‐Corrected Scanning Transmission Electron Microscopy (Cs‐STEM) imaging of the pure BST region (Figure <xref rid="smll72287-fig-0003" ref-type="fig">3a</xref>) reveals well‐defined QLs. The corresponding fast Fourier transform (FFT) from the boxed area confirms the crystalline nature of BST through distinct diffraction spots, and the inverse FFT (IFFT) reconstruction (Figure <xref rid="smll72287-fig-0003" ref-type="fig">3b</xref>) enhances visualization of periodic QLs and vdW gaps. Statistical analysis across multiple regions (Figure <xref rid="smll72287-fig-0003" ref-type="fig">3c,d</xref>) reveals QL thicknesses ranging from 6.9 to 10.9 Å, predominantly clustering between 9.7 and 10.3 Å (mean: 9.54 Å; median: 9.97 Å). The vdW gaps exhibit a mean of 1.06 Å and a median of 0.94 Å, reflecting contractions of ∼59%, relative to bulk Bi<sub>2</sub>Te<sub>3</sub> (2.582 Å) [<xref rid="smll72287-bib-0049" ref-type="bibr">49</xref>], and of ∼65%–75% relative to Sb<sub>2</sub>Te<sub>3</sub> (∼3.0 Å) [<xref rid="smll72287-bib-0050" ref-type="bibr">50</xref>]; (3.71 Å) [<xref rid="smll72287-bib-0027" ref-type="bibr">27</xref>]. These contractions contribute to the variation in QL thickness, suggesting a structural compensation mechanism that accommodates local strain.</p><fig position="float" fig-type="FIGURE" id="smll72287-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Structural and statistical analysis of the BST phase. (a) Cs‐STEM image revealing the layered structure of the BST matrix. (b) The IFFT image emphasizes the QLs and vdW gaps within the BST phase. (c) Histogram of QL thicknesses, with a mean of 9.54 Å and a median of 9.97 Å. (d) Histogram of vdW gap widths, exhibiting a mean of 1.06 Å and a median of 0.94 Å. (e) Correlation plot illustrating a strong inverse relationship between QL thickness and vdW gap, with a linear fit (<italic toggle="yes">y</italic> = −0.35x + 5.79; <italic toggle="yes">R</italic>
+<sup>2</sup> = 0.9316; <italic toggle="yes">r</italic> = −0.957).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="SMLL-22-e11503-g004.jpg"><?image-name SMLL-22-e11503-g004.jpg?><?image-size 56837?><?image-md5 0cf82d2bc31603fcf8baeaa8f03e56f2?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 444?><?image-original-width 820?><?image-scaled-height 296?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/93e4/12954368/0cf82d2bc316/SMLL-22-e11503-g004.jpg?><?thumb-name SMLL-22-e11503-g004.gif?><?thumb-size 8114?><?thumb-md5 df347f6417b4f29e03e125549cadc89e?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 147?><?thumb-cloudpmc-urn urn:cdn:blobs/93e4/12954368/df347f6417b4/SMLL-22-e11503-g004.gif?></graphic></fig><p>In addition, a lateral gradient in vdW gap width is observed along the in‐plane direction (as indicated by the arrow), with out‐of‐plane gaps being wider at one end and gradually narrowing toward the opposite side. This trend reflects a spatial variation in <italic toggle="yes">c</italic>‐axis contraction, as suggested by lattice parameter analysis, likely driven by in‐plane strain relaxation. The measured vdW gaps are narrower than the atomic diameter of W (∼2.7 Å), making static intercalation geometrically unfavorable. Consistent with this, and unlike our earlier study at 0.5 Torr [<xref rid="smll72287-bib-0044" ref-type="bibr">44</xref>], where W diffusion into vdW gaps was evident, no such incorporation is detected at the lower pressure of 0.1 Torr, suggesting that reduced interlayer spacing and deposition pressure jointly suppress W intercalation. While XRD patterns show minor reflections from elemental W and faint WSe<sub>2</sub> signatures, Cs‐STEM and SEM‐EDS reveal no discrete W‐rich phases but do confirm localized WSe<sub>2</sub> domains. This apparent discrepancy is attributed to the nanoscale, spatially heterogeneous distribution and extremely low volume fraction (&lt;∼1%) of these phases, which are detectable in bulk‐averaged XRD. Moreover, localized reductions in QL thickness and vdW gap width, accompanied by subtle contrast variations, may indicate the presence of Te vacancies; as Te atoms occupy the outer layers of each QL, their absence could lead to compaction along the <italic toggle="yes">c</italic>‐axis. While direct confirmation requires chemical analysis, the structural signatures observed here are consistent with partial Te deficiency.</p><p>As shown in Figure <xref rid="smll72287-fig-0003" ref-type="fig">3e</xref>, the measured QL thickness and vdW gap width exhibit a strong inverse correlation (Pearson correlation coefficient [<xref rid="smll72287-bib-0051" ref-type="bibr">51</xref>]: <italic toggle="yes">r</italic> = –0.957; <italic toggle="yes">R</italic>
+<sup>2</sup> = 0.916), indicating that most of the apparent variation in vdW gap width is accommodated by subtle adjustments in QL thickness, despite the latter being generally considered structurally rigid. This compensatory response suggests that the more flexible vdW gaps primarily accommodate strain, preserving the overall structural coherence [<xref rid="smll72287-bib-0052" ref-type="bibr">52</xref>]. These TEM‐based observations are corroborated by XRD analysis, which reveals lattice compression across all samples. Overall, these findings highlight the structural adaptability of layered thermoelectric heterostructures and the critical role of interlayer modulation in accommodating mechanical and compositional perturbations.</p><p>Figure <xref rid="smll72287-fig-0004" ref-type="fig">4a</xref> presents a high‐resolution Cs‐STEM image of the WSe<sub>2</sub> phase, showing densely packed atomic planes with interplanar spacings of ∼2.46, 1.78, and 1.77 Å. These spacings are consistent with characteristic WSe<sub>2</sub> lattice planes and confirm its structural identity; the corresponding FFT from Box a1 is shown in Figure <xref rid="smll72287-fig-0004" ref-type="fig">4d‐(a1)</xref>.</p><fig position="float" fig-type="FIGURE" id="smll72287-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Cs‐STEM micrographs and corresponding diffraction patterns illustrating interfacial structures within the heterostructure. (a) High‐resolution image of the WSe<sub>2</sub> phase, showing well‐resolved lattice fringes and corresponding interplanar spacings. (b) Image highlighting the pristine BST region and the interface with the adjacent mixed‐phase zone, with lattice spacings identified. (c) Interface between the mixed‐phase region and a highly distorted domain, exhibiting pronounced lattice distortion. (d) FFT patterns corresponding to areas a1, b1, b2, and c1, highlighting differences in crystallographic orientations and periodicities. (e–f) IFFT images derived from the FFTs of selected regions, revealing local lattice modulations and dislocations. (g) Schematic representation of possible atomic stacking configurations (AB, AA, and BA) within the Se–W–Se tri‐layer structure of WSe<sub>2</sub>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="SMLL-22-e11503-g003.jpg"><?image-name SMLL-22-e11503-g003.jpg?><?image-size 84169?><?image-md5 605679103ed1cea9d1e9a29ed3ebe7fc?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 492?><?image-original-width 820?><?image-scaled-height 328?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/93e4/12954368/605679103ed1/SMLL-22-e11503-g003.jpg?><?thumb-name SMLL-22-e11503-g003.gif?><?thumb-size 9621?><?thumb-md5 94c100beebcaa522178f0c57c1b022ab?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 133?><?thumb-cloudpmc-urn urn:cdn:blobs/93e4/12954368/94c100beebca/SMLL-22-e11503-g003.gif?></graphic></fig><p>Figure <xref rid="smll72287-fig-0004" ref-type="fig">4b,c</xref> further highlights two distinct interface types within the heterostructure. In Figure <xref rid="smll72287-fig-0004" ref-type="fig">4b</xref>, a sharp boundary separates a pure BST region from a mixed‐phase zone containing interspersed BST and WSe<sub>2</sub> subdomains without sharply defined phase boundaries. The BST region (Box b1) displays (006) lattice fringes, as corroborated by the FFT in Figure <xref rid="smll72287-fig-0004" ref-type="fig">4d‐(b1)</xref>. In the adjacent mixed region, moiré fringes arise from the superposition of the (014) and (103) planes of WSe<sub>2</sub> subdomains embedded within the BST matrix, producing the characteristic four‐lobed diffraction pattern in Figure <xref rid="smll72287-fig-0004" ref-type="fig">4d‐(b2)</xref>.</p><p>The periodic array of bright spots in Figure <xref rid="smll72287-fig-0004" ref-type="fig">4e</xref>, arranged in a square or rectangular lattice, corresponds to a localized moiré pattern originating from the interference between the nearly orthogonal WSe<sub>2</sub> lattice planes (014) and (103). This contrast arises primarily from an interplanar spacing mismatch of 3.04 and 3.26 Å, respectively, rather than rotational misorientation, as confirmed by the absence of angular displacement in the FFT. These moiré features are highly localized, extending only ∼5–7 nm, which is substantially shorter than the intrinsic moiré periodicity typically reported for WSe<sub>2</sub> systems [<xref rid="smll72287-bib-0052" ref-type="bibr">52</xref>, <xref rid="smll72287-bib-0053" ref-type="bibr">53</xref>]. Such short‐range modulation indicates that local lattice mismatch, rather than long‐range twist, governs the observed pattern. Analysis of additional WSe<sub>2</sub> planes (2.46 Å vs 1.77 Å) reveals a larger mismatch of 28%–39%, which further supports that the interface accommodates strain through localized registry and semicoherent coupling instead of forming extended coherent moiré superlattices.</p><p>The presence of moiré fringes and subtle contrast variations implies partial atomic reconstruction within the mixed‐phase region. Local lattice strain likely facilitates the formation of energetically favorable stacking configurations, such as AB‐ or BA‐like domains (Figure <xref rid="smll72287-fig-0004" ref-type="fig">4g</xref>), consistent with prior reports [<xref rid="smll72287-bib-0054" ref-type="bibr">54</xref>]. Unlike ideal twisted bilayer systems, the domain boundaries are not sharply defined, and reconstruction is most evident within the mixed‐phase region, with limited contributions in interfacial zones, where more diffuse structural modulations are observed. Figure <xref rid="smll72287-fig-0004" ref-type="fig">4c</xref> additionally presents the interface between the mixed region and a highly distorted domain. The FFT of Box C1 (Figure <xref rid="smll72287-fig-0004" ref-type="fig">4d‐(c1)</xref>) and its corresponding IFFT (Figure <xref rid="smll72287-fig-0004" ref-type="fig">4f</xref>) reveal pronounced lattice distortions, edge dislocations, and disrupted periodicity, indicative of localized strain caused by structural mismatch or interfacial stress.</p><p>These TEM observations quantitatively demonstrate that non‐epitaxial PLD growth produces semicoherent vdW‐coupled interfaces with localized moiré patterns. Defects such as vacancies, edge dislocations, and isolated W atoms are distributed at the interface and within the BST matrix, providing a structural basis for the enhanced power factor and thermoelectric performance observed experimentally.</p></sec><sec id="smll72287-sec-0050"><label>2.3</label><title>Transport Properties</title><p>Figure <xref rid="smll72287-fig-0005" ref-type="fig">5</xref> presents the temperature‐dependent electrical transport behavior of the BST/WSe<sub>2</sub> heterostructures (S1–S4), highlighting the variations in electrical conductivity and Seebeck coefficient arising from differences in carrier generation, interfacial effects, and secondary phase contributions. BST/WSe<sub>2</sub> heterostructures exhibit pronounced temperature‐driven electrical conductivity enhancements across all samples (Figure <xref rid="smll72287-fig-0005" ref-type="fig">5a</xref>), with S3 attaining the highest values and S2 closely following. This enhancement arises primarily from thermally activated carrier generation (Figure <xref rid="smll72287-fig-0005" ref-type="fig">5b</xref>) that surpasses phonon and charge scattering losses (Figure <xref rid="smll72287-fig-0005" ref-type="fig">5c</xref>), whereas S1 and S4 remain limited by lower carrier concentrations. Positive Seebeck coefficients confirm p‐type transport, with S2 achieving &gt;430 µV K<sup>−1</sup> over 310–440 K (Figure <xref rid="smll72287-fig-0005" ref-type="fig">5d</xref>) due to robust interfacial energy filtering, followed by a high‐temperature drop attributed to bipolar conduction. S3 exhibits a steady thermopower increase; however, its slightly lower performance relative to S2, along with a more pronounced peak, may partly result from WO<sub>3</sub> phases that modify carrier scattering [<xref rid="smll72287-bib-0055" ref-type="bibr">55</xref>]. A similar WO<sub>3</sub> contribution in S1 likely explains its weaker and earlier Seebeck peak, whereas S4, lacking WO<sub>3</sub>, exhibits a peak at ∼335 K, indicating that intrinsic interface effects can also induce temperature‐specific enhancements.</p><fig position="float" fig-type="FIGURE" id="smll72287-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Temperature‐dependent transport properties of BST/WSe<sub>2</sub> heterostructures: (a) electrical conductivity, (b) carrier concentration, (c) mobility, (d) Seebeck coefficient, (e) effective mass, and (f) power factor. Data show the comparative performance of S1–S4, with S2 exhibiting the highest S and PF over a broad temperature range. The measurement reproducibility and corresponding error bars are provided in the Supporting Information (Figures <xref rid="smll72287-supinfo-0001" ref-type="">S1</xref> and <xref rid="smll72287-supinfo-0001" ref-type="">S2</xref>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="SMLL-22-e11503-g005.jpg"><?image-name SMLL-22-e11503-g005.jpg?><?image-size 73716?><?image-md5 8d82cf3c5d42111220226721999052e9?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 451?><?image-original-width 820?><?image-scaled-height 300?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/93e4/12954368/8d82cf3c5d42/SMLL-22-e11503-g005.jpg?><?thumb-name SMLL-22-e11503-g005.gif?><?thumb-size 7662?><?thumb-md5 80dcf9b0796b85eefe8f8410405c0cb8?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 145?><?thumb-cloudpmc-urn urn:cdn:blobs/93e4/12954368/80dcf9b0796b/SMLL-22-e11503-g005.gif?></graphic></fig><p>While elevated substrate temperatures promote Te volatility and vacancy formation, these effects alone cannot fully account for the observed carrier distributions, particularly the low n in S4. Compositional effects, specifically WSe<sub>2</sub> incorporation, further modulate transport. Cs‐STEM reveals non‐uniform WSe<sub>2</sub> domains (∼65 nm) embedded in the BST matrix, likely exceeding the threshold for local n‐type behavior [<xref rid="smll72287-bib-0040" ref-type="bibr">40</xref>]. These domains form internal p–n junction‐like regions that locally adjust carrier concentration, facilitate electronic compensation, and enhance interfacial energy filtering, thereby contributing to the superior thermoelectric response of S2 and S3, including enhanced Seebeck coefficients.</p><p>Effective mass analysis indicates substantial band flattening in S2 (1.36 to 1.61 m<sub>0</sub>) and S3 (0.79 to 1.24 m<sub>0</sub>) (Figure <xref rid="smll72287-fig-0005" ref-type="fig">5e</xref>), which can be directly linked to interfacial strain and moiré‐induced band reconstruction. High‐resolution Cs‐STEM reveals short‐range moiré patterns, lattice distortions, and vacancy clusters, which generate nanoscale potential fluctuations and local band offsets. Such structural features act as selective scattering centers for low‐energy carriers, thereby intensifying interfacial energy‐filtering effects and enabling the unusually high thermopower observed in the heterostructures [<xref rid="smll72287-bib-0056" ref-type="bibr">56</xref>].</p><p>These structural and compositional features underpin the enhanced Seebeck coefficients and nearly constant power factor of S2 (&gt;50 µW cm<sup>−1</sup> K<sup>−2</sup>) and S3 (∼45 µW cm<sup>−1</sup> K<sup>−2</sup>). At the same time, S1 and S4 remain below 8 µW cm<sup>−1</sup> K<sup>−2</sup> due to weaker interfacial transport and bulk‐limited conduction (Figure <xref rid="smll72287-fig-0005" ref-type="fig">5f</xref>). The results highlight that optimal thermoelectric performance in BST/WSe<sub>2</sub> heterostructures arises from deliberate control of microstructure, interface quality, strain, and compositional heterogeneity, which collectively balance carrier concentration, mobility, and energy filtering. Notably, the PF of S2 surpasses the 43.6 µW cm<sup>−1</sup> K<sup>−2</sup> reported for Cu<sub>2</sub>GeSe<sub>3</sub>/Se‐doped Bi<sub>0</sub>.<sub>5</sub>Sb<sub>1</sub>.<sub>5</sub>Te<sub>3</sub> [<xref rid="smll72287-bib-0057" ref-type="bibr">57</xref>] and approaches the ∼49 µW cm<sup>−1</sup> K<sup>−2</sup> achieved in layered Bi<sub>0</sub>.<sub>4</sub>Sb<sub>1</sub>.<sub>6</sub>Te<sub>3</sub> via intralayer vdW engineering [<xref rid="smll72287-bib-0058" ref-type="bibr">58</xref>], while WSe<sub>2</sub>‐doped Bi<sub>0</sub>.<sub>48</sub>Sb<sub>1</sub>.<sub>52</sub>Te<sub>3</sub> and liquid‐Te‐assisted planar Bi<sub>2</sub>Te<sub>3</sub> films also show comparable PF through carrier‐concentration optimization and interface‐mediated scattering [<xref rid="smll72287-bib-0041" ref-type="bibr">41</xref>, <xref rid="smll72287-bib-0059" ref-type="bibr">59</xref>]. These results demonstrate that interfacial strain, moiré reconstruction, and compositional design in BST/WSe<sub>2</sub> films can yield high power factors without the extrinsic dopants, highlighting the pivotal role of interface engineering in layered thermoelectric systems.</p><p>Figure <xref rid="smll72287-fig-0006" ref-type="fig">6</xref> schematically illustrates the charge‐carrier dynamics in BST/WSe<sub>2</sub> heterostructures. Holes primarily originate from BST and electrons from WSe<sub>2</sub>; at the interface, partial compensation optimizes net hole concentration for balanced transport. Carriers traverse two key interfaces: (i) BST–mixed region, where band offsets preferentially scatter low‐energy holes, enhancing average carrier energy, and (ii) mixed region–distorted WSe<sub>2</sub> domain, where structural strain induces incoherent scattering that selectively filters carriers without severely reducing mobility. This hierarchical energy‐filtering landscape underpins the high Seebeck coefficient and moderate conductivity observed in S2, consistent with studies on oxide inclusions and graphene‐modified Bi–Sb–Te interfaces [<xref rid="smll72287-bib-0060" ref-type="bibr">60</xref>, <xref rid="smll72287-bib-0061" ref-type="bibr">61</xref>].</p><fig position="float" fig-type="FIGURE" id="smll72287-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Schematic illustration of charge optimization and its role in balancing electrical conductivity and the Seebeck coefficient to achieve a higher power factor in a BST/WSe<sub>2</sub> heterostructure. Holes from p‐type BST and electrons from n‐type WSe<sub>2</sub> converge at an interfacial region, where carrier balancing leads to an optimized net carrier concentration. This optimized concentration contributes to electrical conductivity and facilitates energy filtering at the interface. The horizontal arrows preceding the zigzag regions represent the directional flow of charge carriers encountering an interface‐modulated region, which acts analogously to a gate, influencing scattering or filtering behavior. The adjacent potential barrier symbolizes the energy filtering mechanism, which selectively allows high‐energy carriers to dominate transport, thereby enhancing the Seebeck coefficient. Both σ and the improved S contribute to the overall enhancement of the PF.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="SMLL-22-e11503-g006.jpg"><?image-name SMLL-22-e11503-g006.jpg?><?image-size 26807?><?image-md5 77c5e1ae15bc6dc6d6310db3a2e9a45b?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 204?><?image-original-width 820?><?image-scaled-height 136?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/93e4/12954368/77c5e1ae15bc/SMLL-22-e11503-g006.jpg?><?thumb-name SMLL-22-e11503-g006.gif?><?thumb-size 6655?><?thumb-md5 98b0cfc1296921f894c0ad56d32d3ec5?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 50?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/93e4/12954368/98b0cfc12969/SMLL-22-e11503-g006.gif?></graphic></fig></sec></sec><sec id="smll72287-sec-0060"><label>3</label><title>Conclusions</title><p>Comprehensive structural and compositional analyses using XRD, SEM‐EDS, and Cs‐STEM reveal that BST/WSe<sub>2</sub> thin films possess well‐defined BST quintuple layers with contracted vdW gaps, lateral gradients in interlayer spacing, and semicoherent interfaces. Cs‐STEM further identifies localized WSe<sub>2</sub> domains, moiré patterns, lattice distortions, and potential Te vacancies, reflecting nanoscale structural reconstruction and strain accommodation. SEM‐EDS confirms the heterogeneous spatial distribution of minor WSe<sub>2</sub> phases, while XRD captures bulk lattice compression and minor W reflections. Electrical transport measurements demonstrate that interfacial engineering and compositional heterogeneity effectively optimize carrier concentration and energy‐filtering effects, yielding p‐type conduction with Seebeck coefficients exceeding 430 µV K<sup>−1</sup> (S2) and a power factor of up to 50 µW cm<sup>−1</sup> K<sup>−2</sup>. These results establish a direct correlation between nanoscale structural features and macroscopic thermoelectric performance, highlighting that precise control of interlayer spacing, interface quality, and secondary‐phase distribution can substantially enhance thermoelectric efficiency.</p></sec><sec id="smll72287-sec-0070"><label>4</label><title>Experimental Section</title><p>Composite thin films were deposited on (<italic toggle="yes">001</italic>) SiO<sub>2</sub>/Si substrates via dual‐beam PLD. High‐purity BST (99.99%) and WSe<sub>2</sub> (99.80%) powders were pressed into disc‐shaped targets. Ablation was performed in an Ar atmosphere at base pressure 2×10<sup>−</sup>
+<sup>5</sup> Torr and a deposition pressure of 0.1 Torr, using a Q‐switched Nd: YAG laser (355 nm wavelength, 10 Hz repetition rate, 5 ns pulse duration, and ∼ fluence 8.84 J cm<sup>−2</sup>) with beam splitting set to 30% reflected and 70% transmitted. The primary BST target was ablated continuously for 55 min, while the secondary WSe<sub>2</sub> target was ablated periodically in 5 min intervals (except at the first and last 5 min) to control WSe<sub>2</sub> incorporation, thereby facilitating precise heterostructure growth.</p><p>Surface morphology and composition were analyzed using field‐emission scanning electron microscopy (FESEM, JEOL JSM‐7800F) coupled with energy‐dispersive X‐ray spectroscopy (EDS, OXFORD MAX150). Phase identification and crystal structure were analyzed using X‐ray diffraction (XRD, Bruker AXS D8 Discover) with Cu Kα radiation (<italic toggle="yes">λ</italic> = 1.54 Å). Cross‐sectional specimens for spherical aberration‐corrected scanning transmission electron microscopy (Cs‐STEM) were prepared using a focused ion beam system (FIB; Hitachi NX2000). High‐resolution imaging was performed on a Cs‐corrected TEM (STEM023300). In‐plane thermoelectric transport properties, including electrical conductivity and Seebeck coefficient, were measured using a LINSEIS L79 HCS 1 system under a 0.7 T magnetic field over the temperature range 300–475 K.</p></sec><sec id="smll72287-sec-0080"><title>Author Contributions</title><p>K.G. designed the experiments, deposited the films, carried out structural and transport characterizations, performed calculations, and drafted the manuscript. Y.L.W. and Y.T.W. contributed to data curation, project administration, and manuscript editing. C.H.C. supervised the project, contributed to experimental design, edited the manuscript, and secured funding. All authors reviewed and approved the final version of the manuscript.</p></sec><sec sec-type="COI-statement" id="smll72287-sec-0100"><title>Conflicts of Interest</title><p>There are no conflicts of interest to declare.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="smll72287-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="smll72287-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information File 1</bold>: smll72287‐sup‐0001‐SuppMat.docx</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="SMLL-22-e11503-s001.docx" position="float" orientation="portrait"><?suppdata-name SMLL-22-e11503-s001.docx?><?suppdata-size 244135?><?suppdata-md5 0c9bd7c2c01ea7d414fe3fec699d6351?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.wordprocessingml.document?><?suppdata-cloudpmc-urn urn:app:93e4/12954368/0c9bd7c2c01e/SMLL-22-e11503-s001.docx?></media></supplementary-material></sec></body><back><ack id="smll72287-sec-0090"><title>Acknowledgements</title><p>The authors acknowledge the financial support from Taiwan's National Science and Technology Council (NSTC) under Grant Nos. 111‐2221‐E‐A49‐116‐MY2 and 113‐2221‐E‐A49‐026‐MY2.</p></ack><sec sec-type="data-availability" id="smll72287-sec-0120"><title>Data Availability Statement</title><p>The datasets generated and/or analyzed during the current study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="smll72287-bibl-0001"><title>References</title><ref id="smll72287-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="smll72287-cite-0001">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Pang</surname>
+</string-name>, et al., “<article-title>Robust Homogeneous Segmented Power Generator Driven by Sb<sub>2</sub>Te<sub>3</sub> ‐Based Thermoelectrics</article-title>,” <source>Advanced Materials</source>
+<volume>37</volume> (<year>2025</year>): <elocation-id>2503128</elocation-id>, <pub-id pub-id-type="doi">10.1002/adma.202503128</pub-id>.<pub-id pub-id-type="pmid">40177872</pub-id></mixed-citation></ref><ref id="smll72287-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="smll72287-cite-0002">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Advances in Bismuth‐Telluride‐Based Thermoelectric Devices: Progress and Challenges</article-title>,” <source>eScience</source>
+<volume>3</volume> (<year>2023</year>): <elocation-id>100122</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.esci.2023.100122</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="smll72287-cite-0003">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, “<article-title>A Comprehensive Review on Bi2Te3‐Based Thin Films: Thermoelectrics and Beyond</article-title>,” <source>Interdisciplinary Materials</source>
+<volume>1</volume>, no. <issue>1</issue> (<year>2022</year>): <fpage>88</fpage>–<lpage>115</lpage>, <pub-id pub-id-type="doi">10.1002/idm2.12009</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="smll72287-cite-0004">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐D.</given-names>
+<surname>Liu</surname>
+</string-name>, et al., “<article-title>Enabling Ultra‐flexible Inorganic Thin‐Film‐Based Thermoelectric Devices by Introducing Nanoscale Titanium Layers</article-title>,” <source>Nature Communications</source>
+<volume>16</volume> (<year>2025</year>): <fpage>633</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-025-56015-5</pub-id>.<pub-id pub-id-type="pmcid">PMC11730660</pub-id><pub-id pub-id-type="pmid">39805848</pub-id></mixed-citation></ref><ref id="smll72287-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="smll72287-cite-0005">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Cui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Unexpected 18‐Fold Overlapped Feathery Fermi Pockets in Typical Thermoelectric Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>
+</article-title>,” <source>Physical Review Letters</source>
+<volume>134</volume> (<year>2025</year>): <elocation-id>086401</elocation-id>, <pub-id pub-id-type="doi">10.1103/PhysRevLett.134.086401</pub-id>.<pub-id pub-id-type="pmid">40085913</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="smll72287-cite-0006">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nozariasbmarz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Poudel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. B.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Priya</surname>
+</string-name>, “<article-title>Bismuth Telluride Thermoelectrics With 8% Module Efficiency for Waste Heat Recovery Application</article-title>,” <source>Iscience</source>
+<volume>23</volume> (<year>2020</year>): <elocation-id>101340</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.isci.2020.101340</pub-id>.<pub-id pub-id-type="pmid">32688286</pub-id>
+<pub-id pub-id-type="pmcid">PMC7369584</pub-id></mixed-citation></ref><ref id="smll72287-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="smll72287-cite-0007">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ballard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hubbard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐J.</given-names>
+<surname>Jung</surname>
+</string-name>, et al., “<article-title>Nano‐Engineered Thin‐Film Thermoelectric Materials Enable Practical Solid‐State Refrigeration</article-title>,” <source>Nature Communications</source>
+<volume>16</volume> (<year>2025</year>): <fpage>4421</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-025-59698-y</pub-id>.<pub-id pub-id-type="pmcid">PMC12095565</pub-id><pub-id pub-id-type="pmid">40399263</pub-id></mixed-citation></ref><ref id="smll72287-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="smll72287-cite-0008">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>High‐Performance Planar Thin‐film Thermoelectric Cooler Based on Sputtered Nanocrystalline Bi<sub>2</sub>Te<sub>3</sub>/Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> Thin Films for On‐Chip Cooling</article-title>,” <source>ACS Applied Materials and Interfaces</source>
+<volume>17</volume> (<year>2025</year>): <fpage>17008</fpage>–<lpage>17017</lpage>, <pub-id pub-id-type="doi">10.1021/acsami.4c19653</pub-id>.<pub-id pub-id-type="pmid">40045166</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="smll72287-cite-0009">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>, et al., “<article-title>Flexible Thermoelectric BiSbTe/Carbon Paper/BiSbTe Sandwiches for Bimode Temperature‐Pressure Sensors</article-title>,” <source>Advanced Functional Materials</source>
+<volume>35</volume> (<year>2025</year>): <elocation-id>2414660</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202414660</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="smll72287-cite-0010">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shakouri</surname>
+</string-name>, “<article-title>Recent Developments in Semiconductor Thermoelectric Physics and Materials</article-title>,” <source>Annual Review of Materials Research</source>
+<volume>41</volume> (<year>2011</year>): <fpage>399</fpage>.</mixed-citation></ref><ref id="smll72287-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="smll72287-cite-0011">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cornett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Haidar</surname>
+</string-name>, et al., “<article-title>Fabrication and Characterization of Bi<sub>2</sub>Te<sub>3</sub>‐Based Chip‐Scale Thermoelectric Energy Harvesting Devices</article-title>,” <source>Journal of Electronic Materials</source>
+<volume>46</volume> (<year>2017</year>): <fpage>2844</fpage>–<lpage>2846</lpage>, <pub-id pub-id-type="doi">10.1007/s11664-016-4992-5</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="smll72287-cite-0012">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Guo</surname>
+</string-name>, et al., “<article-title>2D TMD‐Based Lateral Heterostructures: Preparation, Property, and Application</article-title>,” <source>Advanced Functional Materials</source>
+<volume>35</volume> (<year>2025</year>): <elocation-id>2500876</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202500876</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="smll72287-cite-0013">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Enhancing Thermoelectric Performance and Flexibility of Sb<sub>2</sub>Te<sub>3</sub> Thin Films Through MAPbI<sub>3</sub>‐Induced Crystallographic Orientation Modulations and Interfacial Doping</article-title>,” <source>Advanced Functional Materials</source>
+<volume>35</volume> (<year>2025</year>): <elocation-id>2505424</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202505424</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="smll72287-cite-0014">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Robust (Bi,Sb)<sub>2</sub>Te<sub>3</sub> Thermoelectrics Due to Engineered Ion Confinement and Microstructure for Advancing Thermoelectric Power Generators</article-title>,” <source>Advanced Functional Materials</source>
+<volume>35</volume> (<year>2025</year>): <elocation-id>2502535</elocation-id>, <pub-id pub-id-type="doi">10.1002/adfm.202502535</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="smll72287-cite-0015">
+<string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cherniushok</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Parashchuk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Snyder</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. T.</given-names>
+<surname>Wojciechowski</surname>
+</string-name>, “<article-title>Discovery of a New Cu‐Based Chalcogenide With High zT Near Room Temperature: Low‐Cost Alternative for the Bi<sub>2</sub>Te<sub>3</sub>‐Based Thermoelectrics</article-title>,” <source>Advanced Materials</source>
+<volume>37</volume> (<year>2025</year>): <elocation-id>2420556</elocation-id>, <pub-id pub-id-type="doi">10.1002/adma.202420556</pub-id>.<pub-id pub-id-type="pmid">40116527</pub-id>
+<pub-id pub-id-type="pmcid">PMC12051737</pub-id></mixed-citation></ref><ref id="smll72287-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="smll72287-cite-0016">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Pang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Leveraging the Cu<sub>2</sub>SnTe<sub>3</sub> Additive for an Improved Thermoelectric Figure of Merit and Module Efficiency in Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>‐Based Composites</article-title>,” <source>Journal of Materials Chemistry A</source>
+<volume>12</volume> (<year>2024</year>): <fpage>8785</fpage>–<lpage>8795</lpage>, <pub-id pub-id-type="doi">10.1039/D4TA00552J</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="smll72287-cite-0017">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kim</surname>
+</string-name>, et al., “<article-title>Control of Thermoelectric Properties Through the Addition of Ag in the Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>Alloy</article-title>,” <source>Electronic Materials Letters</source>
+<volume>6</volume> (<year>2010</year>): <fpage>201</fpage>–<lpage>207</lpage>, <pub-id pub-id-type="doi">10.3365/eml.2010.12.201</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="smll72287-cite-0018">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Huang</surname>
+</string-name>, et al., “<article-title>High Thermoelectric Performance in Ag‐Doped Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> Nanocomposites Synthesized via Low‐Temperature Liquid Phase Sintering</article-title>,” <source>Materials Today Energy</source>
+<volume>46</volume> (<year>2024</year>): <elocation-id>101717</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.mtener.2024.101717</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="smll72287-cite-0019">
+<string-name name-style="western">
+<given-names>S.‐T.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.‐I.</given-names>
+<surname>Park</surname>
+</string-name>, et al., “<article-title>Enhanced Thermoelectric Composite Performance From Mesoporous Carbon Additives in a Commercial Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> Matrix</article-title>,” <source>Journal of Materials Science and Technology</source>
+<volume>94</volume> (<year>2021</year>): <fpage>175</fpage>–<lpage>182</lpage>, <pub-id pub-id-type="doi">10.1016/j.jmst.2021.02.072</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="smll72287-cite-0020">
+<string-name name-style="western">
+<given-names>Y.‐L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Giri</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Periodic DLC Interlayer‐Functionalized Bi–Sb–Te‐Based Nanostructures: A Novel Concept for Building Heterogenized Superarchitectures With Enhanced Thermoelectric Performance</article-title>,” <source>ACS Applied Materials and Interfaces</source>
+<volume>14</volume> (<year>2022</year>): <fpage>9307</fpage>–<lpage>9317</lpage>, <pub-id pub-id-type="doi">10.1021/acsami.1c23206</pub-id>.<pub-id pub-id-type="pmid">35148074</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="smll72287-cite-0021">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ghorannevis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chu</surname>
+</string-name>, et al., “<article-title>Evolution of Electronic Structure in Atomically Thin Sheets of WS<sub>2</sub> and WSe<sub>2</sub>
+</article-title>,” <source>ACS Nano</source>
+<volume>7</volume> (<year>2013</year>): <fpage>791</fpage>.<pub-id pub-id-type="pmid">23256505</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/nn305275h</pub-id></mixed-citation></ref><ref id="smll72287-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="smll72287-cite-0022">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mansoor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jabar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S. A.</given-names>
+<surname>Shah</surname>
+</string-name>, et al., “<article-title>Introducing Atomistic Dynamics at van der Waals Surfaces for Enhancing the Thermoelectric Performance of Layered Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3</sub>
+</article-title>,” <source>Energy and Environmental Science</source>
+<volume>18</volume> (<year>2025</year>): <fpage>2485</fpage>–<lpage>2498</lpage>, <pub-id pub-id-type="doi">10.1039/D4EE04930F</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="smll72287-cite-0023">
+<string-name name-style="western">
+<given-names>T.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Laser Co‐Ablation of Bismuth Antimony Telluride and Diamond‐Like Carbon Nanocomposites for Enhanced Thermoelectric Performance</article-title>,” <source>Journal of Materials Chemistry A</source>
+<volume>6</volume> (<year>2018</year>): <fpage>982</fpage>–<lpage>990</lpage>, <pub-id pub-id-type="doi">10.1039/C7TA08701B</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="smll72287-cite-0024">
+<string-name name-style="western">
+<given-names>Y.‐H.</given-names>
+<surname>Pai</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Long‐term Can‐Sealing Protection: A Stable Black Phosphorus Nanoassembly Achieved Through Heterogeneous Hydrophobic Functionalization</article-title>,” <source>Nanoscale</source>
+<volume>13</volume> (<year>2021</year>): <fpage>763</fpage>–<lpage>775</lpage>, <pub-id pub-id-type="doi">10.1039/D0NR08364J</pub-id>.<pub-id pub-id-type="pmid">33367356</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="smll72287-cite-0025">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ma</surname>
+</string-name>, et al., “<article-title>Broadening Temperature Plateau of High ZT in Commercial Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> Through VO<sub>2</sub> Phase Transition‐Driven Interface Engineering</article-title>,” <source>Chemical Engineering Journal</source>
+<volume>521</volume> (<year>2025</year>): <elocation-id>166905</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.cej.2025.166905</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="smll72287-cite-0026">
+<string-name name-style="western">
+<given-names>K.‐C.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐S.</given-names>
+<surname>Lim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Precision Interface Engineering of an Atomic Layer in Bulk Bi<sub>2</sub>Te<sub>3</sub> Alloys for High Thermoelectric Performance</article-title>,” <source>ACS Nano</source>
+<volume>13</volume> (<year>2019</year>): <fpage>7146</fpage>–<lpage>7154</lpage>, <pub-id pub-id-type="doi">10.1021/acsnano.9b02574</pub-id>.<pub-id pub-id-type="pmid">31180627</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="smll72287-cite-0027">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Das</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Biswas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Francis</surname>
+</string-name>, et al., “<article-title>Low Energy Shear Vibrations of Sb<sub>2</sub> Bilayer Driving Ultralow Lattice Thermal Conductivity in Homologous (Sb<sub>2</sub>)m (Sb<sub>2</sub>Te<sub>3</sub>)n</article-title>,” <source>Advanced Energy Materials</source>
+<volume>15</volume> (<year>2025</year>): <elocation-id>2500688</elocation-id>.</mixed-citation></ref><ref id="smll72287-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="smll72287-cite-0028">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hao</surname>
+</string-name>, et al., “<article-title>High Thermoelectric Performance in Bi<sub>0.4</sub>6Sb<sub>1.54</sub>Te<sub>3</sub> Nanostructured With ZnTe</article-title>,” <source>Energy and Environmental Science</source>
+<volume>11</volume> (<year>2018</year>): <fpage>1520</fpage>–<lpage>1535</lpage>, <pub-id pub-id-type="doi">10.1039/C8EE00290H</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="smll72287-cite-0029">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Giri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Challenges and Strategies to Optimize the Figure of Merit: Keeping Eyes on Thermoelectric Metamaterials</article-title>,” <source>Materials Science in Semiconductor Processing</source>
+<volume>150</volume> (<year>2022</year>): <elocation-id>106944</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.mssp.2022.106944</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="smll72287-cite-0030">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kawajiri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐A.</given-names>
+<surname>Tanusilp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kumagai</surname>
+</string-name>, et al., “<article-title>Enhancement of Thermoelectric Properties of n‐Type Bi<sub>2</sub>Te<sub>3– x</sub>Se<sub>x</sub> by Energy Filtering Effect</article-title>,” <source>ACS Applied Energy Materials</source>
+<volume>4</volume> (<year>2021</year>): <fpage>11819</fpage>–<lpage>11826</lpage>, <pub-id pub-id-type="doi">10.1021/acsaem.1c02560</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="smll72287-cite-0031">
+<string-name name-style="western">
+<given-names>H.‐C.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.‐K.</given-names>
+<surname>Kuo</surname>
+</string-name>, “<article-title>Great Enhancements in the Thermoelectric Power Factor of BiSbTe Nanostructured Films With Well‐Ordered Interfaces</article-title>,” <source>Nanoscale</source>
+<volume>5</volume> (<year>2013</year>): <fpage>7017</fpage>, <pub-id pub-id-type="doi">10.1039/c3nr01499a</pub-id>.<pub-id pub-id-type="pmid">23803956</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="smll72287-cite-0032">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Sang</surname>
+</string-name>, et al., “<article-title>Enhanced Thermoelectric Performance and Atomic‐Resolution Interfacial Structures in BiSbTe Thermo‐Electro‐Magnetic Nanocomposites Incorporating Magnetocaloric LaFeSi Nanoparticles</article-title>,” <source>Journal of Materiomics</source>
+<volume>7</volume> (<year>2021</year>): <fpage>998</fpage>–<lpage>1006</lpage>, <pub-id pub-id-type="doi">10.1016/j.jmat.2021.02.013</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="smll72287-cite-0033">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, et al., “<article-title>Enhanced Thermoelectric Performance of Bi<sub>0.3</sub>Sb<sub>1.7</sub>Te<sub>3</sub> Based Alloys by Dispersing TiC Ceramic Nanoparticles</article-title>,” <source>Journal of Alloys and Compounds</source>
+<volume>863</volume> (<year>2021</year>): <elocation-id>158376</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.jallcom.2020.158376</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="smll72287-cite-0034">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Liu</surname>
+</string-name> and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Qin</surname>
+</string-name>, “<article-title>Enhanced Thermoelectric Performance Through Energy‐Filtering Effects in Nanocomposites Dispersed With Metallic Particles</article-title>,” <source>Applied Physics Letters</source>
+<volume>101</volume> (<year>2012</year>): <elocation-id>132103</elocation-id>, <pub-id pub-id-type="doi">10.1063/1.4755768</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="smll72287-cite-0035">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Shin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Shan</surname>
+</string-name>, “<article-title>High Thermoelectric Efficiency of p‐Type BiSbTe‐Based Composites With CuGaTe<sub>2</sub> Nanoinclusions</article-title>,” <source>Scripta Materialia</source>
+<volume>172</volume> (<year>2019</year>): <fpage>88</fpage>–<lpage>92</lpage>, <pub-id pub-id-type="doi">10.1016/j.scriptamat.2019.07.016</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="smll72287-cite-0036">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Qin</surname>
+</string-name>, et al., “<article-title>Enhanced Thermoelectric Performance Through Carrier Scattering at Heterojunction Potentials in BiSbTe Based Composites With Cu<sub>3</sub>SbSe<sub>4</sub> Nanoinclusions</article-title>,” <source>Journal of Materials Chemistry C</source>
+<volume>3</volume> (<year>2015</year>): <fpage>7045</fpage>–<lpage>7052</lpage>, <pub-id pub-id-type="doi">10.1039/C5TC01318F</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="smll72287-cite-0037">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Dun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Deng</surname>
+</string-name>, et al., “<article-title>Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub>‐Based Films for Flexible Thermoelectric Devices</article-title>,” <source>Journal of Materials Chemistry A</source>
+<volume>8</volume> (<year>2020</year>): <fpage>4552</fpage>–<lpage>4561</lpage>, <pub-id pub-id-type="doi">10.1039/C9TA13152C</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="smll72287-cite-0038">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Dharmaiah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.‐H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐G.</given-names>
+<surname>Kwon</surname>
+</string-name>, et al., “<article-title>Optimization of Mixed Grain Size Structure for Enhancement of Thermoelectric Figure of Merit in p‐Type BiSbTe‐Based Alloys</article-title>,” <source>Journal of Materials Science</source>
+<volume>57</volume> (<year>2022</year>): <fpage>18131</fpage>–<lpage>18141</lpage>, <pub-id pub-id-type="doi">10.1007/s10853-022-07532-x</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="smll72287-cite-0039">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Finteis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hengsberger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Straub</surname>
+</string-name>, et al., “<article-title>Occupied and Unoccupied Electronic Band Structure of WSe<sub>2</sub>
+</article-title>,” <source>Physical Review B</source>
+<volume>55</volume> (<year>1997</year>): <fpage>10400</fpage>–<lpage>10411</lpage>, <pub-id pub-id-type="doi">10.1103/PhysRevB.55.10400</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="smll72287-cite-0040">
+<string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Pudasaini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Oyedele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>High‐Performance Multilayer WSe<sub>2</sub> Field‐Effect Transistors With Carrier Type Control</article-title>,” <source>Nano Research</source>
+<volume>11</volume> (<year>2018</year>): <fpage>722</fpage>–<lpage>730</lpage>, <pub-id pub-id-type="doi">10.1007/s12274-017-1681-5</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="smll72287-cite-0041">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Qin</surname>
+</string-name>, et al., “<article-title>Enhanced Thermoelectric Figure of Merit in p‐Type Bi<sub>0.48</sub>Sb<sub>1.52</sub>Te<sub>3</sub> Alloy With WSe<sub>2</sub> Addition</article-title>,” <source>Journal of Materials Chemistry A</source>
+<volume>2</volume> (<year>2014</year>): <fpage>8512</fpage>, <pub-id pub-id-type="doi">10.1039/c4ta01554a</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="smll72287-cite-0042">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Long</surname>
+</string-name> and <string-name name-style="western">
+<given-names>O. V.</given-names>
+<surname>Prezhdo</surname>
+</string-name>, “<article-title>Quantum Coherence Facilitates Efficient Charge Separation at a MoS<sub>2</sub>/MoSe<sub>2</sub> Van Der Waals Junction</article-title>,” <source>Nano Letters</source>
+<volume>16</volume> (<year>2016</year>): <fpage>1996</fpage>–<lpage>2003</lpage>, <pub-id pub-id-type="doi">10.1021/acs.nanolett.5b05264</pub-id>.<pub-id pub-id-type="pmid">26882202</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="smll72287-cite-0043">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Vapor Growth of WSe<sub>2</sub>/WS<sub>2</sub> Heterostructures With Stacking Dependent Optical Properties</article-title>,” <source>Nano Research</source>
+<volume>12</volume> (<year>2019</year>): <fpage>3123</fpage>–<lpage>3128</lpage>, <pub-id pub-id-type="doi">10.1007/s12274-019-2564-8</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="smll72287-cite-0044">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Giri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Wu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Enhanced Thermoelectric Performance of BST/WSe<sub>2</sub> Heterostructures Through Defect‐Driven Microstructural Modifications</article-title>,” <source>Small Methods</source>
+<volume>9</volume> (<year>2025</year>): <elocation-id>01284</elocation-id>, <pub-id pub-id-type="doi">10.1002/smtd.202501284</pub-id>.<pub-id pub-id-type="pmcid">PMC12641349</pub-id><pub-id pub-id-type="pmid">41053931</pub-id></mixed-citation></ref><ref id="smll72287-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="smll72287-cite-0045">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Dunstan</surname>
+</string-name>, “<article-title>Strain and Strain Relaxation in Semiconductors</article-title>,” <source>Journal of Materials Science: Materials in Electronics</source>
+<volume>8</volume> (<year>1997</year>): <fpage>337</fpage>.</mixed-citation></ref><ref id="smll72287-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="smll72287-cite-0046">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Takashiri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tanaka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hagino</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Miyazaki</surname>
+</string-name>, “<article-title>Strain and Grain Size Effects on Thermal Transport in Highly‐Oriented Nanocrystalline Bismuth Antimony Telluride Thin Films</article-title>,” <source>International Journal of Heat and Mass Transfer</source>
+<volume>76</volume> (<year>2014</year>): <fpage>376</fpage>–<lpage>384</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijheatmasstransfer.2014.04.048</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="smll72287-cite-0047">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moridi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ruan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Liu</surname>
+</string-name>, “<article-title>Residual Stresses in Thin Film Systems: Effects of Lattice Mismatch, Thermal Mismatch and Interface Dislocations</article-title>,” <source>International Journal of Solids and Structures</source>
+<volume>50</volume> (<year>2013</year>): <fpage>3562</fpage>–<lpage>3569</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijsolstr.2013.06.022</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="smll72287-cite-0048">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Pittman</surname>
+</string-name> and <string-name name-style="western">
+<given-names>T.‐M.</given-names>
+<surname>Lu</surname>
+</string-name>, “<article-title>Growth Front Smoothing Effects in Extremely High Pressure Vapor Deposition</article-title>,” <source>Scientific Reports</source>
+<volume>10</volume> (<year>2020</year>): <elocation-id>12355</elocation-id>, <pub-id pub-id-type="doi">10.1038/s41598-020-69269-4</pub-id>.<pub-id pub-id-type="pmid">32704021</pub-id>
+<pub-id pub-id-type="pmcid">PMC7378247</pub-id></mixed-citation></ref><ref id="smll72287-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="smll72287-cite-0049">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Sullivan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Quek</surname>
+</string-name>, “<article-title>First‐Principles Investigations of the Atomic, Electronic, and Thermoelectric Properties of Equilibrium and Strained Bi<sub>2</sub>Se<sub>3</sub> and Bi<sub>2</sub>Te<sub>3</sub> Including Van Der Waals Interactions</article-title>,” <source>Physical Review B—Condensed Matter and Materials Physics</source>
+<volume>86</volume> (<year>2012</year>): <elocation-id>184111</elocation-id>.</mixed-citation></ref><ref id="smll72287-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="smll72287-cite-0050">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sun</surname>
+</string-name>, et al., “<article-title>Metavalent Bonding in Layered Phase‐Change Memory Materials</article-title>,” <source>Advanced Science</source>
+<volume>10</volume> (<year>2023</year>): <elocation-id>2300901</elocation-id>, <pub-id pub-id-type="doi">10.1002/advs.202300901</pub-id>.<pub-id pub-id-type="pmid">36995041</pub-id>
+<pub-id pub-id-type="pmcid">PMC10214272</pub-id></mixed-citation></ref><ref id="smll72287-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="smll72287-cite-0051">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Armstrong</surname>
+</string-name>, “<article-title>Should Pearson's Correlation Coefficient be Avoided?</article-title>,” <source>Ophthalmic and Physiological Optics</source>
+<volume>39</volume> (<year>2019</year>): <fpage>316</fpage>–<lpage>327</lpage>, <pub-id pub-id-type="doi">10.1111/opo.12636</pub-id>.<pub-id pub-id-type="pmid">31423624</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="smll72287-cite-0052">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. T.</given-names>
+<surname>Yimam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>de Graaf</surname>
+</string-name>, et al., “<article-title>Strain Relaxation in “2D/2D and 2D/3D Systems”: Highly Textured Mica/Bi<sub>2</sub>Te<sub>3</sub>, Sb<sub>2</sub>Te<sub>3</sub>/Bi<sub>2</sub>Te<sub>3</sub>, and Bi<sub>2</sub>Te<sub>3</sub>/GeTe Heterostructure</article-title>,” <source>ACS Nano</source>
+<volume>15</volume> (<year>2021</year>): <fpage>2869</fpage>.<pub-id pub-id-type="pmid">33476130</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsnano.0c08842</pub-id><pub-id pub-id-type="pmcid">PMC7905873</pub-id></mixed-citation></ref><ref id="smll72287-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="smll72287-cite-0053">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Waters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Nie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Lupke</surname>
+</string-name>, et al., “<article-title>Flat Bands and Mechanical Deformation Effects in the Moiré Superlattice of MoS<sub>2</sub>‐WSe<sub>2</sub> Heterobilayers</article-title>,” <source>ACS Nano</source>
+<volume>14</volume> (<year>2020</year>): <fpage>7564</fpage>–<lpage>7573</lpage>, <pub-id pub-id-type="doi">10.1021/acsnano.0c03414</pub-id>.<pub-id pub-id-type="pmid">32496750</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="smll72287-cite-0054">
+<string-name name-style="western">
+<given-names>T. I.</given-names>
+<surname>Andersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Scuri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sushko</surname>
+</string-name>, et al., “<article-title>Excitons in a Reconstructed Moiré Potential in Twisted WSe<sub>2</sub>/WSe<sub>2</sub> Homobilayers</article-title>,” <source>Nature Materials</source>
+<volume>20</volume> (<year>2021</year>): <fpage>480</fpage>–<lpage>487</lpage>, <pub-id pub-id-type="doi">10.1038/s41563-020-00873-5</pub-id>.<pub-id pub-id-type="pmid">33398121</pub-id>
+</mixed-citation></ref><ref id="smll72287-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="smll72287-cite-0055">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Bieńkowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Polok</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Strawski</surname>
+</string-name>, et al., “<article-title>A New Perspective on WO<sub>3</sub>: Bridging Ultrafast Terahertz Spectroscopy and Photoelectrochemical Characterization</article-title>,” <source>Materials Today Physics</source> (<year>2025</year>): <elocation-id>101820</elocation-id>.</mixed-citation></ref><ref id="smll72287-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="smll72287-cite-0056">
+<string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Stansbury</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. I. B.</given-names>
+<surname>Utama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Fatuzzo</surname>
+</string-name>, et al., “<article-title>Visualizing Electron Localization of WS<sub>2</sub> /WSe<sub>2</sub> Moiré Superlattices in Momentum Space</article-title>,” <source>Science Advances</source>
+<volume>7</volume> (<year>2021</year>): <elocation-id>abf4387</elocation-id>, <pub-id pub-id-type="doi">10.1126/sciadv.abf4387</pub-id>.<pub-id pub-id-type="pmcid">PMC8442863</pub-id><pub-id pub-id-type="pmid">34516763</pub-id></mixed-citation></ref><ref id="smll72287-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="smll72287-cite-0057">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Pang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>High Performance Thermoelectric Power of Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> Through Synergistic Cu<sub>2</sub>GeSe<sub>3</sub> and Se Incorporations</article-title>,” <source>Small</source>
+<volume>20</volume> (<year>2024</year>): <elocation-id>2306701</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/smll.202306701</pub-id><pub-id pub-id-type="pmid">37948419</pub-id></mixed-citation></ref><ref id="smll72287-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="smll72287-cite-0058">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mansoor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jabar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S. A.</given-names>
+<surname>Shah</surname>
+</string-name>, et al., “<article-title>Introducing Atomistic Dynamics at van der Waals Surfaces for Enhancing the Thermoelectric Performance of Layered Bi<sub>0.4</sub>Sb<sub>1.6</sub>Te<sub>3</sub>
+</article-title>,” <source>Energy and Environmental Science</source>
+<volume>18</volume> (<year>2025</year>): <fpage>2485</fpage>–<lpage>2498</lpage>, <pub-id pub-id-type="doi">10.1039/D4EE04930F</pub-id>.</mixed-citation></ref><ref id="smll72287-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="smll72287-cite-0059">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Qiu</surname>
+</string-name>, et al., “<article-title>Oriented Bi<sub>2</sub>Te<sub>3</sub>‐Based Films Enabled High Performance Planar Thermoelectric Cooling Device for Hot Spot Elimination</article-title>,” <source>Nature Communications</source>
+<volume>15</volume> (<year>2024</year>): <fpage>9695</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-024-54017-3</pub-id>.<pub-id pub-id-type="pmcid">PMC11549465</pub-id><pub-id pub-id-type="pmid">39516458</pub-id></mixed-citation></ref><ref id="smll72287-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="smll72287-cite-0060">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Aminorroaya Yamini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Santos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Fortulan</surname>
+</string-name>, et al., “<article-title>Room‐Temperature Thermoelectric Performance of n‐Type Multiphase Pseudobinary Bi<sub>2</sub>Te<sub>3</sub>–Bi<sub>2</sub>S<sub>3</sub> Compounds: Synergic Effects of Phonon Scattering and Energy Filtering</article-title>,” <source>ACS Applied Materials and Interfaces</source>
+<volume>15</volume> (<year>2023</year>): <fpage>19220</fpage>–<lpage>19229</lpage>, <pub-id pub-id-type="doi">10.1021/acsami.3c01956</pub-id>.<pub-id pub-id-type="pmid">37014987</pub-id>
+<pub-id pub-id-type="pmcid">PMC10119860</pub-id></mixed-citation></ref><ref id="smll72287-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="smll72287-cite-0061">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Singha</surname>
+</string-name> and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Muralidharan</surname>
+</string-name>, “<article-title>Incoherent Scattering can Favorably Influence Energy Filtering in Nanostructured Thermoelectrics</article-title>,” <source>Scientific Reports</source>
+<volume>7</volume> (<year>2017</year>): <fpage>7879</fpage>, <pub-id pub-id-type="doi">10.1038/s41598-017-07935-w</pub-id>.<pub-id pub-id-type="pmid">28801546</pub-id>
+<pub-id pub-id-type="pmcid">PMC5554188</pub-id></mixed-citation></ref></ref-list></back></article>

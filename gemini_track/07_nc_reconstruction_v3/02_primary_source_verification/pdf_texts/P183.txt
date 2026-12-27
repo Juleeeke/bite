@@ -1,0 +1,1019 @@
+=== P183 | DOI: 10.1021/acsaem.5c00443 | BST_2025_10.1021_acsaem.5c00443.pdf | 8 pages ===
+
+--- PAGE 1 ---
+Engineering the Thermoelectric and Magnetocaloric Performance of
+Bi0.4Sb1.6Te3−Cr5Te6 Composites
+Jiushun Zhu, Peilin Miao, Rongcheng Li, Longli Wang, Xinfeng Tang, and Gangjian Tan*
+Cite This: ACS Appl. Energy Mater. 2025, 8, 4759−4766
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: Materials with both excellent magnetocaloric properties
+and high thermoelectric performance play a vital role in the invention of
+next-generation all-solid-state refrigeration technology. Herein, we
+investigate the interfacial reactions, thermoelectric and magnetocaloric
+properties of spark plasma sintered Bi0.4Sb1.6Te3−Cr5Te6 composites,
+where a spatially confined ferromagnetic Cr5Te6 phase is embedded into
+the Bi0.4Sb1.6Te3 thermoelectric matrix. The diffusion of Te element
+from Bi0.4Sb1.6Te3 into Cr5Te6 as a result of concentration gradient
+during sintering leads to the formation of interfacial phase Cr2Te3 and
+SbTe antisite defects in the Bi0.4Sb1.6Te3, both of which are detrimental
+to the thermoelectric and magnetocaloric performance of the
+composites. Sintering at a lower temperature effectively mitigates the
+interfacial reactions and suppresses SbTe antisite defects. Consequently, the room-temperature magnetocaloric and thermoelectric
+properties of the composites are concurrently optimized. Specifically, a high ZT value of 0.65 at 300 K and a relatively large magnetic
+entropy change ΔSmax = 0.33 J kg−1 K−1 at 5 T have been obtained for the Bi0.4Sb1.6Te3-15 wt % Cr5Te6 composite sintered at 625 K.
+This research offers a promising pathway for the development of high-performance magnetocaloric and thermoelectric composite
+materials.
+KEYWORDS: all-solid-state refrigeration, interfacial reactions, thermoelectric, magnetocaloric, composites
+1. INTRODUCTION
+Since 1990s, the demand for refrigeration has consistently
+increased. Advances in technology and the ease of manufactur-
+ing have facilitated the dominance of vapor compression
+refrigeration technology in both quantity and cooling capacity.
+However, the refrigerants used in this technology have
+significant adverse effects on the environment. Furthermore,
+their high energy consumption exacerbates greenhouse gas
+emissions and intensifies the energy crisis during operation.1−3
+Consequently, the demand for environmentally friendly
+refrigeration technologies has become more urgent than
+ever.4−9
+In recent years, all-solid-state refrigeration technologies
+based on the thermoelectric and magnetocaloric effects have
+attracted increasing attention due to their high reliability,
+compact size, and quiet operation.10,11 Thermoelectric (TE)
+cooling primarily depends on electrons for heat transport,
+facilitating the contamination-free conversion of electrical
+energy into thermal energy.12,13 In contrast, magnetocaloric
+(MC) cooling utilizes materials that generate heat upon
+magnetization and absorb heat upon demagnetization,14−16
+achieving cooling through this cyclic process.17−19 Despite the
+numerous advantages of these technologies, their cooling
+efficiencies struggle to compete with traditional vapor
+compression refrigeration. This challenge mainly arises
+because, for TE cooling to be competitive with conventional
+compression refrigeration, the ZT value must reach approx-
+imately 4.0 at room temperature.20 Furthermore, in MC
+cooling, there is a significant proportion of irreversible heat
+loss within the active magnetic regenerator (AMR).21−24
+These limitations present substantial challenges for thermo-
+electric and magnetocaloric cooling technologies in replacing
+traditional compression refrigeration.25−28 Therefore, enhanc-
+ing cooling efficiency is essential for them to supplant
+traditional vapor refrigeration.29−31
+TE and MC cooling technologies provide opportunities to
+enhance heat exchange efficiency. The rapid response of TE
+cooling can significantly increase the cycle frequency of MC
+cooling, which is crucial for efficient heat exchange.51,52
+However, due to the inevitable compatibility issues between
+these systems, additional thermal resistance or thermal leakage
+occurs between the MC and TE devices,53−55 making the
+design of efficient MC/TE hybrid systems still complex and
+Received:
+February 13, 2025
+Revised:
+March 12, 2025
+Accepted:
+March 14, 2025
+Published: March 17, 2025
+Article
+www.acsaem.org
+© 2025 American Chemical Society
+4759
+https://doi.org/10.1021/acsaem.5c00443
+ACS Appl. Energy Mater. 2025, 8, 4759−4766
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​8/​7/​4759/​40399505/​ae5c00443.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 2 ---
+requiring materials that can simultaneously exhibit high TE
+and MC performance.
+Building on the characteristics of the two materials
+discussed, there are currently two strategies to simultaneously
+harness electronic entropy flow and magnetic entropy flow as
+cooling media.32−35 The first strategy involves the direct search
+for materials that exhibit both thermoelectric and magneto-
+caloric properties. For instance, Cr0.91Te, synthesized by Gong
+et al.,36 demonstrates a −ΔSmax of approximately 2.4 J kg−1 K−1
+under a magnetic field of 5T, and a ZT value of around 1.2 ×
+10−2 close to room temperature. The second strategy focuses
+on the design and fabrication of thermoelectric/magneto-
+caloric composite materials to synergize these two properties.
+The interface between magnetocaloric and thermoelectric
+materials plays a crucial role in their respective performances.
+Huang et al.37 achieved a ZT value exceeding 1.1 at 587 K by
+incorporating a spatially confined magnetic ordered structure,
+CrTe, into Mg2Bi3-based materials, which increased carrier
+concentration while maintaining high carrier mobility and
+enhancing the Seebeck coefficient. Poudeu et al.50 also
+reported that the magnetic interaction between Ti(Ni,Fe)Sn
+nanoinclusions and the spin of itinerant carriers could cause
+significant enhancement of the electrical and thermal proper-
+ties of a high-temperature (Ti,Zr,Hf)Ni(Sn,Sb) alloy. Liu et
+al.38 found that in BiSbTe/LaFeSi thermoelectric magnetic
+nanocomposites, the generation of Te vacancies due to
+interfacial reactions resulted in a decrease in carrier
+concentration and an increase in the Seebeck coefficient.
+Furthermore, the presence of the interface and Te defects
+enhanced phonon scattering, leading to reduced lattice thermal
+conductivity. However, these interfacial reactions severely
+compromised the magnetocaloric performance of the compo-
+site materials.39,40 Therefore, controlling the reactions and
+elemental diffusion at the two-phase interface is critical for
+engineering the thermoelectric and magnetocaloric perform-
+ance of the composites.41−43
+This study employs the high-performance thermoelectric
+material Bi0.4Sb1.6Te3 (BST)44,45 as the matrix and the
+magnetocaloric material Cr5Te6
+46 as the second phase to
+fabricate a series of thermoelectric magnetic composites,
+effectively integrating magnetocaloric and thermoelectric
+cooling. Investigations into the thermoelectric and magneto-
+caloric properties of these composites reveal a chemical
+concentration gradient of Te between BST and Cr5Te6,
+leading to the diffusion of Te from BST into Cr5Te6 and the
+formation of an interfacial phase of Cr2Te3. This process
+increases carrier concentration, decreases the Seebeck
+coefficient, and reduces magnetic performance. By adjusting
+the sintering temperature during sample preparation, the
+diffusion of Te can be effectively suppressed, thereby
+optimizing the thermoelectric and magnetocaloric character-
+istics of the composites. The composite containing 15 wt %
+Cr5Te6 attains a ZT value of 0.65 at 300 K, while the maximum
+magnetic entropy change reaches 0.33 J kg−1 K−1 at 5 T.
+2. EXPERIMENTAL PROCEDURES
+2.1. Preparation of Bi0.4Sb1.6Te3. High-purity bismuth powder
+(4N), antimony powder (5N), and tellurium powder (5N) were
+weighed according to the stoichiometric ratio Bi0.4Sb1.6Te3. The
+mixed powders of Bi, Sb, and Te were cold-pressed at 7 MPa for 10
+min, vacuum-sealed in quartz glass tubes, heated explosively at 873 K
+for 210 s, and naturally cooled after completion of the reaction.
+2.2. Preparation of Cr5Te6. The preparation of Cr5Te6 was
+conducted using the solid-state reaction method. Initially, Cr powder
+(4N) and Te powder (4N) were weighed according to the
+stoichiometric ratio. The mixture was then thoroughly ground in an
+agate mortar and cold-pressed at 10 MPa for 10 min into a cylindrical
+ingot. Following this, the ingot was vacuum-sealed in a quartz glass
+tube and subjected to a reaction at 623 K for 12 h. The temperature
+was subsequently increased to 1073 K for an additional 12 h, after
+which it was slowly cooled to room temperature.
+2.3. Preparation of Bi0.4Sb1.6Te3−Cr5Te6 Composites. Cr5Te6
+and Bi0.4Sb1.6Te3 (BST) were initially ground into fine powders (XRD
+and SEM images of BST and Cr5Te6 are shown in Figures S1 and S2).
+The mixture was then hand-ground in an agate mortar for 30 min
+using a ratio of BST to 10 wt % Cr5Te6. Spark Plasma Sintering (SPS)
+was performed with an Elenix ED-PAS-III device at temperatures of
+573, 623, 673, and 723 K under a pressure of 70 MPa for 5 min.
+Furthermore, BST-x wt % Cr5Te6 composites with varying mass ratios
+(x = 5, 10, 15, 20) were fabricated and sintered at 623 K and 70 MPa
+for 5 min. Finally, the sintered ingots were cut and processed into the
+requisite shapes and sizes for performance measurement, as well as
+microstructural and compositional analysis.
+2.4. Phase and Microstructure Characterization. The phase
+structure was characterized by powder X-ray diffraction (XRD,
+Epyrean, PANalytical). The chemical compositions were analyzed by
+an energy dispersive spectrometer(EDS, JXA-8230/INCA X-Act) on
+the electron probe microanalyzer (EPMA, JXA-8230).
+2.5. Thermoelectric Property Measurements. The electrical
+resistivity (σ) and Seebeck coefficient (α) were measured with a
+Cryoall CTA-3 instrument system. The thermal diffusivity (D) was
+examined by the laser flash method (LFA-457, Netzsch), and the
+thermal conductivity κtot is obtained by κtot = DCpρ, where Cp is the
+heat capacity derivedfrom the empirical Dulong−Petit law and ρ is
+the density estimated by the Archimedes method. Electronic thermal
+conductivity was calculated based on Wiedemann−Franz law κE =
+LσT, where the Lorentz number L is 2.0 × 10−8 V2 K−2. The carrier
+concentration (pH) and Hall mobility (μH) were measured on the
+Hall system (Lakeshore8404).All the transport properties including σ,
+α, D and μH were measured along the same direction (parallel to the
+direction of SPS uniaxial pressure). A sample vibration magnetometer
+(PPMS-9, Quantum Design) was used to measure the magnetic
+properties with a maximum magnetic field of 5.0 T. Commercial
+measurement instruments usually have percent errors of ±5% for
+electrical conductivity (σ), ±3% for Seebeck coefficient (α), and ±7%
+for thermal conductivity (κ). The error bars, representing 5% for
+electrical conductivity, 3% for the Seebeck coefficient, 7% for thermal
+conductivity, and 10% for the ZT value, have been included in all
+relevant plots throughout the figures to ensure the accuracy and
+reliability of the presented data.56
+2.6. Calculation Principle of the Magnetic Entropy.
+Considering the magnetic material system with temperature T and
+applied magnetic field H, its thermodynamic properties can be
+described by Gibbs free energy G (M, T). By differentiating the Gibbs
+function of the magnetic system, we can get:57
+Magnetic entropy is
+S M T
+G
+T
+(
+,
+)
+H
+i
+k
+jjj
+y
+{
+zzz
+=
+(1)
+Magnetization is
+M T H
+G
+H
+( ,
+)
+T
+i
+k
+jjj
+y
+{
+zzz
+=
+(2)
+From formula 1 and (2), it can be obtained
+S
+H
+M
+T
+T
+H
+i
+k
+jjj
+y
+{
+zzz
+i
+k
+jjj
+y
+{
+zzz
+=
+(3)
+Total differential of entropy
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c00443
+ACS Appl. Energy Mater. 2025, 8, 4759−4766
+4760
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​8/​7/​4759/​40399505/​ae5c00443.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 3 ---
+S
+S
+T
+T
+S
+H
+H
+d
+d
+d
+H
+T
+i
+k
+jjj
+y
+{
+zzz
+i
+k
+jjj
+y
+{
+zzz
+=
++
+(4)
+Under isothermal conditions (dT = 0)
+S
+S
+H
+dH
+d
+T
+i
+k
+jjj
+y
+{
+zzz
+=
+(5)
+The isothermal magnetic entropy change can be obtained by
+integrating the above formula
+S
+T H
+S
+T H
+S
+T H
+M
+T
+dH
+( ,
+)
+( ,
+)
+( ,
+0)
+H
+H
+M
+M
+M
+0
+i
+k
+jjj
+y
+{
+zzz
+=
+=
+=
+(6)
+Through VSM testing the magnetization curve M (T, H)
+corresponding to different temperatures of the sample within a
+certain temperature range near Curie temperature TC, the isothermal
+magnetic entropy change ΔSM can be solved according to eq 6.
+3. RESULTS AND DISCUSSION
+3.1. Effect of Sintering Temperature on the Diffusion
+Degree, Thermoelectric, and Magnetocaloric Properties
+of BST−Cr5Te6 Composites. For BST−Cr5Te6 composites,
+densification is typically required at high temperatures to
+practical use. The chemical concentration gradient of Te
+between the two phases leads to its diffusion at elevated
+temperatures, which subsequently affects the relevant proper-
+ties. Given that the commonly used sintering temperature for
+BST is 723 K, we established a sintering temperature range of
+the composite (by taking Bi0.4Sb1.6Te3-10 wt % Cr5Te6 as an
+example) from 573 to 723 K in increments of 50 K, while
+maintaining constant sintering conditions (sintering pressure
+of 70 MPa and sintering time of 5 min).
+The XRD patterns of BST-10 wt % Cr5Te6 at various
+sintering temperatures are presented in Figure 1a. The main
+diffraction peaks of all samples align with the main diffraction
+peak of the BST matrix and correspond to the PDF card for
+BST. The orientation factor (F) of all sample tissues in the
+(00l) direction is calculated according to the Lotgering
+method, and the results are shown in Table S1. Figure S3
+shows the SEM of BST and BST-Cr5Te6 composite samples
+with different sintering temperatures. It can be seen from the
+figures and tables that the orientation of all samples is low, and
+the difference is not significant. In order to further confirming
+whether Cr5Te6 is complexed with the BST matrix, we magnify
+the 29−32° of the composite phase. In Figure 1b, main
+diffraction peaks of Cr5Te6 are observed near 30° compared to
+the matrix. Cr5Te6 was successfully composited with BST
+matrix. However, the diffraction peak of Cr2Te3 can also be
+found in the XRD pattern. As the sintering temperature
+increases, the intensity of the Cr5Te6 peaks gradually
+diminishes, while the intensity of the Cr2Te3 peaks
+progressively increases. The composition refinement of
+samples with sintering temperatures of 573 and 673 K was
+conducted separately, and the results are shown in Figure S4.
+As the sintering temperature increases, the content of the
+second phase Cr5Te6 decreases from 9.00% at 573 K to 7.59%
+at 673 K.
+In order to reveal the interdiffusion process at the BST−
+Cr5Te6 interface during densification, we conducted EPMA
+studies on sintered composites. Figure 2a−d displays
+secondary electron images and backscattered electron images
+at various sintering temperatures. It is clearly evident that the
+magnetic secondary phase is embedded within the matrix. As
+the sintering temperature increases, the porosity of the samples
+progressively decreases. Point scans were conducted on the
+matrix, the secondary phase, and the interface between the two
+phases, with the results presented in Table 1. No secondary
+phases were detected in the three regions prior to the sintering
+temperature reaching 623 K. However, with further increases
+in temperature, a partial transformation of Cr5Te6 to Cr2Te3
+was observed at the interface, which aligns with the XRD test
+results.
+Figure 3a presents the M−T curve of Cr5Te6 under an
+applied magnetic field of H = 1000 Oe. By calculating the first
+derivative of the M−T curve, the Curie temperature of Cr5Te6
+is determined to be 327 K. The magnetic transition from
+ferromagnetic to paramagnetic phase yields a maximum
+magnetic entropy change of ΔSmax = −1.83 J kg−1 K−1 under
+a magnetic field of 5 T. Figure 3b demonstrates the M−T
+curves of composite samples at different sintering temperatures
+indicates. The Curie temperature point of Cr5Te6 in all the
+composite material samples is 327 K. With the escalation of the
+sintering temperature, a second Curie temperature emerges at
+161 K.47 This point corresponds to the Curie temperature of
+Cr2Te3 and is consistent with the XRD and point scan results.
+Their temperature dependent magnetic entropy changes are
+calculated and depicted in Figure 3c,d. When the sintering
+temperature exceeds 623 K, the magnetic entropy change of
+the BST−Cr5Te6 composite decreases, with the extent of loss
+increasing as the sintering temperature rises. This decrease is
+primarily due to the transformation of Cr5Te6 into Cr2Te3,
+which has a Curie temperature of approximately 161 K, leading
+to a reduction in magnetic entropy.
+Based on the above analysis, the diffusion process at the
+BST−Cr5Te6 interface is schematically illustrated in Figure 4.
+The chemical concentration gradient of Te between the BST
+and Cr5Te6 phases causes Te to diffuse along this gradient
+from BST to Cr5Te6, resulting in the formation of Cr2Te3 at
+the Cr5Te6 interface. As the sintering temperature increases,
+the diffusion process intensifies, leading to the formation of
+additional Cr2Te3.
+Figure 5 illustrates the relationship between the thermo-
+electric transport properties of BST-10 wt % Cr5Te6 and
+temperature across different sintering conditions. Figure 5a
+demonstrates that as the temperature increases, the electrical
+conductivity progressively decreases, displaying the character-
+istics of a typical degenerate semiconductor. Meanwhile, an
+increase in sintering temperature leads to an enhancement in
+Figure 1. (a) XRD patterns of Bi0.4Sb1.6Te3-10 wt % Cr5Te6
+composite before sintering and sintered at different temperatures.
+(b) Enlarged view of XRD patterns in the 2θ range of 29−32°.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c00443
+ACS Appl. Energy Mater. 2025, 8, 4759−4766
+4761
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​8/​7/​4759/​40399505/​ae5c00443.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 4 ---
+the conductivity of the composite material. As we mentioned
+earlier, this is mainly due to interface diffusion. Te in BST
+reacts with Cr5Te6 to form Cr2Te3 at the interface. This
+reaction leads to a reduction in the Te content within the
+matrix and generates a significant number of SbTe antisite
+defects, thereby increasing the carrier concentration. The
+reaction equation is shown in formula
+Sb Te
+2Cr Te
+5Cr Te
+2Sb
+3V
+2V
+2h
+2
+3
+5
+6
+2
+3
+Te
+Te
+Sb
++
+=
++
++
++
++
+••
+•
+(7)
+As the sintering temperature of the composite materials
+increases, the reactions at the interface intensify, leading to a
+rise in internal defects that significantly elevates the hole
+concentration, thereby impacting the thermoelectric perform-
+ance of the materials. As illustrated in Table 2 and Figure 5b,
+the increase in carrier concentration results in a lower Seebeck
+Figure 2. (a−d) Secondary electron images and backscattered electron images of composite samples at different sintering temperatures.
+Table 1. Distribution of Compounds in Different Regions of BST−Cr5Te6
+SPS temp.
+area
+573 K
+623 K
+673 K
+723 K
+area 1 (matrix)
+Bi0.37Sb1.55Te3
+Bi0.36Sb1.57Te3
+Bi0.35Sb1.57Te3
+Bi0.36Sb1.57Te3
+area 2 (interface)
+Cr4.86Te6
+Cr4.81Te6
+Cr2.14Te3
+Cr2.11Te3
+area 3 (composite phase)
+Cr4.87Te6
+Cr4.89Te6
+Cr4.85Te6
+Cr4.89Te6
+Figure 3. (a) Shows the M−T curve of Cr5Te6, (b) presents the M−T
+curves of composite samples at different sintering temperatures, (c)
+illustrates the ΔS of composite samples under various sintering
+temperatures and ideal conditions, (d) compares the actual ΔSmax and
+theoretical ΔSmax of composite samples at different sintering
+temperatures. The inset in panel (a) shows the ΔS of Cr5Te6, the
+inset in (b) shows the enlarged view of M−T curves.
+Figure 4. Schematic diagram of diffusion mechanism at BST−Cr5Te6
+interface.
+Figure 5. Effect of sintering temperature on the electrical and thermal
+properties of BST-10 wt % Cr5Te6: (a) electrical conductivity, (b)
+Seebeck coefficient, (c) lattice thermal conductivity, (d) ZT. The
+inset in (c) depicts the thermal conductivity.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c00443
+ACS Appl. Energy Mater. 2025, 8, 4759−4766
+4762
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​8/​7/​4759/​40399505/​ae5c00443.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 5 ---
+coefficient for the composites compared to BST. Additionally,
+the rise in sintering temperature enhances the density of the
+materials, resulting in increased mobility. With both mobility
+and carrier concentration on the rise, the electrical conductivity
+also increases with higher sintering temperatures. Figure 5c
+depicts the relationship between lattice thermal conductivity
+and thermal conductivity as a function of temperature. Except
+for the sample sintered at 573 K, the lattice thermal
+conductivities of the composite samples are higher than that
+of BST. This is primarily attributed to the relatively high lattice
+thermal conductivities of Cr5Te6 (κlat = 1.4 W m−1 K−1).48
+However, the sample sintered at 573 K has the lowest sintering
+temperature, resulting in a lower degree of densification.
+Consequently, its lattice thermal conductivity shows little
+change compared to BST. Moreover, this sample has the
+lowest electrical conductivity, leading to the lowest electronic
+thermal conductivity. Ultimately, the total thermal conductivity
+of the composite samples is significantly lower than that of the
+BST matrix, with a value of only 0.79 W m−1 K−1. As shown in
+Figure 5d, the notable reduction in electrical performance
+causes the ZT of the composite samples to be less than that of
+BST. Furthermore, at a sintering temperature of 723 K, the
+increase in carrier concentration leads to a decrease in the
+Seebeck coefficient, resulting in a ZT of approximately 0.45 at
+room temperature, which is significantly below that of BST.
+A comprehensive assessment indicates that a sintering
+temperature of 623 K yields optimal density, thermoelectric
+performance, and magnetocaloric performance for the material.
+Consequently, the optimal sintering temperature for BST-10
+wt % Cr5Te6 is established as 623 K. In subsequent
+experiments, the optimal composite ratio will be investigated
+at this temperature.
+3.2. Impact of Cr5Te6 Content on the Thermoelectric
+and Magnetocaloric Properties of BST−Cr5Te6 Compo-
+sites. As shown in Figure 6a,b, an increase in composite
+content reveals the presence of both BST and Cr5Te6 phases
+within the XRD detection range. The magnified image
+demonstrates that as the composite content rises, the
+characteristic peaks of Cr5Te6 gradually intensify, while
+Cr2Te3 is not detected.
+Figure 7 illustrates the temperature dependent thermo-
+electric properties of Bi0.4Sb1.6Te3-x wt % Cr5Te6 (x = 5, 10,
+15, 20) composite materials. As shown in Figure 7a,b and
+Table 3, the electrical conductivity of composite samples
+decreases with increasing composite content, primarily due to a
+reduction in mobility, while the carrier concentration
+simultaneously increases. The densification temperature of
+Cr5Te6 is approximately 1023 K. A lower sintering temperature
+leads to a decrease in the sample’s density as the composite
+content increases, which subsequently results in a reduction in
+mobility. The decline in the Seebeck coefficient of the
+composite samples with increasing composite content can be
+attributed to two factors: (i) Cr5Te6 is an n-type semi-
+conductor, and (ii) the carrier concentration continues to rise.
+However, the Seebeck coefficient of the sample with a
+composite content of 5 wt % is higher than that of BST near
+room temperature. This phenomenon is attributed to the
+ferromagnetic nature of Cr5Te6 at room temperature, which
+enhances carrier scattering, thereby increasing the scattering
+factor and improving the Seebeck coefficient (see Hall carrier
+concentration and detailed Pisarenko plot treatments in Figure
+S5).49 Conversely, the scattering effect negatively impacts
+mobility, leading to a decrease in electrical conductivity. As
+shown in Figure 7c, the lattice thermal conductivity
+correspondingly increases with higher composite content,
+Table 2. Room Temperature Relative Mass Densities (ρ),
+Hall Hole Concentrations (pH) and Mobilities (μH) of BST-
+10 wt % Cr5Te6 Composite Materials Sintered at Different
+Temperatures
+sintering temperature [K]
+ρ [%]
+pH [1019 cm−3]
+μH [cm2 V−1 s−1]
+573
+89.1
+8.1
+41.7
+623
+97.3
+9.5
+44.1
+673
+98.5
+9.6
+47.7
+723
+98.3
+10.6
+48.1
+Figure 6. (a) XRD of BST-x wt % Cr5Te6 sintered at 623 K, (b)
+magnified XRD patterns from 29 to 32°.
+Figure 7. Effect of composite content on the electrical and thermal
+properties of BST-x wt % Cr5Te6: (a) electrical conductivity, (b)
+Seebeck coefficient, (c) lattice thermal conductivity, (d) ZT. The
+inset in (c) illustrates the thermal conductivity.
+Table 3. Room Temperature Relative Mass Densities (ρ),
+Hall Hole Concentrations (pH) and Mobilities (μH) of BST-
+x wt % Cr5Te6 Composite Materials Sintered at Different
+Temperatures
+content
+ρ [%]
+pH [1019 cm−3]
+μH [cm2 V−1 s−1]
+x = 5
+98.5
+9.0
+51.9
+x = 10
+97.3
+9.5
+44.1
+x = 15
+92.4
+11.5
+32.3
+x = 20
+89.5
+14.2
+26.1
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c00443
+ACS Appl. Energy Mater. 2025, 8, 4759−4766
+4763
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​8/​7/​4759/​40399505/​ae5c00443.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 6 ---
+due to the relatively high lattice thermal conductivity of Cr5Te6
+(κlat = 1.4 W m−1 K−1). However, the reduction in electrical
+conductivity leads to a corresponding decrease in electronic
+thermal conductivity, resulting in minimal changes to the
+overall thermal conductivity. Altogether, the x = 10 sample
+achieves the maximum ZT value of 0.7 at 300 K, while x = 15
+sample shows a slightly lower ZT of 0.65. As the Cr5Te6
+particles were incorporated into the matrix, the ZT was notably
+decreased.
+As illustrated in Figure 8a,b, magnetization strength
+increases with the composite content. The Curie temperature
+point of Cr5Te6 is observed at 327 K. However, a first
+derivative analysis of the M−T curve for the 20 wt % sample
+identifies a second Curie temperature point at 161 K. This
+observation is attributed to the increase in the amount of the
+reaction product Cr2Te3, which becomes detectable by the
+instrumentation as the composite content rises. At H = 5 T,
+the magnetic entropy change of the composite samples also
+increases with higher composite content. Figure 8c indicates
+that the actual maximum magnetic entropy change of the
+composite samples aligns with the theoretical maximum within
+a 10% margin of error. Figure 8d demonstrates that as the
+composite content increases, both ZTavg and ZT300K gradually
+decrease. A comparison of ZTavg and ZT300K between the 10
+and 15 wt % samples reveals minimal difference. Therefore,
+considering all factors, the 15 wt % composition is selected as
+the optimal candidate due to its superior thermoelectric and
+magnetocaloric performance near room temperature: ZT =
+0.65, with ΔSmax = 0.33 J kg−1 K−1 at 5 T.
+4. CONCLUSION
+In this study, we employed Spark Plasma Sintering (SPS) to
+combine BST, which exhibits excellent thermoelectric proper-
+ties at room temperature, with Cr5Te6, known for its
+magnetocaloric properties. Our research revealed that during
+the densification process, a chemical concentration gradient of
+Te between BST and Cr5Te6 induces a reaction that forms
+Cr2Te3. This reaction results in an increase in point defects
+within the material, leading to a rise in carrier concentration.
+Additionally, because Cr2Te3 is not an effective magnetocaloric
+material at room temperature, this results in a reduction in the
+thermal and magnetocaloric performance of the composite. By
+selecting appropriate sintering temperatures, we investigated
+the influence of different Cr5Te6 content on the thermoelectric
+and magnetocaloric performance of the composites. The
+Bi0.4Sb1.6Te3-15 wt % Cr5Te6 composite sintered at 623 K
+exhibited excellent thermoelectric and magnetocaloric per-
+formance near room temperature, with ΔSmax = 0.33 J kg−1 K−1
+at 5 T and ZT = 0.65.
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsaem.5c00443.
+The XRD of Cr5Te6 and Bi0.4Sb1.6Te3 (Figure S1). The
+SEM of Cr5Te6 and Bi0.4Sb1.6Te3 (Figure S2). The SEM
+of BST and BST-Cr5Te6 sintered at 573, 623, 673 and
+723 K (Figure S3). The schematic diagrams of
+composition refinement of BST-Cr5Te6 sintered at 573
+and 673 K (Figure S4). Hall carrier concentration and
+the relationships of the values of the Seebeck coefficient
+vs the carrier concentrations for BST-x wt % Cr5Te6 at
+300, 323, and 373 K (Figure S5). The degree of
+texturing of BST and BST−Cr5Te6 sintered at 573 K,
+623 K, 673 and 723 K (Table S1) (PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+Gangjian Tan −Hubei Longzhong Laboratory, Wuhan
+University of Technology Xiangyang Demonstration Zone,
+Xiangyang 441000, China; State Key Laboratory of
+Advanced Technology for Materials Synthesis and Processing,
+Wuhan University of Technology, Wuhan 430070, China;
+orcid.org/0000-0002-9087-4048; Email: gtan@
+whut.edu.cn
+Authors
+Jiushun Zhu −Hubei Longzhong Laboratory, Wuhan
+University of Technology Xiangyang Demonstration Zone,
+Xiangyang 441000, China; State Key Laboratory of
+Advanced Technology for Materials Synthesis and Processing,
+Wuhan University of Technology, Wuhan 430070, China
+Peilin Miao −Hubei Longzhong Laboratory, Wuhan
+University of Technology Xiangyang Demonstration Zone,
+Xiangyang 441000, China; State Key Laboratory of
+Advanced Technology for Materials Synthesis and Processing,
+Wuhan University of Technology, Wuhan 430070, China
+Rongcheng Li −Hubei Longzhong Laboratory, Wuhan
+University of Technology Xiangyang Demonstration Zone,
+Xiangyang 441000, China; State Key Laboratory of
+Advanced Technology for Materials Synthesis and Processing,
+Wuhan University of Technology, Wuhan 430070, China
+Longli Wang −Hubei Longzhong Laboratory, Wuhan
+University of Technology Xiangyang Demonstration Zone,
+Xiangyang 441000, China; State Key Laboratory of
+Advanced Technology for Materials Synthesis and Processing,
+Wuhan University of Technology, Wuhan 430070, China
+Xinfeng Tang −Hubei Longzhong Laboratory, Wuhan
+University of Technology Xiangyang Demonstration Zone,
+Xiangyang 441000, China; State Key Laboratory of
+Advanced Technology for Materials Synthesis and Processing,
+Figure 8. (a) M−T curves of BST-x wt % Cr5Te6 at different
+composite contents, (b) ΔS of BST-x wt % Cr5Te6 at different
+composite contents, (c) ΔSmax of BST-x wt % Cr5Te6 at different
+composite contents, (d) ZT300K and ZTavg of BST-x wt % Cr5Te6 at
+different composite contents. The inset in (a) shows the first
+derivative of the M−T curve for BST-20 wt % Cr5Te6.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c00443
+ACS Appl. Energy Mater. 2025, 8, 4759−4766
+4764
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​8/​7/​4759/​40399505/​ae5c00443.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 7 ---
+Wuhan University of Technology, Wuhan 430070, China;
+orcid.org/0000-0002-0715-5529
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsaem.5c00443
+Notes
+The authors declare no competing financial interest.
+■ACKNOWLEDGMENTS
+Project supported by the National Key Research and
+Development
+Program
+of
+China
+(grant
+no.
+2019YFA0704900) and the National Natural Science
+Foundation of China (grant no. 52171221).
+■REFERENCES
+(1) Takeuchi, I.; Sandeman, K. Solid-state cooling with caloric
+materials. Phys. Today 2015, 68 (12), 48−54.
+(2) Greco, A.; Aprea, C.; Maiorino, A.; Masselli, C. A review of the
+state of the art of solid-state caloric cooling processes at room-
+temperature before 2019. Int. J. Refrig.-Rev. Int. Froid 2019, 106, 66−
+88.
+(3) Lu, T. B.; Li, Y. Q.; Zhang, J. X.; Ning, P. F.; Niu, P. J. Cooling
+and Mechanical Performance Analysis of a Trapezoidal Thermo-
+electric Cooler with Variable Cross-Section. Energies 2020, 13 (22),
+6070.
+(4) He, W.; Zhang, G.; Zhang, X. X.; Ji, J.; Li, G. Q.; Zhao, X. D.
+Recent development and application of thermoelectric generator and
+cooler. Appl. Energy 2015, 143, 1−25.
+(5) Pourkiaei, S. M.; Ahmadi, M. H.; Sadeghzadeh, M.; Moosavi, S.;
+Pourfayaz, F.; Chen, L. E.; Pour Yazdi, M. A.; Kumar, R.
+Thermoelectric cooler and thermoelectric generator devices: A review
+of present and potential applications, modeling and materials. Energy
+2019, 186, 115849.
+(6) Wang, Y.; Yang, L.; Shi, X. L.; Shi, X.; Chen, L. D.; Dargusch, M.
+S.; Zou, J.; Chen, Z. G. Flexible Thermoelectric Materials and
+Generators: Challenges and Innovations. Adv. Mater. 2019, 31 (29),
+1807916.
+(7) Mao, J.; Chen, G.; Ren, Z. F. Thermoelectric cooling materials.
+Nat. Mater. 2021, 20 (4), 454−461.
+(8) Kitanovski, A. Energy Applications of Magnetocaloric Materials.
+Adv. Energy Mater. 2020, 10 (10), 1903741.
+(9) Balli, M.; Jandl, S.; Fournier, P.; Kedous-Lebouc, A. Advanced
+materials for magnetic cooling: Fundamentals and practical aspects.
+Appl. Phys. Rev. 2017, 4 (2), 021305.
+(10) Laghzal, F.; Mbairi, S. I.; Tihane, A.; Alsaad, A.; Narjis, A.
+Comprehensive overview on thermoelectricity -Materials, applications
+and recent advances. Mater. Sci. Eng., B 2024, 307, 117512.
+(11) Lyubina, J. Magnetocaloric materials for energy efficient
+cooling. J. Phys. D Appl. Phys. 2017, 50 (5), 053002.
+(12) Enescu, D.; Virjoghe, E. O. A review on thermoelectric cooling
+parameters and performance. J. Phys. D Appl. Phys. 2014, 38, 903−
+916.
+(13) Zhao, D. L.; Tan, G. A review of thermoelectric cooling:
+Materials, modeling and applications. Appl. Therm. Eng. 2014, 66 (1−
+2), 15−24.
+(14) Ram, N. R.; Prakash, M.; Naresh, U.; Kumar, N. S.; Sarmash, T.
+S.; Subbarao, T.; Kumar, R. J.; Kumar, G. R.; Naidu, K. C. B. Review
+on Magnetocaloric Effect and Materials. J. Supercond. Nov. Magnetism
+2018, 31 (7), 1971−1979.
+(15) Matsumoto, K.; Hasegawa, H.; Horie, M.; Kitazawa, H.; Saito,
+A. T.; Numazawa, T. Thermal and electrical conductivity of magnetic
+refrigerant holmium diboride for magnetic refrigerator application.
+Cryogenics 2025, 146, 104020.
+(16) Xu, C.; Jiang, X.; Zou, Z.; Xie, Z.; Zhang, W.; Feng, M. Tuning
+the
+magnetocaloric
+and
+structural
+properties
+of
+La0.67Sr0.28Pr0.05Mn1‑xCoxO3 refrigeration materials. Chin. Phys. B
+2024, 33 (12), 127501.
+(17) Li, Z. X.; Li, K.; Shen, J.; Dai, W.; Gao, X. Q.; Guo, X. H.;
+Gong, M. Q. Progress of room temperature magnetic refrigeration
+technology. Acta Phys. Sin. 2017, 66 (11), 110701.
+(18) Smith, A.; Bahl, C. R. H.; Bjork, R.; Engelbrecht, K.; Nielsen, K.
+K.; Pryds, N. Materials Challenges for High Performance Magneto-
+caloric Refrigeration Devices. Adv. Energy Mater. 2012, 2 (11), 1288−
+1318.
+(19) Law, J. Y.; Moreno-Ramirez, L. M.; Diaz-Garcia, A.; Franco, V.
+Current perspective in magnetocaloric materials research. J. Appl.
+Phys. 2023, 133 (4), 040903.
+(20) Sasidharan, M.; Sabri, M. F. M.; Hatta, S.; Ibrahim, S. A review
+on the progress and development of thermoelectric air conditioning
+system. Int. J. Green Energy. 2024, 21 (2), 283−299.
+(21) Yuan, L. F.; Liu, Y.; Yu, J. L.; Qian, S. X. Experimental study on
+cooling performance of active magnetic regenerators with different
+structures. Int. J. Refrig. 2023, 153, 184−193.
+(22) Richard, M. A.; Rowe, A. M.; Chahine, R. Magnetic
+refrigeration: Single and multimaterial active magnetic regenerator
+experiments. J. Appl. Phys. 2004, 95 (4), 2146−2150.
+(23) Teyber, R.; Trevizoli, P. V.; Christiaanse, T. V.; Govindappa,
+P.; Niknia, I.; Rowe, A. Performance evaluation of two-layer active
+magnetic regenerators with second-order magnetocaloric materials.
+Appl. Therm. Eng. 2016, 106, 405−414.
+(24) Fortkamp, F. P.; Lang, G. B.; Lozano, J. A.; Barbosa, J. Design
+trade-offs for an active magnetic regenerator device. Appl. Therm. Eng.
+2020, 165, 114467.
+(25) Alahmer, A.; Al-Amayreh, M.; Mostafa, A. O.; Al-Dabbas, M.;
+Rezk, H. Magnetic Refrigeration Design Technologies: State of the
+Art and General Perspectives. Energies 2021, 14 (15), 4662.
+(26) Lv, S.; Qian, Z. Q.; Hu, D. Y.; Li, X. Y.; He, W. A
+Comprehensive Review of Strategies and Approaches for Enhancing
+the Performance of Thermoelectric Module. Energies 2020, 13 (12),
+3142.
+(27) Chen, W. B. Development of an active magnetic regenerator for
+space applications. Cryogenics 2014, 62, 206−212.
+(28) Wu, L. Q.; Feng, X. B.; Cao, K.; Li, G. D. Toughening
+Thermoelectric Materials: From Mechanisms to Applications. Int. J.
+Mol. Sci. 2023, 24 (7), 6325.
+(29) Boonyasri, M.; Jamradloedluk, J.; Lertsatitthanakorn, C.;
+Therdyothin, A.; Soponronnarit, S. Increasing the Efficiency of a
+Thermoelectric Generator Using an Evaporative Cooling System. J.
+Electron. Mater. 2017, 46 (5), 3043−3048.
+(30) Ding, J. M.; Zhao, W. R.; Jin, W. L.; Di, C. A.; Zhu, D. B.
+Advanced Thermoelectric Materials for Flexible Cooling Application.
+Adv. Funct. Mater. 2021, 31 (20), 2010695.
+(31) Pecharsky, V. K.; Gschneidner, K. A. Advanced magnetocaloric
+materials: What does the future hold? Int. J. Refrig.-Rev. Int. Froid
+2006, 29 (8), 1239−1249.
+(32) Ke, S.-Q.; Ye, X.-F.; Zhang, H.-J.; Nie, X.-L.; Chen, T.-T.; Liu,
+C.-S.; Zhu, W.-T.; Wei, P.; Zhao, W.-Y. xFe/Bi0.5Sb1.5Te3 thermo-
+electromagnetic films with coexistence of positive and negative
+magnetoresistance. Acta Phys. Sin. 2024, 73 (22), 217−227.
+(33) Ma, S. F.; Li, C. C.; Cui, W. J.; Sang, X. H.; Wei, P.; Zhu, W. T.;
+Nie, X. L.; Sun, F. H.; Zhao, W. Y.; Zhang, Q. J. Magneto-enhanced
+electro-thermal conversion performance. Sci. China Mater. 2021, 64
+(11), 2835−2845.
+(34) Xie, W. H.; Wu, X. K.; Chen, Z.; Li, C.; Cao, W.; Wang, Z. Y.
+Enhancement of Thermoelectric Properties of p-Type Bi0.4Sb1.6Te3
+Incorporated by BaFe12O19 Magnetic Nanoparticles. ACS Appl. Energy
+Mater. 2023, 6 (23), 12013−12021.
+(35) Luo, F.; Zhu, C.; Wang, J.; He, X.; Yang, Z.; Ke, S. Q.; Zhang,
+Y.; Liu, H. X.; Sun, Z. G. Magnetically Enhanced Thermoelectric
+Performance of Ti0.75NiSb+x mol % Fe (x = 0−5) Nanocomposites.
+ACS Appl. Mater. Interfaces 2022, 14 (40), 45503−45515.
+(36) Gong, Y.; Sun, J. C.; Hu, W. W.; Li, S. L.; Xu, W. B.; Tan, G. J.;
+Tang, X. F. CrTe as a versatile thermoelectromagnetic multi-
+functional material. Appl. Phys. Lett. 2022, 120 (2), 023905.
+(37) Huang, B. W.; Luo, P. F.; Li, Z. L.; Liu, X.; Zhang, Y. T.; Tang,
+Y. R.; Xing, J. J.; Zhang, J. Y.; Guo, K.; Dong, Z. R.; Luo, J. Improving
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c00443
+ACS Appl. Energy Mater. 2025, 8, 4759−4766
+4765
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​8/​7/​4759/​40399505/​ae5c00443.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 8 ---
+Thermoelectric Performance of n-Type Mg3Bi2-Based Materials by
+Introducing a Spatially Confined Magnetic Ordered Structure. ACS
+Appl. Energy Mater. 2023, 6 (15), 8032−8041.
+(38) Liu, C. S.; Liang, D.; Chen, T. T.; Ye, X. F.; He, D. Q.; Zhu, W.
+T.; Nie, X. L.; Wei, P.; Zhao, W. Y.; Zhang, Q. J. Optimizing Room-
+Temperature Thermoelectric and Magnetocaloric Performance via
+Constructing Multi-Scale Interfacial Phases in LaFeSi/BiSbTe
+Thermo-Electro-Magnetic Refrigeration Materials. Adv. Funct. Mater.
+2024, 35 (7), 2415368.
+(39) Xue, T.; Wei, P.; Liu, C.; Li, L.; Zhu, W.; Nie, X.; Zhao, W.
+Control of interfacial reaction and defect formation in Gd/
+Bi2Te2.7Se0.3 composites with excellent thermoelectric and magneto-
+caloric properties. Chin. Phys. B 2024, 33 (8), 087403.
+(40) Chen, C. K.; Sang, X. H.; Cui, W. J.; Xing, L.; Nie, X. L.; Zhu,
+W. T.; Wei, P.; Hu, Z. Y.; Zhang, Q. J.; Van Tendeloo, G.; Zhao, W.
+Y. Atomic-resolution fine structure and chemical reaction mechanism
+of Gd/YbAl3 thermoelectric-magnetocaloric heterointerface. J. Alloys
+Compd. 2020, 831, 154722.
+(41) Li, L. Z.; Wei, P.; Ke, B.; Nie, X. L.; Zhu, W. T.; Zhao, W. Y.;
+Zhang, Q. J. Optimizing magnetocaloric and thermoelectric perform-
+ance of MnCoGe/BiSbTe composites by regulating magneto-
+structural transition and element diffusion. Mater. Charact. 2023,
+199, 112760.
+(42) Liu, C. S.; Xu, W. J.; Wei, P.; Ke, S. Q.; Cui, W. J.; Li, L. Z.;
+Liang, D.; Ye, X. F.; Chen, T. T.; Nie, X. L.; Zhu, W. T.; Zhao, W. Y.;
+Zhang, Q. J.Atomic-resolution Interfacial Microstructure and
+Thermo-electro-magnetic Energy Conversion Performance of Gd/
+Bi0.5Sb1.5Te3 Composites. Energy Environ. Mater. 2024, 7 (4),
+No. e12710.
+(43) Sun, F. H.; Ma, S. F.; Zhao, W. Y.; Li, C. C.; Sang, X. H.; Wei,
+P.; Zhang, Q. J. Magnetically enhanced thermoelectrics: a
+comprehensive review. Rep. Prog. Phys. 2021, 84 (9), 096501.
+(44) Cao, T. Y.; Shi, X. L.; Li, M.; Hu, B. X.; Chen, W. Y.; Liu, W.
+D.; Lyu, W.; MacLeod, J.; Chen, Z. G. Advances in bismuth-telluride-
+based thermoelectric devices: Progress and challenges. eScience 2023,
+3 (3), 100122.
+(45) Yang, S. E.; Han, H.; Son, J. S. Recent progress in 3D printing
+of Bi2Te3-based thermoelectric materials and devices. J. Phys. Energy
+2024, 6 (2), 022003.
+(46) Zhang, L. Z.; Xiao, Q. L.; Chen, F.; Feng, Z. J.; Cao, S. X.;
+Zhang, J. C.; Ge, J. Y. Multiple magnetic phase transitions and critical
+behavior in single crystal Cr5Te6. J. Magn. Magn. Mater. 2022, 546,
+168770.
+(47) Wen, Y.; Liu, Z. H.; Zhang, Y.; Xia, C. X.; Zhai, B. X.; Zhang, X.
+H.; Zhai, G. H.; Shen, C.; He, P.; Cheng, R. Q.; Yin, L.; Yao, Y.;
+Getaye Sendeku, M.; Wang, Z.; Ye, X.; Liu, C.; Jiang, C.; Shan, C.;
+Long, Y.; et al. Tunable Room-Temperature Ferromagnetism in Two-
+Dimensional Cr2Te3. Nano Lett. 2020, 20 (5), 3130−3139.
+(48) Sun, X.; Xie, C.; Chen, S.; Wan, J.; Tan, G.; Tang, X. Rational
+design and synthesis of Cr1‑xTe/Ag2Te composites for solid-state
+thermoelectromagnetic cooling near room temperature. Chin. Phys. B
+2024, 33 (5), 057201.
+(49) Zhao, W.; Liu, Z.; Sun, Z.; Zhang, Q.; Wei, P.; Mu, X.; Zhou,
+H.; Li, C.; Ma, S.; He, D.; Ji, P.; Zhu, W.; Nie, X.; Su, X.; Tang, X.;
+Shen, B.; Dong, X.; Yang, J.; Liu, Y.; Shi, J. Superparamagnetic
+enhancement of thermoelectric performance. Nature 2017, 549
+(7671), 247−251.
+(50) Lu, R.; Lopez, J. S.; Liu, Y.; Bailey, T. P.; Page, A. A.; Wang, S.;
+Uher, C.; Poudeu, P. F. P. Coherent magnetic nanoinclusions induce
+charge localization in half-Heusler alloys leading to high-Tc
+ferromagnetism and enhanced thermoelectric performance. J. Mater.
+Chem. A 2019, 7, 11095−11103.
+(51) Tomc, U.; Tušek, J.; Kitanovski, A.; Poredoš, A. A new
+magnetocaloric refrigeration principle with solid-state thermoelectric
+thermal diodes. Appl. Therm. Eng. 2013, 58 (1−2), 1−10.
+(52) Egolf, P. W.; Gravier, L.; Francfort, T.; Pawlowski, A.-G.;
+Courret, G.; Croci, M. High-frequency magnetocaloric modules with
+heat gates operating with the Peltier effect. Int. J. Refrig. 2014, 37,
+176−184.
+(53) Kitanovski, A.; Egolf, P. W. Innovative ideas for future research
+on magnetocaloric technologies. Int. J. Refrig. 2010, 33 (3), 449−464.
+(54) Kitanovski, A.; Plaznik, U.; Tomc, U.; Poredoš, A. Present and
+future caloric refrigeration and heat-pump technologies. Int. J. Refrig.
+2015, 57, 288−298.
+(55) Tomc, U.; Tušek, J.; Kitanovski, A.; Poredoš, A. A numerical
+comparison of a parallel-plate AMR and a magnetocaloric device with
+embodied micro thermoelectric thermal diodes. Int. J. Refrig. 2014, 37,
+185−193.
+(56) Tan, X. Y.; Dong, J.; Liu, J.; Zhang, D.; Solco, S. F. D.; Sağlık,
+K.; Jia, N.; You, I.; Chien, S. W.; Wang, X.; Hu, L.; Luo, Y.; Zheng, Y.;
+Soo, D. X. Y.; Ji, R.; Goh, K. C. H.; Jiang, Y.; Li, J. F.; Suwardi, A.;
+Zhu, Q.; Xu, J.; Yan, Q. Synergistic Combination of Sb2Si2Te6
+Additives for Enhanced Average ZT and Single-Leg Device Efficiency
+of Bi0.4Sb1.6Te3-based Composites. Adv. Sci. 2024, 11, 2400870.
+(57) Pecharsky, V. K.; Gschneidner Jr, K. A. Magnetocaloric effect
+and magnetic refrigeration. J. Magn. Magn. Mater. 1999, 200 (1), 44−
+56.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c00443
+ACS Appl. Energy Mater. 2025, 8, 4759−4766
+4766
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​8/​7/​4759/​40399505/​ae5c00443.​pdf?download=true by BEIHANG UNIV user on 21 December 2026

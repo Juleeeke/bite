@@ -9,7 +9,7 @@ Safety & idempotency guarantees:
 - Idempotently finds or creates '01E-P型碲化铋综述' under the populated '01-热电材料' collection
   (default parent key CSDPZWGC) and all 11 ordered subcollections.
 - Deduplicates against all existing cloud items by normalized DOI.
-- Links all 36 local PDFs as Zotero 'linked_file' child attachments (zero cloud storage quota used)
+- Links existing project PDFs as Zotero 'linked_file' child attachments (zero cloud storage quota used)
   and embeds all 5 Markdown reading notes as HTML child notes.
 """
 
@@ -136,7 +136,9 @@ def assign_subcollection_ids(paper: dict[str, Any], has_pdf: bool, clean_xml) ->
     era = clean_xml(paper.get("era_category"))
     cids: list[str] = []
     if has_pdf:
-        if form == "bulk":
+        if paper.get("is_priority"):
+            cids.append("col_pdf_other")
+        elif form == "bulk":
             cids.append("col_pdf_bulk")
         elif form == "composite":
             cids.append("col_pdf_composite")
@@ -161,6 +163,25 @@ def assign_subcollection_ids(paper: dict[str, Any], has_pdf: bool, clean_xml) ->
     if paper.get("is_priority"):
         cids.append("col_priority")
     return cids
+
+
+def status_patch(data, root_key, destinations, waiting, status):
+    """Versioned, partial update for existing project records only."""
+    original = data.get("collections", [])
+    if root_key not in original or not data.get("version"):
+        return None
+    collections = list(dict.fromkeys([k for k in original if k not in waiting] + destinations))
+    tags = [t for t in data.get("tags", []) if t.get("tag") != "状态:待获取全文"]
+    if not any(t.get("tag") == "状态:已有全文PDF" for t in tags):
+        tags.append({"tag": "状态:已有全文PDF"})
+    old_extra = data.get("extra", "")
+    extra = "\n".join(
+        f"Curation_Status: {status}" if line == "Curation_Status: metadata_only" else line
+        for line in old_extra.split("\n")
+    )
+    changes = {"collections": collections, "tags": tags, "extra": extra}
+    patch = {k: v for k, v in changes.items() if data.get(k, "") != v}
+    return {"key": data["key"], "version": data["version"], **patch} if patch else None
 
 
 def build_article_payload(
@@ -316,6 +337,8 @@ def sync_to_zotero(
     # 2. Fetch existing items in Zotero cloud (top-level + children for idempotency)
     existing_items = client.get_paginated(f"/users/{client.user_id}/items")
     doi_to_key: dict[str, str] = {}
+    existing_parents = {obj["key"]: obj["data"] for obj in existing_items if obj.get("data", {}).get("DOI")}
+    status_updates = []
     existing_child_attachments: set[tuple[str, str]] = set()
     existing_child_notes: set[str] = set()
     for it in existing_items:
@@ -350,6 +373,15 @@ def sync_to_zotero(
             subcol_counts[cid_to_cname[cid]] += 1
 
         if doi in doi_to_key:
+            parent = existing_parents.get(doi_to_key[doi])
+            if parent and has_pdf:
+                patch = status_patch(
+                    parent, root_key, [cid_to_zkey[cid] for cid in cids],
+                    {key for cid, key in cid_to_zkey.items() if cid.startswith("col_meta_")},
+                    p.get("curation_status") or "pdf_acquired",
+                )
+                if patch:
+                    status_updates.append((doi, patch))
             skipped_existing += 1
             continue
 
@@ -440,7 +472,21 @@ def sync_to_zotero(
         created_attachments = sum(1 for k, _, _ in child_payloads if k == "attachment")
         created_notes = sum(1 for k, _, _ in child_payloads if k == "note")
 
+    # Only promote items after the linked file was present or successfully created.
+    blocked = {entry["doi"] for entry in failed_children if entry["kind"] == "attachment"}
+    patches = [(doi, patch) for doi, patch in status_updates if doi not in blocked]
+    updated = 0
+    if not dry_run:
+        for start in range(0, len(patches), 50):
+            batch = patches[start:start + 50]
+            response = client.create_items([patch for _, patch in batch])
+            updated += len(response.get("successful") or {})
+            for idx, error in (response.get("failed") or {}).items():
+                failed_articles.append({"doi": batch[int(idx)][0], "error": error})
+
     report = {
+        "planned_status_updates": len(patches),
+        "updated_articles": updated,
         "dry_run": dry_run,
         "zotero_user_id": client.user_id,
         "zotero_username": client.username,

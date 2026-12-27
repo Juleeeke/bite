@@ -1,0 +1,21 @@
+﻿建议批次,ID,题名,DOI,页数,DOI首次命中页,PDF,状态
+A 定位,169,Unexpected 18-Fold Overlapped Feathery Fermi Pockets in Typical Thermoelectric Bi 0.5 Sb 1.5 Te 3,10.1103/physrevlett.134.086401,6,1,data/raw/pdfs/BST_2025_10.1103_physrevlett.134.086401.pdf,仅核文件和题名，待精读
+A 定位,27,Electronic structure of the thermoelectric materials Bi2Te3 and Sb2Te3 from first-principles calculations,10.1103/physrevb.76.075201,8,1,data/raw/pdfs/BST_2007_10.1103_physrevb.76.075201.pdf,仅核文件和题名，待精读
+A 定位,未映射,Comprehensive Insight into p-Type Bi2Te3-Based Thermoelectrics near Room Temperature,10.1021/acsami.2c13109,21,1,data/raw/pdfs/BST_2022_10.1021_acsami.2c13109.pdf,仅核文件和题名，待精读
+B 工艺,102,Improved Thermoelectric Performance of p-Type Bismuth Antimony Telluride Bulk Alloys Prepared by Hot Forging,10.1007/s11664-011-1549-5,5,1,data/raw/pdfs/BST_2011_10.1007_s11664-011-1549-5.pdf,仅核文件和题名，待精读
+B 工艺,110,Chemical Synthesis of Bi0.5Sb1.5Te3 Nanocrystals and Their Surface Oxidation Properties,10.1021/am900148d,5,1,data/raw/pdfs/BST_2009_10.1021_am900148d.pdf,仅核文件和题名，待精读
+B 工艺,96,Spark erosion: a high production rate method for producing Bi0.5Sb1.5Te3nanoparticles with enhanced thermoelectric performance,10.1088/0957-4484/23/41/415604,8,2,data/raw/pdfs/BST_2012_10.1088_0957-4484_23_41_415604.pdf,仅核文件和题名，待精读
+C 改性,38,Precise Regulation of Carrier Concentration in Thermoelectric BiSbTe Alloys via Magnetic Doping,10.1021/acsami.0c02408,11,1,data/raw/pdfs/BST_2020_10.1021_acsami.0c02408.pdf,仅核文件和题名，待精读
+C 改性,51,Enhancing Thermoelectric Performances of Bismuth Antimony Telluride via Synergistic Combination of Multiscale Structuring and Band Alignment by FeTe2 Incorporation,10.1021/acsami.7b18451,10,1,data/raw/pdfs/BST_2018_10.1021_acsami.7b18451.pdf,仅核文件和题名，待精读
+C 改性,97,Enhancement of Thermoelectric Figure of Merit for Bi0.5Sb1.5Te3 by Metal Nanoparticle Decoration,10.1007/s11664-012-1913-0,5,1,data/raw/pdfs/BST_2012_10.1007_s11664-012-1913-0.pdf,仅核文件和题名，待精读
+C 改性,99,p-Type Bismuth Telluride-Based Composite Thermoelectric Materials Produced by Mechanical Alloying and Hot Extrusion,10.1007/s11664-012-2284-2,7,1,data/raw/pdfs/BST_2012_10.1007_s11664-012-2284-2.pdf,仅核文件和题名，待精读
+D 边界,106,Optimization of the Electrodeposition Process of High-Performance Bismuth Antimony Telluride Compounds for Thermoelectric Applications,10.1021/la101952y,6,1,data/raw/pdfs/BST_2010_10.1021_la101952y.pdf,仅核文件和题名，待精读
+D 边界,136,High-pressure structures of Bi 0.5 Sb 1.5 Te 3 at room temperature and in its superconducting states,10.1103/ks5f-s1hm,10,1,data/raw/pdfs/BST_2026_10.1103_ks5f-s1hm.pdf,仅核文件和题名，待精读
+D 边界,33,High-Performance Ag-Modified Bi 0.5 Sb 1.5 Te 3 Films for the Flexible Thermoelectric Generator,10.1021/acsami.9b21771,8,1,data/raw/pdfs/BST_2020_10.1021_acsami.9b21771.pdf,仅核文件和题名，待精读
+D 边界,46,Achieving Out-of-Plane Thermoelectric Figure of Merit ZT = 1.44 in a p-Type Bi 2 Te 3 /Bi 0.5 Sb 1.5 Te 3 Superlattice Film with Low Interfacial Resistance,10.1021/acsami.9b11042,8,1,data/raw/pdfs/BST_2019_10.1021_acsami.9b11042.pdf,仅核文件和题名，待精读
+D 边界,86,Preparation and Characterization of Bi2Te3/Sb2Te3 Thermoelectric Thin-Film Devices for Power Generation,10.1007/s11664-013-2915-2,7,1,data/raw/pdfs/BST_2014_10.1007_s11664-013-2915-2.pdf,仅核文件和题名，待精读
+D 边界,89,High-Performance Dispenser Printed MA p-Type Bi0.5Sb1.5Te3 Flexible Thermoelectric Generators for Powering Wireless Sensor Networks,10.1021/am403568t,5,1,data/raw/pdfs/BST_2013_10.1021_am403568t.pdf,仅核文件和题名，待精读
+D 边界,90,High-Temperature Mechanical and Thermoelectric Properties of p-Type Bi0.5Sb1.5Te3 Commercial Zone Melting Ingots,10.1007/s11664-013-2938-8,6,1,data/raw/pdfs/BST_2013_10.1007_s11664-013-2938-8.pdf,仅核文件和题名，待精读
+D 边界,92,Thermoelectric Power Generation Characteristics of a Thin-Film Device Consisting of Electrodeposited n-Bi2Te3 and p-Sb2Te3 Thin-Film Legs,10.1007/s11664-013-2671-3,6,1,data/raw/pdfs/BST_2013_10.1007_s11664-013-2671-3.pdf,仅核文件和题名，待精读
+D 边界,93,Thermoelectric power factor of ternary single-crystalline Sb2Te3- and Bi2Te3-based nanowires,10.1088/0957-4484/24/49/495402,8,2,data/raw/pdfs/BST_2013_10.1088_0957-4484_24_49_495402.pdf,仅核文件和题名，待精读
+E 暂缓,125,Thermoelectric properties of Bi2Te3-Sb2Te3-Sb2Se3 pseudo-ternary alloys in the temperature range 77 to 300° K,10.1007/bf00549720,14,未命中，核题名页码,data/raw/pdfs/BST_1966_10.1007_bf00549720.pdf,仅核文件和题名，待精读

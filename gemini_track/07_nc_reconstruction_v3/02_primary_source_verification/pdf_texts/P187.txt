@@ -1,0 +1,1236 @@
+=== P187 | DOI: 10.7498/aps.74.20250150 | BST_2025_10.7498_aps.74.20250150.pdf | 12 pages ===
+
+--- PAGE 1 ---
+ 
+p 型BixSb2–xTe3–ySey 基材料低温热电性能*
+钟文龙1)2)    李珺杰1)2)†    刘可可1)2)    郜顺奇1)2)    吴明轩1)2)
+李貌1)2)    苏贤礼1)2)‡    张清杰2)    唐新峰1)2)
+1) (武汉理工大学襄阳示范区, 湖北隆中实验室, 襄阳　441000)
+2) (武汉理工大学, 材料复合新技术全国重点实验室, 武汉　430070)
+(2025 年2 月6 日收到; 2025 年2 月26 日收到修改稿)
+Bi2Te3 基化合物是目前唯一实现商业化应用的热电材料, 但对其研究大多都集中于室温及以上温区, 针
+对室温以下的低温区研究较少. 本工作系统研究了Bi/Sb 相对含量调控和Se 固溶对BixSb2–xTe3 和Bi0.4Sb1.6
+Te3–ySey 化合物在低温区电热输运性能的影响规律. 在BixSb2–xTe3 体系中, 固溶Bi2Te3 减小了材料的带隙,
+并降低了SbTe 反位缺陷的浓度, 使材料的峰值ZT 温度向低温区偏移, 但显著增强的载流子点缺陷散射, 导
+致材料的载流子迁移率和电传输性能劣化, 功率因子从Bi0.4Sb1.6Te3 的4.58 mW/(m·K2) 下降至Bi0.58Sb1.42Te3
+的1.12 mW/(m·K2). 为了进一步提升材料低温区热电性能, 选取Bi0.4Sb1.6Te3 为基体, 在Te 位固溶Se, Se 的
+固溶使SeTe+BiSb 的缺陷形成能更低, 抑制了反位缺陷SbTe 的产生, 降低了材料的载流子浓度. 少量Se 固溶
+使材料能保持优异的电传输性能同时, 显著增强了点缺陷声子散射, 降低材料的晶格热导率, 在宽温区范围
+提升了材料的热电性能. Bi0.4Sb1.6Te3 材料在220 K 时, ZT 值为0.80, 在350 K 时ZT 峰值为1.17, 少量Se 固
+溶Bi0.4Sb1.6Te2.97Se0.03 样品在220 K 时ZT 值增至0.93. 在350 K 时ZT 峰值达到1.31, 相比分别提升了约16%
+和12%. 该研究为BiSbTe 基热电材料低温区热电性能提升提供了重要的指导, 对BiSbTe 基热电材料低温区
+的应用具有重要意义.
+关键词：Bi2Te3 基化合物, 低温热电性能, 能带工程, 缺陷工程
+PACS：71.20.Nr, 72.20.Pa
+　DOI: 10.7498/aps.74.20250150
+CSTR：32037.14.aps.74.20250150
+ 
+1   引　言
+红外探测在航天、军事、气象等诸多关键领域
+有着广泛应用, 为实现红外探测器的精准信号捕
+捉, 探测芯片常常需要在大约180 K 的低温环境
+下运行[1]. 目前主要采用斯特林制冷技术来获得低
+温环境, 但斯特林制冷技术主要依靠复杂机械结构
+制冷, 含有传动部件, 且部件易磨损、制冷性能不
+稳定、设备体积重量大、制造维护成本高且需专业
+人员操作等缺点, 限制了其在该领域的应用, 亟需
+发展新型制冷技术[2–4].
+半导体热电制冷技术是利用热电材料的帕尔
+贴Peltier 效应, 在固体状态下实现热电制冷的新
+型制冷技术, 相比传统的制冷方式, 其具有制冷速
+度快、无运动部件安静、无噪音、体积小、重量轻、
+可靠性高等优点, 是一种绿色环保的制冷技术[5–8].
+器件的制冷性能除了与温差相关外, 由材料的热电
+性能即材料的无量纲热电优值ZT 来描述, 其计算
+式为ZT = S 2sT/k, 其中S, s, T, k 分别为热电材
+ 
+*  国家重点研发计划(批准号: 2024YFF0505900) 和国家自然科学基金(批准号: W2412066) 资助的课题.
+†  通信作者. E-mail: lijunjie2012@whut.edu.cn
+‡  通信作者. E-mail: suxianli@whut.edu.cn
+©  2025 中国物理学会  Chinese Physical Society
+http://wulixb.iphy.ac.cn
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-1
+
+--- PAGE 2 ---
+料的Seebeck 系数、电导率、绝对温度和热导率[5,9–11].
+传统单级热电器件的制冷温差约为70 K, 很
+难实现大温差深制冷. 通过构造多级热电器件, 通
+过多层器件中电子泵热的叠加, 可以实现大温差深
+制冷[12–14]. 热电深制冷的最大制冷温差和制冷性
+能除了与器件的级数相关外, 低温区热电材料的热
+电性能起着至关重要的作用, 对应温区材料的热电
+性能越好, 温差越大, 制冷性能越好[11,15,16].
+围绕低温区热电材料的开发, 研究者开展了大
+量尝试, 发现BixSb1–x, CsBi4Te6 等材料表现出优
+异的热电性能, 但其存在着许多的局限性[17–19]. 对
+于BixSb1–x 材料, 通过Bi/Sb 含量的调控, 可以显
+著优化材料的热电性能, 在200 K 时, Bi0.88Sb0.12
+得到最大ZT, 约为0.32, 但其ZT 值仍相对较低[20].
+此外, 在Bi, Sb 二元相图中, 尽管Bi, Sb 表现为连
+续固溶体, 但由于液相线与固相线间大的间隙, 且
+Bi, Sb 元素间低的互扩散系数, 难以获得组成均匀
+的样品, 且制备工艺复杂[18]. 对于CsBi4Te6 材料
+来说, 相对稀有的Cs 元素非常活泼具有一定的毒
+性, 高昂的成本极大地限制了其大规模的商业化应
+用. 此外其热稳定性差, 在较高温度或长时间使用
+中, 易出现结构不稳定等问题, 这些都制约了其在
+低温区的规模化应用[21]. 为了实现高效的深制冷,
+亟需开发高性能低温区热电材料.
+相比之下, Bi2Te3 基热电材料是目前唯一商业
+化应用的热电材料. 在室温区附近表现出优异的热
+电性能, 其制备工艺相对成熟, 且生产效率较高, 为
+其在低温制冷领域的广泛应用提供了有力支撑[22–24].
+但迄今为止, Bi2Te3 基热电材料的研究主要集中在
+室温区及以上热电性能的优化, 这种室温区具有优
+异性能的热电材料难以满足多级热电器件室温以
+下应用的需求, 亟需提升其低温下的热电性能[16,25,26].
+材料低温下热电性能的提升要求材料具有更小的
+带隙和更低的载流子浓度, 将热电性能对应的峰值
+温度向低温推移[15,17].
+因此, 本研究主要通过调控Bi, Sb 的相对含
+量来优化材料的带隙, 然后进一步在Te 位固溶Se
+来优化材料的载流子浓度. 在BixSb2–xTe3 体系中,
+固溶Bi2Te3 减小了材料的带隙, 并降低了SbTe 反
+位缺陷的浓度, 使材料的峰值ZT 温度向低温偏
+移, 但显著增强的载流子合金化散射, 导致材料的
+载流子迁移率和电传输性能劣化. 为进一步提升材
+料低温区热电性能, 选取Bi0.4Sb1.6Te3 为基体, 在
+Te 位固溶Se 使SeTe+BiSb 的缺陷形成能更低, 抑
+制了反位缺陷SbTe 的产生, 降低了材料的载流子
+浓度. 少量Se 固溶使材料能保持优异的电传输性
+能, 同时显著增强了点缺陷声子散射, 降低材料的
+晶格热导率, 在宽温区范围提升了材料的热电性
+能. Bi0.4Sb1.6Te3 材料在220 K 时, ZT 值为0.80,
+在350 K 时ZT 峰值为1.17, 少量Se 固溶Bi0.4Sb1.6
+Te2.97Se0.03 样品在220 K 时ZT 值增至0.93,  在
+350 K 时ZT 峰值达到1.31, 相比分别提升了约16%
+和12%. 本研究通过优化Bi/Sb 比例与Se 固溶,
+显著提升了Bi2Te3 基材料在低温区的热电性能,
+同时保持其在室温区的优异热电性能, 为其在宽温
+域的应用提供了新策略.
+ 
+2   实验方法
+ 
+2.1    材料的制备
+将高纯的Bi(5N), Sb(5N), Te(6N), Se(6N) 按
+照BixSb2–xTeySe3–y 的化学计量比进行称量, 并将
+其真空密封于直径20 mm 的石英管中. 将密封好
+的石英管放于马弗炉中, 经过6 h 加热至1073 K,
+在此温度下保温6 h 后进行冷水淬火, 将淬火后的
+石英管放于退火炉中, 在673 K 下保温48 h 并缓
+慢冷却至室温. 将退火后的锭体在大气中研磨, 并
+过200 目筛网, 将粉体在400 ℃, 50 MPa 下进行
+SPS 烧结5 min, 得到直径约12.7 mm, 高度约为
+18 mm 的圆柱形烧结锭体. 通过电火花线切割机
+将烧结锭体进行切割, 得到性能测试和表征所需要
+的形状和尺寸的样品.
+ 
+2.2    材料的物相组成和微结构表征
+通过粉末X 射线衍射分析(XRD, PANalyti-
+cal-Empyrean; Cu Ka) 来分析材料的物相组成.
+采用电子探针显微分析和波长色散光谱(EPMA,
+JXA-8230, JEOL, Japan) 对样品的组成、形貌和
+元素分布进行表征分析.
+ 
+2.3    热电性能测试
+在He 气氛下利用四探针法通过Linseis
+(LSR-3, Germany) 测量样品在低温下的电导率和
+Seebeck 系数(170—400 K). 样品的热导率通过公
+式k = CprD 计算得到. 其中Cp 为材料的热容, 样
+品170—400 K 的热容选取20 mg 且上下表面规
+整的块体, 通过Q2000 测试得到. r 为材料的密度,
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-2
+
+--- PAGE 3 ---
+n = 1/(eRH)
+µH = σ/(ne)
+用阿基米德排水法进行测量. D 是材料的热扩散系
+数, 通过低温LFA-457 (Netzsch, Germany) 在He
+气氛采用激光微扰法进行测量. 样品在250 K 时
+的霍尔系数RH 采用物理性质测量系统(PPMS,
+Quantum Design, San Diego, CA, USA) 进行测
+量, 载流子浓度(n) 和载流子迁移率(μH) 通过公
+式 
+ 和 
+ 计算得到.
+ 
+3   结果与讨论
+ 
+3.1    微结构和相组成
+图1(a), (b) 是BixSb2–xTe3 (x = 0.4, 0.46, 0.49,
+0.52, 0.55, 0.58) 和Bi0.4Sb1.6Te3–ySey (y = 0, 0.03,
+0.06, 0.09, 0.12) 烧结锭体进行破碎研磨后粉末
+X 射线衍射图谱. 由图1(a), (b) 可知, BixSb2–xTe3
+(x = 0.4, 0.46, 0.49, 0.52, 0.55, 0.58) 和Bi0.4Sb1.6
+Te3–ySey (y = 0, 0.03, 0.06, 0.09, 0.12) 样品所有的
+衍射峰均与Bi0.5Sb1.5Te3 的标准卡片(JCPDS#
+00-049-1713) 相匹配, 未观测到第二相的衍射峰,
+表明在XRD 的检测极限范围内, 所合成的样品均
+为单相. 由于Bi 的原子半径大于Sb, Se 的原子半径
+小于Te, 随着Bi 含量的增大, BixSb2–xTe3 (x = 0.4,
+0.46, 0.49, 0.52, 0.55, 0.58) 主衍射峰(0 1 5) 向低
+角度偏移, 晶胞尺寸扩张; 随着Se 含量的增大,
+Bi0.4Sb1.6Te3–ySey (y = 0, 0.03, 0.06, 0.09, 0.12) 主
+衍射峰(0 1 5) 向高角度偏移, 晶胞尺寸收缩. 说明
+Bi, Sb, Te, Se 均固溶进入晶格, 为进一步探究样
+品的组成元素分布的均匀性, 对样品进行电子探
+针显微分析, 图1(c) 和补充材料图S1 (online) 为
+Bi0.4Sb1.6Te2.88Se0.12, Bi0.4Sb1.6Te3 和Bi0.58Sb1.42Te3
+组分样品的背散射电子像和元素面扫描图谱, 在背
+散射电子像中未观察到明显的衬度差异, Bi, Sb,
+Te, Se 元素分布均匀, 未观察到第二相存在, 且样
+品为均匀的单相, 实际组成与名义组成基本一致,
+进一步说明Bi, Sb, Te, Se 均固溶进入晶格, 形成
+了均匀的固溶体合金.
+ 
+ 
+10
+20
+30
+40
+50
+60
+70
+80
+=0.58
+=0.55
+=0.52
+=0.49
+=0.46
+=0.40
+2/(O)
+(a)
+28.0
+28.5
+BiSb2-Te3
+Intensity/arb. units
+Bi0.5Sb1.5Te3 (00-049-1713)
+28.0
+28.5
+10
+20
+30
+40
+50
+60
+70
+80
+=0.12
+=0.09
+=0.06
+=0.03
+=0
+2/(O)
+(b)
+Bi0.4Sb1.6Te3-Se
+Intensity/arb. units
+Bi0.5Sb1.5Te3 (00-049-1713)
+100 mm
+Element
+/%
+Bi
+8.28
+Sb
+32.16
+Te
+57.06
+Se
+2.50
+(c)
+BSE
+Bi
+Bi
+Sb
+Sb
+Te
+Te
+Se
+Se
+图 1    (a) 制备的BixSb2–xTe3 样品粉末X 射线衍射图谱; (b) 制备的Bi0.4Sb1.6Te3–ySey 样品粉末X 射线衍射图谱; (c) Bi0.4Sb1.6Te2.88
+Se0.12 样品表面背散射电子图像(单位原子百分比) 以及对应区域Bi, Sb, Se 和Te 等元素的面分布图像
+Fig. 1. (a) Powder X-ray diffraction patterns of the prepared BixSb2–xTe3 samples; (b) powder X-ray diffraction patterns of the pre-
+pared Bi0.4Sb1.6Te3–ySey samples; (c) backscattered electron image of the surface of the Bi0.4Sb1.6Te2.88Se0.12 sample and the planar
+distribution images of elements for Bi, Sb, Se and Te in the corresponding regions.
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-3
+
+--- PAGE 4 ---
+3.2    不同Bi/Sb 含量对电热输运的影响
+图2 为BixSb2–xTe3 (x = 0.4, 0.46, 0.49, 0.52,
+0.55, 0.58) 样品电热输运性能随温度的变化规律
+曲线. 图2(a) 为BixSb2–xTe3 样品电导率随温度的
+变化关系曲线, 所有样品的电导率随着温度的升高
+而减小, 表现为金属传导特性, 随着Bi 含量的增
+大, 电导率逐渐下降. 在170 K 时, Bi0.4Sb1.6Te3 样
+品的电导率为2.52×105 S/m, Bi0.58Sb1.42Te3 样品
+的电导率减小至3.94×104 S/m, 减小了约84%.
+图2(b) 为BixSb2–xTe3 样品Seebeck 系数随温度的
+变化关系曲线, 所有样品的Seebeck 系数均为正
+值, 表现为p 型传导, Seebeck 系数随着温度的升
+高先增大后降低. 随着Bi 含量的增大, Seebeck 系
+数的峰值向低温偏移, Bi0.4Sb1.6Te3 样品Seebeck
+系数的峰值温度约为400 K, 而Bi0.58Sb1.42Te3 样
+品Seebeck 系数的峰值温度下降至275 K, 并且随
+着Bi 含量的增大, Seebeck 峰值先增大后降低,
+Bi0.4Sb1.6Te3 样品的Seebeck 系数的峰值为198.72
+μV/K, Bi0.55Sb1.45Te3 样品得到最大Seebeck 系数
+峰值, 为217.22 μV/K, 随着Bi 含量的进一步提
+升, Seebeck 系数峰值降低, Bi0.58Sb1.42Te3 样品的
+Seebeck 系数的峰值为191.34 μV/K. 材料的带隙
+可以通过材料Seebeck 系数的峰值和对应的峰值
+温度来进行估算, 计算公式为
+ 
+Eg = 2e |Smax| Tmax,
+(1)
+其中e 是单位电子电荷量, Smax 是样品Seebeck 系
+数的峰值, Tmax 是获得Seebeck 系数峰值时的
+绝对温度[27]. 随着Bi 含量的增大, 材料的带隙
+分别为0.168 eV,  0.154 eV,  0.151 eV,  0.128 eV,
+0.116 eV, 0.113 eV, 带隙明显减小, 减小了约33%.
+使材料在更低的温度开始发生本征激发, 导致了这
+种Seebeck 系数的峰值温度向低温偏移. 图2(c)
+为BixSb2–xTe3 样品功率因子随温度的变化关系曲
+线. 所有样品的功率因子都随着温度的升高呈现出
+先增大后降低的趋势. 随着Bi 含量的增大, 功率因
+子显著降低, Bi0.4Sb1.6Te3 样品在240 K 下得到最
+大功率因子为4.58 mW/(m·K2), 由于电导率的显
+著降低, Bi0.58Sb1.42Te3 样品在240 K 时的功率因
+子下降至1.12 mW/(m·K2), 下降了约75%.
+图2(d) 为BixSb2–xTe3  (x  =  0.4,  0.46,  0.49,
+0.52, 0.55, 0.58) 样品的总热导率随温度的变化规
+律曲线. 其中所有样品在170—400 K 温区的热容
+ 
+0
+5
+10
+15
+20
+25
+30
+/(104 SSm-1)
+125
+200
+275
+350
+425
+=0.58
+=0.55
+=0.52
+=0.49
+=0.46
+=0.40
+/K
+(a)
+0.8
+1.0
+1.2
+1.4
+1.6
+/(WSm-1SK-1)
+125
+200
+275
+350
+425
+/K
+(d)
+80
+120
+160
+200
+240
+/(mVSK-1)
+125
+200
+275
+350
+425
+/K
+(b)
+0.3
+0.6
+0.9
+1.2
+1.5
+-e/(WSm-1SK-1)
+125
+200
+275
+350
+425
+/K
+(e)
+0
+1
+2
+3
+4
+5
+6
+/(mVSm-1SK-2)
+125
+200
+275
+350
+425
+/K
+(c)
+0
+0.3
+0.6
+0.9
+1.2
+1.5
+
+125
+200
+275
+350
+425
+/K
+(f)
+图 2    BixSb2–xTe3 样品的电热输运性能　(a) 电导率; (b) Seebeck 系数; (c) 功率因子; (d) 总热导率; (e) 总热导率减电子热导率;
+(f) ZT 值
+Fig. 2. Temperature-dependent electronic transport properties for BixSb2–xTe3 samples: (a) Electrical conductivity; (b) Seebeck coef-
+ficient; (c) power factor; (d) total thermal conductivity; (e) thermal conductivity k – ke; (f) ZT.
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-4
+
+--- PAGE 5 ---
+随温度变化规律曲线在补充材料图S1 (online) 中
+给出. 在低温下, 随着温度升高, 材料热导率先降
+低, 随着温度进一步升高, 样品发生本征激发, 导
+致双极热导的贡献增大, 使热导率随着温度的升
+高而增大. 随着Bi 含量的增大, 在低温下热导率呈
+现出降低的趋势, 并且总热导率峰值向低温偏
+移, Bi0.4Sb1.6Te3样品在400 K 时获得最低热导率
+为0.98 W/(m·K), 而Bi0.58Sb1.42Te3 样品在290 K
+时获得最低热导率为0.92 W/(m·K). 材料的总热
+导率由电子热导率(ke)、晶格热导率(kl) 和双极热
+导率(kb) 三部分构成.  其中电子热导率通过
+Wiedemann-Franz 定律来计算, 计算公式为
+ 
+κe = LσT,
+(2)
+其中L 为洛伦兹数, 在声学支声子占主导, 单抛物
+线型能带结构的假设下, L 可通过简化公式计算
+得到:
+ 
+L =
+(kB
+e
+)2
+
+
+
+
+
+
+
+(
+r + 7
+2
+)
+Fr+ 5
+2 (η)
+(
+r + 7
+2
+)
+Fr+ 1
+2 (η)
+−
+
+
+(
+r + 5
+2
+)
+Fr+ 3
+2 (η)
+(
+r + 3
+2
+)
+Fr+ 1
+2 (η)
+
+
+2
+
+
+
+
+
+
+
+
+,
+(3)
+式中, kB 为玻尔兹曼常数(1.38×10–23 J/K), e 为
+元电荷电量(1.60×10–19 C), r 为散射因子. 样品内
+的载流子主要受到声学支声子散射, 因此散射因
+子r = –1/2, 为简约费米能级, 通过下列公式计算
+得到Fn(h):
+ 
+Fn (η) =
+∫∞
+0
+χn
+1 + eχ−η dχ.
+(4)
+图2(e) 为BixSb2–xTe3 样品的晶格热导率和双
+极热导率总和随温度的变化关系曲线. 随着温度升
+高, 材料的kl + kb 先降低后升高. 在BixSb2–xTe3
+样品中, 随着Bi2Te3 固溶量的增大, 合金化散射增
+强, 样品的kl + kb 应该减小, 但实际上随着Bi 含
+量的增大, 样品的kl + kb 呈现增大的趋势, 且峰
+值向低温偏移, Bi0.4Sb1.6Te3 样品在324 K 时获得
+最低kl + kb 为0.46 W/(m·K), 而Bi0.58Sb1.42Te3
+样品在299 K 时获得最低kl + kb 为0.78 W/(m·K),
+升高了约69%. 这可能与材料电声耦合作用有关,
+据报道低温下电声耦合作用对声子的散射占主
+导[28]. 随着Bi 含量的增大, 样品的载流子浓度下
+降, 载流子和声子之间的相互作用减弱, 对声子的
+散射减弱, 导致晶格热导率上升. 除此之外, 当Bi
+含量增大时, 材料的带隙减小和载流子浓度下降,
+使本征激发在更低的温度开始发生, 导致了这种热
+导率反转温度向低温偏移. 图2(f) 为BixSb2–xTe3
+样品的热电优值ZT 随温度的变化关系曲线. 随着
+温度升高, 材料的ZT 值先升高后降低. 随着Bi 含
+量的增大, 样品的ZT 值呈现出明显的降低趋势,
+且ZT 峰值向低温偏移, Bi0.4Sb1.6Te3 样品在350 K
+时获得最大ZT 值为1.17, 而Bi0.58Sb1.42Te3 样品
+在270 K 时获得ZT 值为0.31. 在220 K 的低温
+下, Bi0.4Sb1.6Te3 样品ZT 值为0.80, Bi0.58Sb1.42Te3
+样品ZT 值为0.51.
+ 
+3.3    不同Se 含量对电热输运的影响
+由3.2 节可知, 与其他样品相比, Bi0.4Sb1.6Te3
+样品在整个温区均表现出优异的热电性能, 在
+350 K 时获得最大ZT 值为1.17, 为了进一步提升
+材料的热电性能, 本节选取Bi0.4Sb1.6Te3 样品为基
+体, 通过掺入Se 来进一步优化其热电性能. 图3
+为Bi0.4Sb1.6Te3–ySey (y = 0, 0.03, 0.06, 0.09, 0.12)
+样品电热输运性能随温度的变化规律曲线. 图3(a)
+为Bi0.4Sb1.6Te3–ySey 样品电导率随温度的变化关
+系曲线, 所有样品的电导率随着温度的升高而减
+小, 表现为金属传导特性, 随着Se 含量的增大, 电
+导率逐渐下降. 在170 K 时, Bi0.4Sb16Te3 样品的
+电导率为2.47 × 105 S/m, Bi0.4Sb1.6Te2.88Se0.12 样
+品的电导率减小至1.54×105 S/m. 图3(b) 为Bi0.4
+Sb1.6Te3–ySey 样品Seebeck 系数随温度的变化关系
+曲线, 所有样品的Seebeck 系数均为正值, 表现为
+p 型传导, Seebeck 系数随着温度的升高而增大. 随
+着Se 含量的增大, 样品的Seebeck 呈现出逐渐增大
+的趋势, 在300 K 时, Bi0.4Sb16Te3 样品的Seebeck
+系数为184.81 μV/K, Bi0.4Sb1.6Te2.88Se0.12 样品的
+Seebeck 系数增至200.68 μV/K. 图3(c) 为Bi0.4Sb1.6
+Te3–ySey 样品功率因子随温度的变化关系曲线. 所
+有样品的功率因子都随着温度的升高呈现出先增
+大后减小的趋势. 随着Se 固溶含量的增大, 功率
+因子呈现出降低的趋势, Bi0.4Sb1.6Te3 样品在240 K
+下得到最大功率因子为4.58 mW/(m·K2), 由于电
+导率的显著降低, Bi0.4Sb1.6Te2.88Se0.12 样品的功率
+因子下降至3.68 mW/(m·K2).
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-5
+
+--- PAGE 6 ---
+图3(d) 为Bi0.4Sb1.6Te3–ySey (y = 0, 0.03, 0.06,
+0.09, 0.12) 样品的总热导率随温度的变化曲线. 在
+低温下, 随着温度升高, 材料热导率先降低, 随着
+温度进一步升高, 样品发生本征激发, 导致双极热
+导的贡献增大, 使样品的热导率增大. 随着Se 含
+量的增大, 在低温下热导率呈现出先降低后增加的
+趋势, 在170 K 时, Bi0.4Sb1.6Te3 样品的总热导率
+为1.40 W/(m·K), Bi0.4Sb1.6Te2.91Se0.09 样品得到
+最低的总热导率为1.16 W/(m·K), 随着Se 含量的
+进一步增大, 材料总热导率增大, Bi0.4Sb1.6Te2.88
+Se0.12 样品的总热导率为1.18 W/(m·K). 图3(e)
+为Bi0.4Sb1.6Te3–ySey 样品的晶格热导率和双极热
+导率总和随温度的变化关系曲线. 随着温度升高,
+材料的kl + kb 先降低后升高. 在Bi0.4Sb1.6Te3–ySey
+样品中, 随着Se 固溶量的增大, 引入的点缺陷增
+多, 合金化散射增强, 样品的kl + kb 应该降低, 但
+实际上随着Se 含量的增大, 样品的kl + kb 呈现先
+降低后增加的趋势, 在324 K 时, Bi0.4Sb1.6Te3 样
+品的kl + kb 为0.46 W/(m·K), Bi0.4Sb1.6Te2.97Se0.03
+样品得到最低的kl + kb 为0.38 W/(m·K), 随着
+Se 含量的进一步增大, 样品的kl + kb 逐渐增大,
+Bi0.4Sb1.6Te2.88Se0.12 样品的kl + kb 增至0.50 W/
+(m·K). 材料的热导率主要与声子的散射机制密切
+相关, 当在Te 位固溶Se 时, Se 的固溶显著增强了
+合金化散射, 但需要指出的是Se 固溶后样品的载
+流子浓度下降, 电声耦合作用减弱, 在电声耦合作
+用和点缺陷合金化散射的共同作用下, 样品的kl +
+kb 随着Se 含量的增大先减小后增大.
+图3(f) 为Bi0.4Sb1.6Te3–ySey 样品的热电优值
+ZT 随温度的变化关系曲线. 随着温度升高, 材料
+的ZT 值先升高后降低. 随着Se 含量的增大, 样品
+的ZT 值先升高后降低. 在350 K 时, Bi0.4Sb1.6Te3
+的ZT 值为1.17, Bi0.4Sb1.6Te2.97Se0.03 得到最大ZT
+值为1.31, 随着Se 含量的进一步增大, 材料ZT 值
+降低, Bi0.4Sb1.6Te2.88Se0.12 的ZT 值为1.09. 在220 K
+的低温下, Bi0.4Sb1.6Te3 的ZT 值为0.80, Bi0.4Sb1.6
+Te2.97Se0.03 的ZT 值为0.93, 随着Se 含量的进一
+步增大, 材料ZT 值降低, Bi0.4Sb1.6Te2.88Se0.12 的
+ZT 值为0.68. 这主要与材料热导率变化程度较大
+有关. 总体来说, 通过固溶Se, 材料的ZT 值由Bi0.4
+Sb1.6Te3 的1.17 提升至Bi0.4Sb1.6Te2.97Se0.03 的1.31,
+提升了约12%. 在220 K 的低温下, 材料的ZT 峰
+ 
+0
+5
+10
+15
+20
+25
+30
+/(104 SSm-1)
+125
+200
+275
+350
+425
+=0
+=0.03
+=0.06
+=0.09
+=0.12
+/K
+(a)
+0.6
+0.9
+1.2
+1.5
+1.8
+/(WSm-1SK-1)
+125
+200
+275
+350
+425
+/K
+(d)
+90
+120
+150
+180
+210
+240
+/(mVSK-1)
+125
+200
+275
+350
+425
+/K
+(b)
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8
+0.9
+e/(WSm-1SK-1)
+125
+200
+275
+350
+425
+/K
+(e)
+0
+2
+4
+6
+/(mVSm-1SK-2)
+125
+200
+275
+350
+425
+/K
+(c)
+0
+0.3
+0.6
+0.9
+1.2
+1.5
+
+125
+200
+275
+350
+425
+/K
+(f)
+Bi0.82Sb0.18, Combe, et al.[16]
+CsBi4Te6, Chung, et al.[17]
+图 3    Bi0.4Sb1.6Te3–ySey 样品的电热输运性能　(a) 电导率; (b) Seebeck 系数; (c) 功率因子; (d) 总热导率; (e) 总热导率减电子热
+导率; (f) ZT 值
+Fig. 3. Temperature-dependent  electronic  transport  properties  for  Bi0.4Sb1.6Te3–ySey  samples:  (a)  Electrical  conductivity;  (b)  See-
+beck coefficient; (c) power factor; (d) total thermal conductivity; (e) thermal conductivity k – ke; (f) ZT.
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-6
+
+--- PAGE 7 ---
+值由Bi0.4Sb1.6Te3 的0.80 提升至Bi0.4Sb1.6Te2.97
+Se0.03 的0.93, 提升了约16%. 本研究所有制备的
+样品低温热电性能均高于文献[20] 所报道的
+Bi0.82Sb0.18. 与所报道的CsBi4Te6 相比, 本研究所
+制备的Bi0.4Sb1.6Te2.97Se0.03 样品在200 K 以下ZT
+值与其相当, 当温度进一步升高时, 本工作所制备
+样品的热电性能均要优于CsBi4Te6
+[21]. 可以看出,
+本研究所制备的样品低温热电性能较所报道的传
+统材料有较大的提升, 除此之外, 样品在室温区的
+热电性能优异, 扩宽了其应用温区.
+ 
+3.4    不同Bi 含量和Se 含量对电输运的影
+响机制
+为了进一步探究不同Bi/Sb 比例和Se 固溶对
+样品电学性能的影响机制, 测试了样品在250 K
+下的霍尔系数RH, 利用单抛带模型计算样品的载
+流子浓度和载流子迁移率. 图4(a) 为BixSb2–xTe3
+样品载流子浓度和载流子迁移率随Bi 含量变化的
+关系曲线, 随着Bi 含量的增大, 样品的载流子浓度
+和载流子迁移率逐渐下降. 在250 K 下, Bi0.4Sb1.6
+Te3 样品的载流子浓度为3.32×1019 cm–3, 载流子
+迁移率为332 cm2/(V·s), Bi0.58Sb1.42Te3 样品的载
+流子浓度下降到1.87 × 1019 cm–3, 载流子迁移率
+降低到109 cm2/(V·s). 图4(b) 为Bi0.4Sb1.6Te3–ySey
+样品载流子浓度和载流子迁移率随Se 含量变化的
+关系曲线, 随着Se 含量的增大, 样品的载流子浓
+度和载流子迁移率逐渐下降. 在250 K 下, Bi0.4Sb1.6
+Te3 样品的载流子浓度为3.32×1019 cm–3, 载流子
+迁移率为332 cm2/(V·s),  Bi0.4Sb1.6Te2.88Se0.12 样
+品的载流子浓度下降到2.64×1019 cm–3, 载流子迁
+移率降低到279 cm2/(V·s). Bi 置换Sb 位和Se 置
+换Te 位属于等电子取代, 从这一点来说, 理论上
+不会影响材料的载流子浓度, 但是从实际测量的结
+果可以看出, 随着Bi 和Se 含量的改变, 材料的载
+流子浓度和载流子迁移率发生了较大的变化. 由此
+可知, 在Bi 置换Sb 和Se 置换Te 的过程中, 材料
+的结构中产生了对电输运性能有重要影响的其他
+带电的伴生缺陷结构. 为了进一步研究样品电性能
+ 
+H/(1019 cm-3)
+H/(cm2SV-1SS-1)
+0.40
+0.43
+0.46
+0.49
+0.52
+0.55
+0.58
+0
+1
+2
+3
+4
+5
+Content ()
+0
+100
+200
+300
+400
+500
+600
+(a) BiSb2-Te3
+H/(1019 cm-3)
+H/(cm2SV-1SS-1)
+Content ()
+(b) Bi0.4Sb1.6Te3-Se
+0
+0.03
+0.06
+0.09
+0.12
+2
+3
+4
+5
+0
+100
+200
+300
+400
+500
+lg(/cm-3)
+160
+200
+240
+280
+18.4
+18.8
+19.2
+19.6
+20.0
+(c)
+/(mVSK-1)
+=250 K
+=0.03
+=0.06
+=0.09
+=0.12
+=0.58
+=0.55
+=0.52
+=0.49
+=0.46
+=0.40
+*c
+*c
+*c
+*c
+BiSb2-Te3
+Bi.4Sb1.6Te3-Se
+H/(cm2SV-1SS-1)
+0
+500
+600
+H/(1019 cm-3)
+(d)
+400
+300
+200
+100
+1
+10
+100
+=0.03
+=0.06
+=0.09
+=0.12
+=0.58
+=0.55
+=0.52
+=0.49
+=0.46
+=0.40
+Bi.42Sb1.58Te3, Wu, et al.[29]
+Bi.42Sb1.58Te3, 0.12% Ag5SbTe4,
+Wu, et al.[29]
+BiSb2-Te3
+Bi.4Sb1.6Te3-Se
+ ~ 1/3
+图 4    (a), (b) 250 K 时载流子浓度和载流子迁移率随Bi, Se 含量的变化; (c) 250 K 时样品载流子浓度与Seebeck 系数的关系;
+(d) 250 K 时样品载流子迁移率与载流子浓度的关系
+Fig. 4. (a), (b) Hall carrier mobility and concentration change with respect to the Bi, Se content; (c) Seebeck coefficients as a func-
+tion of the charge carrier concentration at 250 K; (d) the carrier mobility as a function of the charge carrier concentration at 250 K.
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-7
+
+--- PAGE 8 ---
+差异的机制, 绘制了样品Seebeck 系数与载流子浓
+度的关系曲线, 即Pisarenko 曲线. Seebeck 系数与
+载流子浓度的关系为[29,30]
+ 
+log10
+(
+m*
+dT/300
+)
+= 2
+3log10(n) −2
+3
+[
+20.3 −(0.00508 × |S|)
++
+(
+1.58 × 0.967|S|)]
+,
+(5)
+m*
+d
+其中S 是材料的Seebeck 系数, T 是绝对温度,  
+为态密度有效质量, n 为载流子浓度. 图4(c) 为
+250 K 下BixSb2–xTe3 和Bi0.4Sb1.6Te3–ySey 样品的
+Pisarenko 曲线. 红色、蓝色、粉色、绿色实线表示
+样品在态密度有效质量为0.85me, 1.15me, 1.2me,
+1.3me 时的计算曲线, me 是元电荷的质量. 由图可
+知, 当Bi 含量增大时, 态密度有效质量整体呈现出
+减小的趋势. Bi0.4Sb1.6Te3 样品的态密度有效质量
+为1.15me, Bi0.58Sb1.42Te3 样品的态密度有效质量
+减小到0.85me. 固溶Se 后, 材料的态密度有效质
+量增至1.25me 附近且变化较小. 这种现象可能与
+Bi 和Se 掺杂引起的电子能带结构微小变化密切
+相关, 补充材料图S3 为计算得到的Sb24Te36, Bi6Sb18
+Te36, Bi6Sb18Te34Se2, Sb25Te35 等不同体系的电子
+能带结构和态密度. 由补充材料图S3(d) 可以看
+出, SbTe 反位缺陷的电子态密度主要分布于价带
+顶附近. 尽管能带结构为0 K 计算结果, 但在实验
+温区, 其热扰动远小于带隙宽度及缺陷态能量尺
+度, 因此能带框架及缺陷态分布仍可有效反映低温
+条件下的载流子行为. Sb2Te3 基材料在费米能级
+附近存在显著的非抛物线能带特征, 当Bi 部分取
+代Sb 时, 价带极值处的能带曲率增大, 导致能带
+结构更加尖锐, 减小了载流子的态密度有效质量,
+价带顶附近的态密度降低, 减少了费米能级附近可
+占据的空穴态数量. 当Se 部分取代Te 位时, 价带
+极值处的能带曲率降低, 导致能带结构平坦化[31].
+这种能带平坦化效应会增大载流子的态密度有效
+质量, 同时增强载流子的各向异性散射. 载流子浓
+度降低可能部分源于非抛物线能带体系下载流子
+浓度的独特响应机制——平坦化的能带结构会压
+缩载流子的能量分布范围, 导致费米能级更接近带
+边, 这种能带工程效应可能通过改变载流子的占据
+概率间接影响载流子浓度[32]. 图4(d) 为250 K 下
+BixSb2–xTe3 和Bi0.4Sb1.6Te3–ySey 样品的载流子迁
+移率随载流子浓度的变化关系曲线. 从图中可以看
+出, 随着载流子浓度的降低, 载流子迁移率也呈现
+下降趋势, 但不同样品的变化斜率存在差异. 对于
+BixSb2–xTe3 体系, Bi 固溶不仅降低了载流子浓度,
+还显著增强了合金化散射作用, 导致迁移率下降.
+在Se 固溶的Bi0.4Sb1.6Te3–ySey 样品中, 迁移率下
+降幅度较Bi 固溶体系更小, 说明Se 的引入虽同样
+引起合金散射, 但其对载流子迁移率的负面影响相
+对较弱. 在低载流子浓度区域(如Bi0.58Sb1.42Te3,
+n = 1.87×1019 cm–3), 迁移率的急剧下降可能与电
+声耦合作用的减弱有关. Bi 固溶导致带隙减小和
+本征激发温度降低, 低温下电声耦合对声子散射的
+贡献减小, 晶格热导率上升, 间接反映了载流子与
+声子相互作用的弱化. Se 固溶样品中迁移率的相
+对稳定性可能与Se 引入的点缺陷SeTe 和BiSb 缺
+陷协同抑制了反位缺陷SbTe 的形成有关, 从而降
+低了电离杂质散射的负面影响. 所有样品的迁移
+率-浓度关系整体偏离经典散射模型, 表明材料中
+存在多种散射机制共同作用, 包括合金散射、电离
+杂质散射以及可能的声学声子散射. Bi 和Se 的固
+溶通过调控缺陷类型和能带结构, 改变了主导散射
+机制, 进而影响载流子输运特性. 通过Bi/Sb 比例
+和Se 固溶的协同调控, 可在一定程度上平衡载流
+子浓度与迁移率的竞争关系, 为优化低温区热电性
+能提供了关键实验依据.
+ 
+3.5    第一性原理计算缺陷形成能
+在前文所述的工作中, 发现当BixSb2–xTe3 和
+Bi0.4Sb1.6Te3–ySey 样品中Bi 和Se 含量增高时, 载
+流子浓度明显降低. 材料的载流子浓度的改变同材
+料中的缺陷结构演化过程密不可分, 在理论上,
+Bi 置换Sb 位和Se 置换Te 位都属于等电子取代,
+但是在这个过程中载流子浓度发生了明显的变化,
+说明在等电子取代的过程中伴生着其他带电缺陷
+的产生和消失. 据报道, 在Bi2Te3 基热电材料中存
+在着大量的点缺陷, 如Bi 空位VBi、Te 空位VTe、
+反位缺陷SbTe, BiTe 等. 本研究采用VASP 中的投
+影缀加平面波(projected augmented wave) 算法
+进行第一性原理计算关于Bi2Te3 基化合物中各类
+点缺陷形成能来解释结构中缺陷的演化过程. 具体
+计算方法如下: 采用局部密度近似作为交换相关函
+数; 使用Sb6Te9 (54 个Sb 原子和81 个Te 原子)
+晶胞的3×3×1 超晶胞; Bi 和Se 占据其中一个原
+子位置, 摩尔浓度各约为1%; 采用400 eV 的平面
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-8
+
+--- PAGE 9 ---
+波能量截止和10–7 eV 的自洽能量收敛准则; 所有
+的原子位置都被松弛到平衡, 直到计算出的每个原
+子上的赫尔曼-费曼力小于3×10–2 eV/Å. 图5(a)
+为BixSb2–xTe3 固溶体中各种缺陷的形成能, 在本
+征Sb2Te3 中固溶Bi 后, BiSb 的缺陷形成能最低,
+抑制了反位缺陷SbTe 的形成, 使基体中产生正电
+荷的反位缺陷浓度减少, 载流子浓度降低. 图5(b)
+为Bi0.4Sb1.6Te3–ySey 固溶体中各种缺陷的形成能,
+在BixSb2–xTe3 固溶体中掺入Se, BiSb + SeTe2 的
+缺陷形成能最低, 抑制了反位缺陷SbTe 的形成, 从
+而降低了材料的载流子浓度. 在250 K 下, Bi0.4Sb1.6
+Te3 样品的载流子浓度为3.32×1019 cm–3, Bi0.58Sb1.42
+Te3 样品的载流子浓度下降到1.87×1019 cm–3, 图5(c)
+为BixSb2–xTe3–ySey 固溶体缺陷演化过程示意图,
+固溶Bi 后, Bi 占据Sb 和Te 位, 样品的载流子浓
+度降低. 固溶Se 后, BiTe 缺陷减少, 载流子浓度降
+低. 在250 K 下, Bi0.4Sb1.6Te3 样品的载流子浓度
+为3.32×1019 cm–3, Bi0.4Sb1.6Te2.88Se0.12 样品的载
+流子浓度下降到2.64×1019 cm–3.
+ 
+4   结　论
+本研究通过熔融-SPS 烧结制备了BixSb2–xTe3
+和Bi0.4Sb1.6Te3–ySey 样品, 系统研究了Bi/Sb 相对
+含量的改变和Se 固溶对材料在低温区电热输运性
+能的影响规律. 在BixSb2–xTe3 体系中, 固溶Bi2Te3
+减小了材料的带隙, 由Bi0.4Sb1.6Te3 的0.168 eV 减小
+至Bi0.58Sb1.42Te3 的0.113 eV, 并降低了SbTe 反位
+缺陷的浓度, 使材料的峰值ZT 温度向低温区偏
+移, 但显著增强的载流子合金化散射, 导致材料的
+载流子迁移率和电传输性能劣化, 功率因子从Bi0.4
+Sb1.6Te3 的4.58 mW/(m·K2) 下降至Bi0.58Sb1.42Te3
+的1.12 mW/(m·K2). 为了进一步提升材料低温区
+热电性能, 选取Bi0.4Sb1.6Te3 为基体, 在Te 位固
+溶Se, 使SeTe + BiSb 的缺陷形成能更低, 抑制了
+反位缺陷SbTe 的产生, 降低了材料的载流子浓度.
+少量Se 固溶使材料能保持优异的电传输性能的同
+时, 显著增强了点缺陷声子散射, 降低材料的晶格
+热导率, 在宽温区范围内提升了材料的热电性能.
+当Se 固溶含量进一步增大时, 载流子浓度降低,
+电声耦合作用减弱, 材料的晶格热导率开始上升,
+热电性能下降. Bi0.4Sb1.6Te3 样品在220 K 时, ZT 值
+为0.80, 在350 K 时ZT 峰值为1.17, 少量Se 固
+溶Bi0.4Sb1.6Te2.97Se0.03 样品在220 K 时ZT 值增
+至0.93, 在350 K 时ZT 峰值达到1.31, 相比分别
+提升了约16% 和12%. 该研究为BiSbTe 基热电
+材料低温区热电性能提升提供了重要的指导, 对
+BiSbTe 基热电材料低温区的应用具有重要意义.
+ 
+Energy/eV
+Te/eV
+-3.8
+-3.7
+-3.6
+-3.5
+-3.4
+-3.3
+-3.2
+-0.8
+0
+0.8
+1.6
+2.4
+(a)
+Te2
+Te1
+SbTe1
+BiSb
+Sb
+SbTe2
+BiSb+VTe1
+Energy/eV
+Te/eV
+-3.8
+-3.7
+-3.6
+-3.5
+-3.4
+-3.3
+-3.2
+(b)
+-2.2
+-1.1
+0
+1.1
+2.2
+SeTe2+SbTe1
+SeTe2
+SeTe2+BiTe1
+SeTe2+BiSb
+SbTe1
+SeTe1
+SeTe2
+Te(1)
+Te(1)(2)
+Bi
+Sb
+Se
+BiTe
+Bi-alloyed
+()
+))
+Se-alloyed
+Sb
+Te(2)
+Sb
+Te(1)
+(c)
+图 5    Bi2Te3 基化合物中不同的点缺陷形成能　(a) BixSb2–xTe3; (b) Bi0.4Sb1.6Te3–ySey. (c) BixSb2–xTe3–ySey 固溶体缺陷演化过程
+Fig. 5. Theoretically calculated formation energies of different point defects in different solid solution: (a) BixSb2–xTe3; (b) Bi0.4Sb1.6
+Te3–ySey. (c) Defect evolution process for BixSb2–xTe3–ySey solid solution.
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-9
+
+--- PAGE 10 ---
+参考文献 
+ Han Y N, Zhang A K 2022 Sci. Rep. 12 2349
+[1]
+ Tong X, Qiu J, Li J P, Xie K Y, Chen J Y, Huai Y, Li S F,
+Huang Y B, Dong W 2024 Cryogenics 143 103929
+[2]
+ Qin B C, Wang D Y, Liu X X, Qin Y X, Dong J F, Luo J F,
+Li J W, Liu W, Tan G J, Tang X F, Li J F, He J Q, Zhao L
+D 2021 Science 373 556
+[3]
+ Rogalski A, Martyniuk P, Kopytko M, Hu W D 2021 Appl.
+Sci. 11 501
+[4]
+ Tang  J,  Ni  H,  Peng  R  L,  Wang  N,  Zuo  L  2023  J. Power.
+Sources 562 232785
+[5]
+ Sun J C, Zhang Y, Fan Y T, Tang X F, Tan G J 2022 Chem.
+Eng. J. 431 133699
+[6]
+ Peng G Y, Hu L, Qu W B, Zhang C L, Li S R, Liu Z Y, Liu
+J C, Guo S W, Xiao Y, Gao Z B, Zhang Z, Zhang Y, Wu H
+J, Pennycook S J, Sun J, Ding X D 2023 Interdiscip. Mater. 2
+30
+[7]
+ Huang Y L, Lyu T, Zeng M T, Wang M R, Yu Y, Zhang C
+H, Liu F S, Hong M, Hu L P 2024 Interdiscip. Mater. 3 607
+[8]
+ Hu C L, Xia K Y, Fu C G, Zhao X B, Zhu T J 2022 Energy
+Environ. Sci. 15 1406
+[9]
+ Zhang Y, Sun J C, Shuai J, Tang X F, Tan G J 2021 Mater.
+Today Phys. 19 100405
+[10]
+ Liu Z T, Hong T, Xu L Q, Wang S N, Gao X, Chang C, Ding
+X D, Xiao Y, Zhao L D 2023 Interdiscip. Mater. 2 161
+[11]
+ Choi S, Han U, Cho H, Lee H 2018 Appl. Therm. Eng. 132
+560
+[12]
+ Reddy B V K, Barry M, Li J, Chyu M K 2014 Energy Conv.
+Manag. 77 458
+[13]
+ Yang D W, Xing Y B, Wang J, Hu K, Xiao Y N, Tang K C,
+Lyu J N, Li J H, Liu Y T, Zhou P, Yu Y, Yan Y G, Tang X
+F 2024 Interdiscip. Mater. 3 326
+[14]
+ Feng J H, Li J, Liu R H 2024 Nano Energy 126 109651
+[15]
+ Lyu J N, Yang D W, Liu Y T, Li J H, Zhang Z N, Li Z M,
+Liu M Y, Liu W, Ren Z G, Liu H J, Wu J S, Tang X F, Yan
+Y G 2024 ACS Appl. Mater. Interfaces 16 16505
+[16]
+ Mao J, Chen G, Ren Z F 2021 Nat. Mater. 20 454
+[17]
+ Luo T T, Wang S Y, Li H, Tang X F 2013 Intermetallics 32
+96
+[18]
+ Chen  Z,  Zhou  M,  Huang  R  J,  Song  C  M,  Zhou  Y,  Li  L  F
+2012 J. Alloy. Compd. 511 85
+[19]
+ Combe  E,  Funahashi  R,  Takeuchi  T,  Barbier  T,  Yubuta  K
+2017 J. Alloy. Compd. 692 563
+[20]
+ Chung D Y, Hogan T, Brazis P, Rocci-Lane M, Kannewurf C,
+Bastea M, Uher C, Kanatzidis M G 2000 Science 287 1024
+[21]
+ Xie W J, Tang X F, Yan Y G, Zhang Q J, Tritt T M 2009
+Appl. Phys. Lett. 94 102111
+[22]
+ Li R Y, Luo T T, Li M, Chen S, Yan Y G, Wu J S, Su X L,
+Zhang  Q  J,  Tang  X  F  2024  Acta Phys. Sin.  73  097101  (in
+Chinese) [李睿英, 罗婷婷, 李貌, 陈硕, 鄢永高, 吴劲松, 苏贤礼,
+张清杰, 唐新峰 2024 物理学报 73 097101]
+[23]
+ Li Q, Chen S, Liu K K, Lu Z Q, Hu Q, Feng L P, Zhang Q J,
+Wu J S, Su X L, Tang X F 2023 Acta Phys. Sin. 72 097101
+(in Chinese) [李强, 陈硕, 刘可可, 鲁志强, 胡芹, 冯丽萍, 张清
+杰, 吴劲松, 苏贤礼, 唐新峰 2023 物理学报 72 097101]
+[24]
+ Chen S, Luo T T, Yang Z, Zhong S L, Su X L, Yan Y G, Wu
+J S, Poudeu P F, Zhang Q J, Tang X F 2024 Mater. Today
+Phys. 46 101524
+[25]
+ Lu Z Q, Liu K K, Li Q, Hu Q, Feng L P, Zhang Q J, Wu J
+S,  Su  X  L,  Tang  X  F  2023  J. Inorg. Mater.  38  1311  (in
+Chinese) [鲁志强, 刘可可, 李强, 胡芹, 冯丽萍, 张清杰, 吴劲松,
+苏贤礼, 唐新峰 2023 无机材料学报 38 1311]
+[26]
+ Goldsmid H J, Sharp J W 1999 J. Electro. Mater. 28 869
+[27]
+ Yang J, Morelli D T, Meisner G, Chen W, Dyck J, Uher C
+2002 Phys. Rev. B 65 094115
+[28]
+ Wu G, Zhang Q, Fu Y T, Tan X J, Noudem J G, Zhang Z
+W, Cui C, Sun P, Hu H Y, Wu J H, Liu G Q, Jiang J 2023
+Adv. Funct. Mater. 33 2305686
+[29]
+ Lee K H, Kim S I, Lim J C, Cho J Y, Yang H, Kim H S 2022
+Adv. Funct. Mater. 32 2203852
+[30]
+ Xu B, Xia Q, Ma S S, Zhang J, Wang Y S, Li J F, Gu Z H,
+Yi L 2022 FlatChem 34 100394
+[31]
+ Saberi Y, Sajjadi S A 2022 J. Alloy. Compd. 904 163918
+[32]
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-10
+
+--- PAGE 11 ---
+ 
+Low-temperature thermoelectric properties of p-type
+BixSb2–xTe3–ySey-based materials*
+ZHONG Wenlong 1)2)    LI Junjie 1)2)†    LIU Keke 1)2)    GAO Shunqi 1)2)  
+ WU Mingxuan 1)2)    LI Mao 1)2)    SU Xianli 1)2)‡
+ZHANG Qingjie 2)    TANG Xinfeng 1)2)
+1) (Longzhong Laboratory in Hubei Province, Xiangyang Demonstration Zone of Wuhan
+University of Technology, Xiangyang 441000, China)
+2) (State Key Laboratory of Advanced Technology for Materials Synthesis and Processing,
+Wuhan University of Technology, Wuhan 430070, China)
+( Received 6 February 2025; revised manuscript received 26 February 2025 )
+Abstract
+Bi2Te3-based compounds are the thermoelectric materials available only commercially, but the research on
+their low-temperature performances below 300 K are still insufficient. The influences of Bi/Sb ratio modulation
+and  Se  substitution  on  the  electrical  and  thermal  transport  properties  of  BixSb2–xTe3  and  Bi0.4Sb1.6Te3–ySey
+materials are systematically investigated in this work, aiming to optimize their thermoelectric performance in
+cryogenic regions through combined bandgap tuning and defect engineering. Materials are synthesized using a
+melt-quenching and spark plasma sintering process, and then phase analysis is conducted via X-ray diffraction
+and  microstructural  characterization  by  electron  probe  microanalysis.  First-principles  calculations  and  Hall
+effect measurements are used to investigate their defect formation mechanisms and carrier transport behaviors.
+In the BixSb2–xTe3 system, the increase of Bi content reduces the bandgap from 0.168 eV for Bi0.4Sb1.6Te3 to
+0.113 eV for Bi0.58Sb1.42Te3, shifting the peak ZT temperature to lower ranges. However, the enhancement of
+alloy scattering leads the carrier mobility to decrease from 332 to 109 cm2/(V·s) and power factor to fall from
+4.58  to  1.12  mW/(m·K2).  To  solve  this  problem,  Se  is  substituted  for  the  Te  lattice  of  Bi0.4Sb1.6Te3.  First-
+principles calculations reveal that the Se substitution reduces the formation energy of SeTe + BiSb complex, thus
+effectively suppressing SbTe antisite defects. This will result in the carrier concentration decreasing from 3.32×1019
+to  2.64×1019  cm–3  while  maintaining  high  mobility  at  279  cm2/(V·s).  Concurrently,  Se-induced  point  defects
+enhance  phonon  scattering,  reducing  lattice  thermal  conductivity  from  0.46  to  0.38  W/(m·K),  a  decrease  of
+17%. Bi0.4Sb1.6Te2.97Se0.03 sample achieves a ZT value of 0.93 at 220 K, which is 16% higher than the pristine
+Bi0.4Sb1.6Te3 sample with a ZT value of 0.80. The peak ZT increases from 1.17 to 1.31 at 350 K, an increase of
+12%. These improvements arise from the synergistic effects of band engineering, where flattened valence band
+edges increase effective mass, and defect engineering, where antisite defects and strengthens phonon scattering
+are  suppressed.  This  work  provides  a  dual  optimization  strategy  for  BiSbTe-based  materials,  i.e.  balancing
+bandgap  reduction  by  controlling  defects  to  improve  cryogenic  performance.  The  findings  are  particularly
+significant for the applications of BiSbTe-based materials in infrared detectors and multistage thermoelectric
+cooling systems.
+Keywords: Bi2Te3-based compounds, low-temperature thermoelectric properties, band engineering, defect engineering
+PACS: 71.20.Nr, 72.20.Pa
+　DOI: 10.7498/aps.74.20250150
+CSTR：32037.14.aps.74.20250150
+ 
+*  Project supported by the National Key Research and Development Program of China (Grant No. 2024YFF0505900) and the
+National Natural Science Foundation of China (Grant No. W2412066).
+†  Corresponding author. E-mail:  lijunjie2012@whut.edu.cn
+‡  Corresponding author. E-mail:  suxianli@whut.edu.cn
+ 
+物 理 学 报   Acta  Phys.  Sin.   Vol. 74, No. 10 (2025)    107103
+107103-11
+
+--- PAGE 12 ---
+p型BixSb2–xTe3–ySey基材料低温热电性能
+钟文龙   李珺杰   刘可可   郜顺奇   吴明轩   李貌   苏贤礼   张清杰   唐新峰
+Low-temperature thermoelectric properties of p-type BixSb2-xTe3-ySey-based materials
+ZHONG Wenlong      LI Junjie      LIU Keke      GAO Shunqi      WU Mingxuan      LI Mao      SU Xianli      ZHANG
+Qingjie      TANG Xinfeng
+引用信息 Citation: Acta Physica Sinica, 74, 107103 (2025)    DOI: 10.7498/aps.74.20250150    
+CSTR: 32037.14.aps.74.20250150
+在线阅读 View online: https://doi.org/10.7498/aps.74.20250150
+当期内容 View table of contents: http://wulixb.iphy.ac.cn
+您可能感兴趣的其他文章
+Articles you may be interested in
+n型Bi2x SbxTe3ySey基化合物的缺陷结构调控与电热输运性能
+Defect structure regulation and thermoelectric transfer performance in n-type Bi2x SbxTe3ySey-based compounds
+物理学报. 2024, 73(9): 097101   https://doi.org/10.7498/aps.73.20240098
+表面修饰工程协同优化Bi2Te3基微型热电器件的界面性能
+Interface performance of Bi2Te3-based micro thermoelectric devices optimized synergistically by surface modification engineering
+物理学报. 2022, 71(16): 167101   https://doi.org/10.7498/aps.71.20220549
+n型Bi2Te3基化合物的类施主效应和热电性能
+Donor-like effect and thermoelectric properties in n-type Bi2Te3-based compounds
+物理学报. 2023, 72(9): 097101   https://doi.org/10.7498/aps.72.20230231
+利用晶体结构工程提升GeSe化合物热电性能的研究
+Improving thermoelectric performance of GeSe compound by crystal structure engineering
+物理学报. 2022, 71(4): 047101   https://doi.org/10.7498/aps.71.20211843
+高性能Bi2Te3xSex热电薄膜的可控生长
+Structural control for high performance Bi2Te3xSex thermoelectric thin films
+物理学报. 2021, 70(20): 207303   https://doi.org/10.7498/aps.70.20211090
+采用熵工程技术改善SnTe基材料的热电性能
+Improvement of thermoelectric performance of SnTe-based solid solution by entropy engineering
+物理学报. 2022, 71(23): 237302   https://doi.org/10.7498/aps.71.20221247

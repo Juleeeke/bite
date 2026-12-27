@@ -1,0 +1,11 @@
+paper_id,pair_id,study,role,curve_label,T_K,zT_pass1_visual,zT_pass2_cv,zT_consensus,diff_p1_minus_p2,abs_diff,ape_pct
+8,P008-01,Deng 2018 (Sci. Adv. Te),ctrl,x=0 perp (co-dir),300.0,1.05,,1.05,,,
+8,P008-01,Deng 2018 (Sci. Adv. Te),ctrl,x=0 perp (co-dir),325.0,1.1,,1.1,,,
+8,P008-01,Deng 2018 (Sci. Adv. Te),ctrl,x=0 perp (co-dir),350.0,1.09,,1.09,,,
+8,P008-01,Deng 2018 (Sci. Adv. Te),ctrl,x=0 perp (co-dir),375.0,1.04,,1.04,,,
+8,P008-01,Deng 2018 (Sci. Adv. Te),ctrl,x=0 perp (co-dir),400.0,0.95,,0.95,,,
+8,P008-01,Deng 2018 (Sci. Adv. Te),mod,x=20 perp (co-dir),400.0,1.07,,1.07,,,
+159,P159-01,Zhou 2025 (NC SGF-RM),ctrl,BST control,300.0,0.83,,0.83,,,
+159,P159-01,Zhou 2025 (NC SGF-RM),ctrl,BST control,400.0,0.76,,0.76,,,
+159,P159-01,Zhou 2025 (NC SGF-RM),ctrl,BST control,425.0,0.65,,0.65,,,
+245,P245-01,Qin 2022 (Nanotwins),mod,delta=-0.03 (nanotwins),303.1,0.61,,0.61,,,

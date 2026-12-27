@@ -1,0 +1,150 @@
+=== PID 245 | 2022 | Haixu Qin | 10.1002/advs.202200432 | BST_2022_10.1002_advs.202200432.pdf (10 pp) ===
+--- [Page 1] ---
+www.advancedscience.com
+compressive strength over 250 MPa, nearly twice as strong as the previous
+beneﬁtting from the suppressed intrinsic excitation, the average zT value of
+Attribution License, which permits use, distribution and reproduction in
+ical Hall-Petch relation,[2,3] but the grain
+--- [Page 2] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+mensionless ﬁgure of merit, zT = S2𝜎T/𝜅, where S is the Seebeck
+coeﬃcient, 𝜎the electrical conductivity, T the absolute tempera-
+ture, and 𝜅the thermal conductivity mainly consisting of elec-
+the zT value of both the p-type and n-type Bi2Te3 based alloys
+prepared by unidirectional solidiﬁcation techniques could reach
+niﬁcantly reduces the lattice thermal conductivity by hindering
+of liquid-phase compaction to improve the zT value of p-type
+lutions by a similar method and obtained a high zT value of
+from unavoidable thermomechanical stresses from the cycling
+vice stability. Furthermore, the miniature Bi2Te3 based thermo-
+with van der Waals force (Figure 1).[31] Such weak physical bond-
+method[34] oﬀers a general pathway to suppressing the cleavage
+problem commonly found in traditional zone melt ingots and
+energy (GBs) limits the Hall-Petch eﬀect. Moreover, twin bound-
+aries allow more advantageous electron migration characteristics
+hot pressing.[36–40] Besides, Hayashi et al. also reported the occur-
+prove compressive strength from 189 MPa for Bi0.4Sb1.6Te3 to
+over 250 MPa for Bi0.4Sb1.6Te2.98/2.97, as revealed by the schematic
+diagram (Figure 1). Better still, decreasing the Te content is in
+the carrier concentration and suppresses the bipolar eﬀect to pro-
+ducing a high average zT value above 1.0 within 30–250 °C, mak-
+magniﬁcation TEM images (Figure 2a–c), the grain size of the
+The high-resolution TEM image in Figure 2d presents four nan-
+terns from the twin boundary, shown in Figure 2e, present the
+(003), compared with the diﬀraction patterns from the twin in-
+terior in Figure 2f. The atomically resolved high angle annular
+dark ﬁeld (STEM HAADF) image in Figure 2g presents a region
+grain boundaries are always semi-coherent. Figure 2h shows the
+--- [Page 3] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 1. The nanotwin-induced strengthening strategy. a) the schematic diagram of the underlying mechanism of nanotwin-induced strengthening
+in layered-structured Bi2Te3, compared with traditional grain boundary strengthening. b) Strengthening via the increase of nanotwin density through
+fast Fourier transform (FFT) image of Figure 2g, which reveals
+analyzed by geometric phase analysis (GPA),[48] which is a semi-
+twin boundaries are perfectively coherent as shown in Figure 3a,
+terstitials at the boundaries, as analyzed below. Figure 3b1,b2
+clearly in the STEM ABF imaging mode due to the strong strain
+ﬁtting,[49–51] as shown in the inset of Figure 3b. Figure 3c is the
+intensity mapping of Figure 3b1, showing a cluster of Te deﬁ-
+Figure 3d, obtained from line scans of marked Te1 atom column,
+compared with the twin interior (matrix). The Te-deﬁcient twin
+--- [Page 4] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 2. Low-magniﬁcation TEM image of a) Bi0.4Sb1.6Te3.01, b) Bi0.4Sb1.6Te3, and c) Bi0.4Sb1.6Te2.97 showing sub-micrometer scaled grains with a high
+ble. Figure 3f is the structural model of R-3m Sb2Te3 and it shows
+culated them based on the atom positions of Figure 3g. Figure 3h
+is the layer spacing proﬁle along the arrow marked in Figure 3g,
+--- [Page 5] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 3. a) Atomically resolved STEM HAADF image showing two twin boundaries. b1,b2) Atomically resolved STEM HAADF and ABF image focusing
+in (b1), showing the decreased intensity of Te deﬁcient twin boundary compared with the matrix. e1,e2) Enlarged image from the twin boundary as
+proﬁle along the arrow marked in (g). Colors demarcating diﬀerent kinds of layer spacings were corresponding to (f)–(h).
+i.e., the c direction. It is clearly shown that the layer spacings also
+follow a quintuple periodical arrangement along c direction like
+--- [Page 6] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+process, i.e., the twins observed in Figure 1 indeed belong to an-
+growth accident model,[57–59] which asserts that a coherent twin
+twins’ formation. However, the accompanying strain and bound-
+These second phases with low melting points can melt in the fol-
+also leads the grain to grow much larger,[23,60] during which large
+Adding some excess Te (𝛿> 0) could modify the carrier trans-
+port characteristics and reduce the lattice thermal conductivity
+to produce an ultra-high zT value, which has been reported in
+the electrical conductivity 𝜎in Figure 4a displays typical semi-
+a large number of holes, veriﬁed by the Hall carrier concen-
+tion). However, the twin boundaries might impede the carrier
+the Bi0.4Sb1.6Te3.01 exhibits a similar carrier concentration with
+the Bi0.4Sb1.6Te2.99 (2.37 × 1019cm−3 for Bi0.4Sb1.6Te3.01 and 2.48
+× 1019cm−3 for Bi0.4Sb1.6Te2.99), while the carrier mobility of
+cm2V−1s−1 for the Bi0.4Sb1.6Te3.01 and 222.0 cm2V−1s−1 for the
+the Bi0.4Sb1.6Te3.01, shown in Figure 2 a,b. Hence, we deduce that
+thus leading to reduced carrier mobility. Figure 4b presents the
+Seebeck coeﬃcient S with a positive value, indicating the holes
+tent possess much smaller S values than the pristine sample.
+Nevertheless, the larger n suppresses the bipolar eﬀect and thus
+peratures. Moreover, the increased carrier concentration could
+acceptor doping pulls down the room-temperature power factor
+PF, the suppressed bipolar eﬀect contributes to a PF enhance-
+ment as temperature increases, shown in Figure 4c. For instance,
+the PF of Bi0.4Sb1.6Te2.97 reaches 23.3 mW cm−1 K−2 at 250 °C,
+The thermal conductivity 𝜅also varies with the Te content. The
+signiﬁcantly improved electrical conductivity with decreasing Te
+content brings about high electronic thermal conductivity (calcu-
+below 125 °C, shown as Figure 4d. However, things change as the
+and bipolar thermal conductivity is obtained by subtracting the 𝜅e
+from the 𝜅and shown in Figure 4e. The 𝜅b + 𝜅l of all samples ﬁrst
+the onset of the bipolar eﬀect. Near room temperature, the 𝜅b
+--- [Page 7] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 4. Temperature-dependent thermoelectric properties of as-sintered Bi0.4Sb1.6Te3+𝛿. a) Electrical conductivity, b) Seebeck coeﬃcient, c) power
+factor, d) thermal conductivity, e) sum of lattice and bipolar thermal conductivity, and f) zT value.
+the signiﬁcantly suppressed bipolar eﬀect, the 𝜅b should be ac-
+Finally, the increased 𝜅tot and reduced S deteriorate the zT value
+ment of average zT value between 30 and 250 °C, from 0.86 for
+shown as Figure 4f and Figure S6 (Supporting Information).
+Then, compressive testing is conducted to study the eﬀect of
+into 2 × 2 × 4 mm3 and employed for the compressive strength
+ature. Figure 5a displays the compressing curves (strain-stress
+curves) of Bi0.4Sb1.6Te3+𝛿samples. Similar to compressing be-
+sive strength 𝜎b is 140, 113, and 114 MPa, respectively, which
+is comparable with the value reported in nanograin (Bi, Sb)2Te3
+creased up to over 250 MPa, more than double higher than the
+sponding with the Hall-Petch relation.[61] Moreover, for our sam-
+pressive strain is also increased up to 5.2% in Bi0.4Sb1.6Te2.97 alloy,
+The compressive testing is repeated ﬁve times for Bi0.4Sb1.6Te3
+isfactory repeatability, the 𝜎b of Bi0.4Sb1.6Te3 and Bi0.4Sb1.6Te2.97
+respectively varies within 160–195 MPa and 234–263 MPa. The
+--- [Page 8] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 5. a) Compressive curves of the as-sintered Bi0.4Sb1.6Te3+𝛿, b) Vickers hardness of Bi0.4Sb1.6Te2.97, Bi0.4Sb1.6Te3, and Bi0.4Sb1.6Te3.03, c) Photo-
+shown in Figure 5b, the Bi0.4Sb1.6Te2.97 exhibits the highest hard-
+ness of 156 MPa (average value). Meanwhile, synthetically con-
+raw materials, (bismuth (Bi, 99.99%; Alfa Aesar), antimony (Sb, 99.99%;
+crush the ingots into ﬁne powders which were immediately condensed via
+an axial pressure of 80 MPa for 5 min.
+ity and Seebeck coeﬃcient) measurement were conducted on the ZEM-3
+method and the static temperature diﬀerence method. Thermal conduc-
+--- [Page 9] ---
+www.advancedsciencenews.com
+www.advancedscience.com
+was the thermal diﬀusivity measured by a laser ﬂash method with a com-
+Archimedes method, Cp was the heat capacity assumed to the Dulong-
+tions of electrical and thermal properties were all perpendicular to the sin-
+tering pressure. The Hall coeﬃcients (RH) measurement was conducted
+on the van der Pauw technique under a reversible magnetic ﬁeld of 1.5 T.
+The Hall carrier density (n) and Hall carrier mobility (𝜇) were calculated
+pressive strength was conducted on the MTS universal test machine at
+room temperature with prismatic bars of 2 × 2 × 4 mm3 at a compress-
+Handbook, 3rd ed., CRC Press, Boca Raton, FL 2000.
+[2] E. O. Hall, Proc. Phys. Soc. B 1951, 64, 747.
+--- [Page 10] ---
+www.advancedsciencenews.com
+www.advancedscience.com

@@ -1,0 +1,1050 @@
+=== P205 | DOI: 10.1002/advs.202400870 | BST_2024_10.1002_advs.202400870.pdf | 11 pages ===
+
+--- PAGE 1 ---
+RESEARCH ARTICLE
+www.advancedscience.com
+Synergistic Combination of Sb2Si2Te6 Additives for
+Enhanced Average ZT and Single-Leg Device Eﬃciency of
+Bi0.4Sb1.6Te3-based Composites
+Xian Yi Tan, Jinfeng Dong,* Jiawei Liu, Danwei Zhang, Samantha Faye Duran Solco,
+Kıvanç Sa˘glık, Ning Jia, Ivan Joel Wen Jie You, Sheau Wei Chien, Xizu Wang, Lei Hu,
+Yubo Luo, Yun Zheng, Debbie Xiang Yun Soo, Rong Ji, Ken Choon Hwa Goh, Yilin Jiang,
+Jing-Feng Li, Ady Suwardi, Qiang Zhu, Jianwei Xu,* and Qingyu Yan*
+Thermoelectric materials are highly promising for waste heat harvesting.
+Although thermoelectric materials research has expanded over the years,
+bismuth telluride-based alloys are still the best for near-room-temperature
+applications. In this work, a ≈38% enhancement of the average ZT
+(300−473 K) to 1.21 is achieved by mixing Bi0.4Sb1.6Te3 with an emerging
+thermoelectric material Sb2Si2Te6, which is signiﬁcantly higher than that of
+most BiySb2−yTe3-based composites. This enhancement is facilitated by the
+unique interface region between the Bi0.4Sb1.6Te3 matrix and Sb2Si2Te6-based
+precipitates with an orderly atomic arrangement, which promotes the
+transport of charge carriers with minimal scattering, overcoming a common
+factor that is limiting ZT enhancement in such composites. At the same time,
+high-density dislocations in the same region can eﬀectively scatter the
+phonons, decoupling the electron-phonon transport. This results in a ≈56%
+enhancement of the thermoelectric quality factor at 373 K, from 0.41 for the
+pristine sample to 0.64 for the composite sample. A single-leg device is
+fabricated with a high eﬃciency of 5.4% at 𝚫T = 164 K further demonstrating
+the eﬃcacy of the Sb2Si2Te6 compositing strategy and the importance of the
+precipitate-matrix interface microstructure in improving the performance of
+materials for relatively low-temperature applications.
+X. Y. Tan, D. Zhang, S. F. D. Solco, K. Sa˘glık, I. J. W. J. You, S. W. Chien,
+X. Wang, D. X. Y. Soo, R. Ji, K. C. H. Goh, A. Suwardi, Q. Zhu, J. Xu
+Institute of Materials Research and Engineering (IMRE)
+Agency for Science
+Technology and Research (A*STAR)
+2 Fusionopolis Way, Innovis #08-03, Singapore 138634, Republic of
+Singapore
+E-mail: xu_jianwei@isce2.a-star.edu.sg
+The ORCID identiﬁcation number(s) for the author(s) of this article
+can be found under https://doi.org/10.1002/advs.202400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH.
+This is an open access article under the terms of the Creative Commons
+Attribution License, which permits use, distribution and reproduction in
+any medium, provided the original work is properly cited.
+DOI: 10.1002/advs.202400870
+1. Introduction
+With as much as 20 – 50% of energy
+constantly being lost as waste heat from
+automobiles,
+powerplants,
+incinerators,
+and other industrial processes,[1] waste
+heat recovery through the usage of ther-
+moelectric (TE) devices has become an
+attractive opportunity to conserve energy in
+these processes. TE devices are solid-state
+devices that directly convert heat to elec-
+tricity, where their conversion eﬃciencies
+are usually evaluated by the thermoelec-
+tric ﬁgure of merit, ZT = S2·𝜎·T/𝜅. From
+the given equation, an eﬃcient thermo-
+electric material requires a high Seebeck
+coeﬃcient (S) to maintain a high poten-
+tial diﬀerence across an applied thermal
+gradient; a high electrical conductivity (𝜎)
+for an eﬃcient ﬂow of charges; and a low
+total thermal conductivity (𝜅) to minimize
+thermal shorting. The numerator S2·𝜎
+in the ZT equation is also known as the
+thermoelectric power factor (PF), while the
+denominator can be further expressed as
+X. Y. Tan, J. Dong, J. Liu, K. Sa˘glık, N. Jia, Q. Yan
+School of Materials Science and Engineering
+Nanyang Technological University
+50 Nanyang Ave, Block N4.1 #01-30, Singapore 639798, Republic of
+Singapore
+E-mail: jinfeng.dong@ntu.edu.sg;alexyan@ntu.edu.sg
+J.Liu, Q.Zhu, J.Xu
+Instituteof Sustainability forChemicals
+Energy andEnvironment (ISCE2)
+Agency forScience
+Technology andResearch (A*STAR)
+1 Pesek Road, Jurong Island, Singapore627833, Republic of Singapore
+N.Jia
+Key Laboratory of Materials forHigh PowerLaser
+Shanghai Instituteof Optics andFineMechanics
+ChineseAcademy of Sciences
+Shanghai 201800, P.R.China
+I.J.W.J.You
+NUS High School of Mathematics andScience
+20 Clementi Avenue1, Singapore117542, Republic of Singapore
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (1 of 11)
+
+--- PAGE 2 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+𝜅= 𝜅e + 𝜅L, considering the electronic (𝜅e) and lattice (𝜅L) con-
+tributions. However, improving the ZT is not as straightforward
+as the equation depicts, because the three main performance
+parameters (S, 𝜎, 𝜅) are adversely correlated, thus placing con-
+straints on the maximum achievable ZT.
+Thermoelectric materials can generally be classiﬁed accord-
+ing to their optimum application temperature ranges.[2] High-
+temperature (900 – 1200 K) thermoelectric materials, such as
+Half-Heusler alloys,[3] silicon-based materials,[4] and oxides,[5]
+are more tailored to be used in radioisotope thermoelectric gen-
+erators to power deep-space probes. AgSbTe2
+[6] and GeTe[7] are
+medium-temperature (600 – 900 K) thermoelectric materials that
+have been gaining increasing popularity in recent years as ad-
+vancements in the understanding of electrical and phonon band
+structure engineering have shed light on the untapped poten-
+tial of these materials. Besides the studies on the materials in
+their traditional bulk form, there have also been interesting re-
+ports on fabricating thermoelectric materials and devices by ad-
+ditive manufacturing,[8] thin ﬁlm deposition,[9] or even in their
+nanoscale forms.[10]
+However,
+for
+near-room-temperature
+applications,
+BiySb2−yTe3-based
+materials
+remain
+the
+dominant
+choice
+and are the only materials used for current commercial Peltier
+cooler modules, with many studies on improving and eval-
+uating their mechanical performance and thermal stability
+for practical device applications.[2,11] Various processing tech-
+niques have been used to improve the ZT of polycrystalline
+L. Hu
+State Key Laboratory for Mechanical Behavior of Materials
+Xi’an Jiaotong University
+Xi’an 710049, P. R. China
+Y. Luo
+State Key Laboratory of Materials Processing and Die & Mould
+Technology
+School of Materials Science and Engineering
+Huazhong University of Science and Technology
+Wuhan 430074, P. R. China
+Y. Zheng
+Key Laboratory of Optoelectronic Chemical Materials and Devices
+Ministry of Education
+Jianghan University
+Wuhan 430056, P. R. China
+Y. Jiang, J.-F. Li
+State Key Laboratory of New Ceramics and Fine Processing
+School of Materials Science and Engineering
+Tsinghua University
+Beijing 100084, China
+A. Suwardi
+Department of Electronic Engineering
+The Chinese University of Hong Kong
+Shatin, New Territories, Hong Kong 999077, China
+Q. Zhu
+School of Chemistry
+Chemical Engineering
+and Biotechnology
+Nanyang Technological University
+21 Nanyang Link, Singapore 637371, Republic of Singapore
+J. Xu
+Department of Chemistry
+National University of Singapore
+3 Science Drive 3, Singapore 117543, Republic of Singapore
+BiySb2−yTe3-based materials, often through the enhancement
+of phonon scattering to reduce the 𝜅L. Such strategies include
+dislocation defect engineering by excess liquid Te-assisted
+sintering,[12] controlled porosity,[13] swapped bilayer defects,[14]
+twin boundary engineering,[13a,15] and melt-spinning.[16] Another
+popular strategy would be the formation of nanocomposite pellet
+materials through the deliberate mixture of secondary phase
+additive materials into the BiySb2−yTe3 matrix material. Notable
+secondary phase additive materials used for such purposes
+include graphene,[17] diamond,[18] ZnO,[19] SiC,[20] and even
+organometallic molecules like copper(II) phthalocyanine.[21]
+These additives typically enhance the ZT of BiySb2−yTe3-based
+materials by reducing the lattice thermal conductivity and tuning
+the charge carrier concentration, even serving to improve the
+mechanical properties at the same time. The plethora of possible
+secondary phase additives for mixing with BiySb2−yTe3-based
+materials is virtually limitless, demonstrating the versatility of
+this strategy and a great space for further exploration.
+However, for most of these composites, the lattice thermal
+conductivity reduction is also accompanied by a signiﬁcant de-
+terioration of their carrier mobilities,[17b,18,19,21,22] which is usu-
+ally due to the formation of abrupt interfaces that strongly scat-
+ter charge carriers. Given the relatively high mobility of pris-
+tine BiySb2−yTe3 alloys (192 – 340 cm2 V−1 s−1),[23] the detrimen-
+tal eﬀect of charge carrier scattering is especially pronounced in
+BiySb2−yTe3-based composites. Since the degree of ZT enhance-
+ment of the BiySb2−yTe3-based composites is largely limited by
+the charge carrier scattering eﬀects, there is a clear demand for
+new types of additives or compositing strategies that can over-
+come this bottleneck in order for the advancement of BiySb2−yTe3-
+based composites to ascend toward its full potential.
+One such promising additive in consideration is Sb2Si2Te6,
+with a low room-temperature thermal conductivity of 1.2 – 1.4 W
+m−1K−1, which can continue to decrease monotonically when
+temperatures are increased until 823 K.[24] Besides its low ther-
+mal conductivity, it also has a valence band energy level of
+−4.86 eV (w.r.t. vacuum level),[24] which is very close to the va-
+lence band energy level of Bi0.4Sb1.6Te3 (−4.926 eV w.r.t. vacuum
+level).[25] In addition, both Bi0.4Sb1.6Te3 and Sb2Si2Te6 can be seen
+as derivations of Sb2Te3-based materials with layered structures
+and rhombohedral symmetries, which increases the chances of
+forming a coherent interface between them. Such a close valence
+band alignment between the two dissimilar material phases and
+the possibility of forming coherent interfaces may imply a mini-
+mal disturbance to the hole transport properties, potentially over-
+coming the ZT enhancement limits caused by detrimental charge
+carrier scattering. Coupled with phonon scattering at the inter-
+faces, this is a promising strategy that may lead to an enhanced
+ZT.
+Sb2Si2Te6 is itself a promising medium-temperature p-type TE
+material and also an emerging thermoelectric material phase that
+was ﬁrst reported in 2020,[24] and shortlisted as one of the promis-
+ing new materials that fulﬁll the general selection rules for high
+ZTs over a wide temperature range.[26] Some of its key promis-
+ing features include its layered 2D crystal structure that favors
+a low intrinsic lattice thermal conductivity (𝜅L) due to its high
+Grüneisen parameter, low-lying optical phonon mode, and low
+maximum acoustic phonon mode frequency. This low intrinsic
+𝜅L can be reduced even further in the ﬁnal 𝜅L by introducing
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (2 of 11)
+
+--- PAGE 3 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 1. Powder X-ray diﬀractograms of Bi0.4Sb1.6Te3 + x mol% Sb2Si2Te6 pellet samples for varying amounts of x, scanned at a) 2𝜃= 10 – 80° and b)
+2𝜃= 43.3 – 44.2°. c) Elemental composition and d) Backscattered Electron (BSE) image of a secondary phase precipitate in the x = 1% pellet sample by
+Scanning Electron Microscopy (SEM). Elemental maps showing the distribution of e) Bi, f) Si, g) Te, and h) Sb.
+microstructural defects. Combined with a decent PF, pristine
+Sb2Si2Te6 can achieve a high ZT of 1.08 at 550 °C.[24] While there
+have been some other recent works on exploring the thermoelec-
+tric properties of (Sb,Bi)2Si2Te6-based materials mostly through
+substitutional doping using Bi,[27] Ca,[28] or Ge,[29] to the best of
+our knowledge, there is a clear lack of research works involving
+the deliberate mixing of additive materials into (Sb,Bi)2Si2Te6-
+based materials, and much less on using (Sb,Bi)2Si2Te6-based
+materials themselves as additive materials to be mixed into other
+materials for thermoelectric applications.
+In this work, we used Sb2Si2Te6 as an additive in the
+Bi0.4Sb1.6Te3 matrix phase to produce Bi0.4Sb1.6Te3 + x mol%
+Sb2Si2Te6 composite materials, for x = 0.5, 1, 2, 3, and 4%,
+in order to explore its eﬀects on the thermoelectric properties.
+Pristine Bi0.4Sb1.6Te3 and Sb2Si2Te6 ingots were ﬁrst synthe-
+sized and pulverized into ﬁne powders separately before homo-
+geneously mixing the two powders in various proportions by ball
+milling, before sintering the powder mixture into dense bulk pel-
+lets. The resulting x = 1% composite pellet was found to have
+semi-coherent interfaces with a high density of dislocations, be-
+tween the Sb2Si2Te6-based precipitate and the Bi0.4Sb1.6Te3 ma-
+trix, which helps scatter phonons with the negligible compromise
+of carrier transport. Such a decoupled modulation of carrier and
+thermal transport led to an enhanced power factor, reduced lat-
+tice thermal conductivity, and an improved average ZT of 1.21
+over a temperature range of 300 to 473 K. The eﬀectiveness of
+the Sb2Si2Te6 compositing strategy was proven again with a high
+single-leg device eﬃciency of 5.4% achieved by the x = 1% sam-
+ple at ΔT = 164 K.
+2. Results and Discussion
+2.1. Structural Characterization
+The overall phase purities of the Bi0.4Sb1.6Te3 + x mol% Sb2Si2Te6
+samples were measured by Powder X-ray Diﬀraction (XRD) anal-
+ysis, with their diﬀractograms plotted as shown in Figure 1a.
+While all samples can be well-indexed to the Bi0.4Sb1.6Te3 phase
+(PDF# 01-072-1836), the emergence of secondary phase peaks
+at 2𝜃= 35.6° and 43.7° were observed to be increasing in in-
+tensity from x = 2% to x = 4%, where the increasing inten-
+sity of the later peak can be clearly seen in the high-resolution
+scan range of 2𝜃= 43.3 – 44.2° in Figure 1b. These secondary
+phase peaks were found to match the (02̄5) and (030) peaks of
+Sb2Si2Te6 (CCDC# 1947640) respectively. Further investigation
+of the x = 1% pellet sample by Scanning Electron Microscopy
+(SEM) revealed the presence of secondary phase particles, where
+the darker particle in the Backscattered Electron (BSE) image of
+Figure 1d was found to have a size of ≈1 μm. Upon analysis by
+Energy Dispersive Spectroscopy (EDS) and elemental mapping
+as shown in Figure 1e–h, the particle (Zone 1) was found to be
+much richer in Si and slightly more deﬁcient in Sb as compared
+to the surrounding matrix (Zone 2), which supports the conclu-
+sion of the presence of Sb2Si2Te6 precipitates, since Bi0.4Sb1.6Te3
+has a Sb content of 32% while Sb2Si2Te6 has a lower Sb content
+of 20%. From Figure S1 (Supporting Information), the secondary
+phase micro-precipitates appeared to be rather homogeneously
+distributed throughout the x = 1% sample, as depicted in the
+SEM elemental maps at lower magniﬁcations. This may be due to
+the ball milling process used to pulverize the ingots and homog-
+enize the powder mixtures, which also contributed to a rather
+small average grain size of ≈2 μm, based on the SEM image of
+the pellet’s fractured morphology in Figure S2b (Supporting In-
+formation).
+Besides the micro-precipitates, a nanoscale secondary phase
+precipitate (≈300 nm long) was also found in the x = 1% pellet
+sample, as shown in the Scanning Transmission Electron Mi-
+croscopy (STEM) image (Figure 2a). Based on the EDS elemental
+composition from the inset table in Figure 2c, together with the
+elemental maps shown in Figure 2b, the nanoprecipitate is most
+likely Sb2Si2Te6 with BiSb
+× substitutional defects, which will be
+referred to as “(Sb,Bi)2Si2Te6”. The (Sb,Bi)2Si2Te6 nanoprecip-
+itate appears as a darker region in the dark ﬁeld STEM image
+due to their lower average molecular weights, as compared to
+the surrounding Bi0.4Sb1.6Te3 matrix. Comparing the elemental
+compositions of the nanoprecipitate and matrix in Figures 1c
+and 2c, as well as the EDS line scan proﬁle in Figure S3 (Support-
+ing Information), it was evident that the Bi composition in the
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (3 of 11)
+
+--- PAGE 4 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 2. a) Low magniﬁcation dark-ﬁeld STEM image of the x = 1% pel-
+let sample. b) Elemental maps showing the distribution of Si, Sb, Bi, and
+Te. c) EDS elemental composition of the red and blue circled zones indi-
+cated in a). d) HRTEM image of the magenta-bordered area marked in a),
+where the three distinct regions of (Sb,Bi)2Si2Te6, the interface regions,
+and Bi0.4Sb1.6Te3 can be seen. Fast Fourier Transformation (FFT) patterns
+with Inverse FFT images of the circled points, for e) (Sb,Bi)2Si2Te6, f) In-
+terface Region 1, g) Interface Region 2, and h) Bi0.4Sb1.6Te3. Dislocations
+are marked with “┴” symbols in the Inverse FFT images.
+nanoprecipitate and the matrix are relatively similar, indicating a
+rather homogeneous diﬀusion of Bi throughout the composite.
+In addition, the lattice constants of all samples obtained by
+Rietveld reﬁnement of their XRD patterns showed a slight
+decrease with increasing Sb2Si2Te6 content, as demonstrated
+in Figure S4a (Supporting Information). While this decrease
+in lattice constants was not very signiﬁcant (≈0.01 Å decrease
+from x = 0% to x = 4%) due to the small amounts of Sb2Si2Te6
+precipitates added, this still implies that there is a slightly higher
+proportion of the smaller Sb3+ ions remaining in the Bi0.4Sb1.6Te3
+matrix, due to a depletion of the bigger Bi3+ ions as they get
+diﬀused into the Sb2Si2Te6 precipitates. The gradual increase
+of Si and reduction of Sb content from the surrounding matrix
+to the nanoprecipitate from the line scan proﬁle in Figure S3
+(Supporting Information) also implies the presence of a ≈50 nm
+thick diﬀusion layer at the interface between the two phases.
+In order to investigate the interface region between the
+(Sb,Bi)2Si2Te6 nanoprecipitate and the surrounding Bi0.4Sb1.6Te3
+matrix, a bright ﬁeld High-Resolution Transmission Electron Mi-
+croscopy (HRTEM) image was captured (Figure 2d). As labeled
+in Figure 2d, HRTEM images with high magniﬁcations were
+taken for each of the four regions, as shown in Figure S5d – g
+(Supporting Information). From each of their magniﬁed HRTEM
+images, Fast Fourier Transformation (FFT) was performed, with
+the electron diﬀraction patterns of the (Sb,Bi)2Si2Te6, Interface
+Region 1, Interface Region 2, and Bi0.4Sb1.6Te3 regions displayed
+in Figure 2e – h, respectively. The diﬀraction pattern of the
+nanoprecipitate (Figure 2e) can be indexed to the rhombohedral
+structure of Sb2Si2Te6 (CCDC# 1947640) with a zone axis B =
+[1̄ 4 2], demonstrating the preservation of the Sb2Si2Te6 crystal
+structure without undergoing decomposition. The diﬀraction
+pattern of the matrix (Figure 2h) can be indexed to the rhom-
+bohedral structure of Bi0.4Sb1.6Te3 (PDF# 01-072-1836) with
+a zone axis B = [13 4 1], where all its 9 points can also be
+found in very similar positions on the diﬀraction pattern of the
+nanoprecipitate (Figure 2e). Such similar crystal structures of
+the (Sb,Bi)2Si2Te6 nanoprecipitate and the Bi0.4Sb1.6Te3 matrix
+can lead to a high site coincidence and a semi-coherent in-
+terface. This can also facilitate the diﬀusion of atoms and the
+formation of the thick diﬀusion layer observed between the two
+phases, which were divided into “Interface Regions 1 and 2”,
+where each of their electron diﬀraction patterns were analyzed
+separately as Figure 2g,h, respectively. Interface Regions 1 and
+2 were observed to have single crystal-like diﬀraction patterns
+which are nearly identical to those of the (Sb,Bi)2Si2Te6 nano-
+precipitate and the Bi0.4Sb1.6Te3 matrix respectively, indicating
+that the atoms in the interface region occupy an orderly ar-
+rangement. Such an orderly interface region can minimize its
+inﬂuence on electron transport, thus securing a high charge
+carrier mobility. For a fair comparison, a circled point on a
+position common to all four electron diﬀraction patterns from
+Figure 2e – h was then used to generate the Inverse FFT images.
+While the Bi0.4Sb1.6Te3 matrix showed a rather perfect atomic
+arrangement with little dislocations (Figure 2h), the inverse FFT
+images of the (Sb,Bi)2Si2Te6 nanoprecipitate and the interface
+regions revealed a much higher density of dislocations, which
+can be beneﬁcial for phonon scattering in the mid-frequency
+range.
+Based on the above SEM and TEM observations in Figures 1d
+and 2a, Figures S2a,S1, and S5a, (Supporting Information) we
+could conclude that the average sizes of Sb2Si2Te6 precipitates
+and Bi0.4Sb1.6Te3 matrix were a few hundred nm and a few
+microns, respectively. The relatively small size of the secondary
+phase is expected for a composite, which would lead to a higher
+total interface area with the matrix phase. According to the
+similar electron diﬀraction patterns of Sb2Si2Te6 precipitates,
+the matrix, and the interface, a coherent/semi-coherent inter-
+face was formed between them, which can be expected due to
+their similar crystal structures. Such coherent/semi-coherent
+interfaces can facilitate the transport of electrons, maintaining
+high carrier mobility as discussed later. At the same time, the
+mass mismatching between the Sb2Si2Te6 precipitates and
+Bi0.4Sb1.6Te3 matrix, as well as the dislocations at the interface
+region, would scatter phonons to decrease the lattice thermal
+conductivities.
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (4 of 11)
+
+--- PAGE 5 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 3. Temperature-dependent a) electrical conductivities (𝜎), b) Seebeck coeﬃcients (S), and c) thermoelectric Power Factors (PF) of the composite
+samples, for various Sb2Si2Te6 contents. d) Composition (x)-dependent hole concentrations (nH) and hole mobilities (𝜇H) obtained by Hall eﬀect
+measurements at room temperature.
+2.2. Charge Transport Properties
+From Figure 3a,b, increasing the Sb2Si2Te6 ratio “x” from 0 to
+1% resulted in an increasing trend in electrical conductivity and
+a decreasing trend in the Seebeck coeﬃcient. The trends can
+be explained by the increase in hole concentration observed in
+Figure 3d with increasing Sb2Si2Te6 content. This doping eﬀect
+is expected considering the higher hole concentration of pristine
+Sb2Si2Te6 (5.6 × 1019 – 7.1 × 1019 cm−3),[24,27b] as compared to
+that of pristine Bi0.4Sb1.6Te3 (1.26 × 1019 −2.7 × 1019 cm−3).[23]
+Besides direct carrier injection from the nanoprecipitates, the
+increase in hole concentration could also be due to the depletion
+of Bi atoms from the Bi0.4Sb1.6Te3 matrix when the Bi diﬀused
+evenly into all Sb2Si2Te6 nanoprecipitates to form (Sb,Bi)2Si2Te6
+(Figure 2c; Figure S3, Supporting Information), as reducing
+y in BiySb2−yTe3-based materials has been known to increase
+their hole concentrations.[30] Due to the much lower reported
+bulk hole mobility of Sb2Si2Te6 (30 – 58 cm2 V−1s−1),[24,27b] as
+compared to Bi0.4Sb1.6Te3 (192 – 340 cm2 V−1s−1),[23] a reduction
+in hole mobility was expected. However, the reduction in hole
+mobility from x = 0 to 1% is relatively small, maintaining a high
+value of >280 cm2 V−1s−1. This can be attributed to the ordered
+atomic arrangement of the interface region observed in Figure 2e
+– h and the valence band alignment between Bi0.4Sb1.6Te3 and
+Sb2Si2Te6. A coherent/semi-coherent interface prevents the
+breakdown of the bonds and maintains the transport path for
+carriers. Furthermore, the energy diﬀerence of the valence
+band maxima (VBM) between Bi0.4Sb1.6Te3 and Sb2Si2Te6 is
+only 0.06 eV (Figure S6, Supporting Information).[24,25] Such a
+small energy diﬀerence indicates a valence band alignment for
+Bi0.4Sb1.6Te3 and Sb2Si2Te6, facilitating the transport of holes
+between these two phases. Overall, this increased the room-
+temperature power factors of the composites from 3580 μW m−1
+K−2 for x = 0%, to 4207 and 4109 μW m−1 K−2 for x = 0.5 and
+1% respectively, as shown in Figure 3c.
+However, from the decreasing trend in electrical conductivities
+from x = 1% to x = 4%, as well as the relatively similar Seebeck
+coeﬃcients of the x = 1 −4% samples, there seems to be a satu-
+ration point in hole donation from x = 1% and higher, such that
+the Seebeck coeﬃcients and hole concentrations did not change
+signiﬁcantly, as shown in Figure 3b,d. On the other hand, there
+was a signiﬁcant reduction in hole mobilities from x = 1% to 4%,
+due to the presence of additional Sb2Si2Te6 beyond the saturation
+limit of Sb2Si2Te6 content for eﬃcient hole donation, which be-
+gan to scatter holes to a greater degree. As the hole scattering
+eﬀects dominated the small increases in hole concentration, this
+caused a gradual reduction in electrical conductivities with in-
+creasing x. Overall, this decreased the room-temperature power
+factors of the composites from 4109 μW m−1 K−2 for x = 1% to
+3584 μW m−1 K−2 for x = 4%, as shown in Figure 3c.
+2.3. Thermal Transport Properties
+A slight increase in room temperature total thermal conductivi-
+ties (𝜅) was observed from 1.03 W m−1K−1 in the pristine x = 0%
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (5 of 11)
+
+--- PAGE 6 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 4. Temperature-dependent a) total thermal conductivities (𝜅), b) electronic contributions of thermal conductivities (𝜅e), c) lattice and bipolar
+thermal conductivities (𝜅−𝜅e). From c), the calculated minimum lattice thermal conductivity (𝜅L,min), as well as the calculated lattice thermal conduc-
+tivities (𝜅L, U+GB+PD and 𝜅L, U+GB+PD+NP+DCS) based on the Umklapp (U), grain boundary (GB), point defect (PD), nanoprecipitate (NP), and dislocation
+core and strain (DCS) phonon scattering processes are plotted as dashed lines. d) Phonon frequency (𝜔)-dependent spectral thermal conductivities (𝜅S)
+showing the contributions of the various phonon scattering processes to 𝜅L reduction.
+sample, to 1.05 – 1.08 W m−1 K−1 for the x = 0.5 −4% samples,
+as shown in Figure 4a. This can be attributed to the signiﬁcantly
+increased electronic contributions to the thermal conductivities
+(𝜅e) for the x = 0.5 −4% samples, as shown in Figure 4b. By sub-
+tracting the electronic contribution, the resulting thermal con-
+ductivity values (𝜅- 𝜅e), which chieﬂy consist of lattice and bipo-
+lar thermal conductivities, were plotted as shown in Figure 4c.
+The 𝜅- 𝜅e values decreased from 0.73 W m−1K−1 in the pristine
+x = 0% sample, to 0.66 W m−1K−1 for the x = 0.5% sample and
+0.58 – 0.62 W m−1 K−1 for the x = 1 −4% samples at room tem-
+perature, demonstrating the eﬀectiveness of mixing Sb2Si2Te6 in
+Bi0.4Sb1.6Te3.
+Using the Debye-Callaway model, the lattice thermal con-
+ductivity calculated based on the Umklapp (U), grain bound-
+ary (GB), and point defect (PD) phonon scattering processes
+(𝜅L, U+GB+PD) was plotted as a black dashed line in comparison
+with the experimental 𝜅- 𝜅e values of the pristine x = 0% sam-
+ple in Figure 4c, since the pristine Bi0.4Sb1.6Te3 contains grain
+boundaries and BiSb
+× substitutional point defects. Upon the ad-
+dition of Sb2Si2Te6, the presence of (Sb,Bi)2Si2Te6 nanoprecipi-
+tates and additional dislocations at the precipitate-matrix inter-
+face region in the x = 1% sample were revealed by the STEM
+and the Inverse FFT images from Figure 2. Therefore, a blue
+dashed line calculated based on the U, GB, PD, nanoprecipitate
+(NP), dislocation core, and strain (DCS) phonon scattering pro-
+cesses (𝜅L, U+GB+PD+NP+DCS) was also plotted in comparison with
+the x = 1% sample’s results. For the measured 𝜅- 𝜅e values of
+the x = 0% and 1% samples, there is a close ﬁt with the calcu-
+lated 𝜅L, U+GB+PD and 𝜅L, U+GB+PD+NP+DCS respectively, from room
+temperature until the onset of bipolar conduction, which demon-
+strated the phonon-scattering eﬃcacy of the additional Sb2Si2Te6
+nanoprecipitates. The details of the Debye-Callaway model are
+explained in the Supporting Information and the input parame-
+ters used for the model are summarized in Table S1 (Supporting
+Information).
+In order to further investigate the phonon scattering mecha-
+nisms present in the composite samples and the main reason for
+their reduced lattice thermal conductivities, the spectral thermal
+conductivities calculated using the Debye-Callaway model were
+plotted against phonon frequency in Figure 4d. While zero-
+dimensional PD and two-dimensional GB scattering processes
+can suppress phonon transport in the high and low phonon fre-
+quency ranges respectively, the additional one-dimensional DCS
+and three-dimensional NP scattering processes that are only
+present upon the addition of Sb2Si2Te6 can scatter more phonons
+in the mid-frequency ranges. Such multi-dimensional defects
+present in the composite samples at all length scales are indeed
+beneﬁcial for scattering phonons over the full phonon frequency
+range, which led to an eﬀective reduction in the lattice thermal
+conductivities upon the addition of Sb2Si2Te6. In addition,
+the theoretical minimum lattice thermal conductivity (𝜅L,min)
+of Bi0.4Sb1.6Te3 was calculated using the Debye-Cahill model
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (6 of 11)
+
+--- PAGE 7 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 5. a) Temperature-dependent thermoelectric Figures of Merit (ZT)
+of the composite samples, for various Sb2Si2Te6 contents. b) Average ZTs
+between T = 300 – 473 K (ZTavg, 300 – 473 K) of the other reported p-type
+BiySb2−yTe3 (BST)-based composites with various classes of additive ma-
+terials, in comparison with the x = 1% (BST +1% Sb2Si2Te6) composite
+sample. c) Quality factor (BTE) analysis of the composite samples at 373
+K.
+(see Supporting Information for details) to be ≈0.34 – 0.35 W
+m−1 K−1 across the entire temperature range and plotted as a
+pink dashed line in Figure 4c. Since the room-temperature 𝜅- 𝜅e
+value of the best-performing x = 1% sample (≈0.59 W m−1 K−1)
+is almost double of 𝜅L,min, there is a lot more room for further 𝜅-
+𝜅e reduction.
+2.4. Thermoelectric Performance
+In general, an overall increase in the ZT values of Bi0.4Sb1.6Te3
+with the addition of Sb2Si2Te6 can be observed across the entire
+temperature range, as shown in Figure 5a. At a temperature of
+373 K, the ZT increases from 1.04 to 1.35 from the pristine x
+= 0% to x = 1% samples. With the very similar total thermal
+conductivities of the x = 1 −4% samples, but a much more
+signiﬁcant decreasing trend of power factors from x = 1% to
+x = 4%, the peak ZT at 373 K decreases from 1.35 for x = 1%,
+to 1.21 for x = 4%. Therefore, the optimum composition with
+the highest peak ZT was determined to be the x = 1% sample,
+where the ZT of the x = 0.5 and 2% samples have very close
+values of ≈1.30 at 373 K. A progressive increase in peak ZT
+temperatures (Tpeak) was also noticeable as x increased from 0%
+(Tpeak = 323 K) to 2% (Tpeak = 398 K), which can be expected from
+the increasing hole concentration and suppression of bipolar
+conduction at higher temperatures. All these ZTs that are >1.3
+from x = 0.5 – 2% demonstrate good reproducibility of the
+Sb2Si2Te6 additive strategy for Bi0.4Sb1.6Te3-based materials, as
+well as a relatively forgiving composition range for optimizing
+the peak ZT. In addition, these samples are stable up to 483
+K, as no evaporation or phase transition was detected (Figure
+S7, Supporting Information). Overall, the peak ZTs obtained
+for the x = 0.5 −4% samples are all consistently signiﬁcantly
+higher than that of the pristine x = 0%, which has a ZT of 1.04 at
+373 K.
+Moreover, the average ZT over a temperature range of 300 to
+473 K (ZTavg, 300 – 473 K) was also enhanced from 0.88 for the pris-
+tine sample to a rather high value of 1.21 for the x = 1% sample.
+Besides having high peak ZTs, the high ZTs at lower tempera-
+tures were also maintained by the preservation of the high hole
+mobilities,[31] leading to overall high ZTavg, 300 – 473 K values, and
+better eﬃciency for generator or cooler. As shown in Figure 5b,
+this is higher as compared to the ZTavg, 300 – 473 K values of many
+other reported BiySb2−yTe3-based composite materials. The mea-
+sured ZT values at 373 K of the Bi0.4Sb1.6Te3-Sb2Si2Te6 compos-
+ites in this work were plotted against the reduced Fermi energy
+(𝜂) together with the thermoelectric quality factor (BTE) analysis
+in Figure 5c, where the lines of various BTE values were calcu-
+lated based on the Single Parabolic Band (SPB) model (see Sup-
+porting Information for details). From the analysis, although the
+pristine x = 0% sample already seems to have an almost fully
+optimized 𝜂and reached its theoretical maximum ZT, the x =
+1% sample was still able to achieve a much higher ZT due to its
+signiﬁcantly larger BTE of 0.64, as compared to that of the pris-
+tine sample (BTE = 0.41). This implies that the small introduction
+of Sb2Si2Te6 nanoprecipitates is highly beneﬁcial to the intrin-
+sic transport properties of Bi0.4Sb1.6Te3 as the orderly atomic ar-
+rangement of the precipitate-matrix interface region minimized
+the impact on the hole mobility, while the increased dislocation
+density in the interface region enabled a signiﬁcant reduction of
+lattice thermal conductivity. Since 𝜂of the x = 1% sample was
+also very close to being fully optimized, not much improvements
+to the ZT can be expected from carrier concentration optimiza-
+tion alone. To explore the potential for maximizing ZT, by us-
+ing the theoretical minimum lattice thermal conductivity (𝜅L,min),
+it is possible for BTE to be improved to 1.02. Using the same
+𝜂of the x = 1% sample, this would correspond to a high ZT
+value of 1.71. Such a high ZT may be achievable if this Sb2Si2Te6
+compositing strategy is combined with other reported strate-
+gies, such as excess liquid Te sintering,[12a] hot deformation,[32]
+melt spinning,[11c,12a,16b,33] aliovalent doping,[3b,34] introducing
+porosity,[8b,13b,15,20e,34b] entropy engineering and alloying with low
+thermal conductivity phases,[34a,35] to further reduce 𝜅L to ap-
+proach its theoretical minimum.
+In order to assess the potential ability of the x = 1% sample
+to be used in thermoelectric device modules to harvest energy
+from low thermal gradient waste heat sources, a single-leg de-
+vice was fabricated from the same bar-shaped sample after all
+the electrical resistivity and Seebeck coeﬃcient measurements.
+From Figure 6a, a maximum output power of 6.96 mW, which
+corresponds to a power density of 0.133 W cm−2, was measured
+from the single-leg device at ΔT = 164 K. Thermoelectric power
+conversion eﬃciencies (𝜂TE) of the x = 1% single-leg device was
+plotted together with other reported BST-based devices as a func-
+tion of ΔT in Figure 6b. A peak 𝜂TE of ≈5.4% was realized by the x
+= 1% single-leg device at ΔT = 164 K, which is almost double the
+reported commercial BST single-leg device eﬃciency (𝜂TE ≈2.8%
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (7 of 11)
+
+--- PAGE 8 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+Figure 6. a) Current-dependent output voltages and power of the x = 1% sample at various temperature gradients. b) Thermoelectric power conversion
+eﬃciencies (𝜂TE) of the other reported BiySb2−yTe3 (BST)-based devices,[12b,21,36 – 37] in comparison with the x = 1% (BST +1% Sb2Si2Te6) composite
+sample.
+at ΔT = 173 K),[36] and is among the highest in that ΔT range as
+compared to the other reported BST-based single-leg devices.
+3. Conclusion
+In summary, we explored the eﬀects of using an emerging ther-
+moelectric material Sb2Si2Te6 as an additive in the Bi0.4Sb1.6Te3
+matrix phase to produce Bi0.4Sb1.6Te3 + x mol% Sb2Si2Te6 com-
+posite materials. Through a gradual tuning of “x” from 0.5 to 4%,
+we found that our sample with an optimal composition of x =
+1% has an improved electrical conductivity and reduced lattice
+thermal conductivity as compared to that of pristine Bi0.4Sb1.6Te3.
+Owing to the interface between the Bi0.4Sb1.6Te3 matrix and
+Sb2Si2Te6-based precipitates having an orderly atomic arrange-
+ment and high dislocation density, phonons can be eﬀectively
+scattered to a much greater degree than charge carriers, result-
+ing in a successful enhancement of the peak ZT from 1.04 for
+the pristine sample to 1.35 for the x = 1% sample, at a tempera-
+ture of 373 K. This demonstrates the importance of the interplay
+between the interface and the transport properties, as well as the
+synergistic nature of the strategy employed in this work, consid-
+ering that pristine Sb2Si2Te6 has a reported ZT of 0.25 – 0.3 at
+the same temperature,[24] which is signiﬁcantly lower than that
+of pristine Bi0.4Sb1.6Te3. Moreover, the average ZT over a temper-
+ature range of 300 to 473 K was also enhanced from 0.88 for the
+pristine sample to a rather high value of 1.21 for the x = 1% sam-
+ple. Finally, the high performance of the x = 1% sample was also
+evident with a high single-leg device power conversion eﬃciency
+of ≈5.4% at ΔT = 164 K, which is among the highest in that ΔT
+range as compared to the other reported BiySb2−yTe3-based de-
+vices, making it a good candidate to be used in thermoelectric de-
+vice modules to harvest energy from low thermal gradient waste
+heat sources.
+4. Experimental Section
+Synthesis of Bi0.4Sb1.6Te3 and Sb2Si2Te6 Powders:
+Raw elements of Bi,
+Sb, Si, and Te (≥3N purity) were used in granular form. For the synthe-
+sis of pristine Bi0.4Sb1.6Te3, raw elements were weighed out according to
+the stoichiometric ratio and loaded into quartz tubes. The quartz tubes
+were ﬂame-sealed under high vacuum, transferred to a box furnace where
+the materials were heated to 1273 K in 8 h, held at that temperature for
+12 h, and quenched in an ice bath. The resulting Bi0.4Sb1.6Te3 ingots were
+ground into powder by ball milling (SPEX 8000D) for 3 min, using a ball-to-
+material weight ratio of 2:1. For the synthesis of pristine Sb2Si2Te6, the raw
+elements were weighed out according to the stoichiometric ratio, loaded
+into ball milling jars, and milled (SPEX 8000D) for 1.5 h, using a ball-to-
+material weight ratio of 2:1. The powders were then loaded into quartz
+tubes, which were then ﬂame-sealed under high vacuum, transferred to a
+box furnace and heated to 823 K in 5 h, held at that temperature for 48 h,
+followed by natural cooling to room temperature. The resulting Sb2Si2Te6
+ingots were ground into powder by ball milling (SPEX 8000D) for 1 h.
+For XRD analysis of the pristine Sb2Si2Te6 pellet, the ball-milled Sb2Si2Te6
+powder was sintered into a dense pellet according to the same conditions
+used by Luo et al.[24] A discussion on the design rationale for ball milling
+durations was carried out and put in Supporting Information.
+Synthesis of Bi0.4Sb1.6Te3 + x mol% Sb2Si2Te6 Composite Pellets:
+The
+Sb2Si2Te6 powders were weighed out in various proportions according to
+x mol% of Bi0.4Sb1.6Te3 powders, for x = 1, 2, 3, 4. Each powder mixture
+was homogenized by ball milling (SPEX 8000D) for 1 h, using a ball-to-
+material weight ratio of 2:1, before loading the powders into graphite dies.
+The powders were then densiﬁed under vacuum at 753 K for 5 min by
+Plasma Activated Sintering (Ed-PasIVJ, 6T-3P-30, Japan), under a uniaxial
+pressure of 60 MPa. The resulting composite pellets were all >97% of the
+theoretical density of Bi0.4Sb1.6Te3. It should be noted that the theoretical
+density of Sb2Si2Te6 is ≈82% of Bi0.4Sb1.6Te3’s theoretical density, causing
+the pellets to have decreasing densities with increasing x. The pellets were
+then cut into various shapes for subsequent measurements.
+Transport Property Measurements:
+All electrical and thermal transport
+measurements of the pellet samples were performed in the direction
+perpendicular to the pressing direction (in-plane). A four-point probe
+method (ULVAC-RIKO ZEM-3, Japan) was used to measure the electrical
+resistivities and Seebeck coeﬃcients of bar-shaped samples (11 × 2 ×
+2 mm3) from 300 to 473 K at every 25 K interval. Using the same tem-
+perature program, Laser Flash Apparatus (Netzsch LFA-457, Germany)
+to obtain thermal diﬀusivity (𝜆) values from square-shaped samples (10
+× 10 × 1 mm3). Total thermal conductivity (𝜅) values were calculated
+by the equation 𝜅= 𝜆·Cp·D, where the density (D) was measured by the
+Archimedes method. Since other reported works on pristine Bi0.4Sb1.6Te3
+and pristine Sb2Si2Te6 show that neither material has any phase transition
+in the temperature range of 300 to 473 K, the speciﬁc heat capacity (Cp)
+was calculated by the Dulong-Petit limit, taking into account the precise
+composition and overall molecular weight of each diﬀerent sample, as
+shown in Table S2 (Supporting Information). Calculated values of 𝜅e
+were derived from the Wiedemann–Franz relation 𝜅e = L·𝜎·T, where
+L is the Lorenz number calculated by the Single Parabolic Band (SPB)
+model. Commercial measurement instruments usually have percent
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (8 of 11)
+
+--- PAGE 9 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+errors of ±5% for electrical conductivity (𝜎), ±3% for Seebeck coeﬃcient
+(S), and ±7% for thermal conductivity (𝜅).[34a] The propagated percent
+error for power factor (PF) was determined to be ±7%, from the formula
+d(PF)
+PF
+=
+√
+(2 × dS
+S )
+2 + ( d𝜎
+𝜎)
+2 , while the propagated percent error for ZT
+was determined to be ±10% from the formula
+d(ZT)
+ZT
+=
+√
+(2 × dS
+S )
+2 + ( d𝜎
+𝜎)
+2 + ( d𝜅
+𝜅)
+2 . Since the electronic contribu-
+tions of thermal conductivities (𝜅e) were calculated from the Lorenz num-
+bers (L), which were derived from the Seebeck coeﬃcients, the propa-
+gated percent error for 𝜅e was determined to be ±6% from the formula
+d(𝜅e)
+𝜅e
+=
+√
+( dS
+S )
+2 + ( d𝜎
+𝜎)
+2 . The propagated error for the lattice and bipo-
+lar thermal conductivities (𝜅−𝜅e) was determined from the formula
+d(𝜅−𝜅e) =
+√
+(d𝜅)2 + (d𝜅e)2 .
+Single-leg Device Fabrication and Eﬃciency Measurement:
+After all elec-
+trical resistivity and Seebeck coeﬃcient measurements, the same bar-
+shaped sample was subsequently used as a single-leg device, where a
+100 nm layer of Ni was deposited by an electron-beam evaporator (Den-
+ton Explorer, 5 × 10−7 Torr, evaporation rate of 1 Å s−1) on each end of the
+bar-shaped sample. The sample was connected to the copper electrodes by
+applying InGa alloy on each end. The fabricated single-leg device was then
+measured by the Mini-PEM testing system (ULVAC-RIKO, Japan). The cur-
+rent (I), voltage (U), and heat ﬂow (Q) through the single-leg device were
+measured directly, from which the output power (P = U∙I) and the power
+conversion eﬃciency (𝜂TE = P/Q) can be calculated.
+Structural
+Characterization:
+The
+overall
+phase
+purities
+of
+the
+Bi0.4Sb1.6Te3 + x mol% Sb2Si2Te6 samples were measured by Pow-
+der X-ray Diﬀraction (XRD) analysis, using a Bruker D8-Advance X-ray
+powder diﬀractometer with Cu K𝛼radiation. A scan step of 0.02° from
+2𝜃= 10° to 80° with a time per step of 0.17s was used for Figure 1a,
+while a scan step of 0.01° from 2𝜃= 43.3 – 44.2° with a time per step of
+1.5s was used for Figure 1b. Microstructural and elemental analyses were
+performed by ﬁeld-emission scanning electron microscope (JEOL JSM
+7600F) equipped with an Energy Dispersive X-ray spectrometer (EDS)
+detector, as well as a transmission electron microscope (JEOL JSM-2100).
+To ascertain the thermal stability of the composite samples, Diﬀerential
+Scanning Calorimetry (Mettler Toledo DSC 1) and Thermogravimetric
+Analysis (TA Instruments TGA Q500) measurements were performed.
+Supporting Information
+Supporting Information is available from the Wiley Online Library or from
+the author.
+Acknowledgements
+The authors acknowledge ﬁnancial support from Science and Engineer-
+ing Research Council Sustainable Hybrid Lighting System for Controlled
+Environment Agriculture programme: A19D9a0096. X.J.W. acknowledges
+ﬁnancial support from Singapore A*STAR project SC25/21-102419. Q. Yan
+acknowledges funding from Singapore MOE ACRF Tier 1 under Grant
+No. RG128/21, RT6/22. A.S. acknowledges A*STAR’s Career Development
+Award C210112022. The authors would also like to acknowledge the Facil-
+ity for Analysis, Characterization, Testing, and Simulation, Nanyang Tech-
+nological University, Singapore, for use of their electron microscopy/X-ray
+facilities.
+Conﬂict of Interest
+The authors declare no conﬂict of interest.
+Author Contributions
+X.Y.T., J.D., and J.L. contributed equally to this work. X.Y.T.: Conceived
+the ideas, prepared the samples, performed thermal measurements using
+LFA, data analysis, and wrote the manuscript. J.D.: Conceived ideas, elec-
+tronic and thermal transport analysis, oversaw and supervised all struc-
+tural characterization experiments and structural data analysis, and wrote
+the manuscript. J.L.: Performed HRTEM and STEM measurements, ele-
+mental analysis and other characterizations, and electrical property mea-
+surements, and edited the manuscript. D.Z. and S.F.D.S.: Assisted in XRD
+and SEM measurements and the required sample preparations. K.S., N.J.,
+and I.J.W.J.Y.: Assisted in the material synthesis, electrical property mea-
+surements, and sample preparations. S.W.C. and X.W.: Assisted in the
+thermal property measurements and other sample preparations. L.H., Y.L.,
+and Y.Z.: Advised on electronic and thermal transport analysis and shar-
+ing of ﬁrst-hand experience on handling Bi0.4Sb1.6Te3 and Sb2Si2Te6 ma-
+terials. D.X.Y.S. and R.J.: Assisted in structural characterizations and sam-
+ple preparations. K.C.H.G.: Assisted in preparation of a single-leg device.
+Y.J. and J.-F.L.: Performed single-leg device eﬃciency measurements and
+analysis of results. A.S. and Z.Q.: Intellectual contribution to idea cre-
+ation, experimental planning, thermal analysis, as well as both electronic
+and thermal transport analysis. J.X. and Q.Y.: Supervised and guided the
+entire work and provided timely advice on the experiments, edited the
+manuscript.
+Data Availability Statement
+The data that support the ﬁndings of this study are available from the cor-
+responding author upon reasonable request.
+Keywords
+antimony silicon telluride, bismuth antimony telluride, energy harvesting,
+nanocomposites, Sb2Si2Te6, thermoelectric materials
+Received: February 21, 2024
+Published online: March 29, 2024
+[1] a) U. S. Department of Energy, US, 2008; b) Agency of Natural Re-
+sources and Energy, Japan, 2013.
+[2] Q. Yan, M. G. Kanatzidis, Nat. Mater. 2022, 21, 503.
+[3] a) W. Y. S. Lim, D. Zhang, S. S. F. Duran, X. Y. Tan, C. K. I. Tan, J. Xu,
+A. Suwardi, Front. Mater. 2021, 8; b) S. Han, S. Dai, J. Ma, Q. Ren, C.
+Hu, Z. Gao, M. Duc Le, D. Sheptyakov, P. Miao, S. Torii, T. Kamiyama,
+C. Felser, J. Yang, C. Fu, T. Zhu, Nat. Phys. 2023, 19, 1649.
+[4] a) J. Cao, Y. Sim, X. Y. Tan, J. Zheng, S. W. Chien, N. Jia, K. Chen, Y. B.
+Tay, J. F. Dong, L. Yang, H. K. Ng, H. Liu, C. K. I. Tan, G. Xie, Q. Zhu,
+Z. Li, G. Zhang, L. Hu, Y. Zheng, J. Xu, Q. Yan, X. J. Loh, N. Mathews,
+J. Wu, A. Suwardi, Adv. Mater. 2022, 34, 2110518; b) S. S. Duran, D.
+Zhang, W. Y. Lim, J. Cao, H. Liu, Q. Zhu, C. K. Tan, J. Xu, X. J. Loh, A.
+Suwardi, Crystals 2022, 12, 307; c) S. F. D. Solco, X. Y. Tan, D. Zhang,
+J. Cao, X. Wang, Q. Zhu, S. Wang, L. T. Chew, H. Liu, C. K. I. Tan, J.
+Wu, D. C. C. Tan, J. Xu, A. Suwardi, J. Mater. Sci. 2022, 57, 20299.
+[5] a) X. Wang, Y. Zheng, A. Suwardi, J. Wu, S. L. Teo, Q. Zhu, G. Wu,
+J. Xu, Mater. Chem. Front. 2022, 6, 2468; b) X. Wang, X. Huang, Z.
+M. Wong, A. Suwardi, Y. Zheng, F. Wei, S. Wang, T. L. Tan, G. Wu, Q.
+Zhu, H. Tanoto, K. S. Ong, S. W. Yang, A. Q. Yan, J. Xu, ACS Appl.
+Nano Mater. 2022, 5, 8631; c) A. Vora-ud, A. Tuan Thanh Pham, D.
+Cao Truong, S. Thoawankeaw, H. Thi Lai, T. Bao Nguyen Le, N. M. Q.
+Tran, M. Insawang, P. Muthitamongkol, M. Horprathum, M. Kumar,
+S. Park, G. Jeﬀrey Snyder, T. Seetawan, T. Bach Phan, Chem. Eng. J.
+2023, 465, 142954; d) H. T. Hoang, D. C. Truong, N. H. T. Anh, Y.
+Kawazoe, D. D. Cuong, B. T. Phan, Arab.J. Sci. Engin. 2023, 48, 721;
+e) A. T. T. Pham, O. K. T. Le, D. Van Hoang, T. H. Nguyen, K. H. Chen,
+S. Park, T. B. Phan, V. C. Tran, Acta Mater. 2022, 241, 118415.
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (9 of 11)
+
+--- PAGE 10 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+[6] a) M. Hong, Z. G. Chen, L. Yang, Z. M. Liao, Y. C. Zou, Y. H. Chen,
+S. Matsumura, J. Zou, Adv. Energy Mater. 2018, 8, 1702333; b) S.
+Roychowdhury, T. Ghosh, R. Arora, M. Samanta, L. Xie, N. K. Singh,
+A. Soni, J. He, U. V. Waghmare, K. Biswas, Science 2021, 371, 722; c) S.
+Roychowdhury, R. Panigrahi, S. Perumal, K. Biswas, ACS Energy Lett.
+2017, 2, 349; d) J. Cao, J. Dong, K. Saglik, D. Zhang, S. F. D. Solco, I.
+J. W. J. You, H. Liu, Q. Zhu, J. Xu, J. Wu, F. Wei, Q. Yan, A. Suwardi,
+Nano Energy 2023, 107, 108118.
+[7] a) X. Wang, H. Yao, L. Yin, W. Xue, Z. Zhang, S. Duan, L. Chen, C.
+Chen, J. Sui, X. Liu, Y. Wang, J. Mao, Q. Zhang, X. Lin, Adv. Energy
+Mater. 2022, 12, 2201043; b) M. Li, S. D. Xu, M. Hong, W. Y. Lyu, Y.
+Wang, M. Dargusch, J. Zou, H. M. Cheng, Z. G. Chen, Adv. Funct.
+Mater. 2022, 32, 2208579; c) J. Dong, Y. Jiang, J. Liu, J. Pei, X. Y. Tan,
+H. Hu, A. Suwardi, N. Jia, C. Liu, Q. Zhu, Q. Yan, J. F. Li, Nano Energy
+2022, 103, 107809; d) Y. Jiang, J. Dong, H. L. Zhuang, J. Yu, B. Su, H.
+Li, J. Pei, F. H. Sun, M. Zhou, H. Hu, J. W. Li, Z. Han, B. P. Zhang,
+T. Mori, J. F. Li, Nat. Commun. 2022, 13, 6087; e) J. Pei, J. L. Shi, H.
+Li, Y. Jiang, J. Dong, H. L. Zhuang, B. Cai, B. Su, J. Yu, W. Zhou, B.
+P. Zhang, J. F. Li, Adv. Funct. Mater. 2023, 33, 2214771; f) J. Dong, Y.
+Jiang, Y. Sun, J. Liu, J. Pei, W. Li, X. Y. Tan, L. Hu, N. Jia, B. Xu, Q. Li,
+J. F. Li, Q. Yan, M. G. Kanatzidis, J. Am. Chem. Soc. 2023, 145, 1988.
+g) J. Cao, X. Y. Tan, N. Jia, D. Lan, S. F. D. Solco, K. Chen, S. W. Chien,
+H. Liu, C. K. I. Tan, Q. Zhu, J. Xu, Q. Yan, A. Suwardi, Nanoscale 2022,
+14, 410; h) B. Jiang, W. Wang, S. Liu, Y. Wang, C. Wang, Y. Chen, L.
+Xie, M. Huang, J. He, Science 2022, 377, 208; i) D. Z. Wang, W. D. Liu,
+M. Li, K. Zheng, H. Hu, L. C. Yin, Y. Wang, H. Zhu, X. L. Shi, X. Yang,
+Q. Liu, Z. G. Chen, Adv. Funct. Mater. 2023, 33, 2213040.
+[8] a) D. Zhang, W. Y. S. Lim, S. S. F. Duran, X. J. Loh, A. Suwardi, ACS
+Energy Lett. 2022, 7, 720; b) D. Zhang, X. J. G. Lim, X. Li, K. Saglik, S.
+F. D. Solco, X. Y. Tan, Y. Leow, W. Zhai, C. K. I. Tan, J. Xu, A. Suwardi,
+ACS Energy Lett. 2023, 8, 332; c) Z. Danwei, S. Seng Ann, S. Samantha
+Faye Duran, X. Jianwei, S. Ady, Soft Science 2023, 3, 1.
+[9] a) J. Cao, J. Zheng, H. Liu, C. K. I. Tan, X. Wang, W. Wang, Q. Zhu,
+Z. Li, G. Zhang, J. Wu, L. Zhang, J. Xu, A. Suwardi, Mater. Tod. Energy
+2022, 25, 100964; b) M. Tan, X. L. Shi, W. D. Liu, M. Li, Y. Wang, H.
+Li, Y. Deng, Z. G. Chen, Adv. Energy Mater. 2021, 11, 2102578; c) M.
+Wei, X. L. Shi, Z. H. Zheng, F. Li, W. D. Liu, L. P. Xiang, Y. S. Xie, Y.
+X. Chen, J. Y. Duan, H. L. Ma, G. X. Liang, X. H. Zhang, P. Fan, Z. G.
+Chen, Adv. Funct. Mater. 2022, 32, 2207903; d) Z. H. Zheng, X. L. Shi,
+D. W. Ao, W. D. Liu, M. Li, L. Z. Kou, Y. X. Chen, F. Li, M. Wei, G. X.
+Liang, P. Fan, G. Q. Lu, Z. G. Chen, Nat. Sustain. 2023, 6, 180; e) X.
+Wang, A. Suwardi, Q. Zhu, J. Xu, in Materials for Devices, CRC Press,
+Florida, USA, 2022.
+[10] a) J. Dong, A. Suwardi, X. Y. Tan, N. Jia, K. Saglik, R. Ji, X. Wang, Q.
+Zhu, J. Xu, Q. Yan, Mater. Today 2023, 66, 137; b) C. Liu, C. Wu, X. Y.
+Tan, Y. Tao, Y. Zhang, D. Li, J. Yang, Q. Yan, Y. Chen, Nat. Commun.
+2023, 14, 5597; c) F. Yang, J. Wu, A. Suwardi, Y. Zhao, B. Liang, J.
+Jiang, J. Xu, D. Chi, K. Hippalgaonkar, J. Lu, Z. Ni, Adv. Mater. 2021,
+33, 2004786; d) H. K. Ng, D. Xiang, A. Suwardi, G. Hu, K. Yang, Y.
+Zhao, T. Liu, Z. Cao, H. Liu, S. Li, J. Cao, Q. Zhu, Z. Dong, C. K. I. Tan,
+D. Chi, C. W. Qiu, K. Hippalgaonkar, G. Eda, M. Yang, J. Wu, Nat.
+Electron. 2022, 5, 489.
+[11] a) Y. Zheng, Q. Zhang, X. Su, X. Tang, ACS Appl. Mater. Interfaces
+2019, 11, 40091; b) Y. Zheng, X. Y. Tan, X. Wan, X. Cheng, Z. Liu,
+Q. Yan, ACS Appl. Energy Mater. 2020, 3, 2078; c) Y. Zheng, G. Tan,
+Y. Luo, X. Su, Y. Yan, X. Tang, Materials 2017, 10, 617; d) Y. Zheng,
+T. J. Slade, L. Hu, X. Y. Tan, Y. Luo, Z. Z. Luo, J. Xu, Q. Yan, M. G.
+Kanatzidis, Chem. Soc. Rev. 2021, 50, 9022; e) N. Jia, X. Y. Tan, J. Xu,
+Q. Yan, M. G. Kanatzidis, Acc. Mater. Res. 2022, 3, 237; f) J. Cao, X.
+Y. Tan, J. Dong, H. Liu, Y. Zheng, Q. Zhu, J. Xu, G. Zhang, J. Wu, A.
+Suwardi, Mater. Tod. Physics 2023, 34, 101071.
+[12] a) S. I. Kim, K. H. Lee, H. A. Mun, H. S. Kim, S. W. Hwang, J. W. Roh,
+D. J. Yang, W. H. Shin, X. S. Li, Y. H. Lee, G. J. Snyder, S. W. Kim,
+Science 2015, 348, 109; b) H. L. Zhuang, J. Pei, B. Cai, J. Dong, H.
+Hu, F. H. Sun, Y. Pan, G. J. Snyder, J. F. Li, Adv. Funct Mater 2021, 31,
+2009681.
+[13] a) I. T. Witting, J. A. Grovogui, V. P. Dravid, G. J. Snyder, J. Materiomics
+2020; b) Y. Pan, U. Aydemir, J. A. Grovogui, I. T. Witting, R. Hanus, Y.
+Xu, J. Wu, C. F. Wu, F. H. Sun, H. L. Zhuang, J. F. Dong, J. F. Li, V. P.
+Dravid, G. J. Snyder, Adv. Mater. 2018, 30, 1802016.
+[14] J. Wang, C. Zhou, Y. Yu, Y. Zhou, L. Lu, B. Ge, Y. Cheng, C. L. Jia,
+R. Mazzarello, Z. Shi, M. Wuttig, W. Zhang, Nano Energy 2021, 79,
+105484.
+[15] B. Zhu, X. Su, S. Shu, Y. Luo, X. Y. Tan, J. Sun, D. Sun, H. Zhang, Q.
+Zhang, A. Suwardi, Y. Zheng, ACS Appl. Energy Mater. 2022, 5, 2002.
+[16] a) Y. Zheng, Q. Zhang, X. Su, H. Xie, S. Shu, T. Chen, G. Tan, Y. Yan,
+X. Tang, C. Uher, G. J. Snyder, Adv. Energy Mater. 2015, 5, 1401391; b)
+Y. Zheng, H. Xie, Q. Zhang, A. Suwardi, X. Cheng, Y. Zhang, W. Shu,
+X. Wan, Z. Yang, Z. Liu, X. Tang, ACS Appl. Mater. Interfaces 2020, 12,
+36186.
+[17] a) D. Xie, J. Xu, G. Liu, Z. Liu, H. Shao, X. Tan, J. Jiang, H. Jiang,
+Energies 2016, 9, 236; b) W. H. Shin, K. Ahn, M. Jeong, J. S. Yoon, J.
+M. Song, S. Lee, W. S. Seo, Y. S. Lim, J. Alloys Compd. 2017, 718, 342.
+[18] K. T. Kim, T. S. Min, S. D. Kim, E. A. Choi, D. W. Kim, S. Y. Choi, Nano
+Energy 2019, 55, 486.
+[19] Y. Xiao, J. Yang, Q. Jiang, L. Fu, Y. Luo, D. Zhang, Z. Zhou, J. Electron.
+Mater. 2016, 45, 1266.
+[20] a) D. W. Liu, J. F. Li, C. Chen, B. P. Zhang, L. Li, J. Micromech. Microeng.
+2010, 20, 125031; b) L. D. Zhao, B. P. Zhang, J. F. Li, M. Zhou, W. S.
+Liu, J. Liu, J. Alloys Compd. 2008, 455, 259; c) J. F. Li, J. Liu, phys. stat.
+solidi 2006, 203, 3768; d) J. Li, Q. Tan, J. F. Li, D. W. Liu, F. Li, Z. Y.
+Li, M. Zou, K. Wang, Adv. Funct. Mater. 2013, 23, 4317; e) B. Zhu, Y.
+Luo, H. Wu, D. Sun, L. Liu, S. Shu, Z. Z. Luo, Q. Zhang, A. Suwardi,
+Y. Zheng, J. Mater. Chem. A 2023, 11, 8912.
+[21] X. Wang, J. Cheng, L. Yin, Z. Zhang, X. Wang, J. Sui, X. Liu, J. Mao, F.
+Cao, Q. Zhang, Adv. Funct. Mater. 2022, 32, 2200307.
+[22] a) H. Chen, Z. Yue, D. Ren, H. Zeng, T. Wei, K. Zhao, R. Yang, P. Qiu,
+L. Chen, X. Shi, Adv. Mater. 2018, 31, 1806518; b) X. Wang, H. He, L.
+Yin, J. Cheng, J. Sui, X. Liu, J. Mao, F. Cao, Q. Zhang, Materials Today
+Energy 2022, 26, 100994.
+[23] a) Y. Xiao, J. Yang, Q. Jiang, L. Fu, Y. Luo, M. Liu, D. Zhang, M. Zhang,
+W. Li, J. Peng, F. Chen, J. Mater. Chem. A 2014, 2, 20288; b) H. Qin,
+B. Cui, W. Wang, S. Sun, D. Qin, M. Guo, L. Xie, F. Guo, W. Cai, J. Sui,
+Adv. Electron. Mater. 2021, 7, 2100173.
+[24] Y. Luo, S. Cai, S. Hao, F. Pielnhofer, I. Hadar, Z. Z. Luo, J. Xu, C.
+Wolverton, V. P. Dravid, A. Pﬁtzner, Q. Yan, M. G. Kanatzidis, Joule
+2020, 4, 159.
+[25] W. H. Shin, J. W. Roh, B. Ryu, H. J. Chang, H. S. Kim, S. Lee, W. S.
+Seo, K. Ahn, ACS Appl. Mater. Interfaces 2018, 10, 3689.
+[26] Y. Xiao, L. D. Zhao, Science 2020, 367, 1196.
+[27] a) C. Chen, D. Shen, C. Xia, Z. Zhang, W. Wang, Q. Zhang, Y. Chen,
+Chem. Eng. J. 2022, 441, 135968; b) H. Jang, S. Abbey, B. Frimpong,
+C. V. Nguyen, P. Ziolkowski, G. Oppitz, M. Kim, J. Y. Song, H. S.
+Shin, Y. S. Jung, M. W. Oh, ACS Appl. Mater. Interfaces 2022, 14,
+1270; c) Y. Luo, Z. Ma, S. Hao, S. Cai, Z. Z. Luo, C. Wolverton, V. P.
+Dravid, J. Yang, Q. Yan, M. G. Kanatzidis, J. Am. Chem. Soc. 2022, 144,
+1445.
+[28] T. Xu, A. Y. Haruna, Z. Ma, W. Li, J. Li, Y. Luo, D. Zhang, J. Yang, Chem.
+Mater. 2021, 33, 8097.
+[29] a) W. Wang, X. Lu, L. Sun, J. Luo, Q. Shi, N. Ta, P. Jiang, X. Bao, J.
+Mater. Chem. A 2022, 10, 20489; b) W. Wang, Q. Wang, L. Sun, P.
+Jiang, X. Bao, Materials Today Energy 2023, 37, 101370.
+[30] T. Zhu, L. Hu, X. Zhao, J. He, Adv. Sci. 2016, 3, 1600004.
+[31] B. Qin, L. D. Zhao, Science 2022, 378, 832.
+[32] Z. Xu, H. Wu, T. Zhu, C. Fu, X. Liu, L. Hu, J. He, J. He, X. Zhao, NPG
+Asia Mater. 2016, 8, e302.
+[33] W. Xie, S. Wang, S. Zhu, J. He, X. Tang, Q. Zhang, T. M. Tritt, J. Mater.
+Sci. 2013, 48, 2745.
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (10 of 11)
+
+--- PAGE 11 ---
+www.advancedsciencenews.com
+www.advancedscience.com
+[34] a) Q. Zhang, M. Yuan, K. Pang, Y. Zhang, R. Wang, X. Tan, G. Wu, H.
+Hu, J. Wu, P. Sun, G. Q. Liu, J. Jiang, Adv. Mater. 2023, 35, 2300338;
+b) H. L. Zhuang, H. Hu, J. Pei, B. Su, J. W. Li, Y. Jiang, Z. Han, J. F. Li,
+Energy Environ. Sci. 2022, 15, 2039.
+[35] a) Z. Ma, T. Xu, W. Li, Y. Cheng, J. Li, D. Zhang, Q. Jiang, Y. Luo,
+J. Yang, Adv. Funct Mater 2021, 31, 2103197; b) Y. Luo, S. Hao, S.
+Cai, T. J. Slade, Z. Z. Luo, V. P. Dravid, C. Wolverton, Q. Yan, M.
+G. Kanatzidis, J. Am. Chem. Soc. 2020, 142, 15187; c) X. Y. Tan, J.
+F. Dong, N. Jia, H. X. Zhang, R. Ji, A. Suwardi, Z. L. Li, Q. Zhu,
+J. W. Xu, Q. Y. Yan, Rare Met. 2022, 41, 3027; d) B. Jiang, Y. Yu,
+J. Cui, X. Liu, L. Xie, J. Liao, Q. Zhang, Y. Huang, S. Ning, B. Jia,
+B. Zhu, S. Bai, L. Chen, S. J. Pennycook, J. He, Science 2021, 371,
+830.
+[36] B. Cai, H. L. Zhuang, J. Pei, B. Su, J. W. Li, H. Hu, Y. Jiang, J. F. Li,
+Nano Energy 2021, 85, 106040.
+[37] a) F. Hao, P. Qiu, Y. Tang, S. Bai, T. Xing, H. S. Chu, Q. Zhang, P. Lu,
+T. Zhang, D. Ren, J. Chen, X. Shi, L. Chen, Energy Environ. Sci. 2016,
+9, 3120; b) K. C. Kim, S. S. Lim, S. H. Lee, J. Hong, D. Y. Cho, A. Y.
+Mohamed, C. M. Koo, S. H. Baek, J. S. Kim, S. K. Kim, ACS Nano
+2019, 13, 7146; c) R. Deng, X. Su, S. Hao, Z. Zheng, M. Zhang, H.
+Xie, W. Liu, Y. Yan, C. Wolverton, C. Uher, M. G. Kanatzidis, X. Tang,
+Energy Environ. Sci. 2018, 11, 1520; d) B. Zhu, X. Liu, Q. Wang, Y. Qiu,
+Z. Shu, Z. Guo, Y. Tong, J. Cui, M. Gu, J. He, Energy Environ. Sci. 2020,
+13, 2106; e) A. Nozariasbmarz, B. Poudel, W. Li, H. B. Kang, H. Zhu,
+S. Priya, iScience 2020, 23, 1; f) Z. Liang, C. Xu, H. Shang, Q. Zhu, F.
+Ding, J. Mao, Z. Ren, Materials Today Physics 2021, 19, 100413.
+Adv. Sci. 2024, 11, 2400870
+© 2024 The Authors. Advanced Science published by Wiley-VCH GmbH
+2400870 (11 of 11)

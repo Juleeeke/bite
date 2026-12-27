@@ -1,0 +1,210 @@
+=== PID 51 | 2018 | Weon Ho Shin | 10.1021/acsami.7b18451 | BST_2018_10.1021_acsami.7b18451.pdf (10 pp) ===
+--- [Page 1] ---
+‡Materials R&D Center, Samsung Advanced Institute of Technology, Samsung Electronics, Suwon 16419, Republic of Korea
+degradation of carrier mobility at interfaces between matrix and inclusions
+structure whose lattice thermal conductivity is drastically reduced with
+minimal degradation on its carrier mobility. This is possible because a
+improved p-type thermoelectric power factor. Consequently, an impres-
+sively high thermoelectric ﬁgure of merit ZT of 1.52 is achieved at 396 K for p-type Bi0.4Sb1.6Te3−8 mol % FeTe2, which is a 43%
+enhancement in ZT compared to the pristine Bi0.4Sb1.6Te3. This work demonstrates not only the eﬀectiveness of multiscale
+structuring for lowering lattice thermal conductivities, but also the importance of interfacial band alignment between matrix and
+inclusions for maintaining high carrier mobilities when designing high-performance thermoelectric materials.
+has several advantages over conventional vapor-compression
+determined by a dimensionless ﬁgure of merit ZT = σS2T/κ,
+where σ, S, T, and κ are the electric conductivity, Seebeck
+coeﬃcient, temperature in Kelvin, and the thermal conductivity,
+respectively. It has been diﬃcult to improve the power factor
+directions through carrier concentration. On the other hand,
+lattice thermal conductivity (κlat) and its electronic thermal
+conductivity (κel). The κel is estimated according to the
+Wiedemann−Franz relationship κel = LσT, where L is the
+Lorenz number, so the κ value of a TE material is partly related
+to its σ value. Consequently, a signiﬁcant improvement in ZT is
+--- [Page 2] ---
+particularly challenging because of the strong correlation
+between σS2 and κ. A substantial reduction in κlat by
+searching for new TE materials4,12,13 having intrinsically low κlat
+has been recently reported, which boosts ZT up to ∼2.5 for the
+convergence,11,16,17 carrier ﬁltering,18 and quantum conﬁne-
+high ZT of Bi2Te3-based materials.20−30 Renowned examples
+showing impressively high ZT values in a single material system
+κlat commonly exhibit reduction in their σ as well due to
+additional carrier scattering by either high-density grain
+boundaries or dislocations. This side eﬀect of κlat reduction
+limits a further enhancement in ZT. To resolve this critical
+mesosized inclusions, and the degradation of carrier mobility
+For a further decrease of the κlat of Bi2Te3-based materials,
+the enhanced ZT value due to the combined eﬀect of high PF
+and low κlat. Very impressively, the highest ZT of 1.52 is
+enhancement in ZT compared to the pristine BST (ZT = 1.06).
+in a lower κlat than BST whereas the valence band alignment of
+BST and FeTe2 at the interface enables hole carriers to be easily
+a high hole carrier mobility comparable to that of BST. This
+(x = 0, 4, 11) compositions are shown in Figure 1a. The XRD
+subsequent rapid quenching by the MS process (Figure 1b).
+Figure 1. Powder XRD patterns of (a) SPS pellets of BST, BST−4%
+--- [Page 3] ---
+(blue square in Figure 2a) and nanometer precipitates in the
+grain (yellow square in Figure 2a). Interestingly, the grain size
+of dislocations compared to the BST−8% FeTe2 sample
+(Figure 2b). The submicron second phase has an irregular
+Figure 2a). TEM-energy dispersive X-ray spectroscopy (EDS)
+STEM image in Figure 2b show that the inclusion is composed
+of Fe and Te, consistent with the XRD data in Figure 1, and its
+Figure 2. (a) Low-magniﬁcation TEM image of the SPS pellet of BST−8% FeTe2 and an inset SAED corresponding to the second phase, FeTe2
+Figure 3. (a) High-resolution HAADF-STEM image of the nanoscale precipitate. (b) FFT patterns from the matrix (red square region) and the
+--- [Page 4] ---
+Figure 2a. It appears that the precipitate grows along a van der
+matrix and the precipitate in Figure 3b. The FFT pattern of the
+TEM-EDS elemental map (Figure 3d) supports that it is an Fe-
+parallel to the (001) plane of BST, but not the others.
+Figure 3c and Figure S5.
+Te atom (BiTe or SbTe) generates a hole. Figure 4a shows the
+depending on the type of major charge carrier: Either Fe4+ or
+become more stable,35 compared to the calculation results
+a charge carrier trap in BST, not acting as either an eﬃcient
+that an Fe doping in BST can decrease the p-type carrier
+band maximum (VBM). In Figure 4b, we roughly estimate the
+compared to the BST atomic density of 4.33 × 1022 cm−3,
+is about 0.4%. It is noted that the measured carrier
+concentration of p-type BST in this work is 3.04 × 1019 cm−3
+(Table 1), and thus a direct eﬀect of Fe doping on the TE
+measured perpendicular to the pressing direction of SPS unless
+otherwise noted. Figure 5a shows temperature-dependent
+electrical conductivity σ of MS-SPS BST−x% FeTe2 (x = 0,
+with higher FeTe2 content (Table 1). To elucidate the origin of
+this RT σ trend, we performed Hall eﬀect measurements of the
+samples. The hole carrier concentration np is calculated by eq 1,
+using Hall coeﬃcient RH measured by a Hall eﬀect system:
+where e is an electron charge. The hole carrier mobility μp is
+Figure 4. (a) Formation energy of FeBi/Sb (Eform) in BST is calculated
+the hole concentration of 4 × 1019 cm−3, respectively.
+--- [Page 5] ---
+tabulated in Table 1. It indicates that the introduction of the
+in Figure 4. In addition, the change of RT np value with FeTe2
+samples are repeatable within the error range of 5%. We
+The temperature-dependent Seebeck coeﬃcient S of the
+BST−x% FeTe2 (x = 0, 2, 4, 8, 11) is shown in Figure 5b. Very
+μV K−1 at RT and 219 μV K−1 at 420 K are achieved for BST−
+Very impressively, in comparison with that for the BST sample,
+Table 1. Room-Temperature σ, S, np, and μp of BST, BST−2% FeTe2, BST−4% FeTe2, BST−8% FeTe2, and BST−11% FeTe2
+σ (S cm−1) at 300 K
+S (μV K−1) at 300 K
+np (1019 cm−3) at 300 K
+μp (cm2 V−1 s−1) at 300 K
+Figure 5. Thermoelectric properties taken perpendicular to the pressing direction of SPS as a function of temperature for BST, BST−2% FeTe2,
+BST−4% FeTe2, BST−8% FeTe2, and BST−11% FeTe2. (a) Electrical conductivity σ. (b) Seebeck coeﬃcient S. (c) The estimated room
+temperature S of BST and FeTe2 are calculated as a function of hole carrier concentration by a full band BTE and an SPB model (r = −1/2). The
+experimental data in this work are plotted as black □open square (BST) and red □open square symbols (BST−FeTe2). (d) Power factor PF (=
+(VBM), which could enable the hole carrier to easily transport across the interface. (f) Total thermal conductivity κ.
+--- [Page 6] ---
+the change in S is signiﬁcant compared to that in σ especially
+for the BST−8% FeTe2 sample (Table 1). However, the S value
+of the BST−11% FeTe2 is quite reduced compared to that of
+the conduction band, resulting in increasing the bipolar eﬀect
+estimate the S values of Bi0.4Sb1.6Te3 (Figure 5c). Here we use
+For comparison, we derive the carrier concentration-dependent
+S with various carrier eﬀective masses m* including 1.2me,
+line) of BST in Figure 5c, revealing that there is an
+enhancement in S for BST−FeTe2 materials compared to
+We also calculate the S of FeTe2 and compare it with that of
+BST. It is surprising that the S value of FeTe2 is comparable to
+that of BST when the hole carrier concentration np is in the
+range 1018−1020 cm−3. For np < 1018 cm−3, FeTe2 shows higher
+S values due to a larger band gap and smaller bipolar eﬀect than
+Figure 5d shows the temperature-dependent power factor PF
+value reaching 46.7 μW cm−1 K−2, which is enhanced by ∼14%
+compared to 41.0 μW cm−1 K−2 for BST.
+cannot signiﬁcantly decrease the RT μp value of BST (Table 1).
+BST and FeTe2 is shown in Figure 5e. The band edge positions
+transport barrier for hole charge carriers is very small (0.055
+eV) whereas that for electron charge carriers is very large (0.61
+charge carrier transport. Furthermore, we perform high-
+temperature Hall measurements of representative BST and
+S8a), ranging from 3.04 × 1019 and 3.54 × 1019 cm−3 at 300 K
+to 3.52 × 1019 and 4.06 × 1019 cm−3 at 473 K, respectively. The
+Thermal transport properties of the samples in this work are
+also measured along the same direction with electrical transport
+properties unless otherwise noted. Figure 5f shows temper-
+ature-dependent thermal conductivity κ of the BST−x % FeTe2
+increases with a further rise in temperature (bipolar conduction
+samples show lower thermal conductivities than BST. The κ is
+the sum of the electrical thermal conductivity κel, which is
+evaluated by the Wiedemann−Franz relationship (κel = LσT,
+where L is the Lorenz number), the bipolar thermal
+conductivity κbp, and the lattice thermal conductivity κlat. On
+--- [Page 7] ---
+Figure S9, which can be compared with the temperature-
+estimated L values of Figure S9, we calculated κlat + κbp (= κ −
+κel) of the BST−x% FeTe2 (x = 0, 2, 4, 8, 11) samples as shown
+in Figure 6a. Assuming that the κlat follows a temperature-
+dependent power law of κlat ∼T−1 dominated by a Umklapp
+phonon scattering, the temperature-dependent κlat of the
+κlat values than BST. For example, the RT κlat values of x = 0, 2,
+4, 8, and 11 are 0.69, 0.56, 0.46, 0.44, and 0.56 W m−1 K−1,
+respectively, compared to the theoretical minimum lattice
+thermal conductivity (κmin = 0.31 W m−1 K−1) of BST
+the RT κlat of the BST−11% FeTe2 is unexpectedly higher than
+compositional ﬂuctuations, anisotropic crystal structure, or
+in BST−FeTe2 composites lead to a signiﬁcant drop in κlat
+scatter mid- to long-wavelength phonons. In this work, the κlat
+is estimated to be 0.42 W m−1 K−1 at 350 K in the BST−8%
+FeTe2 sample, indicative of a signiﬁcant reduction in κlat by 38%
+compared to the BST in this work. The combined eﬀect of a
+decrease in κlat. Taking into account that the frequency-
+% FeTe2 samples could negligibly scatter hole charge carriers,
+deterioration of μp at higher FeTe2 amount (Table 1). For a
+μp, and κlat at 300 K as a function of FeTe2 content are shown
+Dimensionless TE ﬁgure of merit ZT values of the samples in
+this work are obtained with the electrical and thermal transport
+properties being measured along the same direction. The ZT
+shown as a function of temperature (Figure 6b). After the
+signiﬁcantly enhanced ZT value as compared to that of BST.
+The highest ZT of 1.52 is achieved at 350−400 K for 8%
+FeTe2-incorporated BST, which is enhanced by 43% compared
+to ZT = 1.06 for BST. In addition, the temperature at which a
+maximum ZT is obtained is shifted up to the higher
+that hole charge carriers can easily pass across the interface
+Figure 6. Thermoelectric properties taken perpendicular to the
+pressing direction of SPS as a function of temperature for BST, BST−
+(a) Lattice thermal conductivity plus bipolar thermal conductivity κlat
++ κbp. (b) Thermoelectric ﬁgure of merit ZT.
+--- [Page 8] ---
+material has a ZT > 1.5 in the temperature range 350−400 K,
+Synthesis. Polycrystalline ingot samples of Bi0.4Sb1.6Te3−x mol %
+for 4 h and quenching in water. The ingots were put into a graphite
+673 K for 3 min under 60 MPa.
+and Seebeck coeﬃcients (S’s) were simultaneously measured from
+ZEM-3 apparatus (ULVAC-RIKO). The thermal diﬀusivities (D’s)
+457 instrument, and the thermal conductivity (κ) was calculated by the
+CP is the heat capacity measured by a diﬀerential scanning calorimeter
+(DSC). The room temperature d and CP values of the samples are
+8% FeTe2 composition. For an accurate estimation of ZT for the
+samples, we averaged the ZT values out for each composition.
+Hall Measurement. The Hall coeﬃcient was measured by Hall
+eﬀect measurement system (HT-Hall, ResiTest 8300, Toyo Corpo-
+ration) to estimate carrier concentrations and carrier mobilities.
+predicting the band structure of Bi2Te3 and the shallow defects with
+concentration and mobility, Lorenz number, and lattice
+thermal conductivity; and tables of chemical composi-
+--- [Page 9] ---
+Wolverton, C.; Dravid, V. P.; Kanatzidis, M. G. Ultralow Thermal
+Conductivity and High Thermoelectric Figure of Merit in SnSe
+Kanatzidis, M. G. Ultrahigh Power Factor and Thermoelectric
+Anisotropic Thermoelectric Properties and Structures of n-Type
+Type Thermoelectric Power Factor. J. Am. Chem. Soc. 2016, 138 (43),
+by Lattice Thermal Conductivity Reduction. J. Alloys Compd. 2017,
+Impact of Valence States on the Superconductivity of Iron Telluride
+--- [Page 10] ---
+Electron-Energy-Loss Spectra and the Structural Stability of Nickel
+Thermoelectric Power Factor of Bi-Sb-Te and Bi-Te-Se Alloys and
+Characterization of Lorenz number with Seebeck coefficient measure-
+Thermal Conductivity of Disordered Crystals. Phys. Rev. B: Condens.
+Zschack, P. Lower limit to the Lattice Thermal Conductivity of
+Thermoelectric properties and extremely low lattice thermal
+conductivity in p-type Bismuth Tellurides by Pb-doping and PbTe
+Ercius, P.; Majumdar, A.; Kim, W.; Lee, W. Observation of Anisotropy
+in Thermal Conductivity of Individual Single-Crystalline Bismuth
+Shakouri, A.; Majumdar, A. Thermal Conductivity Reduction and
+n-Type Conductivity in Ag-Excess Doped PbTe Thermoelectrics. J.
+Difficulty in Predicting Shallow Defects with Hybrid Functionals:

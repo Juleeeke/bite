@@ -1,0 +1,171 @@
+=== PID 1 | 2020 | Cuncheng Li | 10.1039/c9ee03446c | BST_2020_10.1039_c9ee03446c.pdf (10 pp) ===
+--- [Page 1] ---
+performance near room temperature. It is discovered that the Seebeck coeﬃcient of the Fe3O4/Bi0.5Sb1.5Te3
+nanocomposites remarkably increased while the thermal conductivity significantly decreased because of the
+carrier multiple scattering and the enhanced phonon scattering induced by the Fe3O4-NPs, respectively.
+The maximum ZT reaches 1.5 at 340 K for the nanocomposite with 0.15 wt% of Fe3O4-NPs, being 32%
+5.4 K for a single-leg device made with the nanocomposite, increased by about 3 times as compared
+their wide application. In recent years, magnetic interaction has been proposed to improve the electrical and thermal properties of medium- and high-temperature TE
+electrical and thermal properties of Bi2Te3-based alloys near room temperature by magnetic nanoinclusions. Herein, we attempt to enhance the TE and cooling
+performances of p-type BiSbTe alloys by embedding superparamagnetic Fe3O4 nanoparticles. The excellent power factor is maintained and the thermal conductivity is
+suppressed because of the carrier multiple scattering and the enhanced phonon scattering, respectively. A repeatable peak ZT of about 1.5 is obtained and the cooling
+figure of merit ZT = a2sT/k, where a, s, T, and k are the Seebeck
+coefficient, electrical conductivity, absolute temperature, and
+thermal conductivity (including the carrier thermal conductivity
+kE and lattice thermal conductivity kL), respectively. Ideally, an
+(high a2s) and good thermal one (low k).
+point defects.17–19 However, the ZT of commercial p-type BiSbTe
+--- [Page 2] ---
+simultaneously enhance the electrical and thermal properties of
+applying a transverse magnetic field and the ZT could be enhanced
+degradation of the electrical and thermal properties induced
+by intrinsic excitation could be eﬀectively suppressed by the
+that the electrical and thermal properties of the filled CoSb3 matrix
+could be simultaneously enhanced due to the dual control of
+the spin of itinerant carriers could cause significant enhancement
+of the electrical and thermal properties of a high-temperature
+strategy to simultaneously enhance the electrical and thermal
+thermal properties of commercial p-type BiSbTe-based alloys near
+Seebeck coeﬃcient of Fe3O4/Bi0.5Sb1.5Te3 nanocomposites remark-
+ably increased while the thermal conductivity significantly decreased
+because of the carrier multiple scattering and the enhanced phonon
+ZT reaches 1.5 at 340 K for the nanocomposite with 0.15 wt% of
+about 3 times as compared with the 1.8 K of the device made with
+respectively. Commercial p-type Bi0.5Sb1.5Te3 ingots (Guangdong
+the as-prepared nanocomposite powder was hydrothermally
+powder was compacted by spark plasma sintering (SPS) (SPS-1050:
+Dr Sinter) under a uniaxial stress of 50 MPa at 673 K in a vacuum
+Due to the intrinsic anisotropic nature of Bi2Te3, the transport
+direction, as shown in Fig. S1 (ESI†). The Seebeck coeﬃcient (a)
+and electrical conductivity (s) were measured simultaneously
+helium atmosphere from 300 K to 500 K. The thermal con-
+specific heat capacity (Cp) was measured with a TA Q20 diﬀerential
+scanning calorimeter, and the thermal diﬀusivity (l) was measured
+Hall coefficient was obtained via linearly fitting the Hall voltage
+--- [Page 3] ---
+Pauw Hall method is not applicable for the magnetic samples
+due to the anomalous Hall effect.
+Bi0.5Sb1.5Te3 nanocomposites are shown in Fig. 1. All the
+rhombohedral phase of Bi0.5Sb1.5Te3 (JCPDS 49-1713). As compared
+Bi0.5Sb1.5Te3 matrix can maintain good chemical stability in the
+parameters a and c (Fig. 1b) nearly keep constant with diﬀerent
+Fig. 2a depicts the back-scattered electron image of the
+area (Fig. 2b) delineated by the pink rectangle in Fig. 2a and
+contrast is the distribution area of Fe3O4-NPs. Fig. 2c and d are
+Fig. 1
+Fig. 2
+--- [Page 4] ---
+Fig. 3a displays a typical low-magnification TEM image of
+which is consistent with the results from FESEM. Fig. 3b is the
+enlarged high-magnification HRTEM image of Area 1 in Fig. 3a,
+area electron diﬀraction (SAED) pattern (Fig. 3c) can be indexed
+pattern (Fig. 3d). The HRTEM image of Area 2 is shown in
+Fig. 3e. It can be seen that the large particles in fact are softly
+obtained, as shown in the inset of Fig. 3e. The points presented
+The corresponding HAADF image of the whole area (Fig. 3a) is
+shown in Fig. 3f. Elemental mapping images of Fe (Ka line), O
+dispersion X-ray spectroscopy (EDX) are presented in Fig. 3f–k.
+The mapping image of Fig. 3h actually consists of the signals
+presented in Fig. 4. The M–H curve (Fig. 4a) reveals that the
+(Fig. 4b). The ZFC and FC curves under an applied magnetic
+field of 100 Oe (Fig. 4c) show that the blocking temperature (TB)
+to superparamagnetism is about 210 K. The M–H curves (Fig. 4d)
+Fig. 3
+--- [Page 5] ---
+the Langevin function shown in Fig. 4e, M0 = 62.26 emu g1,
+Fig. 4f, the diameter of the as-prepared Fe3O4-NPs is in the
+The temperature dependence of the electrical conductivity and
+Seebeck coeﬃcient of the xFe3O4/Bi0.5Sb1.5Te3 nanocomposites
+is shown in Fig. 5a and b, respectively. It is very apparent that s
+the scattering mechanism of carriers (Fig. 5a). The fitted s curve
+data above 380 K because of the influence of minority carriers
+values of all samples are positive (Fig. 5b), indicating that the
+major carriers are holes and the conduction type is unaﬀected by
+the samples are calculated and the results are shown in Fig. 5c.
+electrical transport properties described above, Hall eﬀect
+1.25 Tesla. The Hall voltages DVxy of all samples were measured
+in the range from room temperature to 500 K. The Hall voltages
+slope kH. For example, Fig. 5d shows Hall voltage versus magnetic
+field curves at room temperature. The Hall coefficient (RH) can be
+through the origin due to the influence of the anomalous Hall
+effect, as shown in Fig. 5d. The carrier concentration (n) and
+Fig. 4
+--- [Page 6] ---
+mobility (m) at different temperatures were calculated on the basis
+increase in n with temperature (Fig. 5e) is mainly due to the
+thermal excitation of majority carriers. Compared with the matrix,
+This phenomenon is caused by the carrier change between the
+consume part of the majority carriers and result in the decrease
+of Fig. 5e) is caused by the enhanced phonon scattering at
+aspects of enhanced carrier scattering and decreased carrier
+can be expressed by the Mott equation:25
+where kB, e, and Ef are the Boltzmann constant, carrier charge
+expressed as:29
+where m*, h, Fi (Z) and Z correspond to the effective mass,
+Ef/(kBT). The effective mass m* = 1.12 m0 (where m0 is the free
+with the carrier concentration at 250 K and the Seebeck coefficient
+Fig. 5
+Electrical properties of xFe3O4/Bi0.5Sb1.5Te3. Temperature dependence of the (a) electrical conductivity, (b) Seebeck coeﬃcient, (c) power factor,
+and (e) carrier concentration. (d) Hall voltage versus magnetic field curves at room temperature. The inset is the enlarged curves near the low magnetic
+field region. (f) Seebeck coeﬃcient versus carrier concentration curve of the Bi0.5Sb1.5Te3 matrix at 300 K obtained by the Pisarenko relation using
+m* = 1.12 m0. The inset in (e) is the carrier mobility.
+--- [Page 7] ---
+the dominant carrier scattering mechanism (r = 1/2).47 Here, to
+eliminate the effects of minority carriers on the calculation
+results, the carrier concentration at 250 K (Fig. S7, ESI†) is
+formula (4)–(6). As shown in Table 1, r increased from 0.50 to
+0.32, indicating that the scattering of carriers was enhanced
+in Fig. 5f, the Pisarenko plot was drawn using the SPB model
+and the other is the carrier multiple scattering eﬀect.36 When
+each other. The carriers will suﬀer energy-dependent scattering
+determined by UPS measurements (Fig. 6a) according to the
+interfaces are given in Fig. 6b. As can be seen, the charge
+carriers only need to overcome a Schottky potential barrier with
+domly due to thermal fluctuation. As a result, the carriers would
+undergo temperature-dependent multiple scattering. The carrier
+Fig. 7 presents the temperature dependence of the thermal
+transport properties and ZT values of the xFe3O4/Bi0.5Sb1.5Te3
+onset of the bipolar thermal diffusion effect. It is noteworthy
+calculated by the Wiedemann–Franz law kE = LsT, where L is
+the Lorenz number. To obtain an accurate kE, the L values of all
+Table 1
+m (cm2 V1 s1)
+n (1019 cm3)
+Fig. 6
+--- [Page 8] ---
+The calculated L, kL and kE are shown in Fig. 7b and c, and the
+inset of Fig. 7c, respectively. One can see that the L values of the
+high k of Fe3O4 (B5.1 W m1 K1@300 K).54 These evolutions
+well-maintained a2s and decreased k, the ZT values of the
+300–500 K, as shown in Fig. 7d. The maximum ZT is about
+1.5 at 340 K, increased by 32% as compared with that of the
+matrix, and this value is repeated in the repeatability test
+can significantly enhance the ZT values of the xFe3O4/Bi0.5Sb1.5Te3
+nanocomposites. Additionally, to investigate the anisotropic
+out-of-plane direction were measured and the results are shown
+in Fig. S9 (ESI†). The maximum ZT value at 350 K is only about
+1.2 along the out-of-plane direction.
+respectively. Fig. 8 shows the time dependence of the cooling-
+decreased by about 1.2 K as compared with room temperature
+Fig. 7
+Thermal properties and ZT of xFe3O4/Bi0.5Sb1.5Te3. Temperature
+dependence of (a) the total thermal conductivity, (b) the Lorentz number,
+(c) the lattice thermal conductivity, and (d) ZT. The inset in (c) shows the
+carrier thermal conductivity.
+Fig. 8
+--- [Page 9] ---
+MNC15D is up to about 1.9 K, increased by 58% as compared to
+60% as compared to the DT00 of 3.0 K for MNC00D. When I is
+Fig. 8a. The stable Th and Tc are about 296.6 K and 286.7 K for
+further verified by infrared imaging detection (Fig. S10, ESI†). This
+stability and good cyclability of MNC15D (Fig. S11 and Table S1,
+ESI†) are exhibited by the repeatability test.
+state and can produce the carrier multiple scattering eﬀect due
+the carrier multiple scattering further resulted in the remarkable
+increase in the Seebeck coeﬃcient, thus keeping a high power
+factor under the condition of the decrease of electrical conductivity.
+The significant decrease in thermal conductivity is ascribed to
+ZT values of the xFe3O4/Bi0.5Sb1.5Te3 nanocomposites are
+0.15 wt% Fe3O4-NPs possessed the highest ZT of 1.5 at 340 K,
+composite, increased by about 3 times as compared with the
+Hall measurements were conducted at the State Key Laboratory

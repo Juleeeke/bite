@@ -1,0 +1,158 @@
+{
+  "total_local_pdfs_audited": 123,
+  "tier_counts": {
+    "Tier1_Classic_Anchor": 14,
+    "Exclude": 4,
+    "Tier2_Device_Integration": 2,
+    "Tier1_Theory": 2,
+    "Tier2_Supporting": 55,
+    "Tier3_Marginal": 9,
+    "Tier1_Recent_Core": 30,
+    "Tier1_Metrology": 2,
+    "Reference_Review": 4,
+    "Tier1_Device_Interface": 1
+  },
+  "refined_form_counts": {
+    "bulk": 47,
+    "thin_film": 26,
+    "composite": 22,
+    "device_modeling_only": 4,
+    "device_integration": 2,
+    "theory_dft": 2,
+    "thin_film_composite": 4,
+    "low_tier_or_prelim": 6,
+    "metrology_physics": 1,
+    "review_article": 4,
+    "device_interface": 1,
+    "special_extreme": 1,
+    "non_english_ru": 2,
+    "metrology_benchmark": 1
+  },
+  "experimental_bst_eligible_n": 98,
+  "experimental_bulk_comp_n": 68,
+  "experimental_films_n": 30,
+  "signals_all_eligible_bst": {
+    "full_transport_S_kappa_ZT": {
+      "count": 94,
+      "total": 98,
+      "pct": 95.9
+    },
+    "reports_zt_avg": {
+      "count": 25,
+      "total": 98,
+      "pct": 25.5
+    },
+    "reports_kappa_L": {
+      "count": 71,
+      "total": 98,
+      "pct": 72.4
+    },
+    "mentions_bipolar": {
+      "count": 53,
+      "total": 98,
+      "pct": 54.1
+    },
+    "mentions_lorenz_wf": {
+      "count": 41,
+      "total": 98,
+      "pct": 41.8
+    },
+    "reports_hall": {
+      "count": 86,
+      "total": 98,
+      "pct": 87.8
+    },
+    "mentions_weighted_mu_spb": {
+      "count": 34,
+      "total": 98,
+      "pct": 34.7
+    },
+    "mentions_anisotropy_direction": {
+      "count": 55,
+      "total": 98,
+      "pct": 56.1
+    },
+    "mentions_dislocation": {
+      "count": 45,
+      "total": 98,
+      "pct": 45.9
+    },
+    "mentions_twin": {
+      "count": 1,
+      "total": 98,
+      "pct": 1.0
+    },
+    "mentions_excess_te_antisite": {
+      "count": 46,
+      "total": 98,
+      "pct": 46.9
+    },
+    "reports_mechanical": {
+      "count": 15,
+      "total": 98,
+      "pct": 15.3
+    },
+    "reports_device_or_cooling": {
+      "count": 59,
+      "total": 98,
+      "pct": 60.2
+    },
+    "mentions_stability_reliability": {
+      "count": 43,
+      "total": 98,
+      "pct": 43.9
+    },
+    "has_in_paper_control": {
+      "count": 36,
+      "total": 98,
+      "pct": 36.7
+    },
+    "all_4_pillars_simultaneous": {
+      "count": 8,
+      "total": 98,
+      "pct": 8.2
+    }
+  },
+  "bulk_composite_vs_thin_film_gap": {
+    "bulk_comp_kappa": {
+      "count": 68,
+      "total": 68,
+      "pct": 100.0
+    },
+    "bulk_comp_anisotropy": {
+      "count": 34,
+      "total": 68,
+      "pct": 50.0
+    },
+    "bulk_comp_mechanical": {
+      "count": 12,
+      "total": 68,
+      "pct": 17.6
+    },
+    "bulk_comp_zt_avg": {
+      "count": 24,
+      "total": 68,
+      "pct": 35.3
+    },
+    "films_kappa": {
+      "count": 29,
+      "total": 30,
+      "pct": 96.7
+    },
+    "films_pf": {
+      "count": 28,
+      "total": 30,
+      "pct": 93.3
+    },
+    "films_mechanical": {
+      "count": 3,
+      "total": 30,
+      "pct": 10.0
+    },
+    "films_device": {
+      "count": 23,
+      "total": 30,
+      "pct": 76.7
+    }
+  }
+}

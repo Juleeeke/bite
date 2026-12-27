@@ -1,0 +1,103 @@
+=== PID 196 | 2025 | Yihan QIN | 10.7498/aps.75.20251368 | BST_2025_10.7498_aps.75.20251368.pdf (12 pp) ===
+--- [Page 1] ---
+因子达到3.79 mW/(m·K2), 此外晶粒细化显著降低了材料的热导率, 最终743 K 烧结样品在398 K 下获得了最
+高ZT 值为1.30, 相较于传统区熔样品提升了46%. 本文开发出一种快速、便捷的制备策略, 用以合成具备强织
+者发展了区熔(zone melting, ZM) 技术. 采用区熔
+--- [Page 2] ---
+压(hot pressing, HP) 等方法获得致密的块体材
+最大ZT 值达到1.3.
+SPS direction
+Inert high-pressure gas
+Fig. 1. Schematic illustration of the preparation process.
+--- [Page 3] ---
+其中铜辊转速为10 m/s, 喷射压力为0.05 MPa,
+50 MPa, 在723 K 的烧结温度下烧结获得致密的
+与50 MPa 的压力下进行烧结, 制备出致密的块体
+为±3%, ±2% 和±5%, 由此推算ZT 值的综合不确
+--- [Page 4] ---
+ZM
+ZM
+图 2 (a) 块体样品的XRD 图谱及取向因子, 其中ZM 表示区熔样品, MS 表示熔体旋甩薄带样品; (b) 样品取向因子与文献[17]
+Fig. 2. (a) XRD patterns and orientation factors of the bulk samples; (b) comparison of the orientation factors with the data
+ZM
+ZM
+Parallel
+Parallel
+Parallel
+Fig. 3. FESEM images for various samples: (a), (b) Zone-melted sample, showing surfaces parallel (//) and perpendicular (⊥) to
+the pulling direction, respectively; (c), (d) contact and free surfaces of the melt-spun ribbons; (e), (f) SPS-BM sample, parallel (//)
+and perpendicular (⊥) to the sintering direction; (g), (h) SPS-743 sample, parallel (//) and perpendicular (⊥) to the sintering
+direction.
+--- [Page 5] ---
+Fig. 4. Backscattered electron (BSE) image and correspond-
+--- [Page 6] ---
+的样品的Seebeck 系数随温度的变化关系. 所有样
+品的Seebeck 系数在整个测试温度范围内始终大
+其余样品的Seebeck 系数随温度变化呈现先升后
+空穴对, 本征激发的电子作为少数载流子对Seebeck
+系数产生负贡献, 导致总Seebeck 系数下降. 这种从
+品的Seebeck 系数基本表现各向同性. 在室温下,
+BM 样品的Seebeck 系数最高, 达到274.97 μV/K,
+SPS-743∥的Seebeck 系数为194.81 μV/K.
+为了揭示电导率和Seebeck 系数的演变规律,
+1.15×1019 cm–3, 显著低于常规样品. 这可能与球磨
+基材料的载流子浓度降低[10,33], Seebeck 系数异常
+解释了其Seebeck 系数在300 K 后即开始下降的
+为145.9 cm2/(V·s), 而薄带平铺烧结样品的载流
+载流子迁移率达到173.1 cm2/(V·s), 且随烧结温
+Fig. 5. Electron backscatter diffraction (EBSD) microstructure characterization of the SPS-743 and BM samples perpendicular to
+the pressing direction: (a), (b) Inverse pole figure (IPF) maps for the SPS-743 and BM samples, respectively, with their correspond-
+--- [Page 7] ---
+子迁移率高达286.7 cm2/(V·s), 表现出了与文献
+高的Seebeck 系数(274.97 μV/K), 但由于极低的
+电导率(2.85×104 S/m), 其功率因子仅为2.15 mW/
+较BM 样品提升了250%, 尽管Seebeck 系数降至
+197.1 μV/K, 但电导率的大幅提升占据主导作用,
+最终室温功率因子达到3.79 mW/(m·K2), 较
+向的室温功率因子为3.79 mW/(m·K2), 垂直方向
+为3.51 mW/(m·K2), 提升约8%. 这种各向异性主
+约14%), 而Seebeck 系数在两个方向上表现为各
+构工程优化电导率而不牺牲Seebeck 系数的策略,
+此时SPS-743∥样品达到最高值3.99 mW/(m·K2).
+相比室温, 峰值功率因子的提升主要归因于Seebeck
+ZM
+/(mWSm-1SK-2)
+ZM
+ZM
+H/(cm2SV-1Ss-1)
+ZM
+H/(1019 cm-3)
+图 6 样品的电输运性能 (a) 电导率; (b) Seebeck 系数; (c) 室温下载流子迁移率与载流子浓度的函数关系[16,17]; (d) 功率因子
+Fig. 6. Electrical transport properties of the samples: (a) Electrical conductivity; (b) Seebeck coefficient; (c) carrier mobility as a
+function of carrier concentration at room temperature[16,17]; (d) power factor.
+--- [Page 8] ---
+示, ZM 样品的热导率在整个温区内都是最高的,
+减去电子热导率计算得出. 其中, ZM 样品在
+ZM
+ZM
+ZM
+图 7 样品的热输运性能和ZT 值 (a) 总热导率k; (b) 晶格热导率与双极热导率之和kL+kb; (c) SPS-723 K⊥样品室温晶格热
+结、热挤压、自蔓延高温合成、约束热压成型); (d) ZT 值[16,34–36]
+Fig. 7. Temperature dependence of the thermal transport properties and figure of merit (ZT) for the samples: (a) Total thermal con-
+ductivity (k); (b) the sum of lattice and bipolar thermal conductivity (kL+kb); (c) room-temperature lattice thermal conductivity of
+the SPS-723 K⊥ sample in comparison with literature data, where the legend indicates the fabrication processes, MS represents melt
+synthesis, CHCM represents constrained hot compression molding; (d) dimensionless figure of merit (ZT)[16,34–36].
+--- [Page 9] ---
+34–36] 报道样品的ZT 值随温度的变化曲线. 在平
+398 K 时实现了最高ZT 值1.30; 而在垂直方向,
+348 K 时ZT 值仍达到1.30. 与传统粉末冶金工艺
+27.4%, 较商用ZM 材料(350 K 时为0.87) 提升了
+时在平行于压力方向上实现了3.99 mW/(m·K2)
+高ZT 值1.30, 相较于初始区熔样品提升了46%.
+Growth 277 258
+--- [Page 10] ---
+1020 179543
+--- [Page 11] ---
+preferred orientation. This results in a strong (110) texture perpendicular to the pressing direction, which is
+exhibits an orientation factor of 0.37, comparable to those of hot-extruded counterparts. Owing to this strong
+texture, the sample exhibits superior electrical transport properties along the direction parallel to the pressing
+direction. A high power factor of 3.79 mW·m–1·K–2 is achieved at room temperature. Furthermore, grain
+refinement leads to a significant reduction in thermal conductivity. Consequently, a peak ZT value of 1.30 is
+obtained at 398 K for the sample sintered at 743 K, representing a 46% enhancement over the ZT values of
+--- [Page 12] ---
+Investigation of stability and migration mechanism of defects in ZnGeP2 crystals by density functional theory

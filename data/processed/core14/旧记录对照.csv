@@ -1,0 +1,29 @@
+﻿原记录,ID,原温度 K,原zT,旧校验,本轮记录,本轮样品,处置意见（未覆盖）,PDF回查
+BST-2018-DengSciAdv-S01-M01,8,300.0,NaN,pass,008-01,0 wt%,保留300 K、⊥迁移率,p5 Hall段
+BST-2018-DengSciAdv-S01-M02,8,300.0,NaN,pass,008-05,0 wt%,改为室温，PF取文字近似,p5 图5A、C正文
+BST-2018-DengSciAdv-S01-M03,8,350.0,NaN,pass,008-06,0 wt%,350 K改图估，原文给极小值近似,p4 图4A–B，p5 图5C–D
+BST-2018-DengSciAdv-S02-M01,8,350.0,1.24,pass,008-07,20 wt%,保留20 wt%峰值，补同温PF与κ,p4 图4A–B，p5 图5C–D
+BST-2018-DengSciAdv-S03-M01,8,300.0,NaN,pass,008-02 / 008-03,25 wt%,Hall 300 K与室温PF、σ分开,p5 Hall段、p5 图5A、C正文
+BST-2018-DengSciAdv-S03-M02,8,300.0,NaN,pass,008-04,25 wt%,删除候选σ=535.6的实测属性，仅由比值推算,p5 图5A、C正文
+BST-2018-DengSciAdv-S03-M03,8,350.0,1.24,pass,008-08 / 008-11,25 wt%,峰值、总热导和分解最低值分开，25 wt%不机械套用20 wt%值,p4 图4A–B，p5 图5C–D、p4 图4C正文
+BST-2018-DengSciAdv-S03-M04,8,350.0,NaN,pass,008-09,25 wt%,350 K改图估，原文写约值,p4 图4A–B，p5 图5C–D
+BST-2025-ZhouNatComm-S01-M01,159,300.0,NaN,pass,159-01 / 159-05,BST,表1独立，撤去推定300 K和m*=1.05，图2按图例重取，方向按重力轴定义,p4 表1、p3 图1g、p4 图2a–d
+BST-2025-ZhouNatComm-S02-M01,159,300.0,NaN,pass,159-02 / 159-06,BST-S,表1独立，撤去推定300 K和m*=1.05，图2按图例重取，方向按重力轴定义,p4 表1、p3 图1g、p4 图2a–d
+BST-2025-ZhouNatComm-S03-M01,159,300.0,NaN,pass,159-03 / 159-07,BST-1,表1独立，撤去推定300 K和m*=1.05，图2按图例重取，方向按重力轴定义,p4 表1、p3 图1g、p4 图2a–d
+BST-2025-ZhouNatComm-S04-M01,159,300.0,NaN,pass,159-04 / 159-08,BST-10,表1独立，撤去推定300 K和m*=1.05，图2按图例重取，方向按重力轴定义,p4 表1、p3 图1g、p4 图2a–d
+BST-2025-ZhouNatComm-S03-M02,159,375.0,1.91,pass,159-13 / 159-14,BST-1,撤去分组下限1.91和1.63的单样品归属，图1g/2f分别估读,p3 图1g、p4 图2c–d、p4 图2f
+BST-2025-CandolfiNatComm-S01-M01,167,300.0,NaN,warning,167-01,Ref,核对Hall，κL改记模型范围，L=1.25为情景，见结构力学器件表,p2 图1、p8 讨论
+BST-2025-CandolfiNatComm-S02-M01,167,300.0,NaN,warning,167-03,MS,核对Hall，κL改记模型范围，L=1.25为情景，见结构力学器件表,p2 图1、p8 讨论
+BST-2025-BhattMRSE-S01-M01,176,303.0,0.5,fail,176-01 / 176-06 / 176-11,BM,拆室温表、303 K首点及较高温平台，原0.5不属首点,p9 表1、p7 图4a、p10 图6a–b、p7 图4a、p10 图6a–b
+BST-2025-BhattMRSE-S02-M01,176,303.0,1.5,fail,176-02 / 176-07 / 176-12,MG,原文温度与曲线冲突，1.5不并入首点,p9 表1、p7 图4a、p10 图6a–b、p7 图4a、p10 图6a–b
+BST-2025-BhattMRSE-S03-M01,176,303.0,NaN,warning,176-03 / 176-08,MG-2Te,表1与首点分开，κ取图4a,p9 表1、p7 图4a、p10 图6a–b
+BST-2025-BhattMRSE-S04-M01,176,303.0,2.2,warning,176-04 / 176-09 / 176-13 / 176-14,MG-5Te,表1、首点、正文及区间平均分离,p9 表1、p7 图4a、p10 图6a–b、p9 图6讨论、p9 图6c
+BST-2025-BhattMRSE-S05-M01,176,303.0,NaN,warning,176-05 / 176-10,MG-10Te,表1与首点分开，符号重叠，暂缓,p9 表1、p7 图4a、p10 图6a–b
+BST-2024-TanAdvSci-S01-M01,205,300.0,NaN,pass,205-07,0 mol%,室温，改κL为κ−κe,p5–7 图3c、4a/c正文
+BST-2024-TanAdvSci-S01-M02,205,373.0,1.04,pass,205-11 / 205-17,0 mol%,373 K和区间分开,p5 图3a–c、p6 图4a、p7 图5a、p7–8 图5b讨论
+BST-2024-TanAdvSci-S02-M01,205,300.0,NaN,pass,205-08,0.5 mol%,室温，改κL为κ−κe,p5–7 图3c、4a/c正文
+BST-2024-TanAdvSci-S02-M02,205,373.0,1.3,pass,205-12,0.5 mol%,约1.30，补图估,p5 图3a–c、p6 图4a、p7 图5a
+BST-2024-TanAdvSci-S03-M01,205,300.0,NaN,pass,205-09,1 mol%,室温，改κL为κ−κe,p5–7 图3c、4a/c正文
+BST-2024-TanAdvSci-S03-M02,205,373.0,1.35,pass,205-13 / 205-18,1 mol%,373 K和区间分开,p5 图3a–c、p6 图4a、p7 图5a、p7–8 图5b讨论
+BST-2024-TanAdvSci-S04-M01,205,300.0,NaN,pass,205-10,4 mol%,室温PF,p5–7 图3c、4a/c正文
+BST-2024-TanAdvSci-S04-M02,205,373.0,1.21,pass,205-16,4 mol%,373 K报告值,p5 图3a–c、p6 图4a、p7 图5a

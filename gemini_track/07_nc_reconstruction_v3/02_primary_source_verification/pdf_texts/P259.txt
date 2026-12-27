@@ -1,0 +1,859 @@
+=== P259 | DOI: 10.1007/s10853-022-07532-x | BST_2022_10.1007_s10853-022-07532-x.pdf | 11 pages ===
+
+--- PAGE 1 ---
+INNOVATION IN MATERIALS PROCESSING
+Optimization of mixed grain size structure
+for enhancement of thermoelectric ﬁgure of merit in p-
+type BiSbTe-based alloys
+Peyala Dharmaiah1, Dae-Hyeon Kim1, Jin-gu Kwon1, Yeeun Lee1, Sangwon Geum1,
+Ga-ram Lee1, Minjae Kang1, and Soon-Jik Hong1,*
+1Division of Advanced Materials Engineering and Center for Advanced Materials and Parts of Powder (CAMP2), Kongju National
+University, 275, Budae-dong, Cheonan City, Chungcheongnam-do 330-717, Republic of Korea
+Received: 31 March 2022
+Accepted: 12 July 2022
+Published online:
+16 August 2022
+ The
+Author(s),
+under
+exclusive licence to Springer
+Science+Business Media, LLC,
+part of Springer Nature 2022
+ABSTRACT
+A recent focus in thermoelectric research is to boost the thermoelectric ﬁgure of
+merit of existing materials through different approaches for energy conversion
+and cooling applications at room temperature. In this work, we have developed
+mixed-grain (coarse and ﬁne) structured B0.5Sb1.5Te3 samples by combining
+water atomization, ball milling, and spark plasma sintering (SPS). It was
+observed that the grains in the mixed powder samples were well compacted and
+oriented randomly. However, there were pores on the surface of the grains that
+increased with the inclusion of ﬁne particles. The mixed samples comprised
+coarse (submicron to several tens of microns) and ﬁne grains (1.8 lm). It is
+found that the optimized mixed-grain structured (80C:20F) sample exhibited a
+synchronized enhancement of Seebeck coefﬁcient and electrical conductivity
+due to the increased effective mass (m*) and carrier concentration. Conse-
+quently, the power factor (PF) increased to 4.2 9 10–3 W/mK2 at 300 K. The
+peak ZT of 1.16 at 350 K and average ZT of 1.12 in the range of 300–500 K were
+obtained for the optimized mixed-grain structured sample.
+Introduction
+The US Department of Energy (DOE) report reveals
+that more than 50% of the heat produced from
+industries is dispatched as waste heat [1]. In addition,
+the
+recent
+advancement
+in
+industrial
+processes
+necessitates sustainable and green energy technology
+due to energy crises and environmental concerns.
+Thermoelectric (TE) conversion is a clean energy
+technology that can convert industrial waste heat into
+useful electrical energy without moving parts, with
+high consistency, quick response, and simple process
+[2–4]. However, the present TE materials exhibit a
+conversion efﬁciency is about 5–20% [5], which
+Handling Editor: M. Grant Norton.
+Address correspondence to E-mail: hongsj@kongju.ac.kr
+https://doi.org/10.1007/s10853-022-07532-x
+J Mater Sci (2022) 57:18131–18141
+Innovation in Materials Processing
+
+--- PAGE 2 ---
+restricts the marketable applications in power gen-
+eration and refrigeration. The TE conversion efﬁ-
+ciency
+of
+the
+module
+depends
+on
+the
+Carnot
+efﬁciency (temperature difference (DT) between cold
+and hot side) and dimensionless ﬁgure of merit (ZT),
+which is usually expressed as ZT = S2rT/(jel ? jL),
+where S, r, T, jel and jL are the Seebeck coefﬁcient,
+electrical conductivity, absolute temperature, elec-
+tronic thermal conductivity and lattice thermal con-
+ductivity, respectively [6]. Thus, to maximize the
+efﬁciency, high ZT and large DT are highly required.
+However, the improvement of ZT is a challenging
+task due to its strong interrelationship between S, r,
+and jel through carrier concentration. The ideal route
+for the enhancement of ZT is to improve the power
+factor (S2r) and reduce the thermal conductivity
+simultaneously. Over the past two decades, signiﬁ-
+cant progress has been made in the improvement of
+ZT by approaching several strategies such as reﬁning
+grain sizes [7], electronic band engineering [8, 9],
+energy-ﬁltering effect [10], and defect engineering
+[11].
+The most commercialized TE devices utilized bis-
+muth antimony telluride (BST) materials due to their
+peak ZT of one at room temperature. However, the
+usage of TE modules is restricted due to their low
+conversion efﬁciency compared to other state-of-the-
+art conversion technologies [12]. Therefore, it is nec-
+essary to improve the ZT values higher than unity.
+The reduction of jL through enhanced phonon scat-
+tering is an efﬁcient strategy to improve the ZT
+because this parameter is independent of other
+physical parameters. For instance, Kim et al. [13]
+reported an outstanding ZT of 1.86 at 320 K in Bi0.5-
+Sb1.5Te3 because of substantially lower jL caused by
+active scattering of midfrequency phonons at dense
+dislocation arrays. Xie et al. [14] demonstrated a
+maximum ZT of 1.5 at 390 K by utilizing melt-spin-
+ning combined with SPS. This enhanced ZT was
+mainly attributed to the reduction in thermal con-
+ductivity through the production of speciﬁc nanos-
+tructures
+and
+coherent
+grain
+boundaries.
+Twin
+boundary structures in Bi0.5Sb1.5Te3 materials devel-
+oped by Yu et al. [15] cause the lowering of the jL by
+scattering of phonons, whereas the electrons are not
+scattered, which enables a high-power factor. Con-
+sequently, reported an increased ZT of 1.42 at 348 K.
+In addition, the introduction of secondary phase
+nanoparticles such as TeO2 [16], SiC [17], HfO2 [10],
+Si3N4 [18], and AgCuTe [19] into the BiSbTe matrix
+has been adapted to further boost the ZT value by
+optimizing phonon and electronic transport param-
+eters. The reﬁning of grain sizes has also been applied
+to scatter phonons by grain boundary scattering and
+decreases the thermal conductivity. However, reﬁn-
+ing of grain size leads to a decrease in the r by
+scattering of carriers as well, which is not advanta-
+geous for the enhancement of ZT. To sustain a good
+r, S, and low j, the strategy of mixed grain
+microstructure
+has
+been
+recently
+proposed
+in
+numerous TE material compounds such as Bi2Te3
+[20], Ca0.9Yb0.1MnO3 [21], Bi0.5Sb1.5Te3 [22, 23] and
+CoSb3 [24]. The fabrication process of mixed grain
+structures is also important for increasing ZT. For
+example, coarse (lm) and ﬁne (nm) powders of CoSb3
+were
+fabricated
+using
+vacuum
+melting
+and
+solvothermal process, respectively [24]. Zhao et al.
+[20] synthesized different size particles of Bi2Te3 alloy
+by controlling milling time (3 h and 80 h). Then the
+coarse and ﬁne particles were mixed using ultrasonic
+dispersion and compacted by spark plasma sintering.
+However, these strategies offer a high ZT, but they
+involve a lengthy and complex process.
+In this work, mixed grain microstructures in the
+Bi0.5Sb1.5Te3 compound were developed by water
+atomization, high-energy ball milling, and spark
+plasma sintering. The experimental results showed
+that
+the
+Seebeck
+coefﬁcient
+increased
+with
+the
+increasing
+content
+of
+ﬁne
+particles
+due
+to
+the
+decrease of carrier concentration. It is found that the
+optimized mixed grain structured (80C:20F) sample
+exhibited a synchronized enhancement of
+S and r
+due to the increased effective mass (m*) and carrier
+concentration. Consequently, the peak ZT of 1.16 at
+350 K and ZTave of 1.12 in the range of 300–500 K
+were obtained.
+Experimental procedure
+Firstly, the coarse particles with a chemical compo-
+sition of Bi0.5Sb1.5Te3 ? 0.05 wt.%Cu (BSTCu) alloy
+were fabricated using water atomization (CAMP2:
+WA). The raw elements of Bi (99.99%), Te (99.99%),
+Sb (99.99%), and Cu (99.99%) were kept in a graphite
+crucible and heated to 650 C through an induction
+furnace. The molten alloy was poured into a 5 mm
+diameter boron nitride nozzle and the ﬂow was
+fragmented into a ﬁne powder with high-pressure
+water jets. Then, the wet powder was collected from
+18132
+J Mater Sci (2022) 57:18131–18141
+
+--- PAGE 3 ---
+the chamber and dried at 443 K for 5 h using a vac-
+uum oven. The collected powder was sieved below
+200 lm using a conventional sieve shaker (particle
+sieving equipment: CAMP2). To obtain the ﬁne par-
+ticles, Bi0.5Sb1.5Te3 (BST) alloy was ﬁrst produced
+using the WA process same as the above. To reduce
+the particle size, the BST powder was milled at
+800 rpm for 20 min in an argon atmosphere using a
+high-energy ball mill (P100, Taemyong Scientiﬁc Co.,
+Ltd., South Korea). Thereafter, the coarse and ﬁne
+particles were mixed with the proportions of 80:20,
+50:50, and 20:80, respectively, using low energy
+mixing at 400 rpm for 30 min under the Ar atmo-
+sphere. For convenience, the coarse, ﬁne, and mixed
+particles with different fractions of ﬁne particles are
+named as BSTCu (C), BST (F), 80C:20F, 50C:50F, and
+20C:80F, respectively. Then, the mixed powders were
+compacted by applying a temperature of 673 K for
+10 min under an axial pressure of 50 MPa in a vac-
+uum (10–2 torr) using spark plasma sintering (SPS).
+The powder morphology and microstructure of
+bulk samples were examined by scanning electron
+microscopy (SEM-MIRA-LMH II (TESKAN)). The
+crystal structure of the powder samples was detected
+by X-ray diffractometer (XRD, MiniFlex-600, Rigaku,
+Japan) using CuKa radiation (k = 0.154056 nm). The
+apparent density (d) was determined based on the
+Archimedes principle. The temperature-dependent
+Seebeck coefﬁcient and electrical conductivity were
+performed on a TEPF-800 system using the rectan-
+gular specimen with dimensions of 4 9 4 9 12 mm3.
+The thermal conductivity (j) was evaluated accord-
+ing to the formula j = kCpd, where k is the thermal
+diffusivity, Cp is the speciﬁc heat, and d is the bulk
+density. Thermal diffusivity (k) of all the samples was
+measured on square-shaped specimens having the
+dimensions of 10 9 10 9 1.5 mm3 using the laser
+ﬂash method with a commercial LFA-457 system
+(NETZCH). Speciﬁc heat (Cp) was measured using
+the Perkin Elmer DSC-8000 system. All the physical
+parameters (S, r, and j) were measured parallel to
+the pressing direction. The carrier concentration and
+mobility were tested on the polished sample with
+dimensions of 7 9 7 9 0.2 mm3 at room temperature
+using the Hall measurement system (HMS-3000,
+ECOPIA).
+Results and discussion
+Several reports reveal that the initial powder mor-
+phology, size, and microstructure impact the ﬁnal
+properties of the BiSbTe bulk samples [22, 25].
+Therefore, it is necessary to measure the morphology
+and size of the powder. Figure 1(a-f) shows the SEM
+morphology of coarse (C), ﬁne (F), and mixed parti-
+cles. It is shown in Fig. 1a that the coarse powder
+particles are irregular in shape attributed to rapid
+cooling and showed a broad range of size distribu-
+tion with an average particle size of about * 25 lm,
+which is consistent with the particle size analysis (see
+Fig. S1). Figure 1b shows the morphology of ﬁne
+particles produced by combining water atomization
+and ball milling. The ﬁne particles also appear
+irregular and their size ranges from nano to sub-mi-
+cron order with a median particle size of about *
+2.3 lm (see Fig S1). Figure 1(c-e) shows the mor-
+phology of mixed powder in the ratio of 80 (coarse):
+20 (ﬁne), 50 (coarse): 50 (ﬁne), and 20 (coarse): 80
+(ﬁne), respectively. It can be observed that the ﬁne
+particles were distributed on the surface of the coarse
+particles. The concentration of the ﬁne particles is
+increased
+according
+to
+the
+mixing
+ratio.
+Fig-
+ure 1(f) represents the high magniﬁcation image of
+the 20C:80F sample.
+The x-ray diffraction patterns of coarse, ﬁne, and
+mixed particles of BST composites are shown in
+Fig. 2a. The peak positions can be well ﬁtted to the
+standard JCPDS (PDF#49–1713) card of the Bi0.5-
+Sb1.5Te3 phase with a rhombohedral structure (crystal
+group R3m). There are no other impurities related to
+oxide phases were found except Bi0.5Sb1.5Te3, which
+suggests that single-phase mixed composites were
+prepared. However, it is shown in Fig. 2b that the full
+width at half maximum (FWHM) widened with the
+addition of ﬁne particles, which indicates that the
+grain size decreased. Figure 2c displays the relative
+density of the composite samples. The relative den-
+sity decreased from 99.56% to 97.50% with increasing
+ﬁne particles. The density of bulk samples obtained
+from ﬁne powder particles exhibited 91.35%. How-
+ever, the density of all the bulk samples exhibited
+over 90% of their theoretical density. The inset of
+Fig. 2b shows a photograph of the compacted bulk
+samples.
+Figure 3 presents the SEM micrographs detected
+on the fracture surfaces of compacted bulk composite
+samples. It is found that the grains were well
+J Mater Sci (2022) 57:18131–18141
+18133
+
+--- PAGE 4 ---
+compacted and oriented randomly. As shown in
+Fig. 3 a, the coarse grains were observed, and their
+size ranged from submicron to several tens of
+microns for the BSTCu (C) sample. The average grain
+size is around * 19 lm. The grain size is signiﬁ-
+cantly decreased to 1.8 lm and distributed uniformly
+for ﬁne particle samples BST (F), as presented in
+Fig. 3b. Figure 3(c-f) displays the SEM micrographs
+of mixed grain microstructures according to the
+mixing ratios. It is found that the microstructure is
+comprised of coarse and ﬁne grains; however, the
+ﬁne-grain concentration increased with the increas-
+ing addition of ﬁne particles. In addition, pores were
+observed
+on
+the
+surface
+of
+the
+grains,
+which
+increased with increasing ﬁne grain microstructure.
+These outcomes are consistent with the density
+measurements (Fig. 2c). The high magniﬁed images
+(insets of Fig. 3a, b, c, and d) clearly showed that the
+grains and grain boundaries were observed in all the
+samples.
+The temperature-dependent electronic transport
+parameters of BSTCu (C), BST (F), and mixed grain
+microstructure samples are presented in Fig. 4. As
+shown in Fig. 4a, the temperature-dependent r for all
+the
+samples
+exhibited
+a
+decreasing
+trend
+with
+increasing temperature, which is indicative of a
+degenerate semiconductor behavior. The r in the
+whole
+measurement
+range
+decreased
+with
+an
+increasing ratio of ﬁne particles except 20% of the ﬁne
+particle sample. At 300 K, the r decreased from
+1007.57 X-1 cm-1 for the coarse particles to 496.74
+X-1 cm-1 for the ﬁne particle sample, which may be
+attributed to the scattering of carriers by the high
+concentration of grain boundaries. It is known that
+Figure 1 SEM morphology of
+a coarse (C), b ﬁne (F), (the
+inset shows the high-resolution
+image of ﬁne particles), and
+mixed particles: c 80C:20F,
+d 50C:50F, e, f low and a
+high-resolution image of
+20C:80F powders.
+18134
+J Mater Sci (2022) 57:18131–18141
+
+--- PAGE 5 ---
+electrical conductivity can be explained from the
+expression r = ncelc, where nc is the carrier concen-
+tration and lc is the carrier mobility. As indicated in
+Table 1, the nc reduced with an increasing portion of
+ﬁne particles except 20% of the ﬁne particles sample
+(80C:20F), while the mobility is slightly increased for
+the 50C:50F, 20C:80F samples but decreased for the
+80C:20F sample owing to acoustic phonon scattering.
+It can be found that the r increased with a fraction of
+20% of ﬁne particles and then decreased signiﬁcantly
+with more addition of ﬁne particles, which mainly
+originated from the enhanced carrier concentration.
+Figure 4b shows the Seebeck coefﬁcient (S) as a
+function of temperature for the BSTCu (C), BST (F),
+and mixed grain microstructure samples. The posi-
+tive sign of S suggests that holes are the majority
+charge carriers, which are consistent with Hall
+measurement results. The S for all the samples pri-
+marily increases gradually and after reaching the
+highest value then tends to decrease with increasing
+temperature due to the excitation of minority carriers
+at elevated temperature [6, 26]. However, the peak
+value of S for the BSTCu (C), and 80C:20F samples
+moved to elevated temperatures ([ 400 K) attributed
+to the suppression of minority carrier excitation by
+increasing nc. In addition, S values signiﬁcantly
+increased from 182.38 lV/K to 240.36 lV/K with
+more addition of ﬁne particles, due to a decrease in nc
+(Table 1) except in 80C:20F samples.
+To understand the band structure, the room tem-
+perature density of state effective mass (m*) was
+estimated at the Fermi level by the following Eqs. (1–
+4) derived from the single parabolic band model
+Figure 2 a Room-temperature X-ray diffraction patterns and
+b enlarged (015) peaks for the coarse (C), ﬁne (F), and mixed
+particles of BST samples; c Relative density of the mixed grain
+structured samples. The inset shows the photograph of the
+compacted bulk samples after SPS.
+J Mater Sci (2022) 57:18131–18141
+18135
+
+--- PAGE 6 ---
+(SPB) by assumption of acoustic phonon scattering
+(k = –0.5) as predominant carrier scattering [6, 15].
+S ¼ kB
+e
+5
+2 þ k
+
+
+F3
+2þk g
+ð Þ
+3
+2 þ k
+
+
+F1
+2þk g
+ð Þ  g
+"
+#
+ð1Þ
+m ¼
+h2
+2kBT
+nc
+4pF1
+2 g
+ð Þ
+ 
+!2
+3
+ð2Þ
+Fi g
+ð Þ ¼
+Z 1
+0
+xi
+1 þ exg dx
+ð3Þ
+g ¼ Ef
+kBT
+ð4Þ
+where g is the reduced Fermi level, Ef is the Fermi
+energy, Fi(g) is the Fermi integral, h is Planck’s con-
+stant, kB is the Boltzmann constant, and e is the
+electron charge. The assessed g and m*, as listed in
+Table 1, are consistent with the literature data found
+in p-type BiSbTe composites [15]. The estimated
+g shifts from 0.378 to -0.55 with the addition of ﬁne
+particles. Figure 4c shows the Pisarenko plots (S vs
+nc) for the coarse, ﬁne and mixed grain microstruc-
+ture BST samples. The m* increased with the incor-
+poration of ﬁne particles compared to the coarse
+particle sample. This larger m* and lower nc lead to
+enhanced
+S
+for
+the
+mixed-grain
+microstructure
+samples.
+Figure 4d
+presents
+the
+temperature-dependent
+power factor (PF) for the coarse, ﬁne, and mixed
+grain microstructure samples of BST. As displayed in
+Fig. 4d that the PF decreased monotonically as a
+function of measurement temperature. The PF values
+decreased
+with
+the
+increasing
+addition
+of
+ﬁne
+Figure 3 SEM micrographs
+detected on the fracture
+surfaces of compacted bulk
+samples: a BSTCu (C); b BST
+(F); and mixed particles:
+c 80C:20F; d 50C:50F; The
+inset shows the high-resolution
+images; e, f low and a high-
+resolution image of 20C:80F
+sample.
+18136
+J Mater Sci (2022) 57:18131–18141
+
+--- PAGE 7 ---
+particles except in the 80C:20F sample. It is interest-
+ing to note that the maximum PF of 4.2 9 10–3 W/
+mK2 at 300 K was achieved for the 80C:20F sample,
+which is mainly due to the synchronized improve-
+ment of r and S. The obtained PF value was signiﬁ-
+cantly higher than other composite samples.
+The
+temperature-dependent
+thermal
+transport
+parameters
+of
+coarse,
+ﬁne,
+and
+mixed-grain
+microstructured-samples are displayed in Fig. 5. As
+shown in Fig. 5a that the total thermal conductivity
+decreased remarkably with the increasing addition of
+ﬁne particles and reached a lower value of 0.90 W/
+mK at 350 K for the 20C:80F sample. The obtained
+results are lower than the previously reported results
+of BST/AgCuTe composites [19], and Bi0.5Sb1.5Te3
+[22]. As we all know, total thermal conductivity
+consists of an electronic contribution (jel), and a lat-
+tice contribution (jL), i.e., j = jel ? jL. The jel can be
+estimated by the Wiedemann–Franz law, which is
+directly proportional to the r according to the
+Figure 4 Temperature-dependent electronic transport parameters a electrical conductivity (r), b Seebeck coefﬁcient (S), c Pisarenko plots
+(S vs nc), and d Power factor (S2r) for the coarse (C), ﬁne (F) and mixed grain structured BST samples.
+Table 1 Seebeck coefﬁcient (S), electrical conductivity (r), carrier concentration (nc), mobility (lc), reduced Fermi energy (g), and density
+of states effective mass (m*) for BST bulk samples with various fractions of ﬁne particles measured at room temperature
+Sample
+S (lV/K)
+r (/Xcm)
+nc (1019 cm-3)
+lc (102cm2/Vs)
+g
+m*/m0
+BSTCu (C)
+182.38
+1007.57
+1.724
+2.97
+0.378
+0.77
+80C:20F
+185.91
+1214.0
+2.787
+2.65
+0.3152
+1.09
+50C:50F
+199.84
+780.81
+1.503
+3.16
+0.077
+0.82
+20C:80F
+219.48
+612.28
+1.341
+3.10
+- 0.238
+0.89
+BST (F)
+240.36
+496.74
+0.868
+2.91
+- 0.55
+0.80
+J Mater Sci (2022) 57:18131–18141
+18137
+
+--- PAGE 8 ---
+formula jel = LrT, where L is the Lorenz number,
+and T is the temperature. The L is calculated by
+Eq. (5) under the assumption of SPB model [6, 15]
+L ¼
+kB
+e
+
+2
+k þ 7
+2
+
+
+Fkþ5
+2ðgÞ
+k þ 3
+2
+
+
+Fkþ1
+2ðgÞ 
+k þ 5
+2
+
+
+Fkþ3
+2ðgÞ
+k þ 3
+2
+
+
+Fkþ1
+2ðgÞ
+"
+#2
+0
+@
+1
+A
+ð5Þ
+The estimated L values as a function of tempera-
+ture were presented in Fig. 5b. Thus, we have
+employed these L values for the evaluation of jel. The
+jel decreased with the addition of ﬁne particles
+except for the 80C:20F sample due to decreased
+electrical conductivity (Fig. 5c). Therefore, the jL can
+be obtained by subtracting jel from j. As shown in
+Fig. 5d, the jL slightly increased with more addition
+of ﬁne particles. The remarkable reduction of j with
+the increasing addition of ﬁne particles is mainly
+contributed by the reduction of jel than jL.
+Figure 6a displays the dimensionless ﬁgure of
+merit (ZT) as a function of temperature for the coarse,
+ﬁne, and mixed grain structured samples. The ZT
+value increased with the increasing addition of ﬁne
+particles, reached the peak ZT of 1.16 at 350 K for the
+80C:20F sample, and then decreased with the more
+addition of ﬁne particles. The enhancement of ZT for
+the 80C:20F sample is due to the synchronized
+enhancement of r, and S compared to the coarse
+particles. These results higher than that of samples
+obtained using the Bridgman technique (ZT = 1.0)
+[27],
+gas-atomization
+(ZT = 1.1)
+[28]
+and
+mixed
+grains formed by recrystallization (ZT = 1.1) [22].
+Moreover, high power generating and cooling efﬁ-
+ciency requires a high average ZT (ZTave) [29] and it
+can be calculated in the
+temperature range of
+300–500 K according to the equation [6, 22]
+Figure 5 Temperature-dependent thermal transport parameters: a Thermal conductivity (j), b Lorenz number (L), c Electronic thermal
+conductivity (jel), and d Lattice thermal conductivity (jL) for the coarse, ﬁne and mixed grain structured samples.
+18138
+J Mater Sci (2022) 57:18131–18141
+
+--- PAGE 9 ---
+ZTave ¼
+R Th
+TcZ T
+ð ÞdT
+DT
+Tc þ Th
+2
+ð6Þ
+where DT is the temperature difference between
+the hot side (Th) and cold side (Tc). It is shown in
+Fig. 6b that the maximum average ZT of 1.12 was
+obtained for the optimized mixed grain structured
+BST sample, which is greater than the coarse and ﬁne
+grain structured samples. These results suggest that
+the enhanced ZT and ZTave for the mixed-grain
+structured sample were primarily ascribed to the
+boosted PF by the simultaneous improvement of r
+and S.
+Conclusions
+In this work, mixed-grain (coarse and ﬁne) structured
+B0.5Sb1.5Te3 (BST) samples were prepared by com-
+bining water atomization (WA), high-energy ball
+milling, and spark plasma sintering (SPS) process.
+Despite the well-compacted and randomly oriented
+grains in the mixed powder samples, pores were
+observed on the surface of the grains, and the pores
+increased with increasing ﬁne grain microstructure.
+The mixed composites comprised coarse (submicron
+to several tens of microns) and ﬁne grains (1.8 lm). A
+synchronized increase in Seebeck coefﬁcient and
+electrical conductivity was observed in the optimized
+mixed grain structure (80C:20F) sample due to
+increased effective mass (m*) and carrier concentra-
+tion. Consequently, the power factor (PF) increased to
+4.2 9 10–3 W/mK2 at 300 K. The peak ZT of 1.16 at
+350 K and an average ZT of 1.12 in the range between
+300 and 500 K were obtained for the optimized
+mixed-grain structured sample.
+Acknowledgements
+This work was supported by the Korea Foundation
+for the Advancement of Science and Creativity
+(KOFAC) and funded by the Korean Government
+(MOE) (SBJ000033940). This work was also sup-
+ported by the Korea Institute of Advancement of
+Technology (KIAT) and ministry of Trade, Industry
+and Energy (P0018009).
+Declarations
+Conﬂict of interest
+There are no conﬂicts of interest
+to declare.
+Supplementary Information:
+The online version
+contains supplementary material available at http
+s://doi.org/10.1007/s10853-022-07532-x.
+References
+[1]
+BCS Inc. (2008) Waste heat recovery: technologies and
+opportunities in U.S. industry. US Dept. of Energy (DOE)
+[2]
+Wei Z, Wang C, Zhang J et al (2020) Precise regulation of
+carrier concentration in thermoelectric BiSbTe alloys via
+magnetic
+doping.
+ACS
+Appl
+Mater
+Interfaces
+12:20653–20663
+[3]
+Zhao Y, Nie X, Sun C et al (2021) Excellent thermoelectric
+performance from in situ reaction between Co nanoparticles
+and BiSbTe ﬂexible ﬁlms. ACS Appl Mater Interfaces
+13:58746–58753
+Figure 6 a Dimensionless ﬁgure of merit (ZT) as a function of
+temperature, and b average ZT (ZTave) evaluated in the range of
+300–500 K for the coarse, ﬁne, and mixed grain structured
+samples.
+J Mater Sci (2022) 57:18131–18141
+18139
+
+--- PAGE 10 ---
+[4]
+Li X, Cai K, Gao M, Du Y, Shen S (2021) Recent advances
+in ﬂexible thermoelectric ﬁlms and devices. Nano Energy
+89:106309
+[5]
+Gayner C, Kar KK (2016) Recent advances in thermoelectric
+materials. Prog Mater Sci 83:330–382
+[6]
+Lee CH, Dharmaiah P, Kim DH, Yoon DK, Kim TH, Song
+SH, Hong SJ (2022) Synergistic optimization of the ther-
+moelectric and mechanical properties of large-size homoge-
+neous Bi0.5Sb1.5Te3 bulk samples via carrier engineering for
+efﬁcient energy harvesting. ACS Appl Mater Interfaces
+14:10394–10406
+[7]
+Toprak SM, Stiewe C, Platzek D et al (2004) The impact of
+nanostructuring on the thermal conductivity of thermoelec-
+tric CoSb3. Adv Funct Mater 14:1189–1196
+[8]
+Fu C, Zhu T, Pei Y et al (2014) High band degeneracy
+contributes to high thermoelectric performance in p-type
+half-Heusler compounds. Adv Energy Mater 4:1400600
+[9]
+Hong M, Chen ZG, Yang L et al (2018) Achieving zT[2 in
+p-type AgSbTe2-xSex alloys via exploring the extra light
+valence band and introducing dense stacking faults. Adv
+Energy Mater 8:1702333
+[10] Dharmaiah P, Nagarjuna C, Sharief P, Hong SJ (2021)
+Synergetic effects of co-dispersed Cu and insulating HfO2
+nanoparticles enabled high thermoelectric ﬁgure of merit in
+Bi0.5Sb1.5Te3 composites. Appl Surf Sci 556:149783
+[11] Hwang JY, Kim J, Kim HS et al (2018) Effect of dislocation
+arrays at grain boundaries on electronic transport properties
+of bismuth antimony telluride: Uniﬁed strategy for high
+thermoelectric performance. Adv Energy Mater 8:1800065
+[12] Yang G, Sang L, Yun FF et al (2021) Signiﬁcant enhance-
+ment of thermoelectric ﬁgure of merit in BiSbTe-based
+composites by incorporating carbon microﬁber. Adv Funct
+Mater 31:2008851
+[13] Kim SI, Lee KH, Mun HA et al (2015) Dense dislocation
+arrays embedded in grain boundaries for high-performance
+bulk thermoelectrics. Science 348:109–114
+[14] Xie W, He J, Kang HJ et al (2010) Identifying the speciﬁc
+nanostructures responsible for the high thermoelectric per-
+formance of (Bi, Sb)2Te3 nanocomposites. Nano Lett
+10:3283–3289
+[15] Yu Y, He DS, Zhang SY et al (2017) Simultaneous opti-
+mization of electrical and thermal transport properties of
+Bi0.5Sb1.5Te3 thermoelectric alloy by twin boundary engi-
+neering. Nano Energy 37:203–213
+[16] Kim EB, Dharmaiah P, Lee KH et al (2019) Enhanced
+thermoelectric properties of Bi0.5Sb1.5Te3 composites with
+in-situ formed senarmontite Sb2O3 nanophase. J Alloys
+Compd 777:703–711
+[17] Li J, Tan Q, Li JF et al (2013) BiSbTe-based nanocomposites
+with high ZT: the effect of SiC nanodispersion on thermo-
+electric properties. Adv Funct Mater 23:4317–4323
+[18] Dou YC, Qin XY, Li D et al (2015) Enhanced thermoelectric
+performance of BiSbTe-based composites incorporated with
+amorphous Si3N4 nanoparticles. RSC Adv 5:34251–34256
+[19] Wu G, Yan Z, Wang X et al (2021) Optimized thermoelectric
+properties of Bi0.48Sb1.52Te3 through AgCuTe doping for
+low-grade heat harvesting. ACS Appl Mater Interfaces
+13:57514–57520
+[20] Zhao LD, Zhang BP, Liu WS, Li JF (2009) Effect of mixed
+grain sizes on thermoelectric performance of Bi2Te3 com-
+pound. J Appl Phys 105:023704–023706
+[21] Fukui T, Matsuzawa M, Funahashi R, Kosuga A (2014)
+Effect of mixed grain sizes on the thermoelectric properties
+of Ca0.9Yb0.1MnO3. J Electron Mater 43:1548–1553
+[22] Lee MW, Dharmaiah P, Lee CH, Song SH, Lee JH, Hong SJ
+(2020) Recrystallization stimulated hierarchical structures
+for the simultaneous enhancement of seebeck coefﬁcient and
+electrical conductivity in Bi-Sb-Te alloys. J Alloy Compd
+842:155804
+[23] Wei H, Tang J, Xu D (2020) Effect of abnormal grain growth
+on thermoelectric properties of hot-pressed Bi0.5Sb1.5Te3
+alloys. J Alloy Compd 817:153284
+[24] Mi JL, Zhao XB, Zhu TJ, Tu JP (2007) Improved thermo-
+electric ﬁgure of merit in n-type CoSb3 based nanocom-
+posites. Appl Phys Lett 91:172116
+[25] Dharmaiah P, Kim HS, Lee CH, Hong SJ (2016) Inﬂuence of
+powder
+size
+on
+thermoelectric
+properties
+of
+p-type
+25%Bi2Te3-75%Sb2Te3 alloys fabricated
+using gas-at-
+omization and spark-plasma sintering. J Alloy Compd
+686:1–8
+[26] Hao F, Qiu P, Tang Y et al (2016) High efﬁciency Bi2Te3-
+based materials and devices for thermoelectric power gen-
+eration between 100 and 300 C. Energy Environ Sci
+9:3120–3127
+[27] Yim WM, Rosi FD (1972) Compound tellurides and their
+alloys for peltier cooling a review. Solid State Electron
+15:1121–1140
+[28] Kim DH, Kim C, Heo SH, Kim H (2011) Inﬂuence of
+powder morphology on thermoelectric anisotropy of spark-
+plasma-sintered Bi–Te-based thermoelectric materials. Acta
+Mater 59:405–411
+[29] Yang JH, Caillat T (2006) Thermoelectric materials for space
+and automotive power generation. MRS Bull 31:224–229
+Publisher’s Note
+Springer Nature remains neutral with
+regard to jurisdictional claims in published maps and
+institutional afﬁliations.
+18140
+J Mater Sci (2022) 57:18131–18141
+
+--- PAGE 11 ---
+Springer Nature or its licensor holds exclusive rights to this
+article under a publishing agreement with the author(s) or
+other rightsholder(s); author self-archiving of the accepted
+manuscript version of this article is solely governed by the
+terms of such publishing agreement and applicable law.
+J Mater Sci (2022) 57:18131–18141
+18141

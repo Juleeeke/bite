@@ -1,0 +1,19 @@
+{
+  "targets_scanned": 188,
+  "with_public_oa_candidates": 30,
+  "new_doi_verified_count": 0,
+  "new_manuscript_verified_count": 0,
+  "total_newly_downloaded": 0,
+  "total_db_pdfs_now": 104,
+  "blocked_hosts_skipped": [
+    "hdl.handle.net",
+    "onlinelibrary.wiley.com",
+    "pubs.aip.org",
+    "pubs.rsc.org",
+    "www.cell.com",
+    "www.sciencedirect.com"
+  ],
+  "downloaded_doi": [],
+  "downloaded_manuscripts": [],
+  "failed_candidate_count": 30
+}

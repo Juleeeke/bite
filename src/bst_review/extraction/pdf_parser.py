@@ -40,9 +40,17 @@ PROPERTY_PATTERNS: dict[str, re.Pattern[str]] = {
 }
 
 
+# Some journal issue scans contain part of a different paper on each edge.
+# Only trim when both closing DOI anchors are present, in order.
+ISSUE_BOUNDARIES = {
+    "10.1126/science.aaa4166": "10.1126/science.1257340",
+    "10.1126/science.1156446": "10.1126/science.1155140",
+}
+
+
 def detect_doi_from_filename(pdf_path: Path) -> str | None:
     """Detect DOI encoded in filename such as BST_2025_10.1038_s41467-025-62611-2.pdf."""
-    m = re.search(r"(10\.\d{4,9})_(.+?)(?:_扫描版|_机构存档稿|_作者稿)?\.pdf$", pdf_path.name, flags=re.IGNORECASE)
+    m = re.search(r"(10\.\d{4,9})_(.+?)(?:_扫描版|_机构存档稿|_作者稿|_arXiv预印本)?\.pdf$", pdf_path.name, flags=re.IGNORECASE)
     if not m:
         return None
     prefix, suffix = m.group(1), m.group(2)
@@ -51,13 +59,21 @@ def detect_doi_from_filename(pdf_path: Path) -> str | None:
 
 def detect_doi_from_pdf(doc: pymupdf.Document, fallback_doi: str | None = None, pdf_path: Path | None = None) -> str | None:
     """Detect normalized DOI from PDF metadata, first three pages, or filename."""
+    expected = normalize_doi(fallback_doi)
+    filename_doi = detect_doi_from_filename(pdf_path) if pdf_path else None
+    expected = expected or filename_doi
+    # Issue scans may open with the preceding article’s closing DOI.
+    if expected and filename_doi == expected and expected.startswith("10.1126/science."):
+        for page in doc:
+            if any(normalize_doi(hit) == expected for hit in DOI_INLINE_RE.findall(page.get_text())):
+                return expected
     meta = doc.metadata or {}
     for val in meta.values():
         if isinstance(val, str):
             m = DOI_INLINE_RE.search(val)
             if m:
                 norm = normalize_doi(m.group(1))
-                if norm:
+                if norm and norm != "10.1039/x0xx00000x":
                     return norm
 
     for page_idx in range(min(3, len(doc))):
@@ -65,12 +81,14 @@ def detect_doi_from_pdf(doc: pymupdf.Document, fallback_doi: str | None = None, 
         m = DOI_INLINE_RE.search(text)
         if m:
             norm = normalize_doi(m.group(1))
-            if norm:
+            if norm and norm != "10.1039/x0xx00000x":
                 return norm
 
     if pdf_path is not None:
         fn_doi = detect_doi_from_filename(pdf_path)
         if fn_doi:
+            if expected and fn_doi == expected.replace("/", "_").replace("_", "/", 1):
+                return expected
             return fn_doi
 
     return normalize_doi(fallback_doi)
@@ -90,8 +108,17 @@ def extract_pdf_evidence(pdf_path: Path, fallback_doi: str | None = None) -> dic
     tables_captions: list[dict[str, Any]] = []
     property_snippets: list[dict[str, Any]] = []
 
-    for page_num in range(1, num_pages + 1):
-        text = doc[page_num - 1].get_text("text") or ""
+    page_texts = [page.get_text("text") or "" for page in doc]
+    previous = ISSUE_BOUNDARIES.get(doi)
+    partial_pages = set()
+    if previous and previous in page_texts[0] and any(doi in t for t in page_texts[1:]):
+        page_texts[0] = page_texts[0].split(previous, 1)[1]
+        end = next(i for i, text in enumerate(page_texts[1:], 1) if doi in text)
+        page_texts[end] = page_texts[end].split(doi, 1)[0]
+        page_texts = page_texts[:end + 1]
+        partial_pages = {1, end + 1}
+
+    for page_num, text in enumerate(page_texts, 1):
         flat_text = re.sub(r"[ \t]+", " ", text)
 
         for match in FIG_CAPTION_RE.finditer(flat_text):
@@ -133,6 +160,8 @@ def extract_pdf_evidence(pdf_path: Path, fallback_doi: str | None = None) -> dic
     extracted_tables: list[dict[str, Any]] = []
     with pdfplumber.open(pdf_path) as pdf:
         for page_num, page in enumerate(pdf.pages, start=1):
+            if page_num in partial_pages or page_num > len(page_texts):
+                continue
             raw_tables = page.extract_tables() or []
             for t_idx, raw_table in enumerate(raw_tables, start=1):
                 cleaned_rows = [

@@ -1,0 +1,681 @@
+=== P252 | DOI: 10.1021/acsami.2c16646 | BST_2022_10.1021_acsami.2c16646.pdf | 7 pages ===
+
+--- PAGE 1 ---
+High Thermoelectric Performance of p‑Type Bi0.4Sb1.6Te3+x
+Synthesized by Plasma-Assisted Ball Milling
+Duo Liu, Bangrui Zhu, Jianghe Feng,* Yifeng Ling, Jing Zhou, Guojuan Qiu, Menghui Zhou, Juan Li,
+Xufeng Hou,* Baoguo Ren, Yang Huang, and Ruiheng Liu*
+Cite This: ACS Appl. Mater. Interfaces 2022, 14, 54044−54050
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+ABSTRACT: The exploration of new synthesis methods is important for the improvement of the thermoelectric property of a
+material for the different mechanisms of microstructure fabrication, surface activity modulation, and particle refinement. Herein, we
+prepared p-Bi2Te3 bulk materials by a simple synthesis method of the plasma-assisted ball milling, which yielded finer nanopowders,
+higher texture of in-plane direction, and higher efficiency compared to the traditional ball milling, favoring the simultaneous
+improvement of electrical and thermal properties. When combined with the Te liquid sintering, nano-/microscale hierarchical pores
+were fabricated and the carrier mobility was also increased, which together resulted in the low lattice thermal conductivity of 0.52 W·
+m−1·K−1 and the high power factor of 43.4 μW·cm−1·K−2 at 300 K, as well as the ranking ahead zT of 1.4@375 K. Thus, this work
+demonstrated the advantages of plasma-assisted ball milling in highly efficient synthesis of p-type Bi2Te3 with promising
+thermoelectric performance, which can also be utilized to prepare other thermoelectric materials.
+KEYWORDS: p-Bi2Te3, plasma-assisted ball milling, low lattice thermal conductivity, thermoelectric properties, liquid phase sintering
+1. INTRODUCTION
+Thermoelectric (TE) material can directly convert heat into
+electricity and vice versa without any moving parts and noise,
+showing promising applications in TE power generation and all
+solid-state refrigeration based on the Seebeck effect and Peltier
+effect.1−3 Both the heat-to-power conversion efficiency and the
+refrigeration coefficient depend on the materials’ dimensionless
+figure of merit zT = S2σT/(kL + ke), where T, σ, S, kL, and ke
+are absolute temperature, electrical conductivity, Seebeck
+coefficient, lattice and electron thermal conductivity, respec-
+tively.4 Thus, to improve the TE performance, the electrical
+and thermal transports of materials should be simultaneously
+optimized, which could be realized by the band engineering5−7
+and microdefects engineering.5,8−10 Besides, a high efficiency
+of synthesis and a strong mechanical property in terms of
+economy and reliability are also significant for the practical
+applications.11−14
+As the most famous room temperature TE materials,15
+Bi2Te3-based single crystals with the highest TE performances
+near room temperature (zT ≈1.0@300 K both for p- and n-
+type materials) were found in 1958 by the zone melting
+method,16 and as of now, they are the only commercial TE
+materials being widely used. Bi2Te3 crystallizes in the space
+group R 3̅ m and consists of atomic layers stacked in the order
+along the c-axis: Te(I)-Bi-Te(II)-Bi-Te(I). However, the
+quintuple layers are interconnected by a weak van der Waals
+force,17 leading to a serious cleavage for the single crystal. In
+contrast, the Bi2Te3-based TE materials with improved
+mechanical strength is necessary to fabricate the micro-TE
+devices with high reliability, and it can be realized by the
+powder metallurgy.18,19
+High energy ball milling (BM)20 (i.e., mechanical alloy) is
+an effective method to prepare powders with much smaller
+particles than those obtained by melt and mechanical crushing,
+Received:
+September 19, 2022
+Accepted:
+October 25, 2022
+Published: November 22, 2022
+Research Article
+www.acsami.org
+© 2022 American Chemical Society
+54044
+https://doi.org/10.1021/acsami.2c16646
+ACS Appl. Mater. Interfaces 2022, 14, 54044−54050
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​48/​54044/​3562817/​am2c16646.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 2 ---
+being considered as an important technique in powder
+metallurgy of Bi2Te3. The p-type Bi2Te3 made by BM21−23
+displayed a low thermal conductivity and high zT value,
+showing the unique advantage of mechanical alloy in the
+improvement of TE performance. Furthermore, external field-
+assisted milling technologies also have developed rapidly,
+which can extend the function of BM, such as dielectric barrier
+discharge plasma-assisted ball milling (PBM) and magnetic
+mechanical milling.24−26 Due to the promoting surface
+activation, powder refinement, and chemical reaction, the
+PBM has been used to fabricate the materials, which hardly can
+be obtained by traditional BM, including the cemented
+carbide,27−29 anode materials for lithium ion batteries,30 and
+hydrogen storage materials.31 In detail, plasma as external
+physical energy introduced into the BM process can increase
+the system energy for the bombardment effect of high energy
+electron and the resultant high thermal effect, inducing a
+repetitive process of “melt-explosion-quenching” mechanics,
+which could accelerate the refinement of grains as well as can
+form some special microstructures. For TE materials, the grain
+sizes and microstructures directly affect the carrier mobility
+and the thermal conductivity, but the PBM has not been
+applied to prepare the Bi2Te3 powder to improve the TE
+performance yet. Thus, it prompted us to synthesize the p-type
+Bi2Te3 by PBM to fabricate the nano-/microscale defect
+structure to increase the efficiency of synthesis. In this work,
+we systematically investigated the influence of PBM on the
+microstructure evolution and TE performance of p-type
+Bi0.4Sb1.6Te3+x materials. Finally, the achievement of a higher
+efficiency (14% higher than that of BM) as well as improved
+zT value of 1.4@375 K were realized, proving that PBM is a
+favorable method in preparation of various TE materials.
+2. EXPERIMENTAL SECTION
+2.1. Sample Synthesis and Preparation. The element chunks
+of Bi (99.999%), Sb (99.999%), and Te (99.999%) were weighed
+according to the stoichiometric ratio of Bi0.4Sb1.6Te3+x (x = 0, 0.15,
+and 0.3). The admixtures were loaded into stainless-steel jar, and the
+stainless-steel balls with diameters of 10 and 6 mm were used for BM
+with a mass ratio of 1:2. The ball-to-powder ratio was 30:1. Two kinds
+of powders have been synthesized by mechanical alloys for
+comparison, one obtained by turning on the plasma discharge
+(PBM) and another without plasma discharge (BM). Both of them
+were milled at 1300 rpm for 6 h in a 100 Pa argon gas atmosphere.
+The obtained powders were densified into √10 mm cylinders by hot
+pressing (HP) at 723 K (high than the melt temperature of Te ∼722
+K) for 15 min with a 50 MPa uniaxial pressure. The whole
+preparation process of the material is shown in Figure 1.
+2.2. Phase and Microstructure Characterization. The powder
+X-ray diffraction (PXRD) characterizations were performed on a
+Bruker D8 Advance SS/18 kW diffractometer with Cu Kα radiation
+operating at 40 kV × 40 mA. The morphologies and elemental
+distributions were analyzed by scanning electron microscopy (SEM,
+Thermo Scientific Apreo 2 S HiVac, 5 kV) and energy-dispersive
+spectrometry.
+2.3. TE Property Measurement. A caveat in the determination
+of zT for Bi2Te3 material with an anisotropic crystal structure is that
+all three TE properties must be measured along the same direction. In
+this work, all TE properties were measured along the in-plane
+direction (i.e., perpendicular to the HP pressing direction), if not
+otherwise noted. To be less involved in measurement uncertainties
+from the possible hysteresis and the sample dimension determi-
+nations, the electrical transport properties including electrical
+conductivity (σ), Seebeck coefficient (S), and Hall coefficient (RH)
+were simultaneously measured based on the pellet samples from 300
+to 500 K. These samples were also used to calculate the Hall carrier
+concentration (nH) and mobility (μH) according to the equation nH =
+1/(eRH) and μH = σRH. The Seebeck coefficient was obtained from
+the slope of the thermopower versus temperature difference within 0−
+5 K. The resistivity and Hall coefficient were measured using the van
+der Pauw technique under a reversible magnetic field of 1.5 T
+(multifunctional semiconductor performance measurement system,
+China). The measurement uncertainty for S, nH, μH, and σ is
+approximately 5%.32 The thermal diffusion coefficient (D) was
+measured by the laser flash method (Netzsch LFA 457, Germany) for
+a square sheet of 6 × 6 × 1 mm3. Then, the total thermal conductivity
+(k) was obtained via the equation k = DCpd; here we used the
+Dulong−Petit limit as the specific heat capacity (Cp), and d is the
+density measured by Archimedes’ method.
+3. RESULTS AND DISCUSSION
+3.1. Microstructure Analysis. The highly reactive
+particles of ions, electrons, excited atoms and molecules, free
+radicals, and so forth can be adsorbed on the surface of matrix
+particles, which lead to an increased activity of the powder and
+an elevated synthesizing efficiency. In detail, synthesizing the
+pure phase of Bi0.4Sb1.6Te3 at least takes 7 h by BM, which can
+be reduced by ∼14% to 6 h by PBM (Figure 2a,b). The insets
+of Figure 2a1,b1 are enlarged views of the 2θ diffraction angle
+at about 28° in Figure 2a,b, respectively. Compared to the
+traditional BM, PBM can also produce the microzone with
+high temperature due to the rapid heating up after the plasma
+bombarding of the powder surface, so as to achieve “melting-
+thermal explosion-quenching” of the powder refinement
+mechanism. As a result, the powder obtained by PBM is
+significantly finer compared to that of BM without plasma
+treatment (Figure 2c,d), being consistent with the widened
+Figure 1. Schematic diagram of the samples’ preparation and fabrication.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.2c16646
+ACS Appl. Mater. Interfaces 2022, 14, 54044−54050
+54045
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​48/​54044/​3562817/​am2c16646.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 3 ---
+half-peak width of PXRD patterns for PBM (Figure 2a1,b1). In
+addition, the large density and high energy plasma bombard-
+ment on the surface of the powders has a strong impact and
+heating, leading to the local evaporation or melting of the
+material, which would give rise to a sputtering behavior when it
+encounters other powder particles with a lower temperature.
+Thus, it can produce multiple scaled nanoparticles on the
+powder surface, as shown in the inset (d1), which is beneficial
+to the achievement of low thermal conductivity.
+Furthermore, the high activity of powder prepared by PBM
+could also affect the orientation and particle growth during the
+subsequent compaction. As shown in Figure 3a,b, PBM
+induces larger grain sizes after HP, whose statistics are plotted
+in Figure 3c,d. It is clear that the increased average grain size of
+4.6 μm was obtained by PBM compared to that of 2.8 μm by
+BM under the same HP condition. Furthermore, the pole
+figures were also analyzed and shown in Figure 3e,f; here, X1
+and Y1 represent the different view directions of the sample;
+X1 and Y1 are two lines that form the surface of the sample, in
+which the normal texture of the material can be reflected. The
+hot spots in {00l} pole Figure 3f for the PBM sample obviously
+concentrate in the center than those in pole Figure 3e for the
+BM sample, proving that the sample prepared by PBM displays
+a higher texture of (001).
+It is known that the excess Te in the eutectic phase is
+liquefied and can be expelled to the outer surface of the
+graphite mold, contributing to the formation of dislocation
+arrays embedded in the low-energy grain boundaries,33 which
+could effectively scatter medium-frequency phonons and lead
+to a significant decrease in the lattice thermal conductivity.
+Thus, in order to achieve a lower k of Bi2Te3, we synthesized a
+batch of samples of Bi0.4Sb1.6Te(3+x) (x = 0, 0.15, and 0.3) by
+PBM. Figure 4a shows the PXRD patterns of pressed
+Bi0.4Sb1.6Te3 obtained by BM and the pressed Bi0.4Sb1.6Te(3+x)
+by PBM, based on which the orientation factors (F) can be
+calculated by using the equation:
+F
+P
+P
+P
+P
+I
+l
+I hkl
+P
+I
+l
+I hkl
+(
+)/(1
+),
+(00 )/
+(
+),
+(00 )/
+(
+)
+0
+0
+0
+0
+0
+=
+=
+=
+(1)
+where I(hkl) and I0(hkl) are the peak integral intensities for the
+measured and randomly oriented samples, respectively. It
+should be noted that PBM generates an improved F(00l) of
+∼0.04 compared to ∼0.01 generated by BM, which is
+consistent with the results of the EBSD. Figure 4a−e shows
+the SEM micrographs of the fracture surfaces for the pressed
+Bi0.4Sb1.6Te(3+x). The high activation of the powder surface by
+PBM effectively induces nano-/microscale hierarchical pores
+inside the grains (Figure 4c insert), which can be further
+enriched by increasing the Te amount (Figure 4e,f). This
+porous microstructure is beneficial to increase the interfacial
+phonon scattering and to reduce the lattice thermal
+conductivity. In addition, the relative densities of the bulk
+samples decrease with the increase of Te, which have been
+measured and marked on the SEM images, because the excess
+Te has been liquefied and expelled out, leaving a large number
+of internal voids during HP.
+3.2. TE Performance. The excess of Te leads to the
+creation of more cation vacancies and increases the hole carrier
+Figure 2. PXRD patterns of Bi0.4Sb1.6Te3 synthesized for different
+times: (a) by ball milling, (b) by plasma-assisted ball milling. The
+inset of (a1) and (b1) show the PXRD patterns within a small 2θ
+range of 27−30°. The SEM morphology of Bi0.4Sb1.6Te3 powders
+obtained by different methods: (c) ball milling and (d) plasma ball
+milling. The inset of (d1) shows the high magnification SEM image.
+Figure 3. EBSD of hot-pressed samples for ball milling and plasma ball milling: EBSD inverse pole figure (IPF) mappings along the normal
+direction for ball milling (a) and plasma ball milling (b), the grain size distributions of ball milling (c) and plasma ball milling (d), and the pole
+figures of ball milling (e), and plasma ball milling (f).
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.2c16646
+ACS Appl. Mater. Interfaces 2022, 14, 54044−54050
+54046
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​48/​54044/​3562817/​am2c16646.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 4 ---
+concentration from 2.0 × 1019 to 2.6 × 1019 cm−3 in this work
+(Figure 5a).34The liquid phase of Te can promote the growth
+of grain size, and combined with the slightly improved in-plane
+texture by PBM, it leads to a 17% improvement carrier
+mobility from BM-Bi0.4Sb1.6Te3 to PBM-Bi0.4Sb1.6Te3.3,
+although the nH is elevated slightly (Figure 5b). The carrier
+mobility is directly proportional to temperature (μ ∝T)−1.5,
+indicating the dominated acoustic phonon scattering (APS) for
+all of the samples. Consequently, the dual increase of carrier
+mobility and concentration leads to a large increase in
+conductivity from 700 S/cm (x = 0) of BM-Bi0.4Sb1.6Te3 to
+1050 S/cm of PBM-Bi0.4Sb1.6Te3.3 (Figure 5c). The positive
+values of the Seebeck coefficient indicate the p-type transport.
+For all samples, the Seebeck coefficient initially increases as
+temperature rises to a maximum value and then decreases due
+to the increased minority carrier concentration by thermal
+activation. It should be noted that the increase of Te favors the
+elevated carrier concentration and results in a decrease of the
+S; however, it also enriches the nano-/microscale hierarchical
+pores, which inversely give rise to a higher S when x = 0.3,
+because of the carrier filtering effect originated from the
+increased nanoscale pores and the resultant interface.
+Consequently, it produces a monotonically incremental
+power factor (PF) with the increase of Te, and the high
+power factor of 43.4 μW·cm−1·K−2 at 300 K was achieved by
+PBM-Bi0.4Sb1.6Te3.3, as shown in Figure 5d.
+We analyzed how the PBM + HP technique and carrier
+concentration optimization contribute to the overall improve-
+ment of electrical performance based on the single band (SPB)
+model.35 The estimated effective masses (m*) of 1.3 me are
+close for the samples prepared by PBM and BM and fit well
+with those reported in other references, as shown in the
+Pisarenko curve (i.e., S vs n relation as shown in Figure 6a).
+Figure 4. (a) PXRD patterns of pressed BM-Bi0.4Sb1.6Te3 and PBM-Bi0.4Sb1.6Te3+x (y = 0, 0.15, and 0.3). SEM mages of fracture surfaces of (b)
+pressed BM-Bi0.4Sb1.6Te3 and (c, d, e) pressed PBM-Bi0.4Sb1.6Te(3+x); (f) enlarged details of (e). The upper right corner of the image shows the
+relative density of the material.
+Figure 5. Temperature dependence of (a) mobility (the inset shows
+the concentration of carriers at room temperature for different
+components), (b) electrical conductivity, (c) Seebeck coefficient, and
+(d) power factor for hot-pressed Bi0.4Sb1.6Te3+x (x = 0, 0.15 and 0.3).
+Copyright of Nature Publishing Group 2014, ScienceDirect 2017,
+Royal Society of Chemistry 2018 and 2019.
+Figure 6. Electron concentration dependence of (a) Seebeck coefficient, (b) carrier mobility, and (c) PF. The lines are calculated based on the SPB
+model at 300 K with the dominant APS, and the symbols are experimental data points in this work and other literature with different
+processes.36−39 The BM, MS, and MA represent ball milling, melt spin, and mechanical alloy, respectively; the SPS, HD, and LSM indicate spark
+plasma sintering, hot deformation, and liquid phase sintering, respectively. Copyright of Nature Publishing Group 2014, ScienceDirect 2017, Royal
+Society of Chemistry 2018 and 2019.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.2c16646
+ACS Appl. Mater. Interfaces 2022, 14, 54044−54050
+54047
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​48/​54044/​3562817/​am2c16646.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 5 ---
+Nevertheless, as shown in Figure 6b, the mobility at the
+nondegenerate limit (μ0) is efficiently improved by PBM and
+excess Te sintering due to the reduced deformation potential
+(Edef) from 13.4 to 10.4 eV, which is derived from the enlarged
+grain size and the increased texture of (00l). Based on the
+different Edef, the PF-n dependence was also predicted by the
+SPB model (Figure 6c), which shows that the reduced Edef
+favors the improvement of PF and this is well consistent with
+the experimental data.
+As we know, the total thermal conductivity ktotal = ke + kL +
+kb, where ke is the electronic thermal conductivity, kL is the
+lattice thermal conductivity, and kb is the bipolar thermal
+conductivity. As shown in Figure 7a, there is a slight increase in
+the total thermal conductivity when adding excess Te, due to
+the increase of electronic thermal conductivity (Figure 7b),
+which is calculated based on the Wiedemann−Franz law, ke =
+LσT, where L is the Lorentz number, σ is the electrical
+conductivity, and T is the absolute temperature. L can be
+determined from the experimental Seebeck coefficient using
+the following equation: L = 1.5 + exp[−|S|/116].40 As noted in
+the Debye model, the Umklapp scattering mechanism is
+dominant for phonon scattering above the Debye temperature
+and the relationship between kL and T is expressed as kL =
+aT−1 + b.35kL at the intrinsic excitation is first estimated by
+subtracting the ke from the ktotal within 300−350 K in this work
+and then extrapolating the lattice thermal conductivity at the
+subsequent temperature, which is presented in Figure 7c. It is
+clear that the PBM method and the increase of Te content
+eventually lead to a decreased kL, being consistent with the
+results inferred from the microstructure analyzed above. As a
+consequence, a low kL of 0.52 W/mK is eventually obtained for
+Bi0.4Sb1.6Te3.3, which is much lower than 0.65 W/mK for the
+same component prepared by BM + SPS, verifying the
+advantages of PBM in the reduction of kL. In addition, kb of all
+samples calculated by kb= ktotal −ke −kL are nearly the same
+(Figure 7d), although there is a variation in the carrier
+concentration for PBM and BM as well as varied Te ratio,
+indicating their similar minority carrier concentrations by
+thermal activation.
+As shown in Figure 8, with the utilization of PBM and the
+Te liquid sintering, the holistic zT values of Bi0.4Sb1.6Te3
+gradually increase due to the increased power factors and
+reduced thermal conductivities. As a result, the highest zT of
+PBM-Bi0.4Sb1.6Te3.3 reaches ∼1.4@373 K (Figure 8a) with the
+high average zT value of 1.23 between 300 and 500 K,
+according to the following expression:
+zT
+zT
+zT
+T
+(
+)d(
+)
+avg
+300
+500
+=
+(2)
+As shown in Figure 8b, these high TE performances rank
+ahead among p-Bi2Te3-based TE materials obtained by
+different methods, including zoom melt (ZM), BM, melt
+spin, and mechanical alloy. Consequently, PBM possesses a
+unique advantage in the preparation of TE materials with high
+performance.
+4. CONCLUSIONS
+We have successfully synthesized the powders of Bi2Te3−based
+TE materials by PBM, which can produce nano-/microscale
+particles to increase the phonon scattering due to the ″melting-
+thermal explosion-quenching″ mechanism. Also, it induced an
+improvement of synthesizing efficiency and the in-plane
+texture, leading to the maximum zT value increased from 1
+to 1.2. Subsequently, the Te liquid sintering introduced nano-/
+microscale hierarchical pores inside the grains, largely reduced
+the thermal conductivity, and improved the power factor by
+25% for the elevated in-plane orientation and the optimized
+carrier concentration. Consequently, peak zT of 1.4@375 K
+with the high average zT of 1.23 within 300−500 K was
+achieved by PBM-Bi0.4Sb1.6Te3.3. As a new method, PBM not
+only possesses the advantages of powder refinement and the
+microstructural fabrication, but can increase the activity of the
+powder surface, which can be fully utilized to synthesize other
+well-known TE materials to further improve their TE
+performance in the near future.
+■AUTHOR INFORMATION
+Corresponding Authors
+Jianghe Feng −Shenzhen Institute of Advanced Electronic
+Materials, Shenzhen Institute of Advanced Technology,
+Figure 7. Temperature dependence of (a) thermal conductivity, (b)
+electronic thermal conductivity, (c) calculated lattice thermal
+conductivity derived from the Debye−Callaway model,36,39,41,42 (d)
+bipolar thermal conductivity. Copyright of Nature Publishing Group
+2014, Royal Society of Chemistry 2019 and 2022.
+Figure 8. (a) Temperature dependence of zT for as-hot-pressed
+Bi0.4Sb1.6Te3+y (y = 0, 0.15, and 0.3) samples. (b) Comparison of the
+average zT values of p-Bi2Te3 at 300−500 K prepared by different
+methods in the literature9,36−39,43 and the present work. The ZM,
+BM, MS, and MA represent zone melt, ball milling, melt spin, and
+mechanical alloy, respectively; the HP, SPS, HD, and LSM indicate
+hot press, spark plasma sintering, hot deformation, and liquid phase
+sintering, respectively. Copyright of Nature Publishing Group 2014,
+ScienceDirect of 2005 and 2017, Royal Society of Chemistry 2018
+and 2019, Wiley &Sons, Inc. 2018.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.2c16646
+ACS Appl. Mater. Interfaces 2022, 14, 54044−54050
+54048
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​48/​54044/​3562817/​am2c16646.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 6 ---
+Chinese Academy of Sciences, Shenzhen 518055, China;
+Email: jh.feng@siat.ac.cn
+Ruiheng Liu −Shenzhen Institute of Advanced Electronic
+Materials, Shenzhen Institute of Advanced Technology,
+Chinese Academy of Sciences, Shenzhen 518055, China;
+orcid.org/0000-0003-3855-4052; Email: rh.liu@
+siat.ac.cn
+Xufeng Hou −China Electronics Technology Group
+Corporation, 18th Research Institute, Tianjin 300000,
+China; Email: xufenghou@126.com
+Authors
+Duo Liu −Shenzhen Institute of Advanced Electronic
+Materials, Shenzhen Institute of Advanced Technology,
+Chinese Academy of Sciences, Shenzhen 518055, China;
+College of Materials Science and Engineering, Shenzhen
+University, Shenzhen 518060, China
+Bangrui Zhu −Shenzhen Institute of Advanced Electronic
+Materials, Shenzhen Institute of Advanced Technology,
+Chinese Academy of Sciences, Shenzhen 518055, China
+Yifeng Ling −Shenzhen Institute of Advanced Electronic
+Materials, Shenzhen Institute of Advanced Technology,
+Chinese Academy of Sciences, Shenzhen 518055, China
+Jing Zhou −Shenzhen Institute of Advanced Electronic
+Materials, Shenzhen Institute of Advanced Technology,
+Chinese Academy of Sciences, Shenzhen 518055, China
+Guojuan Qiu −Shenzhen Institute of Advanced Electronic
+Materials, Shenzhen Institute of Advanced Technology,
+Chinese Academy of Sciences, Shenzhen 518055, China
+Menghui Zhou −Shenzhen Institute of Advanced Electronic
+Materials, Shenzhen Institute of Advanced Technology,
+Chinese Academy of Sciences, Shenzhen 518055, China
+Juan Li −Shenzhen Institute of Advanced Electronic Materials,
+Shenzhen Institute of Advanced Technology, Chinese
+Academy of Sciences, Shenzhen 518055, China
+Baoguo Ren −China Electronics Technology Group
+Corporation, 18th Research Institute, Tianjin 300000, China
+Yang Huang −College of Materials Science and Engineering,
+Shenzhen University, Shenzhen 518060, China
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsami.2c16646
+Notes
+The authors declare no competing financial interest.
+■ACKNOWLEDGMENTS
+This work was supported by the Shenzhen Science and
+T e c h n o l o g y
+R e s e a r c h
+F u n d i n g
+( N o s .
+JCYJ20210324115611030 and RCYX20200714114641193),
+Guang Dong Basic and Applied Basic Research Foundation
+(No. 2022B1515020066), Youth Innovation Promotion
+Association of the Chinese Academy of Sciences (2019253).
+■REFERENCES
+(1) El Oualid, S.; Kosior, F.; Dauscher, A.; Candolfi, C.; Span, G.;
+Mehmedovic, E.; Paris, J.; Lenoir, B. Innovative Design of Bismuth-
+telluride-based Thermoelectric Micro-generators with High Output
+Power. Energy Environ. Sci. 2020, 13, 3579−3591.
+(2) Bell, L. E. Cooling, Heating, Generating Power, and Recovering
+Waste Heat with Thermoelectric Systems. Science 2008, 321, 1457−
+1461.
+(3) He, J.; Tritt, T. M. Advances in Thermoelectric Materials
+Research: Looking Back and Moving Forward. Science 2017, 357,
+6358.
+(4) Xing, Y. F.; Liu, R. H.; Liao, J. C.; Wang, C.; Zhang, Q. H.; Song,
+Q. F.; Xia, X. G.; Zhu, T. J.; Bai, S. Q.; Chen, L. D. A Device-to-
+Material Strategy Guiding the ″Double-High″ Thermoelectric
+Module. Joule. 2020, 4, 2475−2483.
+(5) Snyder, G. J.; Toberer, E. S. Complex Thermoelectric Materials.
+Nat. Mater. 2008, 7, 105−114.
+(6) Zhou, Y. J.; Meng, F. C.; He, J.; Benton, A.; Zheng, Z. H.; Hu, L.
+P.; Liu, F. S.; Li, J. Q.; Zhang, C. H.; Ao, W. Q.; Xie, H. P. n-
+Bi2‑xSbxTe3: A Promising Alternative to Mainstream Thermoelectric
+Material n-Bi2Te3‑xSex near Room Temperature. ACS. Appl. Mater.
+Interfaces 2020, 12, 31619−31627.
+(7) Yang, L.; Chen, Z. G.; Hong, M.; Han, G.; Zou, J. Enhanced
+Thermoelectric Performance of Nanostructured Bi2Te3 through
+Significant Phonon Scattering. ACS Appl. Mater. Interfaces 2015, 7,
+23694−23699.
+(8) Pei, J.; Cai, B. W.; Zhuang, H. L.; Li, J. F. Bi2Te3-based Applied
+Thermoelectric Materials: Research Advances and New Challenges.
+Natl. Sci. Rev. 2020, 7, 1856−1858.
+(9) Jiang, J.; Chen, L. D.; Bai, S. Q.; Yao, Q.; Wang, Q.
+Thermoelectric Properties of p-type (Bi2Te3)(x)(Sb2Te3)(1‑x) Crystals
+Prepared via Zone Melting. J. Cryst. Growth 2005, 277, 258−263.
+(10) Poudel, B.; Hao, Q.; Ma, Y.; Lan, Y. C.; Minnich, A.; Yu, B.;
+Yan, X. A.; Wang, D. Z.; Muto, A.; Vashaee, D.; Chen, X. Y.; Liu, J.
+M.; Dresselhaus, M. S.; Chen, G.; Ren, Z. F. High-thermoelectric
+Performance of Nanostructured Bismuth Antimony Telluride Bulk
+Alloys. Science 2008, 320, 634−638.
+(11) Dong, J. D.; Liu, W.; Li, H.; Su, X. L.; Tang, X. F.; Uher, C. In
+Situ Synthesis and Thermoelectric Properties of PbTe-graphene
+Nanocomposites by Utilizing a Facile and Novel Wet Chemical
+Method. J. Mater. Chem. A 2013, 1, 12503−12511.
+(12) Zong, P. A.; Hanus, R.; Dylla, M.; Tang, Y. S.; Liao, J. C.;
+Zhang, Q. H.; Snyder, G. J.; Chen, L. D. Skutterudite with Graphene-
+modified Grain-boundary Complexion Enhances zT Enabling High-
+efficiency Thermoelectric Device. Energy Environ. Sci. 2017, 10, 183−
+191.
+(13) Kumar, S.; Singh, S.; Dhawan, P. K.; Yadav, R. R.; Khare, N.
+Effect of Graphene Nanofillers on the Enhanced Thermoelectric
+Properties of Bi2Te3 Nanosheets: Elucidating the Role of Interface in
+De-coupling the Electrical and Thermal Characteristics. Nano-
+technology 2018, 29, 135703.
+(14) Lu, K. Stabilizing Nanostructures in Metals Using Grain and
+Twin Boundary Architectures. Nat. Rev. Mater. 2016, 1, 16019.
+(15) Yang, L.; Chen, Z. G.; Dargusch, M. S.; Zou, J. High
+Performance Thermoelectric Materials: Progress and Their Applica-
+tions. Adv. Energy Mater. 2018, 8, No. 1701797.
+(16) Wright, D. A. Thermoelectric Properties of Bismuth Telluride
+and its Alloys. Nature 1958, 181, 834−834.
+(17) Wiese, J. R. Lattice Constants of Bi2Te3-Bi2Se3 Solid Solution
+Alloys. J. Phys. Chem. Solids 1959, 15, 13−16.
+(18) Xie, W. J.; He, J.; Kang, H. J.; Tang, X. F.; Zhu, S.; Laver, M.;
+Wang, S. Y.; Copley, J. R. D.; Brown, C. M.; Zhang, Q. J.; Tritt, T. M.
+Identifying the Specific Nanostructures Responsible for the High
+Thermoelectric Performance of (Bi,Sb)2Te3 Nanocomposites. Nano
+Lett. 2010, 10, 3283−3289.
+(19) Zheng, Y.; Zhang, Q.; Su, X. L.; Xie, H. Y.; Shu, S. C.; Chen, T.
+L.; Tan, G. J.; Yan, Y. G.; Tang, X. F.; Uher, C.; Snyder, G. J.
+Mechanically Robust BiSbTe Alloys with Superior Thermoelectric
+Performance: A Case Study of Stable Hierarchical Nanostructured
+Thermoelectric Materials. Adv. Energy Mater. 2015, 5, No. 1401391.
+(20) Yan, X. A.; Poudel, B.; Ma, Y.; Liu, W. S.; Joshi, G.; Wang, H.;
+Lan, Y. C.; Wang, D. Z.; Chen, G.; Ren, Z. F. Experimental Studies on
+Anisotropic Thermoelectric Properties and Structures of n-Type
+Bi2Te2.7Se0.3. Nano Lett. 2010, 10, 3373−3378.
+(21) Ma, Y.; Hao, Q.; Poudel, B.; Lan, Y. C.; Yu, B.; Wang, D. Z.;
+Chen, G.; Ren, Z. F. Enhanced Thermoelectric Figure-of-merit in p-
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.2c16646
+ACS Appl. Mater. Interfaces 2022, 14, 54044−54050
+54049
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​48/​54044/​3562817/​am2c16646.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 7 ---
+type Nanostructured Bismuth Antimony Tellurium Alloys Made from
+Elemental Chunks. Nano Lett. 2008, 8, 2580−2584.
+(22) Lan, Y. C.; Poudel, B.; Ma, Y.; Wang, D. Z.; Dresselhaus, M. S.;
+Chen, G.; Ren, Z. F. Structure Study of Bulk Nanograined
+Thermoelectric Bismuth Antimony Telluride. Nano Lett. 2009, 9,
+1419−1422.
+(23) Xie, D. W.; Xu, J. T.; Liu, G. Q.; Liu, Z.; Shao, H. Z.; Tan, X. J.;
+Jiang, J.; Jiang, H. C. Synergistic Optimization of Thermoelectric
+Performance in P-Type Bi0.48Sb1.52Te3/Graphene Composite. Energies
+2016, 9, 236.
+(24) Zhu, M.; Dai, L. Y.; Gu, N. S.; Cao, B.; Ouyang, L. Z.
+Synergism of Mechanical Milling and Dielectric Barrier Discharge
+Plasma on the Fabrication of Nano-powders of Pure Metals and
+Tungsten Carbide. J. Alloy. Compd. 2009, 478, 624−629.
+(25) Wang, S.; Wang, W. C.; Yang, D. Z.; Liu, Z. J. Direct Synthesis
+of AlN Nano Powder by Dielectric Barrier Discharge Plasma Assisted
+High-energy Ball Milling. J. Mater. Sci. Mater. Electron. 2016, 27,
+8518−8523.
+(26) Liu, X. Z.; Long, H. Y.; Hu, S. H.; Wen, K. Photocatalytic TiO2
+Nanoparticles Activated by Dielectric Barrier Discharge Plasma
+Assisted Ball Milling. J. Nanosci. Nanotechnol. 2020, 20, 1773−1779.
+(27) Wang, H.; Zeng, M. Q.; Liu, J. W.; Lu, Z. C.; Shi, Z. H.;
+Ouyang, L. Z.; Zhu, M. One-step Synthesis of Ultrafine WC-10Co
+Hardmetals with VC/V2O5 Addition by Plasma Assisted Milling. Int.
+J. Refract. Met. Hard Mater. 2015, 48, 97−101.
+(28) Wang, W.; Lu, Z. C.; Chen, Z. H.; Zeng, M. Q.; Wang, H.; Zhu,
+M. Properties of WC-8Co Hardmetals with Plate-like WC Grains
+Prepared by Plasma-assisted Milling. Rare Met. 2016, 35, 763−770.
+(29) Wang, W.; Lu, Z. C.; Zeng, M. Q.; Bao, X. Y.; Zhu, M.
+Achieving High Transverse Rupture Strength of WC-8Co Hardmetals
+Through Forming Plate-like WC Grains by Plasma Assisted Milling.
+Mater. Chem. Phys. 2017, 190, 128−135.
+(30) Lin, C.; Ouyang, L. Z.; Zhou, C. J.; Hu, R. Z.; Yang, L. C.;
+Yang, X. S.; Shao, H. Y.; Zhu, M. A Novel Selenium-phosphorous
+Amorphous Composite by Plasma Assisted Ball Milling for High-
+performance Rechargeable Potassium-ion Battery Anode. J. Power
+Sources 2019, 443, No. 227276.
+(31) Ouyang, L. Z.; Cao, Z. J.; Wang, H.; Hu, R. Z.; Zhu, M.
+Application of Dielectric Barrier Discharge Plasma-Assisted Milling in
+Energy Storage Materials - A review. J. Alloy. Compd. 2017, 691, 422−
+435.
+(32) Ljavd, P. A method of Measuring Specific Resistivity and Hall
+Effect of Discs of Arbitrary Shape. Philips. Res. Rep. 1958, 13, 1−9.
+(33) Kim, S. I.; Lee, K. H.; Mun, H. A.; Kim, H. S.; Hwang, S. W.;
+Roh, J. W.; Yang, D. J.; Shin, W. H.; Li, X. S.; Lee, Y. H.; Snyder, G. J.;
+Kim, S. W. Dense Dislocation Arrays Embedded in Grain Boundaries
+for High-Performance Bulk Thermoelectrics. Science 2015, 348, 109−
+114.
+(34) Kim, K. T.; Min, T. S.; Kim, S. D.; Choi, E. A.; Kim, D. W.;
+Choi, S. Y. Strain-mediated Point Defects in Thermoelectric p-type
+Bismuth Telluride Polycrystalline. Nano Energy 2019, 55, 486−493.
+(35) Hao, F.; Qiu, P. F.; Tang, Y. S.; Bai, S. Q.; Xing, T.; Chu, H. S.;
+Zhang, Q. H.; Lu, P.; Zhang, T. S.; Ren, D. D.; Chen, J. K.; Shi, X.;
+Chen, L. D. High Efficiency Bi2Te3-based Materials and devices for
+thermoelectric power generation between 100 and 300 degrees.
+Energy Environ. Sci. 2016, 9, 3120−3127.
+(36) Pan, Y.; Yang, Q.; Witting, I.; Zhang, L. G.; Fu, C. G.; Li, J. W.;
+Huang, Y.; Sun, F. H.; He, J. Q.; Snyder, J. G.; Felserb, C.; Li, J. F.
+Synergistic Modulation of Mobility and Thermal Conductivity in
+(Bi,Sb)2Te3 towards High Thermoelectric Performance. Energy
+Environ. Sci. 2019, 12, 624−630.
+(37) Yu, Y.; He, D. S.; Zhang, S. Y.; Cojocaru-Miredin, O.; Schwarz,
+T.; Stoffers, A.; Wang, X. Y.; Zheng, S. Q.; Zhu, B.; Scheu, C.; Wu, D.;
+He, J. Q.; Wuttig, M.; Huang, Z. Y.; Zu, F. Q. Simultaneous
+Optimization of Electrical and Thermal Transport Properties of
+Bi0.5Sb1.5Te3 Thermoelectric Alloy by Twin Boundary Engineering.
+Nano Energy 2017, 37, 203−213.
+(38) Hu, L. P.; Zhu, T. J.; Wang, Y. G.; Xie, H. H.; Xu, Z. J.; Zhao,
+X. B. Shifting up the Optimum Figure of Merit of p-type Bismuth
+Telluride-based Thermoelectric Materials for Power Generation by
+Suppressing Intrinsic Conduction. NPG Asia Mater. 2014, 6, No. e88.
+(39) Deng, R.; Su, X.; Hao, S.; Zheng, Z.; Zhang, M.; Xie, H.; Liu,
+W.; Yan, Y.; Wolverton, C.; Uher, C.; Kanatzidis, M. G.; Tang, X. F.
+High Thermoelectric Performance in Bi0.46Sb1.54Te3 Nanostructured
+with ZnTe. Energy Environ. Sci. 2018, 11, 1520−1535.
+(40) Nagarjuna, C.; Dharmaiah, P.; Kim, K. B.; Hong, S. J. Grain
+Refinement to Improve Thermoelectric and Mechanical Performance
+in n-type Bi2Te2.7Se0.3 Alloys. Mater. Chem. Phys. 2020, 256,
+No. 123669.
+(41) Cai, B. W.; Zhuang, H. L.; Cao, Q.; Hu, H. H.; Dong, J. F.;
+Asfandiyar; Li, J. F. Practical High-Performance (Bi,Sb)2Te3 Based
+Thermoelectric Nanocomposites Fabricated by Nanoparticle Mixing
+and Scrap Recycling. ACS. Appl. Mater. Interfaces 2020, 12, 16426−
+16435.
+(42) Zhuang, H. L.; Hu, H. H.; Pei, J.; Su, B.; Li, J. W.; Jiang, Y. L.;
+Han, Z. R.; Li, J. F. High ZT in p-type Thermoelectric (Bi,Sb)2Te3
+with Built-in Nanopores. Energy Environ. Sci. 2022, 15, 2039−2048.
+(43) Pan, Y.; Aydemir, U.; Grovogui, J. A.; Witting, I. T.; Hanus, R.;
+Xu, Y. B.; Wu, J. S.; Wu, C. F.; Sun, F. H.; Zhuang, H. L.; Dong, J. F.;
+Li, J. F.; Dravid, V. P.; Snyder, G. J. Melt-Centrifuged (Bi,Sb)2Te3:
+Engineering Microstructure toward High Thermoelectric Efficiency.
+Adv. Mater. 2018, 30, No. 1802016.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://doi.org/10.1021/acsami.2c16646
+ACS Appl. Mater. Interfaces 2022, 14, 54044−54050
+54050
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​14/​48/​54044/​3562817/​am2c16646.​pdf?download=true by BEIHANG UNIV user on 21 December 2026

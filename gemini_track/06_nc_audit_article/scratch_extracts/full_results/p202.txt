@@ -1,0 +1,319 @@
+=== PID 202 | 2024 | Kangpeng Jin | 10.1021/acsnano.4c03926 | BST_2024_10.1021_acsnano.4c03926.pdf (15 pp) ===
+--- [Page 1] ---
+carrier mobility. However, its potential application in thermoelectric
+excitation of the BST system is suppressed by exploiting the rich phase
+group velocities drastically reduce thermal conductivity. As a result, the
+composite achieves an ultrahigh average figure-of-merit (ZT) of 1.4 from
+store energy.1,2 Based on the Seebeck effect and Peltier effect,
+merit, ZT = (σS2)T/(κe + κL + κb), is a dimensionless
+als, where σ, S, T, κe, κL and κb are the electrical conductivity,
+Seebeck coefficient, Kelvin temperature, and the contribution
+from carrier movement, lattice vibration and electron−hole
+coupling at high temperature to total thermal conductivity (κt).
+Bi2Te3-based materials exhibit excellent ZT values near
+with the highest ZT over 1.0.4 However, its narrow bandgap of
+0.15 eV tends to generate a large number of minority carriers
+at high temperatures, leading to a significant increase in κb and
+a decrease in the Seebeck coefficient. As a result, the
+GeTe, PbTe and SnSe, typically have a low average ZT in this
+temperature range (400−550 K), making it difficult to recycle
+valuable if the high ZT value of BST near room temperature
+not efficiently recycled.13−16
+To address these challenges, doping with hole-donor
+elements is a common means of suppressing intrinsic
+--- [Page 2] ---
+the material well and tends to induce a high κL.17,18 Besides,
+feasible method to reduce both lattice and bipolar thermal
+conductivity.19−21 However, nanostructuring usually reduces
+mobility and prevents obtaining a high PF. Embedding
+primarily due to the ultralow lattice thermal conductivity
+long carrier lifetime and high mobility discussed widely, its
+conductivity.24,27
+shown in Figure 1a), taking advantage of the rich phase
+Figure 1. (a) Schematic diagram for the preparation of CsPbX3/BST nanocomposite. (b) Microstructural modulation of BST by CsPbX3
+lower phonon group velocity of CsPbX3. (e) Comparison of this work and materials with top ZT values prepared by other strategies in BST
+compared with that of reported high-performance TEG.17,28,35−37
+--- [Page 3] ---
+high electrical conductivity of BST. These second-phase
+dislocation strain in the lattice (Figure 1b). CsPbX3 act as
+substrate (Figure 1c). The various scattering mechanisms
+group velocity can lead to a substantial reduction in κL, as
+depicted in Figure 1d. The synergistic effect of the elevated
+suppress the intrinsic excitation of the system. As a result, a
+high ZT value of 1.5 over a wide temperature range (350−450
+(Figure 1e). Furthermore, the fabricated TEC module can
+Figure 1f. Above all, the two-pair TEG module fabricated by
+efficiency of 7.3% at ΔT = 225 K, as shown in Figure 1g.
+sites. As illustrated in Figure 1a, Bi0.4Sb1.6Te3 (BST)
+nanoprecursors were synthesized by a simple hydrothermal
+50−100 nm in thickness (Figure S1a). Compared with
+conventional methods (e.g., zone melting (ZM),31,38 ball
+that of the pristine BST nor was a peak shift observed (Figure
+refinement. Figure 2a depicts the XRD Rietveld refinement
+Figure 2. Characterizations of CsPbI3 second phase. (a) Rietveld refinement XRD spectrum of 25 mol % CsPbI3/BST sample. (b)
+--- [Page 4] ---
+(XANES) of pure CsPbI3 and x mol % CsPbI3/BST (x = 10, 1
+and 0.5) samples is presented in Figure 2b. Regardless of how
+L3 remains unchanged, which is equivalent to that of pure
+state.43 Compared to pure CsPbI3, the white line intensity of
+We also conducted a k3-weighted extended X-ray absorption
+k-space EXAFS data to obtain R-space spectrum (Figure 2c).
+For pure CsPbI3, a good fit can be obtained using the
+composite system is slightly different from that of pure CsPbI3,
+temperature and pressure. Meanwhile, the above atomic
+(WT) image of pure CsPbI3 versus 1.0 mol % CsPbI3/BST
+(Figure 2d). Taken together, these evidence suggest that the
+sample is displayed in Figure 2e. The highlighted section of the
+Figure 3. Comparison of electrical properties of CsPbX3/BST with the same compound quantity (0.50 mol %): (a) electrical conductivity,
+(b) Seebeck coefficient, (c) carrier concentration and carrier mobility, (d) Pisarenko plot, and (e) power factor. (f) The charge-transfer
+[hk0] direction for CsPbCl3, CsPbBr3 and CsPbI3 contact with BST heterojunction, where ELF = 1, 0.5, and 0 correspond to the perfect
+--- [Page 5] ---
+nism. Due to the superior performance of all samples parallel
+to the sintering direction, these data are presented in the paper,
+while the performance perpendicular to the sintering direction
+Figure 3. As demonstrated by Figure 3a, it is apparent that
+showed the weakest. The Seebeck coefficient (S) is positive,
+indicating that the majority carrier is holes, as presented in
+Figure 3b. The S values of the CsPbCl3- and CsPbBr3-based
+based ones. In pristine samples, its S increases as a function of
+to the bipolar effect of the material. It is observed that as the
+temperature increases, the Seebeck coefficient of the composite
+can exceed that of the pristine sample.
+To comprehend the mechanism of enhanced conductivity of
+composite materials, we performed the Hall effect measure-
+ment at 300 K. After combining 1 mol % CsPbX3, the carrier
+Figure 4. Electrical properties as a function of temperature for a series of CsPbI3/BST samples: (a) electrical conductivity, (b) Seebeck
+coefficient, (c) carrier concentration and mobility, (d) Pisarenko plot, (e) calculated electron concentration, and (f) power factor.
+--- [Page 6] ---
+least improvement in CsPbCl3 (Figure 3c). This could be
+bandgap of 2.9 eV.27,44,45 Compared to pure BST, the mobility
+for the deterioration of carrier mobility by the scattering of
+dominant by acoustic phonon scattering (Figure 3d). The
+density of states effective mass (m*) of pure BST was 1.25 me.
+Based on SPB model, the S and m* can be expressed as48
+Hall carrier concentration and Hall coefficient, respectively.
+as the pristine sample. For the CsPbCl3 and CsPbBr3
+Figure 5. Temperature as a function of (a) total thermal conductivity (κt), (b) lattice thermal conductivity (κL), bipolar conductivity (κb),
+and sum of κL and κb for 0.50 mol % CsPbX3/BST samples. (c) Comparison of phonon group velocities between BST and CsPbX3. (d) The
+below the Fermi level (e) TG-DSC curve for pure CsPbI3 and 10 mol % CsPbI3/BST sample. (f) The sum of κL and κb of 0.50 mol %
+--- [Page 7] ---
+S10). As illustrated in Figure 3f, the Fermi level of BST (φBST
+from BST to CsPbI3. Majority carriers accumulate on the side
+which is a good channel for carrier transport. In contrast, the
+The power factor (PF) of composite samples increased by
+more than 20% as compared to the pristine sample, benefiting
+from the increase in conductivity and the maintenance of the
+Seebeck coefficient at a moderate value (Figure 3e).
+CsPbI3/BST samples. Figure 4 exhibits the temperature-
+(Figure 4a). The value of S decreased within the measured
+due to the increment of p (Figure 4b). The carrier
+concentration increases monotonically from 1.6 × 1019 to 7.9
+× 1019 cm−3 with the increase of CsPbI3 quantity (Figure 4c).
+However, the mobility of CsPbI3/BST hardly changes
+compared to pristine BST when a small amount of CsPbI3 is
+combined, because of the intrinsically high mobility of CsPbI3.
+effective mass and the electric structure of the BST matrix, we
+CsPbI3/BST system by the SPB model, as shown in Figure 4d.
+In mixing conduction, the total Seebeck coefficient can be
+where the Sp (σp) and Sn (σn) are hole and electron Seebeck
+coefficient (conductivity), respectively. Obviously, more
+intense excitation of minority carriers would deteriorate the
+total Seebeck coefficient. Based on SPB model and p-n type
+carrier relation at intrinsic excitation, we evaluated the
+minority carrier concentration (n) for each sample, as shown
+in Figure 4e. For the pristine sample, its n at room temperature
+pristine BST, as the temperature increases, n rises rapidly and
+magnitude lower than p at higher temperatures (Figure 4e), far
+from being able to influence the magnitude of the Seebeck
+than that of pristine samples, which is of great importance for
+(Figure 4f).
+Mechanism of Thermal Conductivity Reduction.
+Figure 5a exhibits the total thermal conductivities (κt) of
+pristine and composited samples. Owing to the high σ of the
+composite samples, their electronic thermal conductivity (κe) is
+high, increasing the κt at low temperatures. However, in the
+medium temperature region, the κt value of the CsPbX3-
+composites is lower than that of the pristine sample, resulting
+in a significant increase in ZT.
+The κe can be expressed by Wiedemann−Franz law κe =
+LσT, where L is the Lorenz number. We calculated the Lorentz
+The T-dependent curve of (κt −κe) is a concave function,
+violating a T−1 relationship for the lattice thermal conductivity
+(κL) when the temperature is much higher than Debye
+temperature, which is attributed to the contribution of bipolar
+thermal conductivity (κb) arising from the intrinsic excitation
+of the BST system. Based on the linear relationship between κL
+and T−1 in the low-temperature region (κL = AT−1 + C, where
+between κL and κb as shown in Figure 5b. It is noteworthy that
+after combining CsPbX3, the onset temperature of bipolar
+κb of the composite sample is much smaller than that of the
+pristine sample.
+carrier concentration and mobility after CsPbX3 mixing, in the
+intrinsic excitation regime, the κb can be expressed as the
+where b is the ratio of mobilities for minority carrier and
+majority carrier (μn/μp), and Eg is the bandgap. Eg increases
+of the system, keeping the minority carrier concentration (n) at
+a low value during intrinsic excitation and suppressing κb.20,51
+than half that of the pristine sample, as observed by SEM
+boundaries effectively scatter the minority carriers (electrons)
+κb.19,21,52
+In addition to κb, the κL of the composite samples is
+considerably lower in comparison to that of the pristine
+--- [Page 8] ---
+sample. The κL can be described as κL = 1/3·Σc·νg·(νg·τ),
+where c is specific heat at constant volume per phonon mode,
+reduced thermal conductivity (κSG) was calculated by using the
+phonon dispersion relations of these materials (Table 1). The
+results show that the κSG in all three directions for CsPbX3 is
+well below the in-plane thermal conductivity of the BST. Since
+the calculated specific heat (Cv) of these materials is close
+their low νg (Figure 5c). Experimentally, we performed sound
+speed measurements on the pristine and composite samples, as
+listed in Table 2. The sound speeds of the composite samples
+all decrease to different degrees compared to the pristine
+4.7%, agreeing with the DFT results of νg (Figure 5c).
+(Figure 5d). The bond strength of Cs-X is weaker than that of
+We also found that the κL of the CsPbI3/BST composite was
+K by DSC measurement (Figure 5e). In this regard, we
+strain during the growth of matrix grains, whereas the density
+ments of the thermal conductivity for the composite samples
+600 K) of CsPbI3, as shown in Figure 5f. The trends in κL for
+transition of CsPbI3, there is a significant decrease in κL by
+approximately 30%. Conversely, the κL of the 623 and 673 K-
+(Figure S13). The TE properties of pristine sample sintered at
+593 K were also tested, and the κL is almost unchanged from
+images showed that the lattice of the pristine sample is clean
+contributing to the low κL of the samples that was sintered at
+tion TEM images (Figure 6a and Figure S19). These
+nanoparticles induces lattice strain, as shown in Figure 6b and
+larger grain sizes, which is detrimental to the reduction of κt. A
+high-resolution TEM image (Figure 6b) displays an embedded
+particle. Focusing on this dislocation-dense region (Figure 6c),
+the corresponding geometric phase analysis (GPA) reveals that
+fluctuations. Moreover, GPA imaging along strain tensor εxx
+(Figure 6d) reveals distinct linear strain fields adjacent to the
+6g). Comparatively, CsPbI3/BST exhibit superior mechanical
+Table 1. κSG of BST, CsPbCl3, CsPbBr3 and CsPbI3 at 350 K
+κx (W m−1 K−1 per 1 nm)
+κy (W m−1 K−1 per 1 nm)
+κz (W m−1 K−1 per 1 nm)
+Table 2. Longitudinal (νL), Transverse (νT) and Average
+Pristine BST
+--- [Page 9] ---
+mechanical properties comparable to those obtained through
+conventional methods such as melting, ZM, and BM for BST
+composites (Figure 6g).
+As a complement for TEM, Raman spectra (Figure 6h)
+quantity accompanied by a larger spreading of the peaks,
+indicating that the matrix is subjected to greater compressive
+system was evaluated by using the Williamson−Hall method.
+As revealed in Figure 6i, there is almost no lattice strain in
+pristine BST. The degree of strain increases as the number of
+good PF, the large κe caused by the high σ makes the κt very
+high, which leads to lower ZT values. The κL of x mol %
+is shown in Figure 7a. Similarly, κL is inversely proportional to
+temperature, distinguishing κL and κb by extrapolation. The κL
+and κb values decrease with the increasing amount of CsPbI3.
+Compared with the pristine BST sample, the bipolar diffusion
+25−75 K, and the bipolar diffusion thermal conductivity is
+as illustrated in Figure 7b. For pristine sample, the total
+Figure 6. TEM images for high-density dislocations in 0.5 mol % CsPbI3/BST sample: (a) Low-magnificent TEM image with an inset of
+electron diffraction pattern along the [10 5 −4] zone axis, (b) geometric phase analysis (GPA) for the grain boundary, (c) high-resolution
+TEM image of a nanoinclusion accompanied by dense areas of lattice distortion, and (d) GPA for the highlighted dislocation area. The
+microscopic appearance of indentation with 0.4903 N test force of (e) pristine BST and (f) 0.75 mol % CsPbI3/BST samples. (g)
+Comparison of pristine BST and CsPbI3-based composites, together with high performance BST material with excellent hardness.29,35,37,39
+(h) Raman spectra of pristine and CsPbI3 composite samples. (i) Williamson−Hall analysis for lattice strain through XRD peak broadening.
+--- [Page 10] ---
+CsPbI3 complex, the κL is further reduced by additionally
+dependent spectral thermal conductivity (κs) of the 0.5 mol %
+(Figure 7c). First, the atomic-scale alloy solid solution, lattice
+phonon scattering contributes to the rather low thermal
+conductivity of CsPbI3/BST. Ultimately, a peak ZT of 1.5 at
+398 K with a higher average ZT (ZTavg) of 1.4 from RT to 523
+attributed to its low lattice thermal conductivity, high Seebeck
+coefficient and low bipolar thermal conductivity (Figure 7d).
+stability of the composite phase. Combined with the test
+results of the samples’ performance reproducibility (Figure
+S22) and cyclic stability (Figure S23), it is shown that the
+Wide Temperature Range ZT Improvement and
+ZT value of the material near RT, we also evaluated its
+the device prepared from pristine samples (Figure 1f).
+To further confirm our high level of ZTavg in BST-based
+nanocomposites (Figure 8a), we tested 0.5 mol % CsPbI3/
+TE performance of Mg3Sb0.8Bi1.2). Figure 8b plots a 3D color
+Figure 7. Temperature-dependent on (a) the lattice thermal conductivity and bipolar thermal conductivity for a series of CsPbI3/BST
+composites. (b) The lattice thermal conductivities drop due to various phonon scattering mechanisms in pristine BST and 0.5 mol %
+second phase in the nanoscale (SP), and dislocation strain and dislocation core (DS+DC). (c) Spectral lattice thermal conductivity (κs) of
+0.5 mol % CsPbI3/BST through Debye−Callaway modeling. (d) Temperature-dependent ZT comparison of CsPbI3/BST composite.
+--- [Page 11] ---
+of thermal radiation from the gap between the thermoelectric
+Figure 8c, P is deteriorated with increasing device internal
+a current of 1.25 A (Figure 8f). To verify the excellent
+around 7% at a ΔT of 225 K, demonstrating repeatable
+Figure 8. (a) Comparison of average ZT values and the calculated efficiency of materials in this work and other BST composites reported in
+--- [Page 12] ---
+and SPS process. The highest ZT value of composites reaches
+carrier mobility and nanometer size of CsPbX3 series
+skites, accompanied by a change in cell volume, can produce a
+significantly reduce the thermal conductivity. Specifically, the
+more than 8%, making its lattice thermal conductivity the
+lowest of the three. A record-high ZTavg of 1.4 from RT to 523
+The ultrapure water was used as solvent with a resistivity of 18.25
+nanocrystals were synthesized through a hydrothermal method. For
+pumped Ar gas repeatedly three times below 120 °C. Next, the
+next thermal injection step.
+100 mL ODE in a 250 mL 3-necked flask. Repeated vacuuming and
+which is detrimental to the reproducibility, cycling stability, and
+volume). This operation was repeated 3−5 times and the resulting
+pressure of 60 MPa. Pellets with diameters of 10 mm were obtained.
+ingots, 10 × 10 × 1.5 mm square slices, and φ10 × 1.5 mm discs to
+test the electrical and thermal performance.
+synchronized measurement (TGA-DSC, TGA/SDTA851E, MET-
+nm diode laser with a low excitation laser power of ∼0.5 mW. The
+--- [Page 13] ---
+Measurement of Thermoelectric Properties. Seebeck coef-
+ficient (S) and electrical conductivity (σ) were measured by a four-
+probe method (CTA-3S, CRYALL), respectively. Thermal con-
+ductivity was calculated through the equation κt = Cp·ρ·D. The
+specific heat at constant pressure (Cp) is calculated from the Dulong−
+thermal analyzer (DSC, DSC404F3, NETZSCH), which is close to
+(>6.65 g·cm−3). Thermal diffusivity (D) was measured by a laser flash
+method (Discovery Xeon Flash, TA Instrument). The Hall
+coefficients were measured by van-der-Pauw method under a
+reversible magnetic field of 1.5 T. The Hall carrier concentration
+(nH) and Hall mobility (μH) were calculated by nH = 1/(eRH) and μH
+for the minority carrier concentration (Section 5); First-
+Thermoelectric Properties and Low-Energy Carrier Filtering by Mo
+Li, J.-F. Spark plasma sintered Bi-Sb-Te alloys derived from ingot
+--- [Page 14] ---
+W. J.; Liu, H.; Zhu, Q.; Xu, J.; Wu, J.; Wei, F.; Yan, Q.; Suwardi, A.
+improving stability of AgSbTe2. Nano Energy 2023, 107, 108118.
+J.; Chen, Z.-G. A Solvothermal Synthetic Environmental Design for
+and parametric optimization of organic Rankine cycle using low
+optimal performance evaluation of organic Rankine cycle for low
+Zhang, C.; Xie, H.; He, J. Leveraging Deep Levels in Narrow Bandgap
+Bi0.5Sb1.5Te3 for Record-High zTave Near Room Temperature. Adv.
+Conductivity-limiting bipolar thermal conductivity in semiconductors.
+reducing bipolar effects in thermoelectric materials. Comput. Mater.
+(22) Swarnkar, A.; Marshall, A. R.; Sanehira, E. M.; Chernomordik,
+Q.; Lin, E.; Urban, J. J.; Grossman, J. C.; Yang, P. Ultralow thermal
+conductivity in all-inorganic halide perovskites. Proc. Natl. Acad. Sci.
+Ultralow Thermal Conductivity. J. Am. Chem. Soc. 2020, 142 (20),
+B. C.; Fenwick, O. Enhanced control of self-doping in halide
+Z.; Li, J.-F. High ZT in p-type thermoelectric (Bi,Sb)2Te3 with built-
+Cyclic Spark Plasma Sintering with Liquid Phase. Adv. Funct. Mater.
+(Bi,Sb)2Te3: Performance enhancement and stability against high
+modulation of mobility and thermal conductivity in (Bi,Sb)2Te3
+doped Bi2Te3 with carrier-type transition. Acta Mater. 2018, 157, 33−
+--- [Page 15] ---
+structure-stability relation in perovskite solar cells. J. Energy Chem.
+Ghosh, P.; Mandal, P. Terahertz Conductivity within Colloidal
+CsPbBr3 Perovskite Nanocrystals: Remarkably High Carrier Mobi-
+(49) Bahk, J.-H.; Shakouri, A. Minority carrier blocking to enhance
+in PbTe facilitates valence band convergence and suppresses bipolar
+thermal transport for high performance. Energy Environ. Sci. 2013, 6
+(53) Thakur, S.; Giri, A. Origin of Ultralow Thermal Conductivity in
+Understanding the Instability of the Halide Perovskite CsPbI3
+Freeman, A. J.; Wessels, B. W.; Kanatzidis, M. G. Crystal Growth of
+the Perovskite Semiconductor CsPbBr3: A New Material for High-
+Energy Radiation Detection. Cryst. Growth Des. 2013, 13 (7), 2722−

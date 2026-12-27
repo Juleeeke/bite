@@ -1,0 +1,1535 @@
+[
+  {
+    "num": 1,
+    "doi": "10.1038/nmat2090",
+    "year": 2008,
+    "source": "v3_115",
+    "text": "Snyder G J, Toberer E S. Complex thermoelectric materials. *Nature Materials*, 2008, **7**: 105–114. https://doi.org/10.1038/nmat2090"
+  },
+  {
+    "num": 2,
+    "doi": "10.1093/nsr/nwaa259",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Pei J, Cai B, Zhuang H-L, et al. $\\mathrm{Bi}_2\\mathrm{Te}_3$-based applied thermoelectric materials: research advances and new challenges. *National Science Review*, 2020, **7**: 1856–1858. https://doi.org/10.1093/nsr/nwaa259"
+  },
+  {
+    "num": 3,
+    "doi": "10.1038/s41563-020-00852-w",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Mao J, Chen G, Ren Z. Thermoelectric cooling materials. *Nature Materials*, 2021, **20**: 454–461. https://doi.org/10.1038/s41563-020-00852-w"
+  },
+  {
+    "num": 4,
+    "doi": "10.1021/acs.chemrev.0c00026",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Shi X-L, Zou J, Chen Z-G. Advanced thermoelectric design: from materials and structures to devices. *Chemical Reviews*, 2020, **120**: 7399–7515. https://doi.org/10.1021/acs.chemrev.0c00026"
+  },
+  {
+    "num": 5,
+    "doi": "10.1021/acs.chemrev.6b00255",
+    "year": 2016,
+    "source": "v3_115",
+    "text": "Tan G, Zhao L-D, Kanatzidis M G. Rationally designing high-performance bulk thermoelectric materials. *Chemical Reviews*, 2016, **116**: 12123–12149. https://doi.org/10.1021/acs.chemrev.6b00255"
+  },
+  {
+    "num": 6,
+    "doi": "10.1016/j.joule.2021.03.017",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Liu Z, Sato N, Gao W, et al. Demonstration of ultrahigh thermoelectric efficiency of ~7.3% in $\\mathrm{Mg}_3\\mathrm{Sb}_2$/$\\mathrm{MgAgSb}$ module for low-temperature energy harvesting. *Joule*, 2021, **5**: 1196–1208. https://doi.org/10.1016/j.joule.2021.03.017"
+  },
+  {
+    "num": 7,
+    "doi": "10.1016/j.joule.2021.11.008",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Yang J, Li G, Zhu H, et al. Next-generation thermoelectric cooling modules based on high-performance $\\mathrm{Mg}_3(\\mathrm{Bi,Sb})_2$ material. *Joule*, 2022, **6**: 193–204. https://doi.org/10.1016/j.joule.2021.11.008"
+  },
+  {
+    "num": 8,
+    "doi": "10.1016/j.jcrysgro.2004.12.144",
+    "year": 2005,
+    "source": "v3_115",
+    "text": "Jiang J, Chen L, Bai S, et al. Thermoelectric properties of p-type $(\\mathrm{Bi}_2\\mathrm{Te}_3)_x(\\mathrm{Sb}_2\\mathrm{Te}_3)_{1-x}$ crystals prepared via zone melting. *Journal of Crystal Growth*, 2005, **277**: 258–263. https://doi.org/10.1016/j.jcrysgro.2004.12.144"
+  },
+  {
+    "num": 9,
+    "doi": "10.1007/s11664-013-2938-8",
+    "year": 2014,
+    "source": "v3_115",
+    "text": "Zheng Y, Xie H, Shu S, et al. High-temperature mechanical and thermoelectric properties of p-type $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ commercial zone melting ingots. *Journal of Electronic Materials*, 2014, **43**: 2017–2022. https://doi.org/10.1007/s11664-013-2938-8"
+  },
+  {
+    "num": 10,
+    "doi": "10.1093/nsr/nwae329",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Zhuang H-L, Cai B, Pan Y, et al. Strong and efficient bismuth telluride-based thermoelectrics for Peltier microcoolers. *National Science Review*, 2024, **11**(10): nwae329. https://doi.org/10.1093/nsr/nwae329"
+  },
+  {
+    "num": 11,
+    "doi": "10.1126/science.1156446",
+    "year": 2008,
+    "source": "v3_115",
+    "text": "Poudel B, Hao Q, Ma Y, et al. High-thermoelectric performance of nanostructured bismuth antimony telluride bulk alloys. *Science*, 2008, **320**: 634–638. https://doi.org/10.1126/science.1156446"
+  },
+  {
+    "num": 12,
+    "doi": "10.1021/nl8009928",
+    "year": 2008,
+    "source": "v3_115",
+    "text": "Ma Y, Hao Q, Poudel B, et al. Enhanced thermoelectric figure-of-merit in p-type nanostructured bismuth antimony tellurium alloys made from elemental chunks. *Nano Letters*, 2008, **8**: 2580–2584. https://doi.org/10.1021/nl8009928"
+  },
+  {
+    "num": 13,
+    "doi": "10.1016/j.actamat.2014.10.062",
+    "year": 2015,
+    "source": "v3_115",
+    "text": "Xu Z J, Hu L P, Ying P J, et al. Enhanced thermoelectric and mechanical properties of zone melted p-type $(\\mathrm{Bi,Sb})_2\\mathrm{Te}_3$ thermoelectric materials by hot deformation. *Acta Materialia*, 2015, **84**: 385–392. https://doi.org/10.1016/j.actamat.2014.10.062"
+  },
+  {
+    "num": 14,
+    "doi": "10.1016/j.jallcom.2018.06.026",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Min B, Lim S-S, Jung S-J, et al. Texture-induced reduction in electrical resistivity of p-type $(\\mathrm{Bi,Sb})_2\\mathrm{Te}_3$ by a hot extrusion. *Journal of Alloys and Compounds*, 2018, **764**: 261–266. https://doi.org/10.1016/j.jallcom.2018.06.026"
+  },
+  {
+    "num": 15,
+    "doi": "10.1021/acsami.1c19172",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Qiu J, Luo T, Yan Y, et al. Enhancing the thermoelectric and mechanical properties of $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ modulated by the texture and dense dislocation networks. *ACS Applied Materials & Interfaces*, 2021, **13**: 58974–58981. https://doi.org/10.1021/acsami.1c19172"
+  },
+  {
+    "num": 16,
+    "doi": "10.1126/science.aaa4166",
+    "year": 2015,
+    "source": "v3_115",
+    "text": "Kim S I, Lee K H, Mun H A, et al. Dense dislocation arrays embedded in grain boundaries for high-performance bulk thermoelectrics. *Science*, 2015, **348**: 109–114. https://doi.org/10.1126/science.aaa4166"
+  },
+  {
+    "num": 17,
+    "doi": "10.1002/aenm.201800065",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Hwang J-Y, Kim J, Kim H-S, et al. Effect of dislocation arrays at grain boundaries on electronic transport properties of bismuth antimony telluride: unified strategy for high thermoelectric performance. *Advanced Energy Materials*, 2018, **8**: 1800065. https://doi.org/10.1002/aenm.201800065"
+  },
+  {
+    "num": 18,
+    "doi": "10.1002/adfm.202005202",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Hu L, Meng F, Zhou Y, et al. Leveraging deep levels in narrow bandgap $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ for record-high $zT_{\\mathrm{ave}}$ near room temperature. *Advanced Functional Materials*, 2020, **30**: 2005202. https://doi.org/10.1002/adfm.202005202"
+  },
+  {
+    "num": 19,
+    "doi": "10.1016/j.scriptamat.2017.10.009",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Kim K, Kim G, Lee H, et al. Band engineering and tuning thermoelectric transport properties of p-type $\\mathrm{Bi}_{0.52}\\mathrm{Sb}_{1.48}\\mathrm{Te}_3$ by Pb doping for low-temperature power generation. *Scripta Materialia*, 2018, **145**: 41–44. https://doi.org/10.1016/j.scriptamat.2017.10.009"
+  },
+  {
+    "num": 20,
+    "doi": "10.1016/j.jmat.2025.101115",
+    "year": 2026,
+    "source": "v3_115",
+    "text": "Yu J H, Wang Y, Wang C Y, et al. Highly enhanced thermoelectric performance in (In, Pb) co-doped BiSbTe alloys via synergistic modulation of carrier concentration and band structure. *Journal of Materiomics*, 2026, **12**: 101115. https://doi.org/10.1016/j.jmat.2025.101115"
+  },
+  {
+    "num": 21,
+    "doi": "10.1016/j.jmat.2025.101090",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Zhao Q, Fan Z, Wang Y, et al. Atomic-defect-suppressed pristine p-type $\\mathrm{Bi}_{0.3}\\mathrm{Sb}_{1.7}\\mathrm{Te}_3$ as robust high-performance thermoelectrics for power generation and cooling. *Journal of Materiomics*, 2025, **11**: 101090. https://doi.org/10.1016/j.jmat.2025.101090"
+  },
+  {
+    "num": 22,
+    "doi": "10.1039/c9ee03446c",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Li C, Ma S, Wei P, et al. Magnetism-induced huge enhancement of the room-temperature thermoelectric and cooling performance of p-type BiSbTe alloys. *Energy & Environmental Science*, 2020, **13**: 535–544. https://doi.org/10.1039/c9ee03446c"
+  },
+  {
+    "num": 23,
+    "doi": "10.1016/j.jmat.2021.02.013",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Xing L, Cui W, Sang X, et al. Enhanced thermoelectric performance and atomic-resolution interfacial structures in BiSbTe thermo-electro-magnetic nanocomposites incorporating magnetocaloric LaFeSi nanoparticles. *Journal of Materiomics*, 2021, **7**: 998–1006. https://doi.org/10.1016/j.jmat.2021.02.013"
+  },
+  {
+    "num": 24,
+    "doi": "10.1039/c8ee00290h",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Deng R, Su X, Hao S, et al. High thermoelectric performance in $\\mathrm{Bi}_{0.46}\\mathrm{Sb}_{1.54}\\mathrm{Te}_3$ nanostructured with ZnTe. *Energy & Environmental Science*, 2018, **11**: 1520–1535. https://doi.org/10.1039/c8ee00290h"
+  },
+  {
+    "num": 25,
+    "doi": "10.1021/acsnano.4c03926",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Jin K, Yang Z, Fu L, et al. All-inorganic halide perovskites boost high-ranged figure-of-merit in $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$ for thermoelectric cooling and low-grade heat recovery. *ACS Nano*, 2024, **18**: 13924–13938. https://doi.org/10.1021/acsnano.4c03926"
+  },
+  {
+    "num": 26,
+    "doi": "10.1021/acs.nanolett.4c01304",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Zhao W, Jin K, Xu P, et al. Bismuth telluride supported sub-1 nm polyoxometalate cluster for high-efficiency thermoelectric energy conversion. *Nano Letters*, 2024, **24**: 5361–5370. https://doi.org/10.1021/acs.nanolett.4c01304"
+  },
+  {
+    "num": 27,
+    "doi": "10.1002/aenm.202000757",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Yang G, Niu R, Sang L, et al. Ultra-high thermoelectric performance in bulk BiSbTe/amorphous boron composites with nano-defect architectures. *Advanced Energy Materials*, 2020, **10**: 2000757. https://doi.org/10.1002/aenm.202000757"
+  },
+  {
+    "num": 28,
+    "doi": "10.1002/adfm.202008851",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Yang G, Sang L, Yun F F, et al. Significant enhancement of thermoelectric figure of merit in BiSbTe-based composites by incorporating carbon microfiber. *Advanced Functional Materials*, 2021, **31**: 2008851. https://doi.org/10.1002/adfm.202008851"
+  },
+  {
+    "num": 29,
+    "doi": "10.1039/c7ee02677c",
+    "year": 2017,
+    "source": "v3_115",
+    "text": "Zheng G, Su X, Xie H, et al. High thermoelectric performance of p-BiSbTe compounds prepared by ultra-fast thermally induced reaction. *Energy & Environmental Science*, 2017, **10**: 2638–2652. https://doi.org/10.1039/c7ee02677c"
+  },
+  {
+    "num": 30,
+    "doi": "10.1016/j.scriptamat.2022.114801",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Guo F, Sun Y, Qin H, et al. BiSbTe alloy with high thermoelectric and mechanical performance for power generation. *Scripta Materialia*, 2022, **218**: 114801. https://doi.org/10.1016/j.scriptamat.2022.114801"
+  },
+  {
+    "num": 31,
+    "doi": "10.1038/s41467-025-62611-2",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Zhou M, Su H, Pei J, et al. Ultrahigh thermoelectricity obtained in classical BiSbTe alloy processed under super-gravity. *Nature Communications*, 2025, **16**: 7645. https://doi.org/10.1038/s41467-025-62611-2"
+  },
+  {
+    "num": 32,
+    "doi": "10.1038/s41560-017-0071-2",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Kim F, Kwon B, Eom Y, et al. 3D printing of shape-conformable thermoelectric materials using all-inorganic $\\mathrm{Bi}_2\\mathrm{Te}_3$-based inks. *Nature Energy*, 2018, **3**: 301–309. https://doi.org/10.1038/s41560-017-0071-2"
+  },
+  {
+    "num": 33,
+    "doi": "10.1039/c9ee02044f",
+    "year": 2019,
+    "source": "v3_115",
+    "text": "Qiu J, Yan Y, Luo T, et al. 3D printing of highly textured bulk thermoelectric materials: mechanically robust BiSbTe alloys with superior performance. *Energy & Environmental Science*, 2019, **12**: 3106–3117. https://doi.org/10.1039/c9ee02044f"
+  },
+  {
+    "num": 34,
+    "doi": "10.1021/acsami.6c14017",
+    "year": 2026,
+    "source": "v3_115",
+    "text": "Pindel M, Parashchuk T, Ledwiński P, et al. Comparative PECS and LPBF processing of $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$: microstructure, texture, and thermoelectric performance. *ACS Applied Materials & Interfaces*, 2026, **18**: 60680–60693. https://doi.org/10.1021/acsami.6c14017"
+  },
+  {
+    "num": 35,
+    "doi": "10.1039/c4ee01320d",
+    "year": 2015,
+    "source": "v3_115",
+    "text": "Borup K A, de Boor J, Wang H, et al. Measuring thermoelectric transport properties of materials. *Energy & Environmental Science*, 2015, **8**: 423–435. https://doi.org/10.1039/c4ee01320d"
+  },
+  {
+    "num": 36,
+    "doi": "10.1063/1.4905250",
+    "year": 2015,
+    "source": "v3_115",
+    "text": "Alleno E, Bérardan D, Byl C, et al. Invited article: A round robin test of the uncertainty on the measurement of the thermoelectric dimensionless figure of merit of $\\mathrm{Co}_{0.97}\\mathrm{Ni}_{0.03}\\mathrm{Sb}_3$. *Review of Scientific Instruments*, 2015, **86**: 011301. https://doi.org/10.1063/1.4905250"
+  },
+  {
+    "num": 37,
+    "doi": "10.1007/s11664-012-2396-8",
+    "year": 2013,
+    "source": "v3_115",
+    "text": "Wang H, Porter W D, Böttner H, et al. Transport properties of bulk thermoelectrics—an international round-robin study, Part I & Part II. *Journal of Electronic Materials*, 2013, **42**: 654–664 (https://doi.org/10.1007/s11664-012-2396-8) & 1073–1084 (https://doi.org/10.1007/s11664-013-2516-0)."
+  },
+  {
+    "num": 38,
+    "doi": "10.1126/sciadv.aar5606",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Deng R, Su X, Zheng Z, et al. Thermal conductivity in $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_{3+x}$ and the role of dense dislocation arrays at grain boundaries. *Science Advances*, 2018, **4**: eaar5606. https://doi.org/10.1126/sciadv.aar5606"
+  },
+  {
+    "num": 39,
+    "doi": "10.1038/s41467-025-66578-y",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Candolfi C, Wiendlocha B, Ohorodniichuk V, et al. Hidden in plain heat: anomalous Lorenz number in the thermoelectric alloy $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$. *Nature Communications*, 2025, **16**: 11528. https://doi.org/10.1038/s41467-025-66578-y"
+  },
+  {
+    "num": 40,
+    "doi": "10.1038/s41467-025-60465-2",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Li Z, Deng T, Qiu P, et al. Plasticity of $\\mathrm{Bi}_2\\mathrm{Te}_3$-family thermoelectric crystals. *Nature Communications*, 2025, **16**: 5190. https://doi.org/10.1038/s41467-025-60465-2"
+  },
+  {
+    "num": 41,
+    "doi": "10.1016/j.actamat.2017.06.036",
+    "year": 2017,
+    "source": "v3_115",
+    "text": "Kim Y M, Lydia R, Kim J H, et al. Enhancement of thermoelectric properties in liquid-phase sintered Te-excess bismuth antimony tellurides prepared by hot-press sintering. *Acta Materialia*, 2017, **135**: 297–303. https://doi.org/10.1016/j.actamat.2017.06.036"
+  },
+  {
+    "num": 42,
+    "doi": "10.1016/j.cej.2021.130670",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Qin H, Zhang Y, Cai S, et al. Critical role of tellurium self-compensation in enhancing the thermoelectric performance of p-type $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$ alloy. *Chemical Engineering Journal*, 2021, **425**: 130670. https://doi.org/10.1016/j.cej.2021.130670"
+  },
+  {
+    "num": 43,
+    "doi": "10.1016/j.actamat.2021.117058",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Fu L, Lee K H, Kim S-I, et al. Hidden role of intrinsic Sb-rich nano-precipitates for high-performance $\\mathrm{Bi}_{2-x}\\mathrm{Sb}_x\\mathrm{Te}_3$ thermoelectric alloys. *Acta Materialia*, 2021, **215**: 117058. https://doi.org/10.1016/j.actamat.2021.117058"
+  },
+  {
+    "num": 44,
+    "doi": "10.1126/sciadv.adn9959",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Cheng R, Ge H, Huang S, et al. Unraveling electronic origins for boosting thermoelectric performance of p-type $(\\mathrm{Bi,Sb})_2\\mathrm{Te}_3$. *Science Advances*, 2024, **10**: eadn9959. https://doi.org/10.1126/sciadv.adn9959"
+  },
+  {
+    "num": 45,
+    "doi": "10.1002/adma.202001537",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Snyder G J, Snyder A H, Wood M, et al. Weighted mobility. *Advanced Materials*, 2020, **32**: e2001537. https://doi.org/10.1002/adma.202001537"
+  },
+  {
+    "num": 46,
+    "doi": "10.1002/adfm.202315591",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Pang K, Miao L, Zhang Q, et al. Gradient nanotwins and enhanced weighted mobility synergistically upgrade $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ thermoelectric and mechanical performance. *Advanced Functional Materials*, 2024, **34**: 2315591. https://doi.org/10.1002/adfm.202315591"
+  },
+  {
+    "num": 47,
+    "doi": "10.1063/1.4908244",
+    "year": 2015,
+    "source": "v3_115",
+    "text": "Kim H-S, Gibbs Z M, Tang Y, et al. Characterization of Lorenz number with Seebeck coefficient measurement. *APL Materials*, 2015, **3**: 041506. https://doi.org/10.1063/1.4908244"
+  },
+  {
+    "num": 48,
+    "doi": "10.3390/ma17235751",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Ma S, Li J, Du D, et al. Modulation of $\\mathrm{Bi}_x\\mathrm{Sb}_{2-x}\\mathrm{Te}_3$ alloy application temperature via optimizing material composition. *Materials*, 2024, **17**: 5751. https://doi.org/10.3390/ma17235751"
+  },
+  {
+    "num": 49,
+    "doi": "10.1002/inf2.12663",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Wang X, Chen Z, Zhang S, et al. Enhanced cryogenic thermoelectric cooling of $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ by carrier optimization. *InfoMat*, 2025, **7**: e12663. https://doi.org/10.1002/inf2.12663"
+  },
+  {
+    "num": 50,
+    "doi": "10.7498/aps.74.20250150",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Zhong W L, Li J J, Liu K K, et al. Low-temperature thermoelectric properties of p-type $\\mathrm{Bi}_x\\mathrm{Sb}_{2-x}\\mathrm{Te}_{3-y}\\mathrm{Se}_y$-based materials. *Acta Physica Sinica*, 2025, **74**(10): 107103 (in Chinese). https://doi.org/10.7498/aps.74.20250150"
+  },
+  {
+    "num": 51,
+    "doi": "10.7498/aps.75.20251368",
+    "year": 2026,
+    "source": "v3_115",
+    "text": "Qin Y H, Li J J, Fan J H, et al. Fabrication and thermoelectric properties of highly textured p-type $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ via melt spinning and spark plasma sintering. *Acta Physica Sinica*, 2026, **75**(4): 040802 (in Chinese). https://doi.org/10.7498/aps.75.20251368"
+  },
+  {
+    "num": 52,
+    "doi": "10.1016/j.isci.2020.101340",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Nozariasbmarz A, Poudel B, Li W, et al. Bismuth telluride thermoelectrics with 8% module efficiency for waste heat recovery application. *iScience*, 2020, **23**: 101340. https://doi.org/10.1016/j.isci.2020.101340"
+  },
+  {
+    "num": 53,
+    "doi": "10.1021/acsami.2c16646",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Liu D, Zhu B, Feng J, et al. High thermoelectric performance of p-type $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_{3+x}$ synthesized by plasma-assisted ball milling. *ACS Applied Materials & Interfaces*, 2022, **14**: 54044–54050. https://doi.org/10.1021/acsami.2c16646"
+  },
+  {
+    "num": 54,
+    "doi": "10.1021/acsami.5c01688",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Cao W, Lyu J, Wang Z, et al. Thermoelectric performance and stability of industrially zone-melted p-type BiSbTe alloys with high Te doping. *ACS Applied Materials & Interfaces*, 2025, **17**: 14301–14311. https://doi.org/10.1021/acsami.5c01688"
+  },
+  {
+    "num": 55,
+    "doi": "10.1039/d4ee00866a",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Tanvir A N M, Bappy M O, Zeng M, et al. High-performance thermoelectric composites via scalable and low-cost ink processing. *Energy & Environmental Science*, 2024, **17**: 4560–4568. https://doi.org/10.1039/d4ee00866a"
+  },
+  {
+    "num": 56,
+    "doi": "10.1016/j.jmat.2020.04.001",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Witting I T, Grovogui J A, Dravid V P, et al. Thermoelectric transport enhancement of Te-rich bismuth antimony telluride ($\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_{3+x}$) through controlled porosity. *Journal of Materiomics*, 2020, **6**: 532–544. https://doi.org/10.1016/j.jmat.2020.04.001"
+  },
+  {
+    "num": 57,
+    "doi": "10.1002/advs.202200432",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Qin H, Qu W, Zhang Y, et al. Nanotwins strengthening high thermoelectric performance bismuth antimony telluride. *Advanced Science*, 2022, **9**: e2200432. https://doi.org/10.1002/advs.202200432"
+  },
+  {
+    "num": 58,
+    "doi": "10.20517/energymater.2025.48",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Xie Y-K, Ramki S, Hsu H-P, et al. High-performance Bi-Sb-Te thermoelectric materials synthesized via melt spinning and spark plasma sintering for energy harvesting applications. *Energy Materials*, 2025, **5**: 500127. https://doi.org/10.20517/energymater.2025.48"
+  },
+  {
+    "num": 59,
+    "doi": "10.1016/j.mtphys.2019.100130",
+    "year": 2019,
+    "source": "v3_115",
+    "text": "Muzaffar M U, Zhu B, Yang Q, et al. Suppressing bipolar effect to broadening the optimum range of thermoelectric performance for p-type bismuth telluride-based alloys via calcium doping. *Materials Today Physics*, 2019, **9**: 100130. https://doi.org/10.1016/j.mtphys.2019.100130"
+  },
+  {
+    "num": 60,
+    "doi": "10.1016/j.mtphys.2018.07.002",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Qin H, Liu Y, Zhang Z, et al. Improved thermoelectric performance of p-type $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ through Mn doping at elevated temperature. *Materials Today Physics*, 2018, **6**: 31–37. https://doi.org/10.1016/j.mtphys.2018.07.002"
+  },
+  {
+    "num": 61,
+    "doi": "10.1002/adfm.78551",
+    "year": 2026,
+    "source": "v3_115",
+    "text": "Thiem M, Li Z, Heo M, et al. Amphoteric Cu-doping leading to high thermoelectric performance in p-type bismuth antimony telluride. *Advanced Functional Materials*, 2026, e78551. https://doi.org/10.1002/adfm.78551"
+  },
+  {
+    "num": 62,
+    "doi": "10.1021/acsami.1c23736",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Lee C-H, Dharmaiah P, Kim D H, et al. Synergistic optimization of the thermoelectric and mechanical properties of large-size homogeneous $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ bulk samples via carrier engineering for efficient energy harvesting. *ACS Applied Materials & Interfaces*, 2022, **14**: 10394–10406. https://doi.org/10.1021/acsami.1c23736"
+  },
+  {
+    "num": 63,
+    "doi": "10.1021/acsami.4c12307",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Qu X, Chen X, Tian Y, et al. Synergistic suppression of bipolar effect and lattice thermal conductivity leading to high average figure of merit in $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$ materials through alloying with $\\mathrm{AgSbTe}_2$. *ACS Applied Materials & Interfaces*, 2024, **16**: 62347–62357. https://doi.org/10.1021/acsami.4c12307"
+  },
+  {
+    "num": 64,
+    "doi": "10.1021/acsaem.1c00388",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Shi F, Wang H, Zhang Q, et al. Improved thermoelectric properties of BiSbTe–$\\mathrm{AgBiSe}_2$ alloys by suppressing bipolar excitation. *ACS Applied Energy Materials*, 2021, **4**: 2944–2950. https://doi.org/10.1021/acsaem.1c00388"
+  },
+  {
+    "num": 65,
+    "doi": "10.1016/j.mtener.2024.101717",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Zhu B, Xie W, Huang R, et al. High thermoelectric performance in Ag-doped $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ nanocomposites synthesized via low-temperature liquid phase sintering. *Materials Today Energy*, 2024, **46**: 101717. https://doi.org/10.1016/j.mtener.2024.101717"
+  },
+  {
+    "num": 66,
+    "doi": "10.1021/acsami.0c02408",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Wei Z, Wang C, Zhang J, et al. Precise regulation of carrier concentration in thermoelectric BiSbTe alloys via magnetic doping. *ACS Applied Materials & Interfaces*, 2020, **12**: 20653–20663. https://doi.org/10.1021/acsami.0c02408"
+  },
+  {
+    "num": 67,
+    "doi": "10.1002/adfm.202518429",
+    "year": 2026,
+    "source": "v3_115",
+    "text": "Li S, Ma D, Zhang Y, et al. Realizing high performance in commercial $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ thermoelectric material via balancing the magnetic doping and interface engineering. *Advanced Functional Materials*, 2026, **36**: e18429. https://doi.org/10.1002/adfm.202518429"
+  },
+  {
+    "num": 68,
+    "doi": "10.1021/acsami.7b18451",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Shin W H, Roh J W, Ryu B, et al. Enhancing thermoelectric performances of bismuth antimony telluride via synergistic combination of multiscale structuring and band alignment by $\\mathrm{FeTe}_2$ incorporation. *ACS Applied Materials & Interfaces*, 2018, **10**: 3689–3698. https://doi.org/10.1021/acsami.7b18451"
+  },
+  {
+    "num": 69,
+    "doi": "10.1039/c8ta08238c",
+    "year": 2018,
+    "source": "v3_115",
+    "text": "Pakdel A, Guo Q, Nicolosi V, et al. Enhanced thermoelectric performance of Bi–Sb–Te/$\\mathrm{Sb}_2\\mathrm{O}_3$ nanocomposites by energy filtering effect. *Journal of Materials Chemistry A*, 2018, **6**: 21341–21349. https://doi.org/10.1039/c8ta08238c"
+  },
+  {
+    "num": 70,
+    "doi": "10.3390/app11030910",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Kim H-S, Kim T-W, An J, et al. Segregation of $\\mathrm{NiTe}_2$ and $\\mathrm{NbTe}_2$ in p-type thermoelectric $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ alloys for carrier energy filtering effect by melt spinning. *Applied Sciences*, 2021, **11**: 910. https://doi.org/10.3390/app11030910"
+  },
+  {
+    "num": 71,
+    "doi": "10.3390/ma14247567",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Kim D H, Kim T-W, Lee S W, et al. Investigation of phase segregation in p-type $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ thermoelectric alloys by in situ melt spinning to determine possible carrier filtering effect. *Materials*, 2021, **14**: 7567. https://doi.org/10.3390/ma14247567"
+  },
+  {
+    "num": 72,
+    "doi": "10.1002/adfm.202200307",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Wang X, Cheng J, Yin L, et al. Organic/inorganic hybrid design as a route for promoting the $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ for high-performance thermoelectric power generation. *Advanced Functional Materials*, 2022, **32**: 2200307. https://doi.org/10.1002/adfm.202200307"
+  },
+  {
+    "num": 73,
+    "doi": "10.1039/d4ee04930f",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Mansoor A, Jabar B, Shah S S A, et al. Introducing atomistic dynamics at van der Waals surfaces for enhancing the thermoelectric performance of layered $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$. *Energy & Environmental Science*, 2025, **18**: 2485–2498. https://doi.org/10.1039/d4ee04930f"
+  },
+  {
+    "num": 74,
+    "doi": "10.1002/advs.202105709",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Bai F, Yu H, Peng Y-K, et al. Electronic topological transition as a route to improve thermoelectric performance in $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$. *Advanced Science*, 2022, **9**: e2105709. https://doi.org/10.1002/advs.202105709"
+  },
+  {
+    "num": 75,
+    "doi": "10.1002/smsc.202400284",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Zhuang H-L, Yu J, Li J-F. Nanocomposite strategy toward enhanced thermoelectric performance in bismuth telluride. *Small Science*, 2025, **5**: 2400284. https://doi.org/10.1002/smsc.202400284"
+  },
+  {
+    "num": 76,
+    "doi": "10.1088/0957-4484/23/41/415604",
+    "year": 2012,
+    "source": "v3_115",
+    "text": "Nguyen P-K, Lee K H, Moon J, et al. Spark erosion: a high production rate method for producing $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ nanoparticles with enhanced thermoelectric performance. *Nanotechnology*, 2012, **23**: 415604. https://doi.org/10.1088/0957-4484/23/41/415604"
+  },
+  {
+    "num": 77,
+    "doi": "10.1039/c0ee00012d",
+    "year": 2010,
+    "source": "v3_115",
+    "text": "Shen J-J, Zhu T-J, Zhao X-B, et al. Recrystallization induced in situ nanostructures in bulk bismuth antimony tellurides: a simple top down route and improved thermoelectric properties. *Energy & Environmental Science*, 2010, **3**: 1519–1523. https://doi.org/10.1039/c0ee00012d"
+  },
+  {
+    "num": 78,
+    "doi": "10.1007/s11664-011-1549-5",
+    "year": 2011,
+    "source": "v3_115",
+    "text": "Shen J J, Zhang S N, Yang S H, et al. Improved thermoelectric performance of p-type bismuth antimony telluride bulk alloys prepared by hot forging. *Journal of Electronic Materials*, 2011, **40**: 1095–1099. https://doi.org/10.1007/s11664-011-1549-5"
+  },
+  {
+    "num": 79,
+    "doi": "10.1007/s10853-022-07532-x",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Dharmaiah P, Kim D-H, Kwon J-G, et al. Optimization of mixed grain size structure for enhancement of thermoelectric figure of merit in p-type BiSbTe-based alloys. *Journal of Materials Science*, 2022, **57**: 18131–18141. https://doi.org/10.1007/s10853-022-07532-x"
+  },
+  {
+    "num": 80,
+    "doi": "10.1007/s11664-012-2284-2",
+    "year": 2013,
+    "source": "v3_115",
+    "text": "Keshavarz M K, Vasilevskiy D, Masut R A, et al. p-Type bismuth telluride-based composite thermoelectric materials produced by mechanical alloying and hot extrusion. *Journal of Electronic Materials*, 2013, **42**: 1429–1435. https://doi.org/10.1007/s11664-012-2284-2"
+  },
+  {
+    "num": 81,
+    "doi": "10.1016/j.nanoen.2017.05.031",
+    "year": 2017,
+    "source": "v3_115",
+    "text": "Yu Y, He D-S, Zhang S, et al. Simultaneous optimization of electrical and thermal transport properties of $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ thermoelectric alloy by twin boundary engineering. *Nano Energy*, 2017, **37**: 203–213. https://doi.org/10.1016/j.nanoen.2017.05.031"
+  },
+  {
+    "num": 82,
+    "doi": "10.1016/j.nanoen.2018.10.069",
+    "year": 2019,
+    "source": "v3_115",
+    "text": "Kim K T, Min T S, Kim S D, et al. Strain-mediated point defects in thermoelectric p-type bismuth telluride polycrystalline. *Nano Energy*, 2019, **55**: 486–493. https://doi.org/10.1016/j.nanoen.2018.10.069"
+  },
+  {
+    "num": 83,
+    "doi": "10.1002/adfm.202009681",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Zhuang H-L, Pei J, Cai B, et al. Thermoelectric performance enhancement in BiSbTe alloy by microstructure modulation via cyclic spark plasma sintering with liquid phase. *Advanced Functional Materials*, 2021, **31**: 2009681. https://doi.org/10.1002/adfm.202009681"
+  },
+  {
+    "num": 84,
+    "doi": "10.1002/advs.202400870",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Tan X Y, Dong J, Liu J, et al. Synergistic combination of $\\mathrm{Sb}_2\\mathrm{Si}_2\\mathrm{Te}_6$ additives for enhanced average ZT and single-leg device efficiency of $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$-based composites. *Advanced Science*, 2024, **11**: 2400870. https://doi.org/10.1002/advs.202400870"
+  },
+  {
+    "num": 85,
+    "doi": "10.1038/s41467-025-64749-5",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Liu S, Liu W-D, Lyu W, et al. Alignment of edge dislocations – the reason lying behind composition inhomogeneity induced low thermal conductivity. *Nature Communications*, 2025, **16**: 9775. https://doi.org/10.1038/s41467-025-64749-5"
+  },
+  {
+    "num": 86,
+    "doi": "10.1063/5.0235499",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Fortulan R L V, Li S, Reece M J, et al. Enhanced thermoelectric performance of p-type BiSbTe through incorporation of magnetic CrSb. *Applied Physics Letters*, 2024, **125**: 203903. https://doi.org/10.1063/5.0235499"
+  },
+  {
+    "num": 87,
+    "doi": "10.1021/acsaem.5c00443",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Zhu J, Miao P, Li R, et al. Engineering the thermoelectric and magnetocaloric performance of $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$–$\\mathrm{Cr}_5\\mathrm{Te}_6$ composites. *ACS Applied Energy Materials*, 2025, **8**: 4759–4766. https://doi.org/10.1021/acsaem.5c00443"
+  },
+  {
+    "num": 88,
+    "doi": "10.1021/acsami.2c17532",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Tong Y, Huang W, Tan X, et al. Enhanced thermoelectric properties of p-type $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$-$\\mathrm{Cu}_8\\mathrm{GeSe}_6$ composite materials. *ACS Applied Materials & Interfaces*, 2022, **14**: 55780–55786. https://doi.org/10.1021/acsami.2c17532"
+  },
+  {
+    "num": 89,
+    "doi": "10.20517/energymater.2025.22",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Kumar A, Thoravat S, Yun J H, et al. Improved thermoelectric performance by grain connectivity in bismuth antimony telluride composite with metallic high-entropy alloy nanoparticles. *Energy Materials*, 2025, **5**: 500109. https://doi.org/10.20517/energymater.2025.22"
+  },
+  {
+    "num": 90,
+    "doi": "10.1002/adfm.201300146",
+    "year": 2013,
+    "source": "v3_115",
+    "text": "Li J, Tan Q, Li J-F, et al. BiSbTe-based nanocomposites with high ZT: the effect of SiC nanodispersion on thermoelectric properties. *Advanced Functional Materials*, 2013, **23**: 4317–4323. https://doi.org/10.1002/adfm.201300146"
+  },
+  {
+    "num": 91,
+    "doi": "10.1039/d2ta09850d",
+    "year": 2023,
+    "source": "v3_115",
+    "text": "Zhu B, Luo Y, Wu H, et al. Enhanced thermoelectric performance in $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$/SiC composites prepared by low-temperature liquid phase sintering. *Journal of Materials Chemistry A*, 2023, **11**: 8912–8921. https://doi.org/10.1039/d2ta09850d"
+  },
+  {
+    "num": 92,
+    "doi": "10.1021/acsaem.5c03890",
+    "year": 2026,
+    "source": "v3_115",
+    "text": "Park J, Ye S W, Kim J R, et al. Enhancing thermoelectric properties of $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$ by embedding $\\mathrm{SiO}_2$ nanoparticles. *ACS Applied Energy Materials*, 2026, **9**: 2288–2295. https://doi.org/10.1021/acsaem.5c03890"
+  },
+  {
+    "num": 93,
+    "doi": "10.1016/j.mtphys.2025.101697",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Ding Y, Chen L, Zhang Q, et al. Composite perovskite-type $\\mathrm{ZnSnO}_3$ improves the figure of merit and module efficiency of $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$ thermoelectrics. *Materials Today Physics*, 2025, **52**: 101697. https://doi.org/10.1016/j.mtphys.2025.101697"
+  },
+  {
+    "num": 94,
+    "doi": "10.1021/acsami.2c10424",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Cheng Y, Yang J, Luo Y, et al. Enhancement of thermoelectric performance in $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ particulate composites including ferroelectric $\\mathrm{BaTiO}_3$ nanodots. *ACS Applied Materials & Interfaces*, 2022, **14**: 37204–37212. https://doi.org/10.1021/acsami.2c10424"
+  },
+  {
+    "num": 95,
+    "doi": "10.1021/acsami.3c17859",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Li S, Wang L, Ma D, et al. Construct amorphous polymer interface to enhance the thermoelectric performance of commercial $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ materials. *ACS Applied Materials & Interfaces*, 2024, **16**: 3586–3592. https://doi.org/10.1021/acsami.3c17859"
+  },
+  {
+    "num": 96,
+    "doi": "10.26599/nr.2026.94909109",
+    "year": 2026,
+    "source": "v3_115",
+    "text": "Ma T, Xu P, Yang H, et al. Amorphous framework doping of $\\mathrm{Bi}_{0.4}\\mathrm{Sb}_{1.6}\\mathrm{Te}_3$ thermoelectrics via Prussian blue-derived phases. *Nano Research*, 2026, **20**: 94909109. https://doi.org/10.26599/nr.2026.94909109"
+  },
+  {
+    "num": 97,
+    "doi": "10.1016/j.jmst.2024.12.086",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Zhu H, Deng Z, Qu Y, et al. Strong texture in nanostructured bulk $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$ leads to superior thermoelectric and mechanical performance. *Journal of Materials Science & Technology*, 2025, **232**: 267–275. https://doi.org/10.1016/j.jmst.2024.12.086"
+  },
+  {
+    "num": 98,
+    "doi": "10.1016/j.actamat.2025.121064",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Zhang Q, Pan Q, Wang M, et al. Commercially scalable $(\\mathrm{Bi,Sb})_2\\mathrm{Te}_3$ thermoelectrics via interfacial defects evolution for advanced power generators. *Acta Materialia*, 2025, **292**: 121064. https://doi.org/10.1016/j.actamat.2025.121064"
+  },
+  {
+    "num": 99,
+    "doi": "10.1002/aenm.201401391",
+    "year": 2015,
+    "source": "v3_115",
+    "text": "Zheng Y, Zhang Q, Su X, et al. Mechanically robust BiSbTe alloys with superior thermoelectric performance: a case study of stable hierarchical nanostructured thermoelectric materials. *Advanced Energy Materials*, 2015, **5**: 1401391. https://doi.org/10.1002/aenm.201401391"
+  },
+  {
+    "num": 100,
+    "doi": "10.1002/aenm.201600595",
+    "year": 2016,
+    "source": "v3_115",
+    "text": "Zheng G, Su X, Li X, et al. Toward high-thermoelectric-performance large-size nanostructured BiSbTe alloys via optimization of sintering-temperature distribution. *Advanced Energy Materials*, 2016, **6**: 1600595. https://doi.org/10.1002/aenm.201600595"
+  },
+  {
+    "num": 101,
+    "doi": "10.1016/j.nanoen.2020.105638",
+    "year": 2021,
+    "source": "v3_115",
+    "text": "Yang S E, Kim F, Ejaz F, et al. Composition-segmented BiSbTe thermoelectric generator fabricated by multimaterial 3D printing. *Nano Energy*, 2021, **81**: 105638. https://doi.org/10.1016/j.nanoen.2020.105638"
+  },
+  {
+    "num": 102,
+    "doi": "10.1039/d4ta03062a",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Song K, Xu G, Tanvir A N M, et al. Machine learning-assisted 3D printing of thermoelectric materials of ultrahigh performances at room temperature. *Journal of Materials Chemistry A*, 2024, **12**: 21243–21251. https://doi.org/10.1039/d4ta03062a"
+  },
+  {
+    "num": 103,
+    "doi": "10.15541/jim20180248",
+    "year": 2019,
+    "source": "v3_115",
+    "text": "Hu X K, Zhang S M, Zhao F, et al. Thermoelectric device: contact interface and interface materials. *Journal of Inorganic Materials*, 2019, **34**(3): 269–278 (in Chinese). https://doi.org/10.15541/jim20180248"
+  },
+  {
+    "num": 104,
+    "doi": "10.1063/1.5117183",
+    "year": 2019,
+    "source": "v3_115",
+    "text": "Vikhor L M, Anatychuk L I, Gorskyi P V. Electrical resistance of metal contact to $\\mathrm{Bi}_2\\mathrm{Te}_3$ based thermoelectric legs. *Journal of Applied Physics*, 2019, **126**: 164503. https://doi.org/10.1063/1.5117183"
+  },
+  {
+    "num": 105,
+    "doi": "10.1016/j.matchemphys.2022.126813",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Nguyen Y N, Son I. Diffusion bonding at the interface of $\\mathrm{Bi}_2\\mathrm{Te}_3$ thermoelectric modules. *Materials Chemistry and Physics*, 2022, **292**: 126813. https://doi.org/10.1016/j.matchemphys.2022.126813"
+  },
+  {
+    "num": 106,
+    "doi": "10.1007/s40843-023-2696-1",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Liu M, Li W, Pei Y. Screening metal diffusion barriers for thermoelectric $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$. *Science China Materials*, 2024, **67**: 289–294. https://doi.org/10.1007/s40843-023-2696-1"
+  },
+  {
+    "num": 107,
+    "doi": "10.1016/j.jallcom.2022.167537",
+    "year": 2023,
+    "source": "v3_115",
+    "text": "Park S H, Kim Y, Jang H, et al. Fe–Ni–Cr diffusion barrier for high-temperature operation of $\\mathrm{Bi}_2\\mathrm{Te}_3$. *Journal of Alloys and Compounds*, 2023, **932**: 167537. https://doi.org/10.1016/j.jallcom.2022.167537"
+  },
+  {
+    "num": 108,
+    "doi": "10.1016/j.jallcom.2025.182056",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Shui J, Fan X, Hu X, et al. A promising Co–P/Ni–P multi-layer barrier layer for $\\mathrm{Bi}_2\\mathrm{Te}_3$ based thermoelectric device. *Journal of Alloys and Compounds*, 2025, **1037**: 182056. https://doi.org/10.1016/j.jallcom.2025.182056"
+  },
+  {
+    "num": 109,
+    "doi": "10.1016/j.jallcom.2024.175101",
+    "year": 2024,
+    "source": "v3_115",
+    "text": "Liu Z, Shen L, Yan J, et al. Understanding interfacial compounds induced by Ag diffusion on improving interface electrical contact resistivity between the Cu electrode and $\\mathrm{Bi}_2\\mathrm{Te}_3$ thin film. *Journal of Alloys and Compounds*, 2024, **1001**: 175101. https://doi.org/10.1016/j.jallcom.2024.175101"
+  },
+  {
+    "num": 110,
+    "doi": "10.1002/adma.202503580",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Miao L, Zhang Q, Yuan M, et al. Thermo-electric-mechanical coupling selects barrier layer for advanced bismuth telluride thermoelectric generator. *Advanced Materials*, 2025, **37**: 2503580. https://doi.org/10.1002/adma.202503580"
+  },
+  {
+    "num": 111,
+    "doi": "10.1002/adma.75713",
+    "year": 2026,
+    "source": "v3_115",
+    "text": "Chen J, Yu Z, Zhu J, et al. Ultra-stable phosphide barrier layer for thermoelectric bismuth telluride. *Advanced Materials*, 2026, **38**: e75713. https://doi.org/10.1002/adma.75713"
+  },
+  {
+    "num": 112,
+    "doi": "10.1016/j.nanoen.2022.107147",
+    "year": 2022,
+    "source": "v3_115",
+    "text": "Cao J, Tan X Y, Jia N, et al. Designing good compatibility factor in segmented $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$–GeTe thermoelectrics for high power conversion efficiency. *Nano Energy*, 2022, **96**: 107147. https://doi.org/10.1016/j.nanoen.2022.107147"
+  },
+  {
+    "num": 113,
+    "doi": "10.1002/aenm.202001924",
+    "year": 2020,
+    "source": "v3_115",
+    "text": "Li W, Poudel B, Nozariasbmarz A, et al. Bismuth telluride/half-Heusler segmented thermoelectric unicouple modules provide 12% conversion efficiency. *Advanced Energy Materials*, 2020, **10**: 2001924. https://doi.org/10.1002/aenm.202001924"
+  },
+  {
+    "num": 114,
+    "doi": "10.1007/s40243-024-00293-4",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Bhatt R, Kumar R, Bhatt P, et al. Strategic control of excess tellurium to achieve high figure-of-merit in Te-rich $\\mathrm{Bi}_{0.5}\\mathrm{Sb}_{1.5}\\mathrm{Te}_3$. *Materials for Renewable and Sustainable Energy*, 2025, **14**: 19. https://doi.org/10.1007/s40243-024-00293-4"
+  },
+  {
+    "num": 115,
+    "doi": "10.1080/27660400.2025.2586299",
+    "year": 2025,
+    "source": "v3_115",
+    "text": "Kumari N, Chung J, Oh S, et al. Reference compositions for bismuth telluride thermoelectric materials for low-temperature power generation. *Science and Technology of Advanced Materials: Methods*, 2025, **5**: 2586299. https://doi.org/10.1080/27660400.2025.2586299"
+  },
+  {
+    "num": 116,
+    "doi": "10.3390/en13174524",
+    "year": 2020,
+    "source": "inner53_missing",
+    "text": "Nozariasbmarz A, Vashaee D. Effect of Microwave Processing and Glass Inclusions on Thermoelectric Properties of P-Type Bismuth Antimony Telluride Alloys for Wearable Applications. *Energies*, 2020, **13**: 4524. https://doi.org/10.3390/en13174524"
+  },
+  {
+    "num": 117,
+    "doi": "10.1007/s11664-012-1913-0",
+    "year": 2012,
+    "source": "inner53_missing",
+    "text": "Lee K H, Kim H S, Kim S I, et al.. Enhancement of Thermoelectric Figure of Merit for Bi0.5Sb1.5Te3 by Metal Nanoparticle Decoration. *Journal of Electronic Materials*, 2012, **41**: 1165-1169. https://doi.org/10.1007/s11664-012-1913-0"
+  },
+  {
+    "num": 118,
+    "doi": "10.1007/s11664-026-12788-z",
+    "year": 2026,
+    "source": "inner53_missing",
+    "text": "Boyraz C, Maras T, Ballikaya S. Impact of Heavy, Large-Radius Metal Doping on the Performance of BiSbTe Compounds. *Journal of Electronic Materials*, 2026, **55**: 4088-4098. https://doi.org/10.1007/s11664-026-12788-z"
+  },
+  {
+    "num": 119,
+    "doi": "10.1007/s10854-025-16016-y",
+    "year": 2025,
+    "source": "inner53_missing",
+    "text": "Linghu M, Zhao D, Ji Y, et al.. Microstructure and thermoelectric performance of Bi0.5Sb1.5Te3 rapidly prepared via solid-state reaction. *Journal of Materials Science: Materials in Electronics*, 2025, **36**: 1930. https://doi.org/10.1007/s10854-025-16016-y"
+  },
+  {
+    "num": 120,
+    "doi": "10.1016/j.matchemphys.2020.124116",
+    "year": 2021,
+    "source": "inner53_missing",
+    "text": "Femi O E, Elangovan H, Mukherjee S, et al.. Thermoelectric properties of BiSbTe-type alloys prepared by chill-casting and cryo-milling. *Materials Chemistry and Physics*, 2021, **260**: 124116. https://doi.org/10.1016/j.matchemphys.2020.124116"
+  },
+  {
+    "num": 121,
+    "doi": "10.24425/amm.2021.136384",
+    "year": 2021,
+    "source": "inner53_missing",
+    "text": "Sharief P, Madavali B, Sohn Y, et al.. Reduction of Thermal Conductivity Through Complex Microstructure by Dispersion of Carbon Nanofiber in p-Type Bi0.5Sb1.5Te3 Alloys. *Archives of Metallurgy and Materials*, 2021: 803-808. https://doi.org/10.24425/amm.2021.136384"
+  },
+  {
+    "num": 122,
+    "doi": "10.1002/advs.74899",
+    "year": 2026,
+    "source": "v4_inner_new",
+    "text": "Xin J, Wang B, Xu C, et al.. Manipulating Atomic Disorder and Mesoscale Architectures for High‐Efficiency Thermoelectric Modules. *Advanced Science*, 2026, **13**: e74899. https://doi.org/10.1002/advs.74899"
+  },
+  {
+    "num": 123,
+    "doi": "10.1002/advs.75529",
+    "year": 2026,
+    "source": "v4_inner_new",
+    "text": "Li R, Yang M, Ma H, et al.. Coupled Vacancy and Phonon‐Scattering Engineering Drive Defect Evolution Toward Multifunctional High‐Performance Bi 2 Te 3 Thermoelectrics. *Advanced Science*, 2026, **13**: e75529. https://doi.org/10.1002/advs.75529"
+  },
+  {
+    "num": 124,
+    "doi": "10.1002/advs.78266",
+    "year": 2026,
+    "source": "v4_inner_new",
+    "text": "Chen W, Shi X, Li M, et al.. Interfacial Reconstruction Enables Enhanced Thermoelectric Performance in Bismuth Telluride‐Based Alloys. *Advanced Science*, 2026: e78266. https://doi.org/10.1002/advs.78266"
+  },
+  {
+    "num": 125,
+    "doi": "10.1002/advs.202512417",
+    "year": 2025,
+    "source": "v4_inner_new",
+    "text": "Li R, Shi X, Zhu J, et al.. Cu 3 SbSe 3 ‐Alloying‐Induced High Thermoelectric Performance and Mechanical Robustness in Bi 2 Te 3 ‐Based Thermoelectric Materials. *Advanced Science*, 2025, **12**: e12417. https://doi.org/10.1002/advs.202512417"
+  },
+  {
+    "num": 126,
+    "doi": "10.1002/smll.74188",
+    "year": 2026,
+    "source": "v4_inner_new",
+    "text": "Thoravat S, Yun J H, Kumar A, et al.. Mechanically Robust Dicing‐Free Thermoelectric Module Fabrication Using Anion‐Cation co‐Doped Bismuth Tellurides. *Small*, 2026, **22**: e74188. https://doi.org/10.1002/smll.74188"
+  },
+  {
+    "num": 127,
+    "doi": "10.1002/advs.202302688",
+    "year": 2023,
+    "source": "v4_inner_new",
+    "text": "Zhang C, Lai Q, Wang W, et al.. Gibbs Adsorption and Zener Pinning Enable Mechanically Robust High‐Performance Bi 2 Te 3 ‐Based Thermoelectric Devices. *Advanced Science*, 2023, **10**: 2302688. https://doi.org/10.1002/advs.202302688"
+  },
+  {
+    "num": 128,
+    "doi": "10.1002/admt.202301722",
+    "year": 2024,
+    "source": "v4_inner_new",
+    "text": "Theja V C S, Karthikeyan V, Assi D S, et al.. 2D MXene Interface Engineered Bismuth Telluride Thermoelectric Module with Improved Efficiency for Waste Heat Recovery. *Advanced Materials Technologies*, 2024, **9**: 2301722. https://doi.org/10.1002/admt.202301722"
+  },
+  {
+    "num": 129,
+    "doi": "10.1002/smll.202511503",
+    "year": 2026,
+    "source": "v4_inner_new",
+    "text": "Giri K, Wang Y, Wu Y, et al.. Interface‐Engineered Bi 0.5 Sb 1.5 Te 3 /WSe 2 Heterostructures for Enhanced Thermoelectric Performance. *Small*, 2026, **22**: e11503. https://doi.org/10.1002/smll.202511503"
+  },
+  {
+    "num": 130,
+    "doi": "10.1016/j.jeurceramsoc.2026.118141",
+    "year": 2026,
+    "source": "v4_inner_new",
+    "text": "Başar Boz R, Sevik C, Turan S. Thermoelectric Performance Optimization of Bi0.5Sb1.5Te3 via Silicon Incorporation and Interface Engineering. *Journal of the European Ceramic Society*, 2026, **46**: 118141. https://doi.org/10.1016/j.jeurceramsoc.2026.118141"
+  },
+  {
+    "num": 131,
+    "doi": "10.1016/j.isci.2026.115544",
+    "year": 2026,
+    "source": "v4_inner_new",
+    "text": "Xiong R, Lemoigne J, Rafferty A, et al.. Cold-press sintering and particle-size engineering of Bi0.3Sb1.7Te3 for enhanced thermoelectric performance. *iScience*, 2026, **29**: 115544. https://doi.org/10.1016/j.isci.2026.115544"
+  },
+  {
+    "num": 132,
+    "doi": "10.1021/acs.langmuir.6c01597",
+    "year": 2026,
+    "source": "v4_inner_new",
+    "text": "Zhu H, Hu T, Qu Y, et al.. Nonequilibrium Solidification Kinetics Engineer Rich Microstructures and Strong Texture in p -Type Bi 0.5 Sb 1.5 Te 3 Ribbons. *Langmuir*, 2026, **42**: 13938-13946. https://doi.org/10.1021/acs.langmuir.6c01597"
+  },
+  {
+    "num": 133,
+    "doi": "10.1039/c8ra09771b",
+    "year": 2019,
+    "source": "v4_inner_new",
+    "text": "Wei Z, Yang Y, Wang C, et al.. Enhanced room-temperature thermoelectric performance of p-type BiSbTe by reducing carrier concentration. *RSC Advances*, 2019, **9**: 2252-2257. https://doi.org/10.1039/c8ra09771b"
+  },
+  {
+    "num": 134,
+    "doi": "10.1007/s10853-022-07698-4",
+    "year": 2022,
+    "source": "v4_inner_new",
+    "text": "Madavali B, Nguyen V D, Jo S J, et al.. Investigation of anisotropy in microstructure and thermoelectric properties of large-scaled p-type Bi–Sb–Te sintered body made by hot pressing. *Journal of Materials Science*, 2022, **57**: 18168-18177. https://doi.org/10.1007/s10853-022-07698-4"
+  },
+  {
+    "num": 135,
+    "doi": "10.1186/1556-276x-7-2",
+    "year": 2012,
+    "source": "v4_inner_new",
+    "text": "Kim I H, Choi S M, Seo W S, et al.. Thermoelectric properties of Cu-dispersed bi0.5sb1.5te3. *Nanoscale Research Letters*, 2012, **7**: 2. https://doi.org/10.1186/1556-276x-7-2"
+  },
+  {
+    "num": 136,
+    "doi": "10.3390/ma10030251",
+    "year": 2017,
+    "source": "v4_inner_new",
+    "text": "Hao F, Qiu P, Song Q, et al.. Roles of Cu in the Enhanced Thermoelectric Properties in Bi0.5Sb1.5Te3. *Materials*, 2017, **10**: 251. https://doi.org/10.3390/ma10030251"
+  },
+  {
+    "num": 137,
+    "doi": "10.3390/ma10070763",
+    "year": 2017,
+    "source": "v4_inner_new",
+    "text": "Kim H s, Lee K H, Yoo J, et al.. Effect of Substitutional Pb Doping on Bipolar and Lattice Thermal Conductivity in p-Type Bi0.48Sb1.52Te3. *Materials*, 2017, **10**: 763. https://doi.org/10.3390/ma10070763"
+  },
+  {
+    "num": 138,
+    "doi": "10.3390/ma8030959",
+    "year": 2015,
+    "source": "v4_inner_new",
+    "text": "Mun H, Lee K, Kim S, et al.. Fe-Doping Effect on Thermoelectric Properties of p-Type Bi0.48Sb1.52Te3. *Materials*, 2015, **8**: 959-965. https://doi.org/10.3390/ma8030959"
+  },
+  {
+    "num": 139,
+    "doi": "10.3390/ma14102506",
+    "year": 2021,
+    "source": "v4_inner_new",
+    "text": "Back S Y, Yun J H, Cho H, et al.. Phonon Scattering and Suppression of Bipolar Effect in MgO/VO2 Nanoparticle Dispersed p-Type Bi0.5Sb1.5Te3 Composites. *Materials*, 2021, **14**: 2506. https://doi.org/10.3390/ma14102506"
+  },
+  {
+    "num": 140,
+    "doi": "10.3390/ma17020318",
+    "year": 2024,
+    "source": "v4_inner_new",
+    "text": "Ioannou I, Ioannou P S, Kyratsi T, et al.. Effect of Starting Powder Particle Size on the Thermoelectric Properties of Hot-Pressed Bi0.3Sb1.7Te3 Alloys. *Materials*, 2024, **17**: 318. https://doi.org/10.3390/ma17020318"
+  },
+  {
+    "num": 141,
+    "doi": "10.3390/ma14174870",
+    "year": 2021,
+    "source": "v4_inner_new",
+    "text": "Madavali B, Sharief P, Park K T, et al.. Development of High-Performance Thermoelectric Materials by Microstructure Control of P-Type BiSbTe Based Alloys Fabricated by Water Atomization. *Materials*, 2021, **14**: 4870. https://doi.org/10.3390/ma14174870"
+  },
+  {
+    "num": 142,
+    "doi": "10.3390/ma14112993",
+    "year": 2021,
+    "source": "v4_inner_new",
+    "text": "Shin D w, Dharmaiah P, Song J W, et al.. Effect of Powder Heat Treatment on Chemical Composition and Thermoelectric Properties of Bismuth Antimony Telluride Alloys Fabricated by Combining Water Atomization and Spark Plasma Sintering. *Materials*, 2021, **14**: 2993. https://doi.org/10.3390/ma14112993"
+  },
+  {
+    "num": 143,
+    "doi": "10.1038/s41467-023-43879-8",
+    "year": 2023,
+    "source": "v4_g4_g5",
+    "text": "Sun Y, Guo F, Feng Y, et al.. Performance boost for bismuth telluride thermoelectric generator via barrier layer based on low Young’s modulus and particle sliding. *Nature Communications*, 2023, **14**: 8085. https://doi.org/10.1038/s41467-023-43879-8"
+  },
+  {
+    "num": 144,
+    "doi": "10.1038/s41467-023-40648-5",
+    "year": 2023,
+    "source": "v4_g4_g5",
+    "text": "Chen N, Zhu H, Li G, et al.. Improved figure of merit (z) at low temperatures for superior thermoelectric cooling in Mg3(Bi,Sb)2. *Nature Communications*, 2023, **14**: 4932. https://doi.org/10.1038/s41467-023-40648-5"
+  },
+  {
+    "num": 145,
+    "doi": "10.1093/nsr/nwae448",
+    "year": 2025,
+    "source": "v4_g4_g5",
+    "text": "Liu D, Bai S, Wen Y, et al.. Lattice plainification and band engineering lead to high thermoelectric cooling and power generation in n-type Bi2Te3 with mass production. *National Science Review*, 2025, **12**: nwae448. https://doi.org/10.1093/nsr/nwae448"
+  },
+  {
+    "num": 146,
+    "doi": "10.1126/sciadv.aed3783",
+    "year": 2026,
+    "source": "v4_g4_g5",
+    "text": "Yang H, Xu P, Al-Maythalony B A, et al.. Negative-thermal-expansion particles enable high-performance and ultradurable thermoelectric modules. *Science Advances*, 2026, **12**: eaed3783. https://doi.org/10.1126/sciadv.aed3783"
+  },
+  {
+    "num": 147,
+    "doi": "10.1126/sciadv.aef9733",
+    "year": 2026,
+    "source": "v4_g4_g5",
+    "text": "Zhou C D, Cai J, Yuan M, et al.. Corrugating van der Waals gaps for decoupling heat and charge transport in layered thermoelectrics. *Science Advances*, 2026, **12**: eaef9733. https://doi.org/10.1126/sciadv.aef9733"
+  },
+  {
+    "num": 148,
+    "doi": "10.1038/s41467-025-56861-3",
+    "year": 2025,
+    "source": "v4_g4_g5",
+    "text": "Li A, Wang L, Li J, et al.. Self-optimized contact in air-robust thermoelectric junction towards long-lasting heat harvesting. *Nature Communications*, 2025, **16**: 1502. https://doi.org/10.1038/s41467-025-56861-3"
+  },
+  {
+    "num": 149,
+    "doi": "10.1016/j.jmat.2019.04.004",
+    "year": 2019,
+    "source": "v4_g4_g5",
+    "text": "Liu W, Bai S. Thermoelectric interface materials: A perspective to the challenge of thermoelectric power generation module. *Journal of Materiomics*, 2019, **5**: 321-336. https://doi.org/10.1016/j.jmat.2019.04.004"
+  },
+  {
+    "num": 150,
+    "doi": "10.1021/acsami.2c21035",
+    "year": 2023,
+    "source": "v4_g4_g5",
+    "text": "Le W, Yang W, Sheng W, et al.. Research Progress of Interfacial Design between Thermoelectric Materials and Electrode Materials. *ACS Applied Materials & Interfaces*, 2023, **15**: 12611-12621. https://doi.org/10.1021/acsami.2c21035"
+  },
+  {
+    "num": 151,
+    "doi": "10.1088/0508-3443/5/12/513",
+    "year": 1954,
+    "source": "foundational",
+    "text": "Goldsmid H J, Douglas R W. The use of semiconductors in thermoelectric refrigeration. *British Journal of Applied Physics*, 1954, **5**: 458-458. https://doi.org/10.1088/0508-3443/5/12/513"
+  },
+  {
+    "num": 152,
+    "doi": "10.1103/physrevb.47.12727",
+    "year": 1993,
+    "source": "foundational",
+    "text": "Hicks L D, Dresselhaus M S. Effect of quantum-well structures on the thermoelectric figure of merit. *Physical Review B*, 1993, **47**: 12727-12731. https://doi.org/10.1103/physrevb.47.12727"
+  },
+  {
+    "num": 153,
+    "doi": "10.1126/science.285.5428.703",
+    "year": 1999,
+    "source": "foundational",
+    "text": "DiSalvo F J. Thermoelectric Cooling and Power Generation. *Science*, 1999, **285**: 703-706. https://doi.org/10.1126/science.285.5428.703"
+  },
+  {
+    "num": 154,
+    "doi": "10.1126/science.1158899",
+    "year": 2008,
+    "source": "foundational",
+    "text": "Bell L E. Cooling, Heating, Generating Power, and Recovering Waste Heat with Thermoelectric Systems. *Science*, 2008, **321**: 1457-1461. https://doi.org/10.1126/science.1158899"
+  },
+  {
+    "num": 155,
+    "doi": "10.1126/science.1159725",
+    "year": 2008,
+    "source": "foundational",
+    "text": "Heremans J P, Jovovic V, Toberer E S, et al.. Enhancement of Thermoelectric Efficiency in PbTe by Distortion of the Electronic Density of States. *Science*, 2008, **321**: 554-557. https://doi.org/10.1126/science.1159725"
+  },
+  {
+    "num": 156,
+    "doi": "10.1038/nature09996",
+    "year": 2011,
+    "source": "foundational",
+    "text": "Pei Y, Shi X, LaLonde A, et al.. Convergence of electronic bands for high performance bulk thermoelectrics. *Nature*, 2011, **473**: 66-69. https://doi.org/10.1038/nature09996"
+  },
+  {
+    "num": 157,
+    "doi": "10.1038/nature11439",
+    "year": 2012,
+    "source": "foundational",
+    "text": "Biswas K, He J, Blum I D, et al.. High-performance bulk thermoelectrics with all-scale hierarchical architectures. *Nature*, 2012, **489**: 414-418. https://doi.org/10.1038/nature11439"
+  },
+  {
+    "num": 158,
+    "doi": "10.1073/pnas.1510231112",
+    "year": 2015,
+    "source": "foundational",
+    "text": "Kim H S, Liu W, Chen G, et al.. Relationship between thermoelectric figure of merit and energy conversion efficiency. *Proceedings of the National Academy of Sciences*, 2015, **112**: 8205-8210. https://doi.org/10.1073/pnas.1510231112"
+  },
+  {
+    "num": 159,
+    "doi": "10.3390/ma7042577",
+    "year": 2014,
+    "source": "foundational",
+    "text": "Goldsmid H. Bismuth Telluride and Its Alloys as Materials for Thermoelectric Generation. *Materials*, 2014, **7**: 2577-2592. https://doi.org/10.3390/ma7042577"
+  },
+  {
+    "num": 160,
+    "doi": "10.1039/c7ee02007d",
+    "year": 2017,
+    "source": "foundational",
+    "text": "Snyder G J, Snyder A H. Figure of merit ZT of a thermoelectric device defined from materials properties. *Energy & Environmental Science*, 2017, **10**: 2280-2283. https://doi.org/10.1039/c7ee02007d"
+  },
+  {
+    "num": 161,
+    "doi": "10.1002/anie.200900598",
+    "year": 2009,
+    "source": "foundational",
+    "text": "Sootsman J R, Chung D Y, Kanatzidis M G. New and Old Concepts in Thermoelectric Materials. *Angewandte Chemie International Edition*, 2009, **48**: 8616-8639. https://doi.org/10.1002/anie.200900598"
+  },
+  {
+    "num": 162,
+    "doi": "10.1126/science.aak9997",
+    "year": 2017,
+    "source": "foundational",
+    "text": "He J, Tritt T M. Advances in thermoelectric materials research: Looking back and moving forward. *Science*, 2017, **357**: eaak9997. https://doi.org/10.1126/science.aak9997"
+  },
+  {
+    "num": 163,
+    "doi": "10.1063/1.2425007",
+    "year": 2007,
+    "source": "classic_08_14",
+    "text": "Tang X, Xie W, Li H, et al.. Preparation and thermoelectric transport properties of high-performance p-type Bi2Te3 with layered nanostructure. *Applied Physics Letters*, 2007, **90**: 012102. https://doi.org/10.1063/1.2425007"
+  },
+  {
+    "num": 164,
+    "doi": "10.1063/1.2900960",
+    "year": 2008,
+    "source": "classic_08_14",
+    "text": "Cao Y Q, Zhao X B, Zhu T J, et al.. Syntheses and thermoelectric properties of Bi2Te3∕Sb2Te3 bulk nanocomposites with laminated nanostructure. *Applied Physics Letters*, 2008, **92**: 143106. https://doi.org/10.1063/1.2900960"
+  },
+  {
+    "num": 165,
+    "doi": "10.1063/1.3097026",
+    "year": 2009,
+    "source": "classic_08_14",
+    "text": "Xie W, Tang X, Yan Y, et al.. Unique nanostructures and enhanced thermoelectric performance of melt-spun BiSbTe alloys. *Applied Physics Letters*, 2009, **94**: 102111. https://doi.org/10.1063/1.3097026"
+  },
+  {
+    "num": 166,
+    "doi": "10.1063/1.3143104",
+    "year": 2009,
+    "source": "classic_08_14",
+    "text": "Xie W, Tang X, Yan Y, et al.. High thermoelectric performance BiSbTe alloy with unique low-dimensional structure. *Journal of Applied Physics*, 2009, **105**: 113713. https://doi.org/10.1063/1.3143104"
+  },
+  {
+    "num": 167,
+    "doi": "10.1021/nl100804a",
+    "year": 2010,
+    "source": "classic_08_14",
+    "text": "Xie W, He J, Kang H J, et al.. Identifying the Specific Nanostructures Responsible for the High Thermoelectric Performance of (Bi,Sb) 2 Te 3 Nanocomposites. *Nano Letters*, 2010, **10**: 3283-3289. https://doi.org/10.1021/nl100804a"
+  },
+  {
+    "num": 168,
+    "doi": "10.1021/nl803235n",
+    "year": 2009,
+    "source": "classic_08_14",
+    "text": "Lan Y, Poudel B, Ma Y, et al.. Structure Study of Bulk Nanograined Thermoelectric Bismuth Antimony Telluride. *Nano Letters*, 2009, **9**: 1419-1422. https://doi.org/10.1021/nl803235n"
+  },
+  {
+    "num": 169,
+    "doi": "10.1002/adfm.200901512",
+    "year": 2010,
+    "source": "classic_08_14",
+    "text": "Lan Y, Minnich A J, Chen G, et al.. Enhancement of Thermoelectric Figure‐of‐Merit by a Bulk Nanostructuring Approach. *Advanced Functional Materials*, 2010, **20**: 357-376. https://doi.org/10.1002/adfm.200901512"
+  },
+  {
+    "num": 170,
+    "doi": "10.1002/adfm.201400474",
+    "year": 2014,
+    "source": "classic_08_14",
+    "text": "Hu L, Zhu T, Liu X, et al.. Point Defect Engineering of High‐Performance Bismuth‐Telluride‐Based Thermoelectric Materials. *Advanced Functional Materials*, 2014, **24**: 5211-5218. https://doi.org/10.1002/adfm.201400474"
+  },
+  {
+    "num": 171,
+    "doi": "10.1002/aenm.201500411",
+    "year": 2015,
+    "source": "classic_08_14",
+    "text": "Hu L, Wu H, Zhu T, et al.. Tuning Multiscale Microstructures to Enhance Thermoelectric Performance of n‐Type Bismuth‐Telluride‐Based Solid Solutions. *Advanced Energy Materials*, 2015, **5**: 1500411. https://doi.org/10.1002/aenm.201500411"
+  },
+  {
+    "num": 172,
+    "doi": "10.1002/advs.201600004",
+    "year": 2016,
+    "source": "classic_08_14",
+    "text": "Zhu T, Hu L, Zhao X, et al.. New Insights into Intrinsic Point Defects in V2VI3 Thermoelectric Materials. *Advanced Science*, 2016, **3**: 1600004. https://doi.org/10.1002/advs.201600004"
+  },
+  {
+    "num": 173,
+    "doi": "10.1016/s0025-5408(96)00149-3",
+    "year": 1996,
+    "source": "classic_08_14",
+    "text": "Navrátil J, Starý Z, Plechác̆ek T. Thermoelectric properties of p-type antimony bismuth telluride alloys prepared by cold pressing. *Materials Research Bulletin*, 1996, **31**: 1559-1566. https://doi.org/10.1016/s0025-5408(96)00149-3"
+  },
+  {
+    "num": 174,
+    "doi": "10.1016/0022-3697(86)90110-1",
+    "year": 1986,
+    "source": "classic_08_14",
+    "text": "Lošťák P, Předota M, Horák J, et al.. Point defects in Sb2Te3 crystals doped with Cd atoms. *Journal of Physics and Chemistry of Solids*, 1986, **47**: 971-974. https://doi.org/10.1016/0022-3697(86)90110-1"
+  },
+  {
+    "num": 175,
+    "doi": "10.1016/j.mseb.2005.01.002",
+    "year": 2005,
+    "source": "classic_08_14",
+    "text": "Jiang J, Chen L, Bai S, et al.. Fabrication and thermoelectric performance of textured n-type Bi2(Te,Se)3 by spark plasma sintering. *Materials Science and Engineering: B*, 2005, **117**: 334-338. https://doi.org/10.1016/j.mseb.2005.01.002"
+  },
+  {
+    "num": 176,
+    "doi": "10.1002/aelm.201800904",
+    "year": 2019,
+    "source": "review_comp",
+    "text": "Witting I T, Chasapis T C, Ricci F, et al.. The Thermoelectric Properties of Bismuth Telluride. *Advanced Electronic Materials*, 2019, **5**: 1800904. https://doi.org/10.1002/aelm.201800904"
+  },
+  {
+    "num": 177,
+    "doi": "10.34133/2020/4361703",
+    "year": 2020,
+    "source": "review_comp",
+    "text": "Witting I T, Ricci F, Chasapis T C, et al.. The Thermoelectric Properties of n-Type Bismuth Telluride: Bismuth Selenide Alloys Bi2Te3−xSex. *Research*, 2020, **2020**: 2020/4361703. https://doi.org/10.34133/2020/4361703"
+  },
+  {
+    "num": 178,
+    "doi": "10.1021/acsami.2c13109",
+    "year": 2022,
+    "source": "review_comp",
+    "text": "Shi Q, Li J, Zhao X, et al.. Comprehensive Insight into p -Type Bi 2 Te 3 -Based Thermoelectrics near Room Temperature. *ACS Applied Materials & Interfaces*, 2022, **14**: 49425-49445. https://doi.org/10.1021/acsami.2c13109"
+  },
+  {
+    "num": 179,
+    "doi": "10.1016/j.jpowsour.2025.237722",
+    "year": 2025,
+    "source": "review_comp",
+    "text": "Wong W P, Elsa G, Mustafa M N, et al.. Bismuth telluride-based thermoelectric generators: Advances in synthesis, performance enhancement, and device applications. *Journal of Power Sources*, 2025, **653**: 237722. https://doi.org/10.1016/j.jpowsour.2025.237722"
+  },
+  {
+    "num": 180,
+    "doi": "10.1088/1674-1056/27/4/048403",
+    "year": 2018,
+    "source": "review_comp",
+    "text": "Hong M, Chen Z G, Zou J. Fundamental and progress of Bi 2 Te 3 -based thermoelectric materials. *Chinese Physics B*, 2018, **27**: 048403. https://doi.org/10.1088/1674-1056/27/4/048403"
+  },
+  {
+    "num": 181,
+    "doi": "10.1038/s41563-021-01109-w",
+    "year": 2022,
+    "source": "review_comp",
+    "text": "Yan Q, Kanatzidis M G. High-performance thermoelectrics and challenges for practical devices. *Nature Materials*, 2022, **21**: 503-513. https://doi.org/10.1038/s41563-021-01109-w"
+  },
+  {
+    "num": 182,
+    "doi": "10.1039/d1cs00347j",
+    "year": 2021,
+    "source": "review_comp",
+    "text": "Zheng Y, Slade T J, Hu L, et al.. Defect engineering in thermoelectric materials: what have we learned?. *Chemical Society Reviews*, 2021, **50**: 9022-9054. https://doi.org/10.1039/d1cs00347j"
+  },
+  {
+    "num": 183,
+    "doi": "10.1039/c9tc05710b",
+    "year": 2020,
+    "source": "review_comp",
+    "text": "Freer R, Powell A V. Realising the potential of thermoelectric technology: a Roadmap. *Journal of Materials Chemistry C*, 2020, **8**: 441-463. https://doi.org/10.1039/c9tc05710b"
+  },
+  {
+    "num": 184,
+    "doi": "10.1103/physrevb.76.075201",
+    "year": 2007,
+    "source": "dft",
+    "text": "Wang G, Cagin T. Electronic structure of the thermoelectric materialsBi2Te3andSb2Te3from first-principles calculations. *Physical Review B*, 2007, **76**: 075201. https://doi.org/10.1103/physrevb.76.075201"
+  },
+  {
+    "num": 185,
+    "doi": "10.1103/physrevb.84.165208",
+    "year": 2011,
+    "source": "dft",
+    "text": "Yavorsky B Y, Hinsche N F, Mertig I, et al.. Electronic structure and transport anisotropy of Bi2Te3and Sb2Te3. *Physical Review B*, 2011, **84**: 165208. https://doi.org/10.1103/physrevb.84.165208"
+  },
+  {
+    "num": 186,
+    "doi": "10.1103/physrevlett.134.086401",
+    "year": 2025,
+    "source": "dft",
+    "text": "Zhao C, Cui S, Li T, et al.. Unexpected 18-Fold Overlapped Feathery Fermi Pockets in Typical Thermoelectric Bi 0.5 Sb 1.5 Te 3. *Physical Review Letters*, 2025, **134**: 086401. https://doi.org/10.1103/physrevlett.134.086401"
+  },
+  {
+    "num": 187,
+    "doi": "10.1103/physrevb.68.155121",
+    "year": 2003,
+    "source": "dft",
+    "text": "Larson P. Effect ofp1/2corrections in the electronic structure ofBi2Te3compounds. *Physical Review B*, 2003, **68**: 155121. https://doi.org/10.1103/physrevb.68.155121"
+  },
+  {
+    "num": 188,
+    "doi": "10.1103/physrevb.84.144117",
+    "year": 2011,
+    "source": "dft",
+    "text": "Hashibon A, Elsässer C. First-principles density functional theory study of native point defects in Bi 2 Te 3. *Physical Review B*, 2011, **84**: 144117. https://doi.org/10.1103/physrevb.84.144117"
+  },
+  {
+    "num": 189,
+    "doi": "10.1103/physrevb.86.121201",
+    "year": 2012,
+    "source": "dft",
+    "text": "West D, Sun Y Y, Wang H, et al.. Native defects in second-generation topological insulators: Effect of spin-orbit interaction on Bi2Se3. *Physical Review B*, 2012, **86**: 121201. https://doi.org/10.1103/physrevb.86.121201"
+  },
+  {
+    "num": 190,
+    "doi": "10.1002/adma.201200187",
+    "year": 2012,
+    "source": "dft",
+    "text": "Scanlon D O, King P D C, Singh R P, et al.. Controlling Bulk Conductivity in Topological Insulators: Key Role of Anti‐Site Defects. *Advanced Materials*, 2012, **24**: 2154-2158. https://doi.org/10.1002/adma.201200187"
+  },
+  {
+    "num": 191,
+    "doi": "10.1038/nphys1270",
+    "year": 2009,
+    "source": "dft",
+    "text": "Zhang H, Liu C X, Qi X L, et al.. Topological insulators in Bi2Se3, Bi2Te3 and Sb2Te3 with a single Dirac cone on the surface. *Nature Physics*, 2009, **5**: 438-442. https://doi.org/10.1038/nphys1270"
+  },
+  {
+    "num": 192,
+    "doi": "10.1002/adfm.202301423",
+    "year": 2023,
+    "source": "bst_2023",
+    "text": "Sun Y, Wu H, Dong X, et al.. High Performance BiSbTe Alloy for Superior Thermoelectric Cooling. *Advanced Functional Materials*, 2023, **33**: 2301423. https://doi.org/10.1002/adfm.202301423"
+  },
+  {
+    "num": 193,
+    "doi": "10.1002/smll.202205202",
+    "year": 2023,
+    "source": "bst_2023",
+    "text": "Lee S, Jung S, Park G M, et al.. Selective Dissolution‐Derived Nanoporous Design of Impurity‐Free Bi2Te3 Alloys with High Thermoelectric Performance. *Small*, 2023, **19**: 2205202. https://doi.org/10.1002/smll.202205202"
+  },
+  {
+    "num": 194,
+    "doi": "10.1002/aenm.202202987",
+    "year": 2023,
+    "source": "bst_2023",
+    "text": "Kim S, Kim J, Park J Y, et al.. Boosted Output Voltage of BiSbTe‐Based Thermoelectric Generators via Coupled Effect between Thermoelectric Carriers and Triboelectric Charges. *Advanced Energy Materials*, 2023, **13**: 2202987. https://doi.org/10.1002/aenm.202202987"
+  },
+  {
+    "num": 195,
+    "doi": "10.1016/j.nanoen.2023.108176",
+    "year": 2023,
+    "source": "bst_2023",
+    "text": "Sun Y, Qin H, Zhang C, et al.. Sb2Te3 based alloy with high thermoelectric and mechanical performance for low-temperature energy harvesting. *Nano Energy*, 2023, **107**: 108176. https://doi.org/10.1016/j.nanoen.2023.108176"
+  },
+  {
+    "num": 196,
+    "doi": "10.1016/j.cej.2023.141450",
+    "year": 2023,
+    "source": "bst_2023",
+    "text": "Shi J, Wu X, Geng X, et al.. Anisotropy engineering in solution-derived nanostructured Bi2Te3 thin films for high-performance flexible thermoelectric devices. *Chemical Engineering Journal*, 2023, **458**: 141450. https://doi.org/10.1016/j.cej.2023.141450"
+  },
+  {
+    "num": 197,
+    "doi": "10.1016/j.mtphys.2023.101200",
+    "year": 2023,
+    "source": "bst_2023",
+    "text": "Bai F X, Yu H, Peng D, et al.. Strong acoustic-optical phonon coupling in high-performance thermoelectric material Bi0.5Sb1.5Te3. *Materials Today Physics*, 2023, **37**: 101200. https://doi.org/10.1016/j.mtphys.2023.101200"
+  },
+  {
+    "num": 198,
+    "doi": "10.1016/j.enconman.2023.117669",
+    "year": 2023,
+    "source": "bst_2023",
+    "text": "Luo D, Li Y, Yan Y, et al.. Realizing ultrahigh ZT value and efficiency of the Bi2Te3 thermoelectric module by periodic heating. *Energy Conversion and Management*, 2023, **296**: 117669. https://doi.org/10.1016/j.enconman.2023.117669"
+  },
+  {
+    "num": 199,
+    "doi": "10.1021/acsaem.3c02249",
+    "year": 2023,
+    "source": "bst_2023",
+    "text": "Xie W, Wu X, Chen Z, et al.. Enhancement of Thermoelectric Properties of p-Type Bi0.4Sb1.6Te3 Incorporated by BaFe12O19 Magnetic Nanoparticles. *ACS Applied Energy Materials*, 2023, **6**: 12013-12021. https://doi.org/10.1021/acsaem.3c02249"
+  },
+  {
+    "num": 200,
+    "doi": "10.1002/smll.202306701",
+    "year": 2024,
+    "source": "bst_2023",
+    "text": "Pang K, Yuan M, Zhang Q, et al.. High Performance Thermoelectric Power of Bi 0.5 Sb 1.5 Te 3 Through Synergistic Cu 2 GeSe 3 and Se Incorporations. *Small*, 2024, **20**: 2306701. https://doi.org/10.1002/smll.202306701"
+  },
+  {
+    "num": 201,
+    "doi": "10.1002/smsc.202300082",
+    "year": 2025,
+    "source": "bst_2023",
+    "text": "Liu F, Zhang M, Nan P, et al.. Unraveling the Origin of Donor‐Like Effect in Bismuth–Telluride‐Based Thermoelectric Materials. *Small Science*, 2025, **5**: 2300082. https://doi.org/10.1002/smsc.202300082"
+  },
+  {
+    "num": 202,
+    "doi": "10.1126/science.aax7792",
+    "year": 2019,
+    "source": "ntype_pair",
+    "text": "Mao J, Zhu H, Ding Z, et al.. High thermoelectric cooling performance of n-type Mg 3 Bi 2 -based materials. *Science*, 2019, **365**: 495-498. https://doi.org/10.1126/science.aax7792"
+  },
+  {
+    "num": 203,
+    "doi": "10.1038/s41467-022-28798-4",
+    "year": 2022,
+    "source": "ntype_pair",
+    "text": "Liu Z, Gao W, Oshima H, et al.. Maximizing the performance of n-type Mg3Bi2 based materials for room-temperature power generation and thermoelectric cooling. *Nature Communications*, 2022, **13**: 1120. https://doi.org/10.1038/s41467-022-28798-4"
+  },
+  {
+    "num": 204,
+    "doi": "10.1038/am.2016.67",
+    "year": 2016,
+    "source": "ntype_pair",
+    "text": "Pan Y, Li J F. Thermoelectric performance enhancement in n-type Bi2(TeSe)3 alloys owing to nanoscale inhomogeneity combined with a spark plasma-textured microstructure. *NPG Asia Materials*, 2016, **8**: e275-e275. https://doi.org/10.1038/am.2016.67"
+  },
+  {
+    "num": 205,
+    "doi": "10.1039/c8ta00525g",
+    "year": 2018,
+    "source": "ntype_pair",
+    "text": "Li D, Li J M, Li J C, et al.. High thermoelectric performance of n-type Bi 2 Te 2.7 Se 0.3 via nanostructure engineering. *Journal of Materials Chemistry A*, 2018, **6**: 9642-9649. https://doi.org/10.1039/c8ta00525g"
+  },
+  {
+    "num": 206,
+    "doi": "10.1002/advs.201901702",
+    "year": 2019,
+    "source": "ntype_pair",
+    "text": "Wu Y, Yu Y, Zhang Q, et al.. Liquid‐Phase Hot Deformation to Enhance Thermoelectric Performance of n‐type Bismuth‐Telluride‐Based Solid Solutions. *Advanced Science*, 2019, **6**: 1901702. https://doi.org/10.1002/advs.201901702"
+  },
+  {
+    "num": 207,
+    "doi": "10.1002/advs.202206395",
+    "year": 2023,
+    "source": "ntype_pair",
+    "text": "Zhu Y, Jin Y, Zhu J, et al.. Design of N‐Type Textured Bi2Te3 with Robust Mechanical Properties for Thermoelectric Micro‐Refrigeration Application. *Advanced Science*, 2023, **10**: 2206395. https://doi.org/10.1002/advs.202206395"
+  },
+  {
+    "num": 208,
+    "doi": "10.1016/j.scib.2024.04.034",
+    "year": 2024,
+    "source": "ntype_pair",
+    "text": "Li Y, Bai S, Wen Y, et al.. Realizing high-efficiency thermoelectric module by suppressing donor-like effect and improving preferred orientation in n-type Bi2(Te, Se)3. *Science Bulletin*, 2024, **69**: 1728-1737. https://doi.org/10.1016/j.scib.2024.04.034"
+  },
+  {
+    "num": 209,
+    "doi": "10.1016/j.rser.2013.12.030",
+    "year": 2014,
+    "source": "cost_recycle",
+    "text": "LeBlanc S, Yee S K, Scullin M L, et al.. Material and manufacturing cost considerations for thermoelectrics. *Renewable and Sustainable Energy Reviews*, 2014, **32**: 313-327. https://doi.org/10.1016/j.rser.2013.12.030"
+  },
+  {
+    "num": 210,
+    "doi": "10.1039/c3ee41504j",
+    "year": 2013,
+    "source": "cost_recycle",
+    "text": "Yee S K, LeBlanc S, Goodson K E, et al.. $ per W metrics for thermoelectric power generation: beyond ZT. *Energy Environ. Sci*, 2013, **6**: 2561-2571. https://doi.org/10.1039/c3ee41504j"
+  },
+  {
+    "num": 211,
+    "doi": "10.1007/s11664-011-1839-y",
+    "year": 2012,
+    "source": "cost_recycle",
+    "text": "Amatya R, Ram R J. Trend for Thermoelectric Materials and Their Earth Abundance. *Journal of Electronic Materials*, 2012, **41**: 1011-1019. https://doi.org/10.1007/s11664-011-1839-y"
+  },
+  {
+    "num": 212,
+    "doi": "10.1016/j.apenergy.2014.01.065",
+    "year": 2014,
+    "source": "cost_recycle",
+    "text": "Bustamante M L, Gaustad G. Challenges in assessment of clean energy supply-chains based on byproduct minerals: A case study of tellurium use in thin film photovoltaics. *Applied Energy*, 2014, **123**: 397-414. https://doi.org/10.1016/j.apenergy.2014.01.065"
+  },
+  {
+    "num": 213,
+    "doi": "10.1038/s41467-021-21391-1",
+    "year": 2021,
+    "source": "cost_recycle",
+    "text": "Ying P, He R, Mao J, et al.. Towards tellurium-free thermoelectric modules for power generation from low-grade heat. *Nature Communications*, 2021, **12**: 1121. https://doi.org/10.1038/s41467-021-21391-1"
+  },
+  {
+    "num": 214,
+    "doi": "10.1038/s41467-021-27916-y",
+    "year": 2022,
+    "source": "cost_recycle",
+    "text": "Bu Z, Zhang X, Hu Y, et al.. A record thermoelectric efficiency in tellurium-free modules for low-grade waste heat recovery. *Nature Communications*, 2022, **13**: 237. https://doi.org/10.1038/s41467-021-27916-y"
+  },
+  {
+    "num": 215,
+    "doi": "10.1016/j.envdev.2021.100640",
+    "year": 2022,
+    "source": "cost_recycle",
+    "text": "Calvo G, Valero A. Strategic mineral resources: Availability and future estimations for the renewable energy sector. *Environmental Development*, 2022, **41**: 100640. https://doi.org/10.1016/j.envdev.2021.100640"
+  },
+  {
+    "num": 216,
+    "doi": "10.1016/j.jmat.2021.03.003",
+    "year": 2021,
+    "source": "elsevier_wiley",
+    "text": "Bano S, Misra D, Tawale J, et al.. Enhanced thermoelectric performance of Bi0.5Sb1.5Te3 via Ni-doping: A Shift of peak ZT at elevated temperature via suppressing intrinsic excitation. *Journal of Materiomics*, 2021, **7**: 1264-1274. https://doi.org/10.1016/j.jmat.2021.03.003"
+  },
+  {
+    "num": 217,
+    "doi": "10.1016/j.jmat.2020.02.004",
+    "year": 2020,
+    "source": "elsevier_wiley",
+    "text": "Sun M, Tang G, Huang B, et al.. Tailoring microstructure and electrical transportation through tensile stress in Bi2Te3 thermoelectric fibers. *Journal of Materiomics*, 2020, **6**: 467-475. https://doi.org/10.1016/j.jmat.2020.02.004"
+  },
+  {
+    "num": 218,
+    "doi": "10.1016/j.jmat.2022.10.002",
+    "year": 2023,
+    "source": "elsevier_wiley",
+    "text": "Zhang X, Chen J, Zhang H, et al.. Enhanced thermoelectric performance of 3D-printed Bi2Te3-based materials via adding Te/Se. *Journal of Materiomics*, 2023, **9**: 328-337. https://doi.org/10.1016/j.jmat.2022.10.002"
+  },
+  {
+    "num": 219,
+    "doi": "10.1002/adma.201605140",
+    "year": 2017,
+    "source": "elsevier_wiley",
+    "text": "Xu B, Agne M T, Feng T, et al.. Nanocomposites from Solution‐Synthesized PbTe‐BiSbTe Nanoheterostructure with Unity Figure of Merit at Low‐Medium Temperatures (500–600 K). *Advanced Materials*, 2017, **29**: 1605140. https://doi.org/10.1002/adma.201605140"
+  }
+]

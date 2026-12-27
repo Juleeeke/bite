@@ -1,0 +1,17 @@
+label,year,kappa_L,category,direction
+Kim 2015 (Te-MS Disloc.),2015,0.33,Gen 2 (Disloc.),unspecified
+Zheng 2017 (TIFS-PAS),2017,0.65,Gen 1 (Nanograin),perp
+Deng 2018 (Sci. Adv. ⊥P),2018,0.65,Gen 2 (Disloc.),perp
+Deng 2018 (ZnTe Comp.),2018,0.62,Composite,perp
+Shi 2021 (AgBiSe2),2021,0.55,Gen 3 (Alloy/Twin),perp
+Kim 2021 (NiTe2),2021,0.7,Composite,perp
+Liu 2022 (PBM Te3.3),2022,0.52,Gen 2 (Disloc.),perp
+Tong 2022 (Cu8GeSe6)*,2022,0.51,Composite,perp
+Cheng 2022 (BaTiO3),2022,0.5,Composite,unspecified
+Zhu 2023 (SiC LPS),2023,0.33,Composite,unspecified
+Tan 2024 (Sb2Si2Te6),2024,0.59,Composite,perp
+Li 2024 (PEEK API),2024,0.45,Gen 3 (Amorph./Sub-nm),unspecified
+Candolfi 2025 (14 T ⊥P),2025,0.9,14 T Direct Meas.,perp
+Candolfi 2025 (14 T ∥P),2025,0.65,14 T Direct Meas.,para
+Zhou 2025 (Super-Gravity),2025,0.2,Gen 3 (Extreme Field),growth
+Ma 2026 (Amorph. PB),2026,0.4,Gen 3 (Amorph./Sub-nm),unspecified

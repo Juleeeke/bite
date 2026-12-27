@@ -1,0 +1,219 @@
+=== PID 144 | 2026 | G. Poojitha | 10.1038/s41598-026-54090-2 | BST_2026_10.1038_s41598-026-54090-2.pdf (15 pp) ===
+--- [Page 1] ---
+method. X-ray diffraction studies verified the presence of phase pure rhombohedral structures. FESEM
+defects, which increases the hole concentration as a majority charge carriers. The thermal conductivity
+decreased systematically from 1.7 to 1.0 Wm−1 K−1 at 350 K with substitution of Ni concentration, as
+composition (x = 0.04) unveiled a maximum i nline-eq-IEq1 and inline-eq-IEq2 of 335 μW/mK2 and 0.09 respectively at 350 K,
+inline-eq-IEq3 has 125% increment over the pristine sample. These results validates that Ni doping effectively
+decouples thermal and electronic transport properties via controlled defect engineering. This
+controlled doping represents a viable strategy for advancing thermoelectric performance of Bi–Sb–Te
+Keywords Bi–Sb–Te thermoelectric alloys, Nickel doping, Power factor, Mass disorder scattering, Low-
+Thermoelectric (TE) devices composed of TE material have a potential for the direct conversion of thermal
+that quantifies the material efficiency and is governed by the properties such as Seebeck coefficient, electrical
+conductivity and thermal conductivity. The ideal TE materials should have high Seebeck coefficient, low
+electrical resistivity and thermal conductivity. But these transport variables are inseparably interdependent
+that is obstructing to enhance the inline-eq-IEq5 value for TE materials3. Hence the engineering of new materials or the
+standard for mid-temperature TE applications12. Their layered crystal structure encompasses stacked quintuple
+units across the c-axis with weak van der Waals gaps. This structure facilitates anisotropic charge and heat
+--- [Page 2] ---
+only modulates the band structure and also introduces mass disorder which successively reduces lattice thermal
+conductivity and optimizes TE performance18,19.
+the diffusion of Bi atoms and the type of conductivity can be controlled by annealing temperature. Optimizing
+the carrier concentration has resulted in a high-performance thermoelectric material23. Im et al. have shown
+400 K)24. Ghose et al. observed a high magneto-Seebeck coefficient at room temperature for n-type conductivity
+Bi1.8Sb0.2Te3 alloy has been reported to increase TE efficiency in both n-type and p-type conductivity26. This
+contributing to a reduction in lattice thermal conductivity28–32. In parallel, these dopants serve as acceptor
+impurities by that varying the hole concentration and increasing the carrier effective mass31,33. These coupled
+mechanisms culminate in an improved Seebeck coefficient while preserving electrical conductivity at a desirable
+interfaces. It further provides a superior thermal tolerance and 50% higher bonding strength compared to
+boost the Seebeck coefficient35–37. Nickel as a dopant forms a thermodynamically stable NiTe2 secondary phases
+that induces a beneficial charge carriers for carrier filtering as well as additional phonon scattering centres38,39.
+Sb–Te matrix degrades the thermoelectric efficiency of the pristine sample. Because of the enhanced electron
+scattering and a marked decrease in carrier mobility arising from metal–semiconductor interface barriers, while
+metallic Ni acted as an efficient heat-conduction pathway and increased the overall thermal conductivity of the
+in n-type Bi–Sb–Te system. The decrease in ZT observed in the Ni composites prompted us to explore doping as
+properties of Bi1.8-xNixSb0.2Te3 (0 ≤ x ≤ 0.08). And noted a distinct conversion from n-type to p-type conductivity
+with an elevation of the Seebeck coefficient. Along with the significant mass disorder scattering effect contributes
+to a suppression in thermal conductivity accompanied by an enhancement of the figure of merit.
+state approach. The required high purity raw materials are Bismuth (Bi) (99.5% Alfa aesar), Antimony (Sb)
+of experimental procedure is schematically demonstrated in the Fig. 1.
+of ± 3%, concurrently acquiring Seebeck coefficient and thermal conductivity measurement via direct pulse
+heating technique with the experimental standard error of ± 5%. Room temperature Hall measurements were
+conducted with an Ecopia HMS-5500 apparatus with a 0.5 T magnetic field to measured carrier concentration
+and mobility. Density measurements were determined by the Archimedes method using the DI water as an
+the plots are depicted in Fig. 2a. Each diffraction peaks correspond to a rhombohedral lattice (space group inline-eq-IEq6
+--- [Page 3] ---
+for x = 0.04 sample is shown in the Fig. 2b43. Background contributions were modelled by linear interpolation,
+constants, residual factors and χ2 are summarized in Table 1. As expected for low-level Ni substitution, the
+is shown in Fig. 3a to verify the Vegard’s law behaviour of the samples, where lattice parameter has to vary
+Fig. 2. (a) XRD pattern and (b) Rietveld refinement plot of Bi1.76Ni0.04Sb0.2Te3 sample.
+Fig. 1. Experimental workflow of bulk Bi1.8-xNixSb0.2Te3 samples.
+--- [Page 4] ---
+with the anisotropic layered structure of Bi–Sb–Te, where the interlayer spacing is highly sensitive to alloying,
+Fig. 3b. However, the inline-eq-IEq8 calculated via the Scherrer equation corresponds closely within the error margin to the
+Fig. 3. (a) Variation of lattice parameter with Ni concentration, (b) Size strain plot for the Bi1.8−xNixSb0.2Te3
+Table 1. Rietveld refined parameters and crystallite size of Bi1.8−xNixSb0.2Te3 (0 ≤ x ≤ 0.08) samples.
+--- [Page 5] ---
+Table 2.
+FESEM images (Fig. 4) reveal a progressive evolution from well-ordered hexagonal plate-like crystallites in the
+pristine sample to increasingly fine, granular structures as the Ni content increases that indicates the successful
+incorporation of the dopant. The surface of the pristine sample displays smooth micrometre-scale flakes, which
+Moreover, the presence of a small amount of secondary phase can further hinder the microstructural growth of
+layered structure and favours the growth of the granular structure. The similar microstructural behaviour has
+EDX are presented in Table 2. The elemental mapping demonstrates a homogeneous distribution of elements
+throughout the samples are illustrated in Fig. 5.
+Figure 6 illustrates the XPS survey spectra of all the prepared samples. Figure 7a, b shows the high resolution
+spectra of the pristine and Bi1.76Ni0.04Sb0.2Te3 samples respectively, presenting a detailed analysis of pristine
+pristine and x = 0.04 sample confirm that Ni successfully substitutes for the Bi site within the Bi1.8Sb0.2Te3 matrix.
+The Bi 4f. region displays a spin–orbit doublet at 157.3 eV (4f7/2) and 162.6 eV (4f5/2) (ΔE = 5.3 eV) for pristine
+The temperature v/s resistivity inline-eq-IEq12(T) profile of Bi1.8-xNixSb0.2Te3 (Fig. 8a) shows that these samples behave as
+the Fermi level becomes trapped in a narrow energy band. Therefore, the number of charge carriers remains
+begins to bend downwards denotes that minority electrons are thermally excited across the narrow gap of ~ 0.1 eV
+the hole Fermi level deeper within the valence band. This process delays bipolar conduction and results in an
+Table 2. Nominal and actual composition of the Bi1.8-xNixSb0.2Te3 (0 ≤ x ≤ 0.08) samples.
+--- [Page 6] ---
+Room-temperature Hall effect data (Table 3) reveal that induced acceptor doping increases the hole
+concentration from 2.4 × 1019 cm−3 (x = 0) to 4.9 × 1019 cm−3 (x = 0.08). Yet it concurrently suppresses the carrier
+mobility from 15 to 9 cm2V−1 s−1 because each negatively charged inl
+where inline-eq-IEq14, μ, and inline-eq-IEq15 labelled as carrier concentration, mobility and relaxation time respectively. The resistivity
+Such increase is resulting from the reduction of carrier mobility, which has a more prominent effect than the
+enhanced charge carriers. These results are compatible with the SEM micrographs in which morphological
+Fig. 4. FESEM micrographs and EDX spectra of (a) Bi1.8Sb0.2Te3, (b) Bi1.76Ni0.04Sb0.2Te3, and (c)
+--- [Page 7] ---
+bands. Hence it generates the further scattering sites that hinders the movement of charge carriers and also
+increased the number of available electronic states42,58,59. The dual effect of an increase in charge carriers
+and greater hindrance to their movement explains the complex behaviour observed in the samples. Mobility
+scattering controls transport above ~ 200 K. deformation potentials determine the strength of phonon scattering.
+Fig. 6. XPS survey spectra of the Bi1.8−xNixSb0.2Te3 samples.
+Fig. 5. Elemental mapping of the Bi1.76Ni0.04Sb0.2Te3 samples.
+--- [Page 8] ---
+Fig. 7. High-resolution X-ray photoelectron Spectra of (a) Pristine (Bi1.8Sb0.2Te3) and (b) Bi1.76Ni0.04Sb0.2Te3
+--- [Page 9] ---
+The coupled behaviour of these three mechanisms produces a weak positive temperature coefficient of mobility
+that distinguishes the Ni doped materials from the pristine sample60. The combined trends in resistivity and
+the Hall effect highlight the delicate balance between carrier creation and mobility loss in tetradymites doped
+scattering that impedes the mobility.
+Figure 8b indicates that all Bi1.8−xNixSb0.2Te3 samples presents an increasing Seebeck coefficient (inline-eq-IEq16) with
+positioned deep within a narrow band. According to the Mott relation61, the Seebeck coefficient is formulated
+n (1019 cm−3)
+μ (cm2/V-s)
+Table 3. Charge carrier concentration and mobility derived from the Hall effect measurements, along with
+the estimated effective mass of carriers, energy band gap, measured density and porosity for Bi1.8−xNixSb0.2Te3
+Fig. 8. Temperature-dependent (a) electrical resistivity, (b) Seebeck coefficient, (c) power factor (PF), and (d)
+--- [Page 10] ---
+where inline-eq-IEq17 scales inversely with the carrier concentration (inline-eq-IEq18 and the sign of inline-eq-IEq19 indicates the dominant type of
+carrier and its magnitude is proportional to the effective mass (inline-eq-IEq20). The lightly doped sample with x = 0.04
+achieves the highest inline-eq-IEq21 of 191 µV/K at 350 K. It is due to the relatively low inline-eq-IEq22 of 4.07 × 1019 cm−3 and high inline-eq-IEq23,
+which indicates a high density of states in the sample. The obtained Seebeck results are supported by the density
+measurement and porosity calculation of the prepared samples provided in the Table 3. The lowest density of
+the visible porosity and low density, which is expected for the materials using cold pressing and conventional
+sintering method. The Seebeck coefficient exhibits highest for the high porous sample, which are associated with
+the enhanced carrier filtering and increased scattering due to pores and grain boundaries. Hence the density and
+porosity also validate the highest Seebeck coefficient behaviour for x = 0.04 sample. Both the pristine sample and
+the lightly Ni-doped samples (x ≤ 0.04) exhibit a negative Seebeck coefficient confirms that electron transport is
+but do not change the majority carrier type.
+the majority carriers. These results are further supported by the EDX composition analysis, which reveals the Te
+to n-type conductivity. The introduction of Ni acceptor defects compensates for Te vacancy donors. At low
+Seebeck coefficient but also amplifies the intrinsic excitation temperature and that delays the formation of
+bipolarons by maintaining a large absolute value of Seebeck coefficient up to 350 K20,38.
+primarily attributed to an increase in carrier concentration. Table 3 further indicates that the inline-eq-IEq28 increases
+the carrier compensation. At higher Ni concentration inline-eq-IEq29 decreases which is consistent with the transition of the
+carrier type from n-type to p-type. Moreover, effective mass depends on the band curvature responsible for the
+band in the carrier transport, the change in the carrier type and the compensation region where Fermi level close
+at the cost of reduced carrier mobility. These observations underscore the delicate balance between carrier
+concentration, effective mass and scattering effect. Figure 8c presents the temperature-dependent power factor
+(inline-eq-IEq33) for all Bi1.8-xNixSb0.2Te3 samples. The power factor is calculated using the relation in l ine-eq-IEq34. The power
+factor increases with temperature for all compositions. The maximum value of 335 µW/mK2 at a Ni doping level
+of x = 0.04, as shown in Fig. 8d due to the maximum Seebeck coefficient for that sample.
+The total thermal conductivity (κ) of Bi1.8-xNixSb0.2Te3 (x = 0–0.08) samples is illustrated in Fig. 9a. All
+samples exhibit distinct peaks around 40–50 K because of the rapid increase in lattice specific heat and the long
+due to the predominance of Umklapp scattering with a further rise in temperature to 350 K. The thermal
+conductivity decreases as the concentration of Ni doping increases. The lowest thermal conductivity value of
+about 10 mW/cmK at 350 K was obtained at a doping concentration of x = 0.08. The total thermal conductivity κ
+can be separated into its electronic (inline-eq-IEq35) and lattice (inline-eq-IEq36) components. The electronic part of thermal conductivity
+can be estimated via Wiedemann Franz law, which is given by:
+where ρ is the electrical resistivity and inline-eq-IEq37 is the Lorenz number. For heavily doped quasi-degenerate
+semiconducting materials, inline-eq-IEq38 is calculated from measured Seebeck coefficient values using the approach given
+deviations caused by factors such as bipolar conduction, non-typical parabolic band structures and nickel-
+--- [Page 11] ---
+As shown in Fig. 9b, the decrease of the inline-eq-IEq4
+indicates a reduction in bipolar thermal conduction. This phenomenon is often attributed to strong carrier
+energy filtering or complex band structures that suppress electron–hole contributions to thermal transport.
+The electronic contribution inline-eq-IEq41 (Fig. 9c) systematically decreases as the Ni content increases. inline-eq-IEq42 for the pristine
+sample is approximately 1.0 mW cm−1 K−1 at 350 K, whereas for a Ni content of x = 0.08 inline-eq-IEq43 reduces below
+0.6 mW cm−1 K−1. This trend mirrors the increase in ρ with Ni doping as inl
+but also enhance carrier scattering leading to a reduction in electronic thermal conductivity.
+By subtracting inline-eq-IEq45 from the total thermal conductivity, we derived the lattice thermal conductivity (inline-eq-IEq46). The
+in Fig. 9d. The point defect and grain boundary scattering caused by Ni centres suppresses phonon–phonon
+become active and Umklapp processes start to contribute resulting in a steeper decline in conductivity from its
+scattering produce a clear T−1 relationship (κ α T−1) in thermal conductivity67. inline-eq-IEq48 decreases with increasing Ni
+concentration, falling from about 16 mWcm−1 K−1 at 350 K (x = 0) to around 9.8 mWcm−1 K−1 (x = 0.08).
+scattering in Bi1.8Sb0.2Te3. In the pristine sample, the 87 atomic mass unit (amu) difference between Bi and
+Fig. 9. Temperature-dependent (a) total thermal conductivity, (b) Lorenz number, (c) electronic thermal
+conductivity, and (d) lattice thermal conductivity of Bi1.8−xNixSb0.2Te3 samples.
+--- [Page 12] ---
+lattice distortions in the crystal. These structural perturbations supress heat carrying phonon propagation by
+reducing phonon relaxation time. The resulting strain fields modify the local energy landscape and significantly
+enhance phonon–phonon scattering processes thereby reducing the lattice thermal conductivity of the samples.
+The combined effects of changes in mass and strain fields lead to a reduction in the lattice thermal conductivity
+of substitutional alloying in disrupting heat-carrying phonons and scattering charge carriers. Consequently, this
+minimizes parasitic thermal losses without significantly compromising electrical transport.
+The dimensionless thermoelectric figure of merit (ZT) was calculated using experimentally measured values
+of inline-eq-IEq51, inline-eq-IEq52 and inline-eq-IEq53, expressed by the relation in l ine-eq-IEq54. Figure 10a represents the temperature dependence
+the temperature rises. The pristine sample achieves a maximum inline-eq-IEq56 of 0.04 at 350 K. The variation in inline-eq-IEq57
+values within the Ni-doped Bi1.8-xNixSb0.2Te3 system is attributed to the effects of electronic and thermal
+higher Ni concentrations, ionized impurity scattering becomes the primary mobility limiting mechanism that
+supress the efficiency of the charge carrier transport. This enhanced scattering was reason for the reduction
+in the mobility effecting a twofold increase in the resistivity compared to the pristine. The maximum inline-eq-IEq59 of
+0.09 is achieved at x = 0.04 as depicted in Fig. 10b. At this doping level, there is an optimal balance between
+the carrier concentration that achieved through the formation of inl
+maximum ZT is observed for the sample with x = 0.04. In contrast to the previously reported Ni composite
+approach, where metallic interfacial scattering enhanced electron scattering and suppress the phonon scattering
+lowers carrier mobility, resulting in higher resistivity. The increased carrier concentration leads to a decrease
+in the Seebeck coefficient. As a result, inline-eq-IEq64 is reduced despite the observed decrease in thermal conductivity.
+Table 4 provides a comparison of the figure of merit for various cation-doped Bi–Sb–Te alloys as reported in
+ZT
+Melting and cold pressing
+Hot pressing method
+Melting and hot pressing
+Hot pressing method
+Table 4. Comparison of ZT values for cation-doped Bi–Sb–Te alloys reported in the literature.
+Fig. 10. (a) Temperature-dependent figure of merit (ZT) and (b) the variation of ZT with Ni concentration at
+--- [Page 13] ---
+The results illustrate that Ni inclusion induces notable modifications in carrier concentration, effective mass,
+carrier type transition, and lattice thermal conductivity, indicating strong influence on both the electronic
+fundamental understanding is important for designing improved thermoelectric materials through controlled
+This study elucidates the impact of nickel (Ni) substitution in modulating the TE transport parameters of
+Bi1.8Sb0.2Te3 alloy. Acceptor defects modulate carrier concentration inducing a transition from n-type to p-type
+with the Seebeck coefficient reaching a maximum of 191 μV/K at x = 0.04. The difference in atomic mass between
+reduce lattice thermal conductivity by as much as 40%. The optimization of transport parameters achieves a
+can effectively decouple electronic and thermal transport in tetradymite thermoelectric materials. The study
+3. Rowe, D. M. (ed.) CRC Handbook of Thermoelectrics (CRC Press, 2018). https://doi.org/10.1201/9781420049718.
+6. Wolf, M., Hinterding, R. & Feldhoff, A. High power factor vs. high zT—A review of thermoelectric materials for high-temperature
+10. Shi, X.-L., Li, N.-H., Li, M. & Chen, Z.-G. Toward efficient thermoelectric materials and devices: Advances, challenges, and
+effect of Sb alloying and repress process. Appl. Surf. Sci. 508, 145236. https://doi.org/10.1016/j.apsusc.2019.145236 (2020).
+adjusting carrier concentration. J. Am. Chem. Soc. 132, 4982–4983. https://doi.org/10.1021/ja100020m (2010).
+--- [Page 14] ---
+23. Im, H.-J. et al. Control of carrier concentration in n-type hot-pressed Bi1.8Sb0.2Te3 alloys. Jpn. J. Appl. Phys. 43, 3548. ​h​t​t​p​s​:​/​/​d​o​i​.​o​
+24. Im, H.-J., Kim, D.-H., Mitani, T. & Je, K.-C. Thermal properties for hot-pressed n-type (Bi1−xSbx)2Te3 alloys. Jpn. J. Appl. Phys. 43,
+25. Ghose, P. K., Dalui, T. K., Chatterjee, A., Majumdar, S. & Giri, S. High magneto-Seebeck effect at room temperature in
+applications: Various synthesis techniques and challenges. J. Electron. Mater. 51, 2014–2042. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​0​0​7​/​s​1​1​6​6​4​-​0​2​2​-​0​
+28. Cui, J. L. Thermoelectric performance of quaternary Cu–Bi–Sb–Te alloys prepared by cold pressing. J. Alloys Compd. 415, 216–219.
+peak ZT at elevated temperature via suppressing intrinsic excitation. J. Materiomics 7, 1264–1274. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​0​1​6​/​j​.​j​m​a​t​.​2​
+32. Wei, Z. et al. Enhanced room-temperature thermoelectric performance of p-type BiSbTe by reducing carrier concentration. RSC
+33. Rana, N. et al. Optimizing the thermoelectric properties of transition metal doped Sb2Te3 mediated by carrier effective mass. J.
+34. Mi, H.-X. et al. Effect of solder and barrier layer elements on the thermoelectric properties of Bi0.5Sb1.5Te3. Mater. Res. Express 6,
+36. Ma, S. et al. High-pressure synthesis and excellent thermoelectric performance of Ni/BiTeSe magnetic nanocomposites. J. Mater.
+37. Wei, Z. et al. Precise regulation of carrier concentration in thermoelectric BiSbTe alloys via magnetic doping. ACS Appl. Mater.
+40. Zhang, J. et al. Enhanced contact performance and thermal tolerance of Ni/Bi2Te3 joints for Bi2Te3-based thermoelectric devices.
+41. G., P. et al. Investigations on the impact of nickel doping on thermoelectric properties in n-type Bi1.8Sb0.2Te3 alloy. RSC Adv. 15,
+telluride. J. Cryst. Growth 565, 126141. https://doi.org/10.1016/j.jcrysgro.2021.126141 (2021).
+50. Musah, J. et al. Ultralow thermal conductivity in dual‐doped n‐type Bi2Te3 material for enhanced thermoelectric properties. Adv.
+58. Jena, A., Lee, S.-C. & Bhattacharjee, S. Tuning the lattice thermal conductivity in bismuth telluride via Cr alloying. Phys. Rev. Appl.
+60. Kim, J. H., Back, S. Y., Yun, J. H., Lee, H. S. & Rhyee, J.-S. Scattering mechanisms and suppression of bipolar diffusion effect in
+61. Huang, Z. et al. Improving the thermoelectric performance of p-type PbSe via synergistically enhancing the Seebeck coefficient
+and reducing electronic thermal conductivity. J. Mater. Chem. A 8, 4931–4937. https://doi.org/10.1039/C9TA13927C (2020).
+--- [Page 15] ---
+66. Kim, H.-S., Gibbs, Z. M., Tang, Y., Wang, H. & Snyder, G. J. Characterization of Lorenz number with Seebeck coefficient
+67. Yao, M., Opeil, C., Wilson, S. & Zebarjadi, M. Experimental determination of phonon thermal conductivity and Lorenz ratio of
+permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give

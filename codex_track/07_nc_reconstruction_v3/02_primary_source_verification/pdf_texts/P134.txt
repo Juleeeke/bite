@@ -1,0 +1,985 @@
+=== P134 | DOI: 10.26599/nr.2026.94909109 | BST_2026_10.26599_nr.2026.94909109.pdf | 12 pages ===
+
+--- PAGE 1 ---
+Amorphous framework doping of Bi0.4Sb1.6Te3 thermoelectrics via
+Prussian blue-derived phases
+Tianyi Ma1, Pengfei Xu2, Hao Yang1, Yezhen Hua1, Gen Zhang1, and Biao Xu1,2 ✉
+1 School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology, Nanjing 210094, China
+2 State Key Laboratory of Flexible Electronics (LoFE) & Institute of Advanced Materials (IAM), School of Materials Science and Engineering,
+Nanjing University of Posts & Telecommunications, Nanjing 210023, China
+  Cite this article: Nano Research, 2027, 20, 94909109. https://doi.org/10.26599/NR.2026.94909109
+  
+ABSTRACT: Bi0.4Sb1.6Te3  (BST)  is  a  benchmark  thermoelectric
+material  near  room  temperature,  but  further  improvement  in  zT
+requires  stronger  suppression  of  lattice  thermal  conductivity
+without  severely  degrading  electronic  transport.  Here,  Prussian
+blue  (PB),  a  cyanide-bridged  coordination  framework,  is
+introduced  as  a  structurally  tunable  second  phase.  Thermal
+pretreatment  transforms  crystalline  PB  into  an  amorphous  PB-
+derived framework that loses long-range periodicity while retaining
+short-range Fe–C–N coordination, mixed Fe valence states, and
+mesoporosity. Compared with crystalline PB, the amorphous PB-
+derived  phase  more  effectively  suppresses  lattice  thermal
+conductivity through enhanced structural disorder, heterogeneous
+interfaces,  and  pore-related  phonon  scattering,  while  causing  only  a  moderate  deterioration  of  electronic  transport.  The
+enhanced  Seebeck  coefficient  partly  compensates  for  the  reduced  electrical  conductivity,  whereas  the  dominant
+contribution to the zT enhancement originates from the pronounced reduction in lattice thermal conductivity rather than from
+an  increase  in  power  factor.  Consequently,  the  optimized  BST/0.8  wt.%  573  K  PB  composite  achieves  a  peak  zT  of
+approximately 1.56 over 325–375 K, an average zT of approximately 1.27 over 300–500 K, and a measured prototype-
+module  conversion  efficiency  of  about  7.0%  at  ΔT  =  231  K.  These  results  demonstrate  that  amorphous  PB-derived
+framework domains provide effective broadband phonon scattering with limited degradation of electronic transport in Bi-Sb-
+Te thermoelectrics.
+KEYWORDS: Bi0.4Sb1.6Te3, Prussian blue, amorphous second phases, thermoelectric, zT enhancement
+ 
+ 
+ 1    Introduction
+Thermoelectric (TE) materials convert heat directly into electricity
+and offer a solid-state route for waste-heat recovery and
+temperature control. Their performance is quantified by the
+dimensionless figure of merit zT, which increases with large
+Seebeck coefficient S, high electrical conductivity σ, and low thermal
+conductivity κ [1−4]. In practice, these transport parameters are
+strongly interdependent: Increasing carrier concentration usually
+enhances σ but suppresses S, while strategies that reduce the lattice
+thermal conductivity κlat by introducing disorder or interfaces often
+introduce additional carrier scattering and degrade mobility.
+Decoupling charge and heat transport therefore remains a central
+challenge in TE materials design [1, 3−6].
+Near room temperature, Bi-Sb-Te alloys, particularly p-type
+(Bi,Sb)2Te3, are among the most widely used and best-performing
+TE materials [7−10]. Their success stems from favorable band
+structures, relatively high carrier mobility, and intrinsically low
+lattice thermal conductivity. Over the past decades, alloying, carrier
+concentration tuning, and microstructure engineering have pushed
+the peak zT of (Bi,Sb)2Te3-based compounds close to their practical
+limits and enabled commercial modules [5, 7, 10−13]. Further
+improvement
+ increasingly
+ relies
+ on
+ multi-scale
+ phonon
+engineering, where point defects, grain refinement, dislocations,
+and second-phase inclusions are combined to scatter phonons over
+a broad frequency range [11−17]. Among these approaches, second-
+phase design is particularly attractive because a well-chosen
+inclusion can provide interfacial phonon scattering, energy filtering,
+and a chemical reservoir for carrier or band-structure tuning.
+ 
+ 
+Received: April 17, 2026; Revised: July 20, 2026
+Accepted: August 13, 2026
+✉Address correspondence to iambxu@njupt.edu.cn
+ 
+Open Access
+ 
+Research Article
+ 
+94909109 (1 of 12)
+Nano Research, 2027, 20, 94909109
+
+--- PAGE 2 ---
+However,
+ conventional
+ second
+ phases
+ such
+ as
+ metallic
+nanoparticles, oxides, carbons, and other rigid inorganic particles
+usually possess stiff bonding, high sound velocity, and relatively
+simple and less-tunable interface chemistry [14−17]. As a result,
+they often behave as electronically “hard” inclusions: They can
+require high loadings to be effective, and the resulting interfaces
+tend to be resistive or to introduce sizable potential barriers, which
+partly offset the gains from reduced κlat.
+Framework-type materials offer an appealing contrast to such
+rigid inorganic inclusions. Coordination frameworks built from
+metal nodes and cyanide or organic linkers combine soft bonding,
+structurally complex lattices, and rich interfacial chemistry, all of
+which are favorable for lowering lattice thermal conductivity
+[18−22]. Among them, Prussian blue (PB) and its analogues are
+prototypical cyanide-bridged coordination frameworks composed
+of transition-metal centers linked by C≡N ligands, forming a three-
+dimensional
+ semi-organic/semi-inorganic
+ network.
+ PB-type
+frameworks often exhibit mixed-valence Fe states and chemically
+flexible Fe–C≡N linkages, suggesting that they may form
+electronically
+ less
+ disruptive
+ interfaces
+ with
+ chalcogenide
+semiconductors than many rigid oxide or carbon inclusions
+[23−26]. Moreover, the PB lattice is structurally flexible: Depending
+on processing conditions, it can exist as a long-range-ordered
+crystalline framework or as a structurally disordered and glass-like
+framework in which short-range Fe–C–N coordination is largely
+preserved while long-range periodicity is lost [27−30]. Such
+structural tunability opens the possibility of using the same
+chemistry to tune the balance between phonon scattering and
+electronic compatibility.
+So far, the role of PB-type frameworks as structurally tunable
+second phases in bulk chalcogenide thermoelectrics has not been
+clearly established. Previous work on framework-derived additives
+has mainly focused on crystalline coordination phases dispersed at
+grain boundaries, or on mechanically amorphized MOF residues
+used primarily as phonon scatterers, often at relatively high loadings
+and without detailed control of their electronic function [19, 22,
+27−30]. Systematic comparison between crystalline and amorphous
+states of a single framework chemistry in the same TE host, and
+understanding how framework disorder and metal valence jointly
+influence both κlat and the power factor S2σ, are still limited.
+In this work, BST denotes Bi0.4Sb1.6Te3, and PB denotes the
+untreated crystalline Prussian blue precursor. Experimentally heat-
+treated samples are uniformly denoted x K PB, where x represents
+the PB pretreatment temperature before composite preparation.
+This processing-based designation identifies the pretreatment
+condition and does not imply that the treated sample remains
+crystalline. The actual structural state of each sample is determined
+from
+ the
+ corresponding
+ structural
+ and
+ spectroscopic
+characterization. PB-g denotes the amorphous or glassy PB-derived
+framework that lacks long-range order while retaining local
+Fe–C–N coordination. It is used as a structural descriptor and for
+the periodic disordered-supercell model in the computational
+discussion, rather than as the name of a specific experimental
+sample. Composite samples are written as BST/y wt.% x K PB,
+where y is the PB-derived-phase loading. The 10 wt.% composites
+are structural/spectroscopic model samples used to enhance weak
+framework-related signals, whereas BST/0.8 wt.% 573 K PB is the
+transport-optimized composite and the p-type leg material used in
+the thermoelectric module.
+By comparing pristine BST, crystalline-PB-modified BST, and
+amorphous-PB-modified BST, we show that both framework states
+introduce additional interface-driven phonon scattering, whereas
+the amorphous PB-derived phase produces a stronger reduction in
+κlat because of its greater structural disorder, higher effective
+interface density, and pore-related features. The amorphous phase
+does not form an extended conductive pathway. Instead, the
+transport data are consistent with local interfacial charge
+redistribution, partial carrier compensation, and energy-dependent
+carrier scattering. This combination enhances S, moderately
+preserves the power factor, and strongly suppresses κlat, thereby
+broadening the high-zT temperature window.
+ 2    Results and discussion
+The overall design concept of the PB-Bi0.4Sb1.6Te3 composites is
+summarized schematically in Fig. 1. Prussian-blue-derived
+frameworks are introduced as structurally tunable secondary phases
+that can simultaneously influence carrier transport and phonon
+scattering at the nano- and microstructural levels [14−17, 22]. In
+the crystalline state, PB retains a relatively ordered Fe-C-N
+framework and forms discrete heterointerfaces with the p-type
+Bi0.4Sb1.6Te3 matrix. Such crystalline domains can contribute
+interfacial phonon scattering, but their relatively ordered lattice and
+limited structural disorder provide a comparatively modest
+reduction in κlat. Meanwhile, the interfaces also introduce additional
+carrier scattering, so the net transport benefit remains limited.
+Upon amorphization, the PB-derived framework becomes more
+structurally disordered and vacancy-rich, which strengthens
+phonon scattering and is expected to lower κlat more effectively. At
+the same time, the amorphous framework remains electronically
+relevant at the heterointerface, not by acting as a bulk conductive
+phase, but by modifying the local interfacial electronic
+environment. The increased Fe2+/Fe3+ ratio observed after thermal
+treatment suggests a larger population of electron-rich interfacial
+sites, which can contribute to partial carrier compensation and
+interfacial charge redistribution in the p-type Bi0.4Sb1.6Te3 matrix
+[23−26]. Together with the increased interface density, these
+features are expected to improve the balance between suppressed
+lattice thermal conductivity and preserved charge transport across
+the composite. This design concept is examined experimentally and
+computationally in the following sections.
+To establish the crystalline/amorphous structural contrast,
+transmission electron microscopy (TEM) and scaning transmission
+electron microscopy (STEM)-energy dispersive X-ray spectroscopy
+(EDS) analyses were first performed on BST/10 wt.% pristine PB
+and BST/10 wt.% 573 K PB structural/spectroscopic model
+composites (Fig. 2). The high loading was selected to strengthen the
+weak framework-related contrast and Fe/C/N signals. The 10 wt.%
+specimens are not assumed to reproduce the number density or
+spatial distribution of PB-derived domains in the optimized 0.8
+wt.% transport composite. In the crystalline model composite, the
+PB-rich region displays resolvable lattice fringes and a spot-like
+selected area electron diffraction (SAED) pattern, whereas the
+thermally pretreated PB-derived region shows disordered contrast
+and a diffuse diffraction feature. These observations support a
+crystalline-to-amorphous transformation of the framework-derived
+phase.
+The STEM-EDS maps in Fig. 2 show a Bi/Sb/Te-rich BST matrix
+together with spatially diffuse Fe, C, and N signals. Because STEM-
+EDS integrates signals through the TEM-foil thickness, PB-derived
+Ma et al.
+Nano Research | Vol. 20, No. 1
+Nano Research, 2027, 20, 94909109
+94909109 (2 of 12)
+
+--- PAGE 3 ---
+species located at surfaces, interfaces, or overlapping regions may be
+projected onto the BST matrix. The elemental maps are therefore
+not used as stand-alone evidence for a sharply separated BST/PB-
+derived-phase boundary. Fe is treated as the primary compositional
+indication of PB-derived species, whereas the weaker C and N
+signals are used only as auxiliary information.
+Additional
+ particle-morphology
+ comparisons
+ across
+ the
+processing stages are provided in Figs. S1–S3 in the Electronic
+Supplementary Material (ESM). The representative SAED/TEM
+results in Fig. S1 in the ESM indicate that the 573 K pretreatment
+causes the loss of long-range order without obvious growth or large-
+scale coalescence of the PB precursor particles. The scanning
+electron microscopy (SEM) comparison in Fig. S2 in the ESM
+suggests that the nanoscale particulate features observed after spark
+plasma sintering (SPS) are slightly larger than the pristine PB
+particles, indicating limited coalescence or growth during
+consolidation. Figure S3 in the ESM further shows that decreasing
+the PB loading from 10 wt.% to 0.8 wt.% mainly reduces the
+abundance of the particulate features, while their overall apparent
+size range remains broadly similar. The optimized composite
+retains a continuous plate-like BST grain framework with sparse
+particulate features, occasional intergranular voids, and no obvious
+large-scale aggregation. Because these observations are based on
+representative TEM and SEM images, no quantitative particle-size
+distribution is inferred. In addition, the particulate features are
+described morphologically because SEM contrast alone cannot
+establish their chemical identity.
+Direct post-SPS TEM/high-resolution TEM (HRTEM)/fast
+Fourier transform (FFT)/STEM-EDS characterization of the actual
+BST/0.8 wt.% 573 K PB transport composite is provided in Fig. S4
+in the ESM. HRTEM and FFT analyses identify crystalline BST
+regions adjacent to regions with disordered contrast. STEM-EDS
+maps acquired from another representative area of the same
+specimen show weak but detectable Fe signals together with
+auxiliary C and N signals. The disordered contrast is therefore
+tentatively associated with an amorphous PB-derived region based
+on the combined structural and specimen-level compositional
+evidence. Because the HRTEM and STEM-EDS data were acquired
+from different representative regions, no one-to-one spatial
+correlation is claimed. Density and relative-density data in Table S1
+in the ESM provide complementary information on bulk
+densification and residual porosity.
+To clarify the intrinsic structural evolution of the PB-derived
+framework, the characterization results of the isolated PB samples
+are discussed separately in this section. Pristine PB exhibits long-
+range crystalline order, whereas thermal pretreatment progressively
+weakens long-range periodicity and produces an amorphous PB-
+derived framework. Although long-range order is largely lost, local
+Fe–C–N coordination and pore-related structural features are
+partially retained. The X-ray diffraction (XRD), Fourier transform
+infrared (FTIR), Raman, pair distribution function (PDF), electron-
+diffraction, and N2 adsorption results are therefore considered
+together to establish the crystalline-to-amorphous structural
+evolution. In Fig. 3, pristine PB shows sharp framework reflections,
+while the peaks progressively broaden and weaken until a diffuse
+background dominates at 573 K. The FTIR bands assigned to Fe–C
+and C≡N broaden and decrease in intensity, and features in the
+1300–1500 cm−1 region are tentatively assigned to C–N/C=N-
+containing fragments formed by partial rearrangement of the
+cyanide-linked framework [31]. Room-temperature Raman spectra
+provide supplementary support for this structural evolution.
+Compared with pristine PB, the 573 K PB spectrum exhibits
+broader and less-resolved framework-related features in the
+200–600 cm−1 region, consistent with increased local structural
+disorder after thermal pretreatment (Fig. S5 in the ESM).
+The
+ total
+ pair
+ distribution
+ functions 
+G(r)
+ provide
+complementary
+ evidence
+ for
+ this
+ crystalline-to-amorphous
+evolution. Pristine PB shows well-resolved correlations extending
+beyond 15 Å. With increasing pretreatment temperature, the
+medium- and long-range peaks are strongly damped, whereas the
+ 
+Figure 1    Schematic illustration of the proposed roles of crystalline PB and amorphous PB-g in p-type BST composites. (a) Crystalline PB introduces interfacial carrier
+scattering and local transport blocking but provides relatively limited phonon scattering, whereas the more disordered and vacancy-rich PB-g enhances phonon scattering
+and more effectively suppresses the lattice thermal conductivity, κlat. (b) The increased Fe2+/Fe3+ ratio and disordered PB-g/BST interfacial environment may promote
+interfacial charge redistribution and carrier modulation while preserving the continuity of charge transport through the BST matrix.
+Nano Research | Vol. 20, No. 1
+Ma et al.
+94909109 (3 of 12)
+Nano Research, 2027, 20, 94909109
+
+--- PAGE 4 ---
+first few low-r correlations remain visible. The retained short-range
+N–C, C–N, and Fe–C/N correlations demonstrate that the primary
+local coordination motif survives despite the loss of long-range
+periodicity [23, 24].
+The enlarged low-r region further reveals how the local structural
+changes induced in the isolated PB-derived phases are carried into
+the BST composites. As highlighted by the red dashed circles in
+Fig. 3(e), thermal pretreatment produces pronounced changes in
+the peak shape and intensity within the approximately 3.2–3.7 and
+4.5–5.0 Å regions, reflecting rearrangement of local and
+intermediate-range atomic correlations in the PB framework.
+Importantly, corresponding differences remain visible at similar r
+positions when the BST/10 wt.% pristine PB and BST/10 wt.%
+573 K PB model composites are compared in Fig. 3(f). Because the
+two composites contain the same BST matrix, these residual
+differences are attributed primarily to the different local structural
+states of the incorporated PB-derived phases. The results therefore
+indicate that the local structural fingerprints generated by PB
+amorphization are not erased during composite preparation and
+SPS consolidation, but are at least partially retained after
+ 
+Figure 2    TEM characterization of the BST/10 wt.% PB structural/spectroscopic model composites. ((a)–(d)) BST/10 wt.% pristine PB, showing a crystalline PB-derived
+region (legacy PB label in the image) with lattice fringes and spot-like diffraction. ((e)–(h)) BST/10 wt.% 573 K PB, showing an amorphous PB-derived region (legacy PB-g
+label in the image) with disordered contrast and diffuse diffraction. ((i)–(n)) STEM-EDS maps of Bi, Sb, Te, Fe, C, and N. The diffuse Fe/C/N signals are interpreted
+together with HRTEM/SAED and are not used alone to define a sharp phase boundary. Direct microscopy of the transport-optimized BST/0.8 wt.% 573 K PB composite
+is provided in Figs. S3 and S4 in the ESM.
+Ma et al.
+Nano Research | Vol. 20, No. 1
+Nano Research, 2027, 20, 94909109
+94909109 (4 of 12)
+
+--- PAGE 5 ---
+incorporation into BST. The composite PDF data are used as
+supporting evidence for the preservation of PB-derived local
+structural differences rather than as proof that the complete PB
+framework remains unchanged.
+Overall, the isolated-phase measurements establish the intrinsic
+structural evolution before the composite-specific interfacial
+evidence is considered. Complementary SAED and bright-field
+TEM observations in Fig. S1 in the ESM show a diffuse halo after
+ 
+Figure 3    Structural evolution from pristine crystalline PB to progressively amorphized PB-derived framework phases, together with explicitly identified BST reference
+data. (a) XRD patterns of pristine PB (300 K PB), PB thermally pretreated at 473–573 K, pristine BST, and the BST/10 wt.% 473 K PB structural model composite. (b)
+FTIR spectra of pristine and thermally pretreated PB, highlighting Fe–C, C≡N, and emergent C–N/C=N-related features. (c) Total pair distribution functions G(r) of
+isolated PB at 300, 523, and 573 K. (d) Schematic PB framework showing representative Fe–Fe correlations assigned to peaks in (c). (e) Enlarged 2.5–6 Å region
+highlighting the temperature-dependent changes in selected local- and intermediate-range correlations of the isolated PB-derived phases; the red dashed circles mark the
+regions showing the most evident structural evolution. (f) G(r) comparison of the BST/10 wt.% pristine PB and BST/10 wt.% 573 K PB structural/spectroscopic model
+composites. The differences retained at corresponding r positions indicate that the local structural fingerprints associated with PB amorphization remain partially
+preserved after incorporation into BST and SPS consolidation. (g) Enlarged low-r region showing the representative short-range N–C and C–N correlations retained in
+the isolated PB-derived phases after thermal pretreatment.
+Nano Research | Vol. 20, No. 1
+Ma et al.
+94909109 (5 of 12)
+Nano Research, 2027, 20, 94909109
+
+--- PAGE 6 ---
+the 573 K pretreatment while the aggregated nanoparticle
+morphology is broadly retained, indicating amorphization without
+obvious large-scale coalescence or particle coarsening.
+Thermogravimetric analysis further shows that the BST-
+containing composites undergo substantially smaller mass loss than
+the isolated PB-derived powders over the measured temperature
+range, supporting their thermal robustness within the relevant
+processing and operating-temperature window (Fig. S6 in the
+ESM).
+The textural evolution of the isolated PB-derived phases was first
+examined by N2 adsorption–desorption measurements (Figs. 4(a)
+and 4(b)). Pristine PB and the thermally pretreated PB samples
+exhibit pronounced mesoporous characteristics, whereas the dense
+BST reference shows little resolvable pore volume within the
+measured mesopore range. After thermal pretreatment, the pore-
+size distribution of PB becomes broader and extends toward larger
+pore diameters, indicating the development of a more
+heterogeneous pore architecture. This evolution is consistent with
+partial cleavage, local collapse, and structural rearrangement of the
+cyanide-linked framework, which may generate voids and
+framework domains with a wider range of characteristic
+dimensions. After incorporation into BST, these multiscale pore-
+related features can provide additional scattering centers for
+phonons with different wavelengths and mean free paths. In
+addition, differences in bonding stiffness and vibrational
+characteristics among crystalline BST, disordered PB-derived
+domains, and pore-related interfaces may enhance interfacial
+vibrational mismatch and thereby contribute to the suppression of
+lattice thermal conductivity [11−17, 22]. Because the adsorption
+measurements were performed on isolated PB-derived powders,
+they describe the intrinsic textural evolution of the framework and
+do not directly quantify the pore volume retained in the SPS-
+consolidated composites. The densification of the bulk specimens is
+evaluated separately using the density and relative-density data in
+Table S1 in the ESM.
+The Fe 2p X-ray photoelectron spectroscopy (XPS) spectra
+further reveal changes in the local Fe electronic state during thermal
+pretreatment (Figs. 4(c) and 4(d)). Both pristine PB and 573 K PB
+retain mixed Fe(II)/Fe(III) character [23−26]. Within the adopted
+peak-fitting model, the fitted Fe2+/Fe3+ proportion increases from
+approximately 47:53 in pristine PB to 75:25 after treatment at
+573 K. This increase in the Fe2+ contribution suggests the formation
+of a more reduced and electron-rich local Fe environment and is
+consistent with partial cleavage and rearrangement of Fe–C≡N–Fe
+linkages during framework amorphization [31]. The accompanying
+structural reconstruction may increase the population of terminal,
+defect-associated,
+ or
+ under-coordinated
+ Fe
+ sites.
+ Thermal
+pretreatment therefore modifies not only the long-range framework
+order but also the local electronic environment of the Fe centers,
+producing a larger population of potentially electron-donating Fe2+
+sites.
+To examine how the Fe-centered electronic and coordination
+environments change upon composite formation, Fe K-edge X-ray
+absorption near-edge structure (XANES) and extended X-ray
+absorption fine structure (EXAFS) measurements were performed
+on isolated 573 K PB and the corresponding BST/10 wt.% 573 K PB
+structural/spectroscopic model composite after SPS consolidation
+(Figs. 4(e) and 4(f)). Relative to isolated 573 K PB, the composite
+exhibits a slight shift of the Fe absorption edge toward higher
+energy, together with a variation in the 1s → 3d pre-edge feature.
+These changes are consistent with a modest increase in the average
+Fe oxidation state and modification of the local coordination
+symmetry,
+ although
+ structural
+ disorder
+ and
+ coordination
+reconstruction may also contribute to the spectral differences. The
+spectra therefore indicate modification of the Fe-centered electronic
+and coordination environment after incorporation into BST, rather
+than serving as stand-alone proof of a unique interfacial charge-
+transfer pathway.
+The k3-weighted Fourier-transformed Fe K-edge EXAFS spectra
+in Fig. 4(f) retain detectable Fe-centered short-range correlations
+after incorporation into BST. However, changes in peak amplitudes,
+positions, and line shapes indicate reconstruction and increased
+disorder of the local Fe coordination environment. These results
+suggest that characteristic short-range Fe–C/N and Fe–Fe
+correlations remain after composite preparation and SPS
+consolidation, rather than the PB-derived phase undergoing
+complete decomposition.
+Representative PB/BST interface models were further examined
+using charge-density-difference calculations (Fig. S7 in the ESM).
+Both Fe3+- and Fe2+-centered local configurations exhibit localized
+interfacial charge redistribution, whereas the Fe2+-containing model
+shows a larger calculated charge-transfer magnitude than the Fe3+-
+containing model. These calculations qualitatively support a
+stronger donor-like interfacial response from Fe2+-rich PB-derived
+regions. However, the calculated charge-transfer values depend on
+the selected interface models and are not interpreted as evidence for
+a unique atomically resolved transfer pathway in the experimental
+composite.
+Complementary Bi K-edge, Sb K-edge, and Te K-edge XANES
+and Fourier-transformed EXAFS spectra of pristine BST and the
+BST/10 wt.% 573 K PB structural/spectroscopic model composite
+are provided in Fig. S8 in the ESM. The principal local coordination
+features of the BST matrix are retained after incorporation of the
+PB-derived phase, whereas subtle changes in the EXAFS peak
+intensities and line shapes and in the XANES absorption-edge
+profiles are consistent with local coordination distortion and
+interfacial electronic perturbation.
+Taken together, the XPS, XANES, EXAFS, and charge-density-
+difference results are consistent with a plausible mechanism in
+which thermal pretreatment produces a structurally disordered and
+Fe2+-enriched PB-derived framework. After incorporation into BST,
+the electron-rich Fe sites participate in localized interfacial charge
+redistribution and may exhibit donor-like behavior toward the p-
+type matrix. This localized electronic perturbation provides a
+plausible origin for the carrier modulation observed in the PB-
+modified BST composites, while the structurally disordered and
+porous framework simultaneously strengthens phonon scattering.
+Such interface-mediated carrier regulation is conceptually related to
+modulation-doping
+ strategies
+ previously
+ reported
+ for
+thermoelectric heterostructures [32]. The combined evidence does
+not define a unique atomically resolved charge-transfer pathway.
+To
+ compare
+ the
+ intrinsic
+ electronic
+ and
+ vibrational
+characteristics of crystalline PB and PB-g, calculations were
+performed using the crystalline PB structure and a periodic
+disordered supercell representing PB-g (Fig. 5). As shown in
+Figs. 5((a)–(c)), PB-g exhibits more congested and less dispersive
+low-frequency vibrational features than crystalline PB, together with
+lower phonon group velocities in the frequency range most relevant
+to lattice heat transport. These characteristics indicate enhanced
+vibrational localization and more pronounced phonon-glass-like
+behavior in PB-g.
+Ma et al.
+Nano Research | Vol. 20, No. 1
+Nano Research, 2027, 20, 94909109
+94909109 (6 of 12)
+
+--- PAGE 7 ---
+The phonon densities of states in Fig. 5(f) show that both PB and
+PB-g exhibit pronounced spectral mismatch with BST over broad
+frequency ranges. Such vibrational incompatibility can impede
+phonon transmission across the PB/BST and PB-g/BST interfaces,
+increase the interfacial thermal resistance, and thereby enhance
+interfacial phonon scattering [14−17, 22]. In addition, the greater
+structural disorder, flatter vibrational branches, lower group
+velocities, and stronger mode localization of PB-g further suppress
+ 
+Figure 4    Textural and Fe-centered chemical evolution of isolated PB-derived phases and the BST/10 wt.% 573 K PB structural/spectroscopic model composite. (a) Pore-
+size distributions and (b) N2 adsorption–desorption isotherms of isolated pristine crystalline PB, PB thermally pretreated at 523, 543, and 573 K, and a dense BST
+reference. Thermal pretreatment broadens the mesopore-size distribution, with 573 K PB representing the strongly amorphized PB-derived state. ((c) and (d)) Fe 2p XPS
+spectra of strongly amorphized 573 K PB and pristine crystalline PB, showing an increase in the fitted Fe2+/Fe3+ proportion from 47:53 to 75:25. (e) Fe K-edge XANES and
+(f) k3-weighted Fourier-transformed EXAFS spectra of isolated 573 K PB and the corresponding BST/10 wt.% 573 K PB structural/spectroscopic model composite after
+SPS consolidation. The slight absorption-edge shift and changes in the EXAFS line shape are consistent with modification of the average Fe electronic state and
+reconstruction of the local Fe coordination environment in the composite. In ((e) and (f)), the legacy labels “PB-g” and “BST + PB-g” denote isolated 573 K PB and
+BST/10 wt.% 573 K PB, respectively.
+Nano Research | Vol. 20, No. 1
+Ma et al.
+94909109 (7 of 12)
+Nano Research, 2027, 20, 94909109
+
+--- PAGE 8 ---
+the propagation of heat-carrying phonons. The isolated high-
+frequency C≡N stretching modes near 60–70 THz lie far above the
+principal vibrational range of BST and therefore contribute little
+directly to heat conduction in the matrix.
+The calculated electronic structures in Figs. 5(d) and 5(e) show
+Perdew–Burke–Ernzerhof (PBE) band gaps of approximately
+2.1 eV for crystalline PB and 1.5 eV for PB-g. The smaller calculated
+band gap of PB-g suggests that its localized electronic states can
+respond more readily to the electronic environment of the BST
+matrix, thereby favoring local electronic polarization and interfacial
+charge redistribution. PB-g may therefore possess a stronger carrier-
+modulation capability than crystalline PB. This interpretation is
+consistent with the experimentally observed increase in the Fe2+
+fraction after thermal treatment and with the composite-induced
+changes in the Fe K-edge spectra, which collectively support
+localized donor-like interfacial charge redistribution without
+defining a unique transfer pathway.
+At the same time, the relatively flat bands near the band edges
+indicate strong electronic localization, showing that neither PB nor
+PB-g forms an extended conductive pathway through BST. Their
+electronic influence is therefore mainly associated with localized
+interfacial charge redistribution, partial hole compensation, and
+energy-dependent carrier scattering rather than bulk electrical
+conduction.
+Taken together, the calculations suggest that PB-g combines a
+stronger local electronic response with lower phonon group
+velocities, enhanced vibrational localization, and substantial
+vibrational mismatch with BST. These characteristics are consistent
+with more effective interfacial carrier modulation, increased
+interfacial thermal resistance, and stronger suppression of lattice
+heat transport in PB-g-modified BST.
+PB incorporation increases the Seebeck coefficient over most of
+the measured temperature range (Fig. 6(b)), partially compensating
+for the reduction in electrical conductivity. Nevertheless, pristine
+BST retains the highest power factor throughout the measured
+temperature range (Fig. 6(c)). Therefore, the enhanced zT of the PB-
+modified samples does not originate from a power-factor
+enhancement but primarily from the pronounced suppression of
+lattice thermal conductivity.
+The Pisarenko comparison in Fig. 6(f) shows that pristine BST
+lies close to the r = −0.5 SPB baseline, whereas the PB-modified
+samples shift toward the r = −0.25 trend as the hole concentration
+pH decreases. This behavior suggests that the Seebeck enhancement
+is associated not only with partial carrier compensation but also
+with a change in the effective energy dependence of carrier
+scattering. Because most of the experimental points remain close to
+the SPB reference curves, however, the Pisarenko plot alone is not
+regarded as definitive evidence for substantial modification of the
+electronic density of states. The comparatively moderate variation
+in weighted mobility is also consistent with preservation of the
+continuous electronic-transport network of the BST matrix [33, 34].
+The total thermal conductivities of all PB-modified composites
+are lower than that of pristine BST throughout the measured
+temperature range (Fig. 6(g)). Their lattice thermal conductivities
+are substantially reduced in the low- and intermediate-temperature
+regions, with BST/0.8 wt.% 573 K PB exhibiting the strongest and
+most persistent suppression (Fig. S9 in the ESM). At 300 K, κlat
+decreases from approximately 0.7 W·m−1·K−1 for pristine BST to
+approximately 0.35–0.45 W·m−1·K−1 for the PB-containing samples.
+This reduction is consistent with the combined contributions of
+framework disorder, heterogeneous PB-derived interfaces, and pore-
+related phonon-scattering features.
+ 
+Figure 5    Calculated vibrational and electronic characteristics of crystalline PB and PB-g. ((a) and (b)) Phonon dispersion of crystalline PB and the dispersion-like
+representation of PB-g calculated using a periodic disordered-supercell model. (c) Phonon group-velocity magnitudes of crystalline PB and PB-g. ((d) and (e)) Calculated
+electronic structures of crystalline PB and the PB-g disordered-supercell model, showing PBE band gaps of approximately 2.1 and 1.5 eV, respectively. (f) Atom-
+normalized phonon densities of states of crystalline PB, PB-g, and Bi0.4Sb1.6Te3, showing partial spectral overlap in the low-frequency region.
+Ma et al.
+Nano Research | Vol. 20, No. 1
+Nano Research, 2027, 20, 94909109
+94909109 (8 of 12)
+
+--- PAGE 9 ---
+The Debye–Callaway analysis in Fig. 6(h) is used as a
+semiquantitative comparison of effective phonon-scattering
+channels rather than as a unique inversion of microscopic structural
+parameters [35]. The qualitative κlat behavior of pristine BST is
+reproduced using intrinsic phonon–phonon, point-defect, and
+grain-boundary scattering terms. In contrast, the substantially lower
+κlat of BST/0.8 wt.% 573 K PB is reproduced by additionally
+incorporating effective second-phase/interface and nanopore-
+related scattering terms. The corresponding length-scale parameters
+are effective values selected with reference to the microscopy and
+porosity observations and should not be interpreted as uniquely
+determined particle- or pore-size distributions.
+The schematic cumulative κlat analysis in Fig. 6(i) illustrates the
+complementary frequency ranges covered by the different scattering
+mechanisms. Grain boundaries predominantly scatter low-
+frequency, long-wavelength phonons; PB-derived second phases
+and pore-related features extend the scattering into the low- and
+intermediate-frequency regions; and point defects become
+increasingly important at higher frequencies. The combined action
+of these mechanisms is therefore consistent with broadband
+phonon damping [11−17, 35].
+Consequently, BST/0.8 wt.% 573 K PB achieves the most
+favorable balance between moderately preserved electrical transport
+and strongly suppressed lattice thermal conductivity, reaching a
+ 
+Figure 6    Thermoelectric transport properties and thermal conductivity of pristine BST and BST/0.8 wt.% x K PB transport composites, where x denotes the PB
+pretreatment temperature (423, 523, or 573 K). ((a)–(e)) Temperature dependence of electrical conductivity σ, Seebeck coefficient S, power factor PF, weighted mobility μw,
+and zT, respectively. (f) Pisarenko plot of S versus pH, together with SPB calculations for scattering parameters r = −0.5 and −0.25. (g) Total thermal conductivity κtot and
+estimated lattice thermal conductivity κlat as functions of temperature. (h) Experimental κlat values of pristine BST and the transport-optimized BST/0.8 wt.% 573 K PB
+composite, together with Debye–Callaway-model fits incorporating different phonon-scattering terms [35]. (i) Schematic cumulative κlat as a function of phonon
+frequency, illustrating the contributions of grain-boundary, point-defect, second-phase, and nanopore scattering.
+Nano Research | Vol. 20, No. 1
+Ma et al.
+94909109 (9 of 12)
+Nano Research, 2027, 20, 94909109
+
+--- PAGE 10 ---
+peak zT of approximately 1.56 within the range of 325–375 K. The
+dominant contribution to the zT enhancement is the pronounced
+suppression of κlat. The enhanced Seebeck coefficient partially
+compensates for the reduction in electrical conductivity and helps
+preserve a moderate power factor, but it does not produce a net
+power-factor enhancement. Repeated measurements of the
+optimized BST/0.8 wt.% 573 K PB specimen show closely
+overlapping temperature-dependent thermoelectric properties,
+confirming good measurement repeatability (Figs. S10 and S11 in
+the ESM).
+To further evaluate thermoelectric performance over the
+working-temperature interval, the average zT values were calculated
+over 300–500 K by integrating the experimentally measured zT(T)
+curves. The resulting zTavg values are approximately 1.01, 1.19, 1.10,
+and 1.27 for pristine BST, BST/0.8 wt.% 423 K PB, BST/0.8 wt.%
+523 K PB, and BST/0.8 wt.% 573 K PB, respectively. Thus, BST/0.8
+wt.% 573 K PB exhibits both the highest peak zT and the highest
+working-temperature-averaged zT among the investigated samples
+(Table S4 in the ESM).
+To examine whether the enhanced working-temperature-
+averaged zT of the PB-modified BST composite can be translated
+into practical device performance, we performed numerical
+geometry optimization and fabricated a prototype thermoelectric
+generator. A two-pair module was designed using BST/0.8 wt.%
+573 K PB as the p-type leg material and Mg3(Bi,Sb)2 as the n-type
+leg material. The maximum conversion efficiency, ηmax, was first
+calculated as a function of the p-to-n-type leg cross-sectional-area
+ratio, Ap/An, and the normalized heat-transfer parameter, H/Apn, at
+Tc = 300 K.
+As shown in Fig. 7(c), a broad high-efficiency plateau is centered
+at Ap/An ≈ 1.4–1.8, whereas ηmax varies comparatively modestly with
+H/Apn over the investigated range. This result indicates that
+matching the cross-sectional areas of the p- and n-type legs is the
+more influential geometric factor in the present model. The
+calculated efficiency reaches approximately 8.5% within the
+optimized region, and the dimensions of the experimental module
+were selected accordingly. This calculated value represents an
+idealized device-level prediction and should not be directly equated
+with the experimentally measured efficiency, because practical
+modules additionally contain electrical and thermal contact
+resistances and other parasitic heat losses.
+The fabricated two-pair module was subsequently evaluated
+under temperature differences of ΔT = 122, 167, 200, and 231 K,
+with the cold-side temperature fixed at Tc = 300 K. Figure 7(a)
+shows the measured voltage–current (U–I) and power–current
+(P–I) characteristics. Increasing ΔT produces systematic increases
+in both the open-circuit voltage and the maximum output power,
+as expected from the increased thermoelectric driving force. The
+corresponding efficiency–current curves are presented in Fig. 7(b).
+At each temperature difference, the efficiency initially increases with
+ 
+Figure 7    Device-level performance of a two-pair thermoelectric module using transport-optimized BST/0.8 wt.% 573 K PB as the p-type leg material and Mg3(Bi,Sb)2 as
+the n-type leg material, with the cold-side temperature fixed at 300 K. (a) Measured U–I (dashed lines, left axis) and P–I (open symbols, right axis) characteristics at ΔT =
+122, 167, 200, and 231 K. (b) Measured conversion efficiency, η, as a function of current at the same temperature differences. (c) Calculated maximum conversion
+efficiency, ηmax, as a function of the p- to n-type leg cross-sectional-area ratio, Ap/An, and the normalized heat-transfer parameter, H/Apn, at Tc = 300 K. (d) Comparison of
+the maximum measured conversion efficiency of this work with representative low-temperature thermoelectric modules as a function of ΔT [36−39].
+Ma et al.
+Nano Research | Vol. 20, No. 1
+Nano Research, 2027, 20, 94909109
+94909109 (10 of 12)
+
+--- PAGE 11 ---
+current, reaches a maximum at an intermediate operating current,
+and subsequently decreases because of load mismatch and
+increased Joule-heating losses.
+At the highest tested temperature difference of ΔT = 231 K,
+corresponding to Th ≈ 531 K and Tc = 300 K, the module achieves a
+maximum measured conversion efficiency of approximately 7.0%.
+The difference between the idealized calculated efficiency and the
+experimentally measured value can be attributed, at least in part, to
+contact resistance, interfacial thermal resistance, and parasitic heat
+leakage in the practical device.
+The measured ηmax values are compared in Fig. 7(d) with those of
+representative low-temperature thermoelectric modules reported
+previously [36−39]. The BST/0.8 wt.% 573 K PB-based module
+exhibits
+ competitive
+ conversion
+ performance
+ within
+ the
+investigated temperature span. Nevertheless, this comparison is
+intended primarily to establish the device-level performance range
+of the present prototype, because differences in thermoelectric-leg
+compositions, module geometry, contact resistance, heat-input
+determination, and test configuration prevent a strict one-to-one
+comparison among the reported modules. The underlying
+benchmark data are summarized in Table S5 in the ESM.
+ 3    Conclusions
+Prussian-blue-derived frameworks were introduced as structurally
+tunable second phases in Bi0.4Sb1.6Te3. Thermal pretreatment
+transforms crystalline PB into an amorphous framework that loses
+long-range periodicity while retaining short-range Fe–C–N
+coordination, mixed Fe valence, and mesoporous features.
+Microscopic and spectroscopic characterization of the PB-modified
+BST composites further supports the presence of PB-derived
+interfacial domains and establishes the structural basis for their
+influence on thermoelectric transport.
+Compared with crystalline PB, the amorphous PB-derived
+framework more effectively suppresses lattice thermal conductivity
+through enhanced structural disorder, heterogeneous interfaces,
+reduced phonon group velocities, and pore-related phonon
+scattering, while only moderately compromising electronic
+transport. The optimized BST/0.8 wt.% 573 K PB composite
+reaches a peak zT of approximately 1.56 and an average zT of
+approximately 1.27 over 300–500 K. A two-pair prototype module
+delivers a measured conversion efficiency of about 7.0% at ΔT =
+231 K, demonstrating that the improved material-level performance
+can be translated into device-level performance. Overall, the zT
+enhancement is governed primarily by the pronounced suppression
+of κlat, while Seebeck enhancement and moderately preserved
+electrical transport help maintain a favorable power-factor/thermal-
+conductivity balance, rather than producing an improvement
+through power-factor maximization alone.
+ Electronic Supplementary Material: Supplementary material
+(additional SAED/bright-field TEM images of PB amorphization
+(Fig. S1), representative SEM and TEM images (Figs. S2–S4),
+Raman and thermogravimetric data (Figs. S5 and S6), charge-
+density-difference calculations (Fig. S7), Bi/Sb/Te edge XAFS data
+(Fig. S8), full loading-dependent transport results (Fig. S9),
+repeatability and cyclic stability data for the optimized sample (Figs.
+S10 and S11), and supporting density, fitting, average-zT, and
+benchmark tables (Tables S1–S5)) is available in the online version
+of this article at https://doi.org/10.26599/NR.2026.94909109.
+ Data availability
+All data needed to support the conclusions in the paper are
+presented in the manuscript and the Electronic Supplementary
+Material. Additional data related to this paper may be requested
+from the corresponding author upon request.
+ Acknowledgements
+B. X. and P. F. X. acknowledge financial support from the Natural
+Science Research Start-up Foundation of Recruiting Talents of
+Nanjing University of Posts and Telecommunications (Nos.
+NY225008 and NY225080, respectively) and the Funding by Basic
+Research Program of Jiangsu (No. BK20243057).
+ Declaration of competing interest
+All the contributing authors report no conflict of interests in this
+work.
+ Author contribution statement
+T. Y. M. conceived the research, designed and carried out the
+experiments, performed data analysis, and wrote the original draft
+of the manuscript. P. F. X. and G. Z. contributed to
+conceptualization, provided critical guidance on data interpretation,
+and revised the manuscript. H. Y. and Y. Z. H. assisted with sample
+preparation, characterization, and data analysis. B. X. supervised the
+project, secured funding, guided the research direction, and
+critically revised the manuscript. All the authors have approved the
+final manuscript.
+ Use of AI statement
+None.
+References 
+ Snyder, G. J.; Toberer, E. S. Complex thermoelectric materials. Nat.
+Mater. 2008, 7, 105–114.
+[1]
+ Sootsman,  J.  R.;  Chung,  D.  Y.;  Kanatzidis,  M.  G.  New  and  old
+concepts in thermoelectric materials. Angew. Chem., Int. Ed. 2009, 48,
+8616–8639.
+[2]
+ He,  J.;  Tritt,  T.  M.  Advances  in  thermoelectric  materials  research:
+Looking back and moving forward. Science 2017, 357, eaak9997.
+[3]
+ Xiao, C.; Li, Z.; Li, K.; Huang, P. C.; Xie, Y. Decoupling interrelated
+parameters for designing high performance thermoelectric materials.
+Acc. Chem. Res. 2014, 47, 1287–1295.
+[4]
+ Tan, G. J.; Zhao, L. D.; Kanatzidis, M. G. Rationally designing high-
+performance  bulk  thermoelectric  materials.  Chem. Rev.  2016,  116,
+12123–12149.
+[5]
+ Shi, X. L.; Zou, J.; Chen, Z. G. Advanced thermoelectric design: From
+materials  and  structures  to  devices.  Chem. Rev.  2020,  120,
+7399–7515.
+[6]
+ Goldsmid,  H.  J.  Bismuth  telluride  and  its  alloys  as  materials  for
+thermoelectric generation. Materials 2014, 7, 2577–2592.
+[7]
+ Tang,  X.  F.;  Li,  Z.  W.;  Liu,  W.;  Zhang,  Q.  J.;  Uher,  C.  A
+comprehensive  review  on  Bi2Te3-based  thin  films:  Thermoelectrics
+and beyond. Interdiscip. Mater. 2022, 1, 88–115.
+[8]
+ Cao, T. Y.; Shi, X. L.; Li, M.; Hu, B. X.; Chen, W. Y.; Liu, W. D.;
+Lyu,  W.;  MacLeod,  J.;  Chen,  Z.  G.  Advances  in  bismuth-telluride-
+based thermoelectric devices: Progress and challenges. eScience 2023,
+3, 100122.
+[9]
+ Poudel, B.; Hao, Q.; Ma, Y.; Lan, Y. C.; Minnich, A.; Yu, B.; Yan,
+[10]
+Nano Research | Vol. 20, No. 1
+Ma et al.
+94909109 (11 of 12)
+Nano Research, 2027, 20, 94909109
+
+--- PAGE 12 ---
+X.;  Wang,  D.  Z.;  Muto,  A.;  Vashaee,  D.  et  al.  High-thermoelectric
+performance of nanostructured bismuth antimony telluride bulk alloys.
+Science 2008, 320, 634–638.
+ Biswas, K.; He, J. Q.; Blum, I. D.; Wu, C. I.; Hogan, T. P.; Seidman,
+D.  N.;  Dravid,  V.  P.;  Kanatzidis,  M.  G.  High-performance  bulk
+thermoelectrics with all-scale hierarchical architectures. Nature 2012,
+489, 414–418.
+[11]
+ Kim, S. I.; Lee, K. H.; Mun, H. A.; Kim, H. S.; Hwang, S. W.; Roh, J.
+W.;  Yang,  D.  J.;  Shin,  W.  H.;  Li,  X.  S.;  Lee,  Y.  H.  et  al.  Dense
+dislocation arrays embedded in grain boundaries for high-performance
+bulk thermoelectrics. Science 2015, 348, 109–114.
+[12]
+ Bux, S. K.; Fleurial, J. P.; Kaner, R. B. Nanostructured materials for
+thermoelectric applications. Chem. Commun. 2010, 46, 8311–8324.
+[13]
+ Medlin,  D.  L.;  Snyder,  G.  J.  Interfaces  in  bulk  thermoelectric
+materials:  A  review  for  current  opinion  in  colloid  and  interface
+science. Curr. Opin. Colloid Interface Sci. 2009, 14, 226–235.
+[14]
+ He, S. Y.; Lehmann, S.; Bahrami, A.; Nielsch, K. Current state-of-the-
+art  in  the  interface/surface  modification  of  thermoelectric  materials.
+Adv. Energy Mater. 2021, 11, 2101877.
+[15]
+ Mun, H.; Choi, S. M.; Lee, K. H.; Kim, S. W. Boundary engineering
+for  the  thermoelectric  performance  of  bulk  alloys  based  on  bismuth
+telluride. ChemSusChem 2015, 8, 2312–2326.
+[16]
+ Zhuang,  H.  L.;  Yu,  J.  C.;  Li,  J.  F.  Nanocomposite  strategy  toward
+enhanced thermoelectric performance in bismuth telluride. Small Sci.
+2025, 5, 2400284.
+[17]
+ Sun, L.; Liao, B. L.; Sheberla, D.; Kraemer, D.; Zhou, J. W.; Stach, E.
+A.;  Zakharov,  D.;  Stavila,  V.;  Talin,  A.  A.;  Ge,  Y.  C.  et  al.  A
+microporous  and  naturally  nanostructured  thermoelectric  metal-
+organic framework with ultralow thermal conductivity. Joule 2017, 1,
+168–177.
+[18]
+ Fan,  Y.;  Liu,  Z.  X.;  Chen,  G.  M.  Recent  progress  in  designing
+thermoelectric metal-organic frameworks. Small 2021, 17, 2100505.
+[19]
+ Sun, L.; Campbell, M. G.; Dincă, M. Electrically conductive porous
+metal-organic  frameworks.  Angew. Chem., Int. Ed.  2016,  55,
+3566–3579.
+[20]
+ Xie, L. S.; Skorupskii, G.; Dincă, M. Electrically conductive metal-
+organic frameworks. Chem. Rev. 2020, 120, 8536–8580.
+[21]
+ Zhang, W. J.; Al-Maythalony, B. A.; Gao, F. X.; Wu, F. S.; Zhao, W.;
+Xu,  P.  F.;  Zhang,  W.  H.;  Chen,  C.  L.;  Shi,  Z.;  Wang,  X.  Y.  et  al.
+Thermally  stable  inorganic  Bi0.4Sb1.6Te3/metal-organic  framework
+(MOF)  composites  with  1-by-1  nm  pore  engineering  towards  mid-
+temperature  thermoelectrics.  Energy Environ. Sci.  2024,  17,
+5679–5690.
+[22]
+ Aguilà,  D.;  Prado,  Y.;  Koumousi,  E.  S.;  Mathonière,  C.;  Clérac,  R.
+Switchable  Fe/Co  Prussian  blue  networks  and  molecular  analogues.
+Chem. Soc. Rev. 2016, 45, 203–224.
+[23]
+ Wojdeł,  J.  C.;  De  P  R  Moreira,  I.;  Bromley,  S.  T.;  Illas,  F.  On  the
+prediction  of  the  crystal  and  electronic  structure  of  mixed-valence
+materials  by  periodic  density  functional  calculations:  The  case  of
+Prussian Blue. J. Chem. Phys. 2008, 128, 044713.
+[24]
+ Pajerowski,  D.  M.;  Watanabe,  T.;  Yamamoto,  T.;  Einaga,  Y.
+Electronic conductivity in Berlin green and Prussian blue. Phys. Rev.
+B 2011, 83, 153202.
+[25]
+ Manumpil, M. A.; Leal-Cervantes, C.; Hudson, M. R.; Brown, C. M.;
+Karunadasa,  H.  I.  Electronic  conductivity  in  a  porous  vanadyl
+Prussian  blue  analogue  upon  air  exposure.  Inorg. Chem.  2017,  56,
+12682–12686.
+[26]
+ Bennett,  T.  D.;  Cheetham,  A.  K.  Amorphous  metal-organic
+frameworks. Acc. Chem. Res. 2014, 47, 1555–1562.
+[27]
+ Bennett, T. D.; Horike, S. Liquid, glass and amorphous solid states of
+coordination  polymers  and  metal-organic  frameworks.  Nat. Rev.
+Mater. 2018, 3, 431–440.
+[28]
+ Fonseca,  J.;  Gong,  T.  H.;  Jiao,  L.;  Jiang,  H.  L.  Metal-organic
+frameworks  (MOFs)  beyond  crystallinity:  Amorphous  MOFs,  MOF
+liquids and MOF glasses. J. Mater. Chem. A 2021, 9, 10562–10611.
+[29]
+ Frentzel-Beyme,  L.;  Kolodzeiski,  P.;  Weiß,  J.  B.;  Schneemann,  A.;
+Henke,  S.  Quantification  of  gas-accessible  microporosity  in  metal-
+organic framework glasses. Nat. Commun. 2022, 13, 7750.
+[30]
+ Inoue,  H.;  Nakazawa,  T.;  Mitsuhashi,  T.;  Shirai,  T.;  Fluck,  E.
+Characterization  of  Prussian  blue  and  its  thermal  decomposition
+products. Hyperfine Interact. 1989, 46, 723–731.
+[31]
+ Pei,  Y.  L.;  Wu,  H.  J.;  Wu,  D.;  Zheng,  F.  S.;  He,  J.  Q.  High
+thermoelectric  performance  realized  in  a  BiCuSeO  system  by
+improving  carrier  mobility  through  3D  modulation  doping.  J. Am.
+Chem. Soc. 2014, 136, 13902–13908.
+[32]
+ Snyder, G. J.; Snyder, A. H.; Wood, M.; Gurunathan, R.; Snyder, B.
+H.; Niu, C. N. Weighted mobility. Adv. Mater. 2020, 32, 2001537.
+[33]
+ Zhang, X. Y.; Bu, Z. L.; Shi, X. M.; Chen, Z. W.; Lin, S. Q.; Shan, B.;
+Wood, M.; Snyder, A. H.; Chen, L. D.; Snyder, G. J. et al. Electronic
+quality factor for thermoelectrics. Sci. Adv. 2020, 6, eabc0726.
+[34]
+ Callaway,  J.;  Von  Baeyer,  H.  C.  Effect  of  point  imperfections  on
+lattice thermal conductivity. Phys. Rev. 1960, 120, 1149–1154.
+[35]
+ Deng, R. G.; Su, X. L.; Hao, S. Q.; Zheng, Z.; Zhang, M.; Xie, H. Y.;
+Liu,  W.;  Yan,  Y.  G.;  Wolverton,  C.;  Uher,  C.  et  al.  High
+thermoelectric  performance  in  Bi0.46Sb1.54Te3  nanostructured  with
+ZnTe. Energy Environ. Sci. 2018, 11, 1520–1535.
+[36]
+ Zhang, Q.; Yuan, M. H.; Pang, K. K.; Zhang, Y. Y.; Wang, R. Y.;
+Tan,  X.  J.;  Wu,  G.;  Hu,  H.  Y.;  Wu,  J.  H.;  Sun,  P.  et  al.  High-
+performance  industrial-grade  p-type  (Bi,Sb)2Te3  thermoelectric
+enabled  by  a  stepwise  optimization  strategy.  Adv. Mater.  2023,
+35, 2300338.
+[37]
+ Pan, Q. Y.; Pang, K. K.; Zhang, Q.; Liu, Y.; Shi, H. L.; Li, J. S.; Zhou,
+W.  J.;  Sun,  Q.  Q.;  Zhang,  Y.  Y.;  Tan,  X.  J.  et  al.  Leveraging  the
+Cu2SnTe3 additive for an improved thermoelectric figure of merit and
+module efficiency in Bi0.5Sb1.5Te3-based composites. J. Mater. Chem.
+A 2024, 12, 8785–8795.
+[38]
+ Ziolkowski, P.; Blaschkewitz, P.; Müller, E. Validation of commercial
+Bi2Te3-based  thermoelectric  generator  modules  for  application  as
+metrological reference samples. Measurement 2021, 177, 109247.
+[39]
+ 
+This  is  an  open  access  article  under  the  terms  of  the  Creative  Commons  Attribution  4.0  International  License  (CC  BY  4.0,  https://creativecommons.org/
+licenses/by/4.0/).
+© The Author(s) 2027. Published by Tsinghua University Press.
+ 
+Ma et al.
+Nano Research | Vol. 20, No. 1
+Nano Research, 2027, 20, 94909109
+94909109 (12 of 12)

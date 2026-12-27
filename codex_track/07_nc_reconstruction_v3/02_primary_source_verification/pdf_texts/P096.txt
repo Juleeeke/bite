@@ -1,0 +1,577 @@
+=== P096 | DOI: 10.1088/0957-4484/23/41/415604 | BST_2012_10.1088_0957-4484_23_41_415604.pdf | 8 pages ===
+
+--- PAGE 1 ---
+Nanotechnology
+     
+PAPER
+Spark erosion: a high production rate method for producing
+Bi0.5Sb1.5Te3 nanoparticles with enhanced thermoelectric performance
+To cite this article: P K Nguyen et al 2012 Nanotechnology 23 415604
+ 
+View the article online for updates and enhancements.
+This content was downloaded from IP address 106.39.42.75 on 21/12/2026 at 10:37
+
+--- PAGE 2 ---
+IOP PUBLISHING
+NANOTECHNOLOGY
+Nanotechnology 23 (2012) 415604 (7pp)
+doi:10.1088/0957-4484/23/41/415604
+Spark erosion: a high production rate
+method for producing Bi0.5Sb1.5Te3
+nanoparticles with enhanced
+thermoelectric performance
+P K Nguyen1, K H Lee2, J Moon1,3, S I Kim2, K A Ahn2, L H Chen3,
+S M Lee2, R K Chen3, S Jin1,3 and A E Berkowitz1,4
+1 Materials Science and Engineering, UC San Diego, CA 92093, USA
+2 Advanced Materials Research Center, Samsung Advanced Institute of Technology, Yongin 446-712,
+Korea
+3 Mechanical and Aerospace Engineering, UC San Diego, CA 92093, USA
+4 Physics Department and Center for Magnetic Recording Research, UC San Diego, CA 92093, USA
+E-mail: aberk@ucsd.edu
+Received 23 July 2012, in ﬁnal form 27 August 2012
+Published 26 September 2012
+Online at stacks.iop.org/Nano/23/415604
+Abstract
+We report a new ‘spark erosion’ technique for producing high-quality thermoelectric
+nanoparticles at a remarkably high rate and with enhanced thermoelectric properties. The
+technique was utilized to synthesize p-type Bi0.5Sb1.5Te3 nanoparticles with a production rate
+as high as 135 g h−1, using a relatively small laboratory apparatus and low energy
+consumption. The compacted nanocomposite samples made from these nanoparticles exhibit a
+well-deﬁned, 20–50 nm size nanograin microstructure, and show an enhanced ﬁgure of merit,
+ZT, of 1.36 at 360 K. Such a technique is essential for providing inexpensive, oxidation-free
+nanoparticles which are required for the fabrication of high performance thermoelectric
+devices for power generation from waste heat, and for refrigeration.
+S Online supplementary data available from stacks.iop.org/Nano/23/415604/mmedia
+(Some ﬁgures may appear in colour only in the online journal)
+1. Introduction
+The strong global demand for renewable energy sources and
+for solid state, refrigerant-free cooling devices has generated
+widespread effort to produce cost-effective and efﬁcient
+thermoelectric materials [1–3]. Thermoelectric materials can
+directly convert waste heat from manufacturing processes,
+converting heating systems, automobile exhausts, solar and
+geothermal sources, etc, into electrical power by the Seebeck
+effect, in which temperature differences produce electrical
+power. Conversely, the Peltier effect uses electricity for
+refrigeration [4, 5]. At present, both of these phenomena have
+only limited usage for these applications. The principal reason
+is the very low conversion efﬁciency of thermoelectric devices
+as compared to the corresponding mechanical systems. A
+dimensionless ﬁgure of merit, ZT, measures the efﬁciency of
+thermoelectric materials, with
+ZT = s2σT
+κ
+=
+s2σT
+κL + κe
+(1)
+where T is the absolute temperature, S the Seebeck coefﬁcient,
+σ the electrical conductivity and κ the thermal conductivity
+that is composed of κL, the lattice thermal conductivity, and
+κe, the electronic thermal conductivity [4, 5]. In conventional
+bulk semiconductor materials, the parameters S, σ and κe
+are interdependent, which makes the independent control of
+these quantities very challenging. As a result, the best bulk
+thermoelectric materials have possessed ZT ≈1 for more
+1
+0957-4484/12/415604+07$33.00
+c⃝2012 IOP Publishing Ltd Printed in the UK & the USA
+
+--- PAGE 3 ---
+Nanotechnology 23 (2012) 415604
+P K Nguyen et al
+than 40 years. At room temperature, the present commercial
+thermoelectric products for cooling use zone-reﬁned bulk
+alloys in the (Bi, Sb)2Te3 and Bi2(Se, Te)3 families with ZT
+of ∼1.0 [5].
+During the last decade, the ﬁeld of thermoelectrics has
+progressed enormously as evidenced by numerous reports
+showing enhanced ZT in nanostructured materials [2, 3], such
+as superlattices of Bi2Te3/Sb2Te3 [6] and PbSeTe/PbTe [7],
+nanowires [8, 9], and in bulk materials with complex
+structures [10], such as lead antimony silver telluride
+(LAST) [11] and skutterudites [12]. It is now recognized
+that the enhanced ZT values in these nano- or complex-
+structured materials are mainly due to the reduced lattice
+thermal conductivity produced by stronger phonon–boundary
+scattering in nanostructures [2, 3, 13]. This approach has been
+shown to be quite generic provided that the characteristic
+nanostructure size is smaller than the phonon mean free path
+in the corresponding bulk material, which is usually dictated
+by Umklapp scattering and alloy scattering.
+Over the last few years, in search for a more scalable
+route for making thermoelectric nanostructures, a new
+bulk-nanostructuring approach has been developed and has
+achieved very notable success [3, 13]. This new approach is
+based on the production of bulk thermoelectric composites
+from powders containing nanoparticles and/or a high density
+of grain boundaries. The key idea of the nanocomposites
+is to utilize the high density of grain boundaries to scatter
+phonons without signiﬁcantly adversely affecting the charge
+transport. An additional economic advantage of consolidating
+nano-powders is the possibility of preparing net shapes
+without machining. The fabrication of various nanocomposite
+materials and their thermoelectric properties have been
+reported [14–33]. Among these reports, the production
+methods of the starting thermoelectric powders containing
+nanoscale features can be generally categorized into two
+approaches: top-down [14, 16, 18, 20–23, 32, 33] and
+bottom-up [24–31].
+In demonstrating a top-down method, Poudel et al re-
+ported the fabrication of nanocomposite p-type Bi0.5Sb1.5Te3
+by ball milling the bulk alloys for several hours to nanometer
+dimensions in inert environments and hot-pressing these
+nano-powders to produce the sintered compacts [18]. They
+achieved a high ZT of 1.4 at 100 ◦C. The same group
+also reported a similar ball milling–hot pressing approach
+for a variety of thermoelectric materials, including n-type
+Bi2Te2.7Se0.3 [34], n- and p-type SiGe [16, 33] and n-type
+Si [23], among others. Another recently developed approach is
+melt-spinning ribbons of the appropriate alloy, hand-grinding
+them and compacting them by spark plasma sintering
+(SPS) [20, 21]. A similarly high ZT of ∼1.5 at 360 K
+was observed in these (Bi, Sb)2Te3 nanocomposites. The
+comprehensive characterization [20, 35] of the samples
+prepared from the ball milling and melt-spinning techniques
+demonstrated that the low κL and the enhanced ZT were due
+to the nanocrystalline domains present.
+Besides these top-down approaches, there have been a
+growing number of reports showing bottom-up routes used
+to produce particles for nanocomposites. Such methods are
+deemed attractive because of the tunability and uniformity of
+particle sizes, which are potentially important for additional
+enhancement by achieving the optimal size for quantum
+conﬁnement effects. Several bottom-up methods have been
+employed to synthesize nanostructured thermoelectrics [6–9,
+24, 25], but since a reasonable yield is a prerequisite
+for achieving bulk samples, the approaches for fabricating
+nanocomposites are limited to solution processes [26–31].
+For example, Dirmyer et al reported the synthesis of bismuth
+telluride nanoparticles by a solution process where the particle
+size was controlled by the chain length of the capping
+compound, process time and temperature [26]. However, a
+main challenge to these ligand-based approaches has been
+the effective removal of this capping compound, which
+otherwise impedes electrical transport. While recent work
+on bottom-up methods has focused on ligand removal [28]
+or being ligand-free [29], such techniques have yet to
+demonstrate a ZT higher than 0.5 at 25 ◦C, presumably due
+to the hindered charge transport or perhaps particle surface
+oxidation occurring during solution processing. In addition,
+these processes typically require centrifugation, overnight
+pumping, or other tedious means of particle collection.
+Despite the very important successes of the various
+nano-bulk composite approaches, both the top-down and
+bottom-up methods have disadvantages. Although the top-
+down approach yields intriguing ZT, the yield of nano-
+powders for fabricating compacted samples is still relatively
+low, and in some cases the powder fabrication process itself
+can be very energy-consuming, which implies high cost.
+Meanwhile, the potentially low cost and scalable bottom-up
+approaches address this issue, but have yet to demonstrate
+a ZT comparable to bulk materials. Therefore, a new
+technique capable of delivering both advantages would be
+extremely attractive. Such a technique would produce clean
+thermoelectric nanostructures at a signiﬁcantly improved
+production rate, which would also lead to nanostructured bulk
+composites that demonstrate the high ZT achieved by the
+‘top-down’ approaches.
+In this study, we demonstrate, for the ﬁrst time,
+a powerful new technique for the fabrication of quality
+thermoelectric powders with nano-sized particulates and grain
+sizes at a remarkably high synthesis rate. The process is
+based on spark erosion, which has been developed to produce
+ﬁne powders of metals, alloys and compounds in the micron
+size range [36, 37]. In this work, the spark erosion method
+has been optimized for the production of nanoparticles
+of thermoelectric materials. The resultant nanostructured
+compacts using spark eroded Bi0.5Sb1.5Te3 show a high
+ZT of 1.36 at 360 K, close to the ZT values of similar
+alloys prepared by other top-down techniques described
+above [18, 20]. However, spark erosion offers very signiﬁcant
+advantages over these other methods, particularly with respect
+to processing efﬁciency, rate of nano-powder production and
+scale-up potential. Furthermore, since spark erosion requires
+no crucible, there is no contamination issue, and oxygen-free
+processing conditions are readily achieved.
+2
+
+--- PAGE 4 ---
+Nanotechnology 23 (2012) 415604
+P K Nguyen et al
+2. Methodology
+2.1. The spark erosion process
+In spark erosion, a charged capacitor is attached to electrodes
+of any conductive starting material. When the electric ﬁeld
+across these two electrodes, separated by a sufﬁciently small
+gap, is larger than the dielectric breakdown ﬁeld, the capacitor
+discharges producing a spark (micro-plasma) between the
+pieces involved. This micro-plasma, consisting of electrons
+and positive ions, is very hot, of order 10 000 K [36]. The
+kinetic energies of the faster electrons and slower ions are
+deposited on localized regions where the spark was initiated,
+superheating them to boiling. When the spark collapses,
+vaporized alloy and molten droplets are violently ejected
+from the boiling regions and propelled through the plasma
+region into the dielectric liquid where they are very rapidly
+quenched. This yields the production of nanoparticles used in
+the reported thermoelectric nanocomposites.
+In order to achieve a high production rate, the ‘shaker-
+pot’ version of the spark erosion technique was utilized, as
+depicted in ﬁgure 1(a) [36]. Here, a 10 cm diameter spark
+erosion cell is mounted in a double-walled, vacuum-jacketed
+glass container that holds the dielectric liquid. Two electrodes
+of the alloy of interest are mounted in the cell and connected
+to the pulsed power source. ‘Charge’ pieces of the same
+alloy, ∼2 cm in diameter in irregular shapes, ﬁll the
+perforated Delrin support, making contact with the electrodes.
+Figures 1(b) and (c) are photographs of the ‘shaker-pot’ and
+the 10 cm cell, respectively. The glass container is vibrated
+so that contacts among the electrodes and charge pieces are
+made and broken frequently. Thus, electrical contact between
+the electrodes is made randomly, as are the gaps among the
+charge pieces across which the sparks are generated.
+Since it is essential to prevent any oxidation of the
+Bi0.5Sb1.5Te3 nanoparticles, we chose liquid nitrogen as the
+dielectric. We found several key advantages to working with
+cryogenic liquids. The vaporizing gas and low temperature
+were sufﬁcient to prevent any oxidation while sparking. After
+the sparking process, the removal of the cryogenic liquid
+by vaporization is perhaps the simplest way of collecting
+nanoparticles, which would be more difﬁcult in any other
+liquid medium. The shaker-pot was enclosed by a specialized
+cap designed with a vent, power leads and secure access for
+introducing the liquid nitrogen and new charge.
+When a run was completed, the cell was removed from
+the shaker-pot, and most of the nitrogen was boiled off. The
+pot was then put into the load-lock of the glove box, where the
+remainder of the nitrogen was pumped off. The dry powder
+was then moved into the glove box with an argon atmosphere
+puriﬁed to ∼1 ppm oxygen. The samples were sieved with
+a vibrating sieve assembly to <53 µm to remove large
+particles and pieces chipped off the electrodes and charge.
+The oxygen content of powders handled in this manner was
+extremely small, 0.44 ± 0.02 at.%, as determined by chemical
+composition analysis using inert gas fusion—ASTM standard
+method.
+Figure 1. The spark erosion process. (a) Sketch of the apparatus
+and process features. (b) The ‘shaker-pot’ container for the cell and
+dielectric liquid. (c) The cell, 10 cm in diameter, showing the
+electrode connections to the pulsed power source, and the perforated
+charge support.
+2.2. Materials
+In this paper, the starting materials for spark erosion were
+zone-reﬁned. High purity (>99.999%) Bi, Sb and Te granules
+were weighed according to the composition of Bi0.5Sb1.5Te3
+and loaded into a quartz tube of 20 mm in diameter. The tube
+was vacuum sealed under 10−4 Torr, and the contents were
+melted and homogeneously mixed in a rocking furnace for
+10 h at 1073 K, then quenched to room temperature. For the
+zone melting, the quenched ingot was directionally grown at
+a rate of 1 K min−1.
+2.3. Sample measurements and preparation
+From the zone-reﬁned ingot, disks (10 mm in diameter and
+1 mm in thickness) for thermal diffusivity measurement and
+3
+
+--- PAGE 5 ---
+Nanotechnology 23 (2012) 415604
+P K Nguyen et al
+bars (2 mm × 2 mm × 8 mm) for carrier transport property
+and Seebeck coefﬁcient measurement were cut in the plane
+and the axial directions of the ingot, respectively.
+For sintered compacts of spark eroded nanoparticles,
+disk-shaped bulk samples (10 mm in diameter and 13 mm
+in thickness) were fabricated from this powder by SPS under
+90 MPa and at 450 ◦C for 1 min in a vacuum. The sample
+densities for these compounds were about 97% of theoretical
+densities. Disks for thermal diffusivity measurement and
+bars for carrier transport property and Seebeck coefﬁcient
+measurement were cut in the planes parallel and perpendicular
+to the press direction, respectively (so that all three parameters
+were measured in planes parallel to the press direction; see
+ﬁgure S2 in the supporting information section available at
+stacks.iop.org/Nano/23/415604/mmedia).
+For powder x-ray diffraction, samples were prepared
+on a glass slide in air and bound by a mixture of
+Devcon R⃝Duco Cement and acetone. X-ray diffraction
+patterns were measured in a Rigaku Geiger-ﬂex unit with Co
+radiation in the Bragg–Brentano mode.
+The electrical conductivity and Seebeck coefﬁcients
+were measured from 300 to 520 K by a four-point probe
+method using a thermoelectric measurement system (ZEM-3,
+ULVAC, Japan). The thermal conductivity values (κ = ρsCpλ)
+were calculated from measurements taken separately; sample
+density (ρs), heat capacity (Cp) via the thermal relaxation
+method and thermal diffusivity (λ) were measured under
+vacuum by the laser-ﬂash method (TC-9000, ULVAC, Japan).
+3. Results and discussion
+3.1. Spark erosion yield
+The spark erosion nanoparticle synthesis rate was approxi-
+mately 135 g h−1 for clean non-oxidized Bi0.5Sb1.5Te3 alloy.
+This high rate, along with high ZT as shown below, is
+remarkable considering the small laboratory cell dimension
+of only 10 cm in diameter (∼1 l in volume), indicating that
+scale-up to many tons/month with either larger cell diameter
+or parallel operation of multiple units is quite feasible.
+Remarkably, the energy consumption of the spark erosion
+process is estimated to be <2.0 kWh kg−1 of Bi0.5Sb1.5Te3
+nanoparticles, based on the electrical power used by the pulse
+power mode operation.
+The TEM micrograph in ﬁgure 2(a) shows some
+typical nanoparticles, illustrating their mostly spherical
+nature and nanoscale dimensions. Within these mostly
+spherical nanoparticles are smaller crystalline ‘sub-grains’.
+The spark eroded Bi0.5Sb1.5Te3 nanoparticles appear to be
+well crystallized, as shown in ﬁgure 2(b). The lattice images
+in some of the nanoparticles in the TEM microstructure of
+ﬁgure 2(b) show their single crystal microstructure, while
+some of the larger particles are polycrystalline with a
+nanograin structure.
+Figure 2(c) shows nanoparticles clustered around larger
+spherical particles. These larger particles have a ﬁne
+grain structure due to rapid quenching. The Bi0.5Sb1.5Te3
+nanoparticles synthesized by the spark erosion technique
+Figure 2. Spark eroded Bi0.5Sb1.5Te3 nanoparticles and
+nanostructures. (a) Bright ﬁeld TEM of mostly spherical
+nanoparticles, showing smaller crystallized regions within the
+nanoparticles. (b) TEM micrograph of typical Bi0.5Sb1.5Te3
+nanoparticles. The lattice images indicate their single- or
+polycrystalline nature. (c) SEM of mostly 20–30 nm nanoparticles
+and several larger spherical particles. (d) A cluster of nanoparticles.
+exhibit relatively uniform diameters in the narrow range
+of ∼10–50 nm as determined by extensive TEM analysis
+(see ﬁgure S1 in the supporting information available at
+stacks.iop.org/Nano/23/415604/mmedia) with the average
+particle diameter being ∼25 nm. Nevertheless, even further
+enhancement of ZT would result from increasing the fraction
+of smaller nanoparticles in ﬁgures 2(a) and (d). This is the
+objective of some of our current research.
+3.2. Compacted Bi0.5Sb1.5Te3 nanocomposites
+Figure 3 shows TEM micrographs of sections of the SPS
+compacts made from the spark eroded powder. Figure 3(a)
+4
+
+--- PAGE 6 ---
+Nanotechnology 23 (2012) 415604
+P K Nguyen et al
+Figure 3. TEM micrographs of sections of the SPS compacts made
+from the spark eroded Bi0.5Sb1.5Te3 nanoparticles.
+shows that the mostly spherical nanoparticles are converted
+by the SPS into ﬂat-sided parallelepiped grains. It is
+noteworthy that the sintering has not increased the grain
+size signiﬁcantly over the original nanoparticles’ dimensions.
+The higher magniﬁcation TEM in ﬁgure 3(b) indicates that
+many coherent grain boundaries are present in the sintered
+compacts.
+Figure 4 shows the x-ray diffraction patterns of the
+starting bulk ingot, the <53 µm spark eroded powder and
+the SPS compact made from the powder. Only lines of
+Bi0.5Sb1.5Te3 are present (the shoulder on the 33◦line of
+the powder is not present in the compact, and remains an
+unexplained feature). The powder and compact patterns show
+random orientations. Random orientation of the crystallites’
+axes is necessary to ensure isotropy in thermoelectric devices,
+a very desirable feature.
+Figure 4. X-ray diffraction patterns with Co radiation of the bulk
+starting ingot, the <53 µm spark eroded powder and the SPS
+compact made from that powder, compared to the standard
+Bi0.5Sb1.5Te3 XRD pattern shown at the top.
+The transport properties of the starting bulk alloy and the
+SPS compact are shown in ﬁgure 5. We note that the properties
+of a sample of the zone-reﬁned starting material may be
+strongly inﬂuenced by its structural anisotropy. To examine
+that issue, Bi0.5Sb1.5Te3 ingots were milled at 200 rpm for
+10 h in a N2 atmosphere using a planetary ball mill. The milled
+powder was sieved to obtain <45 µm diameter particles. This
+powder was then compacted under the same conditions as
+the spark eroded powder, and the transport properties were
+measured on disks and rods of the same sizes as used for the
+starting material and the SPS compacts of the spark eroded
+powder. The properties were very similar to those of the
+sample of starting material.
+As shown in ﬁgure 5, the electrical conductivity of the
+spark eroded samples is close to that of the starting bulk ingots
+(ﬁgure 5(a)), while the Seebeck coefﬁcient is lower below
+(higher above) 400 K than that of the ingot (ﬁgure 5(b)).
+Overall, the power factor (S2σ) values are comparable to those
+of the ingot below 360 K, and slightly higher above 360 K.
+The electrical transport properties of our spark eroded samples
+are very similar to those of the Bi0.5Sb1.5Te3 nanocomposite
+reported by Poudel et al [18], showing the comparable quality
+of nanoparticles fabricated by spark erosion, e.g, with minimal
+oxidation.
+The thermal conductivity of the spark eroded samples
+is signiﬁcantly lower than that of the ingot (ﬁgure 5(d)),
+which leads to a substantial increase in ZT over the entire
+temperature range of 300–520 K (ﬁgure 5(f)). The peak ZT
+of 1.36 at 360 K is signiﬁcantly higher than that of ∼1.0 at
+300 K for the bulk ingot, and is close to the highest reported
+ZT values in Bi0.5Sb1.5Te3 nanocomposites fabricated by
+ball milling as well as melt-spinning (1.4 at 100 ◦C by
+Poudel et al [18] and ∼1.5 at 360 K by Xie et al [20]).
+Above 360 K, the ZT of the spark eroded samples decreases
+with temperature as a result of the decreasing electrical
+conductivity and Seebeck coefﬁcient as well as the increasing
+thermal conductivity. The electrical conductivity decreases
+because of enhanced carrier-phonon scattering at higher
+temperature. Furthermore, the total thermal conductivity is
+increased due to bipolar diffusion of carriers above 360 K,
+which is caused by the thermal excitation of minority carriers
+5
+
+--- PAGE 7 ---
+Nanotechnology 23 (2012) 415604
+P K Nguyen et al
+Figure 5. Thermoelectric properties of the starting bulk alloy and the spark eroded and SPS samples, as indicated by their respective
+markers. (a) Electrical conductivity, (b) Seebeck coefﬁcient, (c) power factor, (d) total thermal conductivity, (e) lattice thermal conductivity,
+(f) ZT value.
+(electrons in this case) in narrow band-gap semiconductors
+such as Bi0.5Sb1.5Te3 [10]. As shown in ﬁgure 5(b), the
+onset of bipolar thermal diffusion also leads to a reduced
+Seebeck coefﬁcient because of the coexistence of electrons
+and holes. A similar temperature dependence of the transport
+properties due to bipolar diffusion has also been observed in
+nanostructured Bi0.5Sb1.5Te3 [18, 20].
+The enhanced ZT of the spark eroded Bi0.5Sb1.5Te3
+nanoparticles after sintering is primarily due to the reduced
+thermal conductivity from 300 to 520 K, and is partially due to
+the slightly increased power factor above 400 K. To elucidate
+this, we calculated the lattice thermal conductivity (κL) of
+both samples (ﬁgure 5(e)) via the following relationship:
+κL = κ −κe, where the electronic thermal conductivity (κe)
+is estimated from the Wiedemann–Franz law, κe = LTσ,
+and the Lorenz number L0 = 2.0 × 10−8 V2 K−2, typical
+for a heavily doped semiconductor [21]. Figure 5(e) shows
+that the κL in the spark eroded samples is reduced by
+about 50% over the entire temperature range, indicating
+stronger phonon scattering at nanograin interfaces, which is
+the main reason for the enhanced ZT. It is worth noting
+that the calculated κL of our spark eroded samples is
+very similar to those of nanocomposite Bi–Sb–Te samples
+reported in [18, 20] if the same Lorenz number is used (see
+ﬁgure S3 in the supporting information section available at
+stacks.iop.org/Nano/23/415604/mmedia), indicating similar
+phonon and charge transport behavior, presumably due to the
+similar microstructures. Note that the calculated κL shown
+in ﬁgure 5(e) also includes the contribution from the bipolar
+thermal conduction [10, 20, 35], and may not represent
+6
+
+--- PAGE 8 ---
+Nanotechnology 23 (2012) 415604
+P K Nguyen et al
+the true lattice thermal conductivity [35]. Poudel et al [18]
+modeled κL based on the Boltzmann equation and showed
+that it actually decreases with temperature, and is reduced
+by a factor of two in nanocomposites when compared to
+bulk. In our spark eroded and bulk samples, the fact that
+the peaks of the Seebeck coefﬁcient and the minima of
+the total thermal conductivity occur at similar temperatures
+(360–400 K) suggests that bipolar thermal and electrical
+conduction becomes important above 360 K [18, 20], and
+the higher Seebeck coefﬁcient in the spark eroded samples
+indicates that the bipolar conduction is suppressed, which also
+contributes to the reduced κ and the enhanced ZT [20, 35].
+4. Summary
+We have developed a uniquely efﬁcient, cost-effective method
+for the production of thermoelectric nanoparticles at a high
+production rate. These nanoparticles were spark plasma
+sintered into nanograined thermoelectric alloy with a ZT
+comparable to the best reported values. The improved ZT
+is a result of the reduced lattice thermal conductivity, as
+well as the suppressed high temperature bipolar contributions
+to the electronic thermal transport. Spark erosion not only
+produces these clean, oxidation-free, high-ZT thermoelectric
+nanoparticles directly at low energy consumption, but the
+rate of production is very high, indicating that scale-up
+to many tons/month is quite feasible. Furthermore, it is
+anticipated that the use of this technique will be able to be
+extended to various other ﬁelds where nanoparticle production
+is a challenge. With the inherent nanoparticle synthesis
+and nanograined structure using spark eroded thermoelectric
+alloys, the prospects for further improvements in performance
+and production rate appear to be promising.
+Acknowledgments
+The authors acknowledge very useful discussions with
+Dr David Smith at Arizona State University and Dr Fred
+Spada at UC San Diego.
+References
+[1] Bell L E 2008 Science 321 1457–61
+[2] Vineis C J, Shakouri A, Majumdar A and
+Kanatzidis M G 2010 Adv. Mater. 22 3970–80
+[3] Lan Y C, Minnich A J, Chen G and Ren Z F 2010 Adv. Funct.
+Mater. 20 357–76
+[4] Goldsmid H J 1964 Thermoelectric Refrigeration (The
+International Cryogenics Monograph Series) (New York:
+Plenum) p 240
+[5] Rowe D M 1995 CRC Handbook of Thermoelectrics
+(Boca Raton, FL: CRC Press) p 701
+[6] Venkatasubramanian R, Siivola E, Colpitts T and
+O’Quinn B 2001 Nature 413 597–602
+[7] Harman T C, Taylor P J, Walsh M P and LaForge B E 2002
+Science 297 2229–32
+[8] Boukai A I, Bunimovich Y, Tahir-Kheli J, Yu J K,
+Goddard W A and Heath J R 2008 Nature 451 168–71
+[9] Hochbaum A I, Chen R K, Delgado R D, Liang W J,
+Garnett E C, Najarian M, Majumdar A and Yang P D 2008
+Nature 451 163–7
+[10] Snyder G J and Toberer E S 2008 Nature Mater. 7 105–14
+[11] Hsu K F, Loo S, Guo F, Chen W, Dyck J S, Uher C, Hogan T,
+Polychroniadis E K and Kanatzidis M G 2004 Science
+303 818–21
+[12] Morelli D T, Tritt T M and Nolas G S 1999 Annu. Rev. Mater.
+Sci. 29 89–116
+[13] Dresselhaus M S, Chen G, Tang M Y, Yang R G, Lee H,
+Wang D Z, Ren Z F, Fleurial J P and Gogna P 2007 Adv.
+Mater. 19 1043–53
+[14] Ebling D G, Jacquot A, Bottner H, Kirste L, Schmidt J and
+Aguirre M J 2009 Electron. Mater. 38 1450–5
+[15] He J Q, Sootsman J R, Girard S N, Zheng J C, Wen J G,
+Zhu Y M, Kanatzidis M G and Dravid V P 2010 J. Am.
+Chem. Soc. 132 8669–75
+[16] Joshi G et al 2008 Nano Lett. 8 4670–4
+[17] Kim W, Zide J, Gossard A, Klenov D, Stemmer S,
+Shakouri A and Majumdar A 2006 Phys. Rev. Lett.
+96 045901
+[18] Poudel B et al 2008 Science 320 634–8
+[19] Tritt T M, Gothard N, Ji X and He J 2008 J. Appl. Phys.
+103 054314
+[20] Xie W J et al 2010 Nano Lett. 10 3283–9
+[21] Xie W J, Yan Y G, Tang X F, Zhang Q J and Tritt T M 2009
+J. Appl. Phys. 105 113713
+[22] Zhu G H et al 2009 Phys. Rev. Lett. 102 196803
+[23] Bux S K, Blair R G, Gogna P K, Lee H, Chen G,
+Dresselhaus M S, Kaner R B and Fleurial J P 2009 Adv.
+Funct. Mater. 19 2445–52
+[24] Wang R Y, Feser J P, Lee J S, Talapin D V, Segalman R and
+Majumdar A 2008 Nano Lett. 8 2283–8
+[25] Zhou W, Zhao W, Lu Z, Zhu J, Fan S, Ma J, Hng H H and
+Yan Q 2012 Nanoscale 4 3926
+[26] Dirmyer M R, Martin J, Nolas G S, Sen A and
+Badding J V 2009 Small 5 933–7
+[27] Scheele M, Oeschler N, Meier K, Kornowski A, Klinke C and
+Weller H 2009 Adv. Funct. Mater. 19 3476–83
+[28] Scheele M, Oeschler N, Veremchuk I, Reinsberg K G,
+Kreuziger A M, Kornowski A, Broekaert J, Klinke C and
+Weller H 2010 ACS Nano 4 4283–91
+[29] Zhang Y C, Wang H, Kraemer S, Shi Y F, Zhang F,
+Snedaker M, Ding K L, Moskovits M, Snyder G J and
+Stuck G D 2011 ACS Nano 5 3158–65
+[30] See K C, Feser J P, Chen C E, Majumdar A, Urban J J and
+Segalman R A 2010 Nano Lett. 10 4664–7
+[31] Wang R Y, Feser J P, Gu X, Yu K M, Segalman R A,
+Majumdar A, Milliron D J and Urban J 2010 Chem. Mater.
+22 1943–5
+[32] Ma Y, Hao Q, Poudel B, Lan Y C, Yu B, Wang D Z,
+Ren Z F and Chen G 2008 Nano Lett. 8 2580–4
+[33] Wang X W et al 2008 Appl. Phys. Lett. 93 193121
+[34] Chen G, Yan X A, Poudel B, Ma Y, Liu W S, Joshi G,
+Wang H, Lan Y C, Wang D Z and Ren Z F 2010 Nano Lett.
+10 3373–8
+[35] Lan Y C, Poudel B, Ma Y, Wang D Z, Dresselhaus M S,
+Ren Z F and Chen G 2009 Nano Lett. 9 1419–22
+[36] Berkowitz A E and Walter J L 1987 J. Mater. Res. 2 277–88
+[37] Carrey J, Radousky H B and Berkowitz A E 2004 J. Appl.
+Phys. 95 823–9
+7

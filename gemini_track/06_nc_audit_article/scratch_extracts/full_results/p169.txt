@@ -1,0 +1,78 @@
+=== PID 169 | 2025 | Chenxi Zhao | 10.1103/physrevlett.134.086401 | BST_2025_10.1103_physrevlett.134.086401.pdf (6 pp) ===
+--- [Page 1] ---
+property that simultaneously enable high mobility (μ)
+and high density-of-states effective mass (m
+carrier concentration (n), which rarely coexist owing to
+ky dispersions, ensuring ultrahigh in-plane μ but impairing
+d; (iv) heavy kz bands, compensating for the impaired m
+--- [Page 2] ---
+Our experiment starts with the growth of high-quality
+cleavage surfaces [Fig. 1(a)] guarantee the clarity of the
+ARPES measurements have optimal n (2.77 × 1019 cm−3),
+merit ZT in the ab plane (Fig. S24 [39]), which are both
+comparable to those of commercial Bi0.5Sb1.5Te3 zone-melt
+ingots or reported literature [11,15,27,33,63,64].
+[Fig. 1(d)], kx direction corresponds to crystalline bisectrix
+surfaces (or lines) parallel to the kx −ky planes, whose kz
+plane [Fig. 2(j)] is constructed by assembling numerous
+S5 [39] ], and the kx −kz map [Fig. 2(j)], a twelvefold NV
+existing literature, and can be repeated in other samples
+Figure 3 illustrates the rapid evolution of the E −kx
+Fig. 3(d), its unmarked version (Fig. S4 [39]), and its
+further to 23 eV [Fig. 3(a)], at the broader head of Fermi
+FIG. 1.
+directions.
+--- [Page 3] ---
+of Fermi surface [Fig. 2(h)] is conducted based on the
+hensive analysis of inertial effective mass m
+directions. The directional component of m
+in Figs. S9–S17 [39]. The nonhighly symmetric directional
+extracted mean value of the cyclotron effective mass from
+weighted mobility μw ¼ μnðm
+dÞ3=2, where μn is the carrier
+mobility at nondegenerate limit [20,21,65,66]. The μw
+mum ZT of one chemical compound during carrier
+challenging to directly measure μn by eliminating all crystal
+FIG. 2.
+--- [Page 4] ---
+compared across semiconductors by Hall mobility μH at
+equivalent carrier concentration n. Detailed transport
+at their optimized carrier concentration (as high as
+1018–1021 cm−3) [20,21,65,66]. However, this presents a
+significant challenge [Fig. 4(a)], since μ is inversely
+d, and n [Fig. 4(a)]. The overlap of Fermi pockets
+ing NV and deteriorates mobility [10,81–83]. The 18-fold
+density-of-states effective mass of a single band and
+ing for mobility.
+plane inertial effective mass m
+[19,84] and further a large in-plane mobility. In elastic
+electron scattering, the mobility along a direction is
+cantly lighter than mI of high-mobility semiconductors
+[89], and even close to n-type ultrahigh mobility semi-
+the ab-plane high mobility (427 cm2 V−1 s−1) even at large
+n (2.77 × 1019 cm−3).
+However, the ultrasharp ky dispersions impair m
+impaired m
+mobility because μ and m
+I are directionally sensitive
+[Fig. 4(b)]. However, when taking scattering modes into
+and a similar result of the complicated T-dependent Hall
+mobility is also observed in our Letter [Fig. S30(b) [39] ].
+FIG. 3.
+The extracted inertial effective mass from ARPES
+FIG. 4.
+semiconductors at room-temperature [34,68–80]. (b) Anisotropy
+ratio (R ¼ Xip=Xc) of Hall mobility (μH), electrical conductivity
+(σ), seebeck coefficient (S), power factor (PF), thermal conduc-
+tivity (κ), lattice thermal conductivity (κL), and ZT in Bi0.5Sb1.5Te3.
+--- [Page 5] ---
+direction,
+bands perpendicular to transport direction, and high band
+Additional evidence for this mechanism and comparison
+Press, Boca Raton, 1995).
+[27] R. Zhai, Y. Wu, T.-J. Zhu, and X.-B. Zhao, Cryst. Growth
+--- [Page 6] ---
+University Press, Cambridge, England, 2009).
+(CRC Press, Boca Raton, 2014).
+electrics (CRC Press, Boca Raton, 2018), p. 211.
+[73] N. T. Son, C. Hallin, and E. Janz´en, Phys. Rev. B 66,

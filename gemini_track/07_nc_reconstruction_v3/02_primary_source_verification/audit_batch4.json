@@ -1,0 +1,2757 @@
+{
+  "P204": {
+    "doi": "10.1039/d4ee00866a",
+    "pdf_filename": "BST_2024_10.1039_d4ee00866a.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "BiSbTe",
+    "mod_label": "BiSbTe-Te",
+    "composition_ctrl": "Bi0.4Sb1.6Te3",
+    "composition_mod": "Bi0.4Sb1.6Te3 + 8 wt% excess Te",
+    "processing_route": "Ink formulation (82 wt% solid loading, alpha-terpineol solvent, 16.7 wt% Disperbyk-011 binder, planetary mixed 1 h) + blade coating in PDMS template on polyimide (15 x 3 x 0.2 mm) + 2-step drying (85 °C air 1 h, 250 °C forming gas 1 h) + cold pressing (25 MPa, 10 min) + pressureless tube-furnace sintering (450 °C, 1 h, 95% N2/5% H2)",
+    "changed_factor": "Addition of 8 wt% excess Te powder (enabling Te-assisted liquid-phase sintering)",
+    "co_varied_factors": "Densification/porosity (BiSbTe-Te is denser than BiSbTe via liquid-phase sintering, Fig. 2a-b), crystallographic texture/grain orientation (weakened (00l) plate-like alignment, 48% higher fractured-facet aspect ratio, Fig. 2d), and carrier concentration (drops from 6.5e19 to 7.3e18 cm^-3 via antisite defect suppression)",
+    "elec_direction": "unspecified",
+    "elec_dir_quote": "Cuboid-shaped (15 mm x 3 mm x 0.2 mm) thermoelectric samples were manufactured... cold-pressed at 25 MPa for 10 minutes... Temperature-based measurements of the Seebeck coefficient and electrical conductivity were performed using an in-house built setup. The setup consisted of two thermocouples for temperature measurements, two vertically aligned heaters for temperature control, and two electrodes for the current supply during the four probe electrical resistivity measurements.",
+    "elec_dir_page": 7,
+    "therm_direction": "unspecified",
+    "therm_dir_quote": "A custom-built measurement setup based on the Angstrom method was used for the thermal diffusivity measurement.49 The details of the measurement procedure are provided in the ESI (Fig. S11).",
+    "therm_dir_page": 7,
+    "cp_method": "literature_constant",
+    "cp_quote": "Later, thermal conductivity was calculated based on the relationship k = alpha*rho*Cp, where alpha is the thermal diffusivity, rho is the mass density of the sample, and Cp is the constant pressure-specific heat capacity. The heat capacity was obtained from a previous publication.33",
+    "cp_page": 7,
+    "lorenz_model": "Kim_empirical",
+    "lorenz_val_ctrl_1e8": null,
+    "lorenz_val_mod_1e8": null,
+    "lorenz_quote": "The electronic thermal conductivities of both samples can be calculated using the Wiedemann-Franz law, ke = L*sigma*T, where L is the Lorenz number calculated using the equation provided by Kim et al.56",
+    "lorenz_page": 5,
+    "thermal_residual_label": "kappa_L",
+    "thermal_residual_quote": "The lattice thermal conductivity can be calculated as the difference between the total thermal conductivity and the electronic thermal conductivity (kl = k - ke). The kl values of BiSbTe and BiSbTe-Te are 0.36 W m^-1 K^-1 and 0.53 W m^-1 K^-1 respectively",
+    "T_RT_K_ctrl": 298,
+    "T_RT_K_mod": 298,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 122,
+        "unit": "uV/K",
+        "src": "p.5 Fig.3a blue circle at 25 °C (~298 K)",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 1465,
+        "unit": "S/cm",
+        "src": "p.5 Fig.3b blue circle at 25 °C (~298 K)",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 22.0,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.5 Fig.3c blue circle at 25 °C (~2.20 mW m^-1 K^-2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 1.18,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Section 2.3 text (room-temperature thermal conductivity)",
+        "status": "reported_derived"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.36,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Section 2.3 text (kl of BiSbTe at RT)",
+        "status": "reported_derived"
+      },
+      "zT_RT": {
+        "val": null,
+        "unit": "1",
+        "src": "not numerically reported (p.3 claims 'three-fold increase in zT' vs baseline, conflicting with PF*T/kappa ~ 0.56)",
+        "status": "not_reported"
+      },
+      "zT_max": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported (no elevated-T kappa or zT curve)",
+        "status": "not_reported"
+      },
+      "T_max_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 6.5,
+        "unit": "10^19 cm^-3",
+        "src": "p.4 Section 2.3 text (6.5 x 10^19 cm^-3)",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": null,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "not reported (only weighted mobility ~267 cm^2 V^-1 s^-1 shown in Fig.3d)",
+        "status": "not_reported"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 263,
+        "unit": "uV/K",
+        "src": "p.5 Fig.3a red square at 25 °C (~298 K)",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 498,
+        "unit": "S/cm",
+        "src": "p.5 Fig.3b red square at 25 °C (~298 K)",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 34.4,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.3 Section 2.1 text (3.44 mW m^-1 K^-2) & p.5 Fig.3c red square at 25 °C",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 0.77,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Section 2.3 text (room-temperature thermal conductivity)",
+        "status": "reported_derived"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.53,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Section 2.3 text (kl of BiSbTe-Te at RT)",
+        "status": "reported_derived"
+      },
+      "zT_RT": {
+        "val": 1.3,
+        "unit": "1",
+        "src": "p.1 Abstract, p.2 Intro, p.5 Section 2.3 text, p.2 Fig.1d (room temperature zT)",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 1.3,
+        "unit": "1",
+        "src": "p.1, p.5 text (only room-temperature kappa and zT evaluated; no elevated-T zT curve)",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 298,
+        "unit": "K",
+        "src": "p.5 Fig.3 lowest T is 25 °C (~298 K); only RT zT evaluated",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 0.73,
+        "unit": "10^19 cm^-3",
+        "src": "p.4 Section 2.3 text (7.3 x 10^18 cm^-3)",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": null,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "not reported (only weighted mobility 473 cm^2 V^-1 s^-1 reported p.4 & Fig.3d)",
+        "status": "not_reported"
+      }
+    },
+    "n_tested_doses_m": 4,
+    "all_dose_zT_max": [
+      {
+        "label": "0 wt% Te (BiSbTe)",
+        "zT_max": null,
+        "zT_RT": null
+      },
+      {
+        "label": "4 wt% Te",
+        "zT_max": null,
+        "zT_RT": null
+      },
+      {
+        "label": "8 wt% Te (BiSbTe-Te)",
+        "zT_max": 1.3,
+        "zT_RT": 1.3
+      },
+      {
+        "label": "12 wt% Te",
+        "zT_max": null,
+        "zT_RT": null
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": true,
+      "evidence": "SEM polished cross-sections + SEM-EDS elemental mapping (p.4 Fig.2a-c) directly show denser microstructure and excess Te concentrated along grain boundaries (63.6 at% Te in BiSbTe-Te vs 57.9 at% Te in BiSbTe); XRD (Fig.2d) confirms elemental Te peak and texture change. No TEM/HRTEM in main text."
+    },
+    "stability_or_repro": {
+      "verified": true,
+      "evidence": "High batch reproducibility across 18 samples from 7 batches over >1 year (p.3, Table S1 ESI); <5% variability across subsequent T-dependent cycles (p.5, Fig. S9 ESI); 6-leg in-plane TEG matches ANSYS FEA open-circuit voltage within 5% and yields 27 mW cm^-2 at dT = 97.5 °C (p.6 Fig.4)."
+    },
+    "internal_conflicts_or_flags": [
+      "Measurement direction not explicitly stated in main text for either electrical or thermal measurements, though 15 x 3 x 0.2 mm freestanding film + 4-probe + Angstrom method strongly imply in-plane (perp_press) co-directional testing (details deferred to ESI Fig. S11).",
+      "Text (p.3, p.5) claims '~75% increase in PF' and 'three-fold increase in zT' over baseline BiSbTe, but Fig. 3c shows PF_ctrl ~ 2.20 vs PF_mod = 3.44 mW m^-1 K^-2 (+56%), and PF_ctrl*298/kappa_ctrl ~ 0.56 implies 2.3x zT increase, not 3-fold.",
+      "Thermal conductivity and zT are reported ONLY at room temperature (no kappa(T) or zT(T) curves); zT of control BiSbTe and other Te doses (4, 12 wt%) are not numerically reported in main text.",
+      "Hall mobility mu_H is not reported; only weighted mobility (473 cm^2 V^-1 s^-1 for mod) is reported."
+    ]
+  },
+  "P218": {
+    "doi": "10.1021/acsami.3c17859",
+    "pdf_filename": "BST_2024_10.1021_acsami.3c17859.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "BST (0% PI)",
+    "mod_label": "BST/PI-0.5%",
+    "composition_ctrl": "Bi0.5Sb1.5Te3 (commercial)",
+    "composition_mod": "Bi0.5Sb1.5Te3 + 0.5 wt% polyimide (PI)",
+    "processing_route": "Mixing commercial Bi0.5Sb1.5Te3 micro-powder with polymer powder (PI, PEEK, or PTFE) + hot-press (liquid-phase) sintering at 623 K (full experimental details in SI)",
+    "changed_factor": "Addition of 0.5 wt% polyimide (PI) forming amorphous polymer interfaces (APIs) along BST grain boundaries",
+    "co_varied_factors": "Increased porosity / reduced bulk density (measured density drops well below theoretical mixture density due to additional pores, Fig. 2a,e,f) and slight simultaneous drop in hole concentration n_p and mobility mu_H (Fig. 4b)",
+    "elec_direction": "perp_press",
+    "elec_dir_quote": "It is worth noting that the electrical and thermal transport properties were measured perpendicular to the sintering pressure direction, as BST is a typical layered material with strong anisotropy.",
+    "elec_dir_page": 2,
+    "therm_direction": "perp_press",
+    "therm_dir_quote": "It is worth noting that the electrical and thermal transport properties were measured perpendicular to the sintering pressure direction, as BST is a typical layered material with strong anisotropy.",
+    "therm_dir_page": 2,
+    "cp_method": "unspecified",
+    "cp_quote": "Experimental details including specific heat Cp are deferred to the Supporting Information (p.6); Cp method is not stated in the main text.",
+    "cp_page": null,
+    "lorenz_model": "Kim_empirical",
+    "lorenz_val_ctrl_1e8": null,
+    "lorenz_val_mod_1e8": null,
+    "lorenz_quote": "the kappa_latt values are calculated by kappa_latt = kappa_tot - kappa_e = kappa_tot - L*sigma*T, where the Lorenz number L is obtained by the formula of L = 1.5 + exp(-|S|/116) x 10^-8 V^2 K^-2.",
+    "lorenz_page": 3,
+    "thermal_residual_label": "kappa_L",
+    "thermal_residual_quote": "the kappa_latt values are calculated by kappa_latt = kappa_tot - kappa_e = kappa_tot - L*sigma*T... Typically, the room-temperature kappa_latt of the BST/PI-0.5% is about 0.54 W m^-1 K^-1, which is about ~23.9% lower than that of the BST matrix (0.71 W m^-1 K^-1).",
+    "T_RT_K_ctrl": 300,
+    "T_RT_K_mod": 300,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 205,
+        "unit": "uV/K",
+        "src": "p.3 Fig.3b black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 794,
+        "unit": "S/cm",
+        "src": "p.3 Section 2 text (794 S cm^-1) & Fig.3a black square at 300 K",
+        "status": "reported_measured"
+      },
+      "PF_RT": {
+        "val": 33.4,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.3 Section 2 text (33.4 uW cm^-1 K^-2 at 300 K) & Fig.3c black square",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 1.11,
+        "unit": "W m^-1 K^-1",
+        "src": "p.3 Fig.3d black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.71,
+        "unit": "W m^-1 K^-1",
+        "src": "p.3 text (0.71 W m^-1 K^-1) & Fig.3e black square at 300 K (conflicts with Fig.4a & Fig.6b showing ~0.66)",
+        "status": "unresolved_conflict"
+      },
+      "zT_RT": {
+        "val": 0.9,
+        "unit": "1",
+        "src": "p.3 Fig.3f black square at 300 K & p.4 Fig.4a red star at 0%",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 0.99,
+        "unit": "1",
+        "src": "p.1 Abstract, p.2 Intro, p.6 Conclusions (0.99 at 350 K); note p.3 text says 0.98 at 350 K; Fig.3f black square ~0.98-0.99",
+        "status": "unresolved_conflict"
+      },
+      "T_max_K": {
+        "val": 350,
+        "unit": "K",
+        "src": "p.1, p.2, p.3, p.6 text & Fig.3f",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": 0.8,
+        "unit": "1",
+        "src": "p.5 Fig.6c-d pink bar at 0% (300-523 K)",
+        "status": "fig_visual_read"
+      },
+      "zT_avg_window_K": {
+        "val": "300-523",
+        "unit": "K",
+        "src": "p.5 text (300-523 K for Fig.6c-d)",
+        "status": "reported_derived"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "formula not stated in main text",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 4.4,
+        "unit": "10^19 cm^-3",
+        "src": "p.4 Fig.4b blue circle at 0.0 wt%",
+        "status": "fig_visual_read"
+      },
+      "mu_H": {
+        "val": 133,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.4 Fig.4b red circle at 0.0 wt%",
+        "status": "fig_visual_read"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 213,
+        "unit": "uV/K",
+        "src": "p.3 Fig.3b magenta down-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 690,
+        "unit": "S/cm",
+        "src": "p.3 Fig.3a magenta down-triangle at 300 K & p.4 Fig.4a red circle at 0.5%",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 31.3,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.3 Section 2 text (31.3 uW cm^-1 K^-2 at 300 K) & Fig.3c magenta down-triangle",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 0.885,
+        "unit": "W m^-1 K^-1",
+        "src": "p.3 Fig.3d magenta down-triangle at 300 K (~0.88-0.89)",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.54,
+        "unit": "W m^-1 K^-1",
+        "src": "p.3 text (0.54 W m^-1 K^-1) & Fig.3e magenta down-triangle at 300 K (conflicts with Fig.4a middle showing ~0.59)",
+        "status": "unresolved_conflict"
+      },
+      "zT_RT": {
+        "val": 1.06,
+        "unit": "1",
+        "src": "p.3 Fig.3f magenta down-triangle at 300 K & p.4 Fig.4a red star at 0.5%",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 1.22,
+        "unit": "1",
+        "src": "p.1 Abstract, p.2 Intro, p.3 Results, p.6 Conclusions (1.22 at 350 K) & Fig.3f magenta down-triangle",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 350,
+        "unit": "K",
+        "src": "p.1, p.2, p.3, p.6 text & Fig.3f",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported for BST/PI series (only reported for BST/PEEK = 1.03 and BST/PTFE in Fig.6c-d)",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported for BST/PI",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 4.1,
+        "unit": "10^19 cm^-3",
+        "src": "p.4 Fig.4b blue circle at 0.5 wt%",
+        "status": "fig_visual_read"
+      },
+      "mu_H": {
+        "val": 128,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.4 Fig.4b red circle at 0.5 wt%",
+        "status": "fig_visual_read"
+      }
+    },
+    "n_tested_doses_m": 9,
+    "all_dose_zT_max": [
+      {
+        "label": "0% PI (BST)",
+        "zT_max": 0.99,
+        "zT_RT": 0.9
+      },
+      {
+        "label": "0.1% PI",
+        "zT_max": 1.12,
+        "zT_RT": 1.0
+      },
+      {
+        "label": "0.3% PI",
+        "zT_max": 1.18,
+        "zT_RT": 1.06
+      },
+      {
+        "label": "0.5% PI",
+        "zT_max": 1.22,
+        "zT_RT": 1.06
+      },
+      {
+        "label": "0.7% PI",
+        "zT_max": 0.93,
+        "zT_RT": 0.86
+      },
+      {
+        "label": "1% PI",
+        "zT_max": 0.91,
+        "zT_RT": 0.85
+      },
+      {
+        "label": "1.5% PI",
+        "zT_max": 1.08,
+        "zT_RT": 1.0
+      },
+      {
+        "label": "2% PI",
+        "zT_max": 1.12,
+        "zT_RT": 1.08
+      },
+      {
+        "label": "2.5% PI",
+        "zT_max": 0.99,
+        "zT_RT": 0.92
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": true,
+      "evidence": "SEM-BSE + EDS mapping (p.3 Fig.2d; p.5 Fig.5c-e) shows C/O-rich PI encircling BST grain boundaries; FIB-TEM and HRTEM (p.3 Fig.2e-g, on 1.5% PI sample) directly resolve amorphous PI layer, nanopores, and sharp interface with (0015) BST lattice fringes."
+    },
+    "stability_or_repro": {
+      "verified": true,
+      "evidence": "Three-time repeat TE measurements reported stable/repeatable (p.4 text, Fig. S2 SI); TGA confirms no polymer decomposition below 623 K sintering T (p.5 Fig.5a); Vickers hardness tested (p.5 Fig.7)."
+    },
+    "internal_conflicts_or_flags": [
+      "Internal kappa_latt(300 K) discrepancy: text p.3 and Fig.3e give 0.71 (0%) and 0.54 W/mK (0.5%) matching kappa_tot - L*sigma*T from Fig.3, whereas Fig.4a middle plots ~0.66 (0%) and ~0.59 W/mK (0.5%), and Fig.6b plots ~0.66 (0%) and ~0.54 W/mK (0.5%).",
+      "Control ZT_max stated as 0.99 at 350 K on pp.1, 2, 6 (~23.2% gain) vs 0.98 at 350 K on p.3 (~22.5% gain, though 1.22/0.98 = +24.5%).",
+      "Fig.3c y-axis unit typo: labeled 'uW/mK^2' instead of 'uW cm^-1 K^-2' (values 10-35 match text 31.3 and 33.4 uW cm^-1 K^-2).",
+      "Abstract/Intro claim ~20% hardness enhancement for 'optimized BST/polymer', which actually applies to BST/PEEK and BST/PTFE; for headline BST/PI, Vickers hardness decreases monotonically with PI content (p.5 Fig.7).",
+      "Hall data in Fig.4b give n*e*mu ~ 937 S/cm (0%) and ~841 S/cm (0.5%), ~18-22% higher than measured sigma (794 and 690 S/cm).",
+      "Secondary polymer series also tested: BST/PEEK (ZT_max = 1.2 at 350 K, ZT_avg = 1.03 for 300-523 K) and BST/PTFE (ZT_max = 1.1 at 350 K for 2.5 wt%).",
+      "Minor typos: Fig.2d caption writes 'Si and O' instead of 'C and O'; p.4 writes Rk = '12 m^2 K^-1 W^-1' omitting 10^-7 and inverting K/W."
+    ]
+  },
+  "P225": {
+    "doi": "10.3390/ma17235751",
+    "pdf_filename": "BST_2024_10.3390_ma17235751.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "Bi0.5Sb1.5Te3 (x = 0.5, canonical BST reference in Bi/Sb ratio sweep)",
+    "mod_label": "Bi0.3Sb1.7Te3 (x = 0.3, Abstract headline alloy; note x = 0.4 has highest peak ZT_max = 1.16)",
+    "composition_ctrl": "Bi0.5Sb1.5Te3",
+    "composition_mod": "Bi0.3Sb1.7Te3",
+    "processing_route": "Stoichiometric elemental Bi, Sb, Te powders + planetary ball milling (360 min, 450 rpm, Ar, stainless steel) + SPS (673 K, 50 MPa, 5 min)",
+    "changed_factor": "Bi/Sb stoichiometric ratio x in Bi_xSb_{2-x}Te_3 (x = 0.5 -> x = 0.3)",
+    "co_varied_factors": "Band gap Eg (increases from 0.17 to 0.20 eV, Table 1), hole carrier concentration n_H (increases from 1.12e19 to 3.35e19 cm^-3 via lower Sb_Te antisite formation energy), lattice parameters (shrink with less Bi), and effective mass m*/m0 (1.12 -> 1.15); relative density stays nearly constant (97.2-97.9%)",
+    "elec_direction": "unspecified",
+    "elec_dir_quote": "The rectangular specimens (about 2.5 x 3.5 x 11.5 mm) were cut from the sintered bulk materials and were used to measure electrical conductivity sigma and Seebeck coefficient alpha by the four-probe method (Cryoall CTA-3/500).",
+    "elec_dir_page": 2,
+    "therm_direction": "unspecified",
+    "therm_dir_quote": "The disk specimens (about phi 6 x 1.5 mm) were cut for thermal diffusivity D measurement, which were measured by a Netzsch laserflash instrument (LFA-467, Selb, Germany).",
+    "therm_dir_page": 3,
+    "cp_method": "Dulong_Petit",
+    "cp_quote": "The specific heat capacity Cp is estimated by Dulong-Petit law.",
+    "cp_page": 3,
+    "lorenz_model": "SPB_exact",
+    "lorenz_val_ctrl_1e8": 1.55,
+    "lorenz_val_mod_1e8": 1.66,
+    "lorenz_quote": "The carrier thermal conductivity was estimated by the Wiedemann-Franz law of kappa_E = sigma*L*T, where L is the Lorentz number... The Lorenz number was calculated using the same method in our pioneer work (Table 1) [39]",
+    "lorenz_page": 7,
+    "thermal_residual_label": "kappa_L",
+    "thermal_residual_quote": "The lattice thermal conductivity kappa_L was calculated according to the equation kappa_L = kappa - kappa_E... As the temperature increases, the kappa_L... initially decreases due to the enhanced Umklapp phonon scattering and then increases owing to the intensified intrinsic excitation.",
+    "T_RT_K_ctrl": 300,
+    "T_RT_K_mod": 300,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 260.96,
+        "unit": "uV/K",
+        "src": "p.6 Table 1 (Bi0.5Sb1.5Te3)",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 470,
+        "unit": "S/cm",
+        "src": "p.5 Fig.4a magenta down-triangle at 300 K (~4.7 x 10^4 S/m)",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 31.8,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.5 Fig.4f magenta down-triangle at 300 K (~3.18 mW m^-1 K^-2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 0.85,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 Section 3.2 text (about 0.85 W m^-1 K^-1 at 300 K) & p.8 Fig.5a magenta down-triangle",
+        "status": "reported_derived"
+      },
+      "kappa_e_RT": {
+        "val": 0.22,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5b magenta down-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_res_RT": {
+        "val": 0.64,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5c magenta down-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_RT": {
+        "val": 1.08,
+        "unit": "1",
+        "src": "p.8 Section 3.2 text (1.08 at 300 K) & Fig.5d magenta down-triangle",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 1.08,
+        "unit": "1",
+        "src": "p.8 Section 3.2 text (1.08 at 300 K)",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 300,
+        "unit": "K",
+        "src": "p.8 Section 3.2 text & Fig.5d",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": 0.96,
+        "unit": "1",
+        "src": "p.8 Section 3.2 text (0.96 in 300-400 K)",
+        "status": "reported_derived"
+      },
+      "zT_avg_window_K": {
+        "val": "300-400",
+        "unit": "K",
+        "src": "p.8 text",
+        "status": "reported_derived"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "formula not stated",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 1.12,
+        "unit": "10^19 cm^-3",
+        "src": "p.6 Table 1",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 262.48,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.6 Table 1",
+        "status": "reported_derived"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 178.0,
+        "unit": "uV/K",
+        "src": "p.6 Table 1 (Bi0.3Sb1.7Te3)",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 1320,
+        "unit": "S/cm",
+        "src": "p.5 Fig.4a red circle at 300 K (~13.2 x 10^4 S/m)",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 42.0,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.7 Section 3.2 text (4.2 mW m^-1 K^-2 at 300 K) & p.5 Fig.4f red circle",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 1.2,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5a red circle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": 0.65,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5b red circle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_res_RT": {
+        "val": 0.56,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5c red circle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_RT": {
+        "val": 1.02,
+        "unit": "1",
+        "src": "p.8 Fig.5d red circle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 1.14,
+        "unit": "1",
+        "src": "p.1 Abstract, p.8 text (1.14 at 400 K) & Fig.5d red circle",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 400,
+        "unit": "K",
+        "src": "p.1 Abstract, p.8 text & Fig.5d",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": 1.06,
+        "unit": "1",
+        "src": "p.1 Abstract, p.8 text (1.06 over 300-500 K; also 1.05 over 400-500 K)",
+        "status": "reported_derived"
+      },
+      "zT_avg_window_K": {
+        "val": "300-500",
+        "unit": "K",
+        "src": "p.1 Abstract, p.8 text",
+        "status": "reported_derived"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "formula not stated",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 3.35,
+        "unit": "10^19 cm^-3",
+        "src": "p.6 Table 1",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 245.8,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.6 Table 1",
+        "status": "reported_derived"
+      }
+    },
+    "n_tested_doses_m": 5,
+    "all_dose_zT_max": [
+      {
+        "label": "Bi0.2Sb1.8Te3 (x=0.2)",
+        "zT_max": 0.94,
+        "zT_RT": 0.74
+      },
+      {
+        "label": "Bi0.3Sb1.7Te3 (x=0.3)",
+        "zT_max": 1.14,
+        "zT_RT": 1.02
+      },
+      {
+        "label": "Bi0.4Sb1.6Te3 (x=0.4)",
+        "zT_max": 1.16,
+        "zT_RT": 1.12
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3 (x=0.5)",
+        "zT_max": 1.08,
+        "zT_RT": 1.08
+      },
+      {
+        "label": "Bi0.6Sb1.4Te3 (x=0.6)",
+        "zT_max": 0.24,
+        "zT_RT": 0.24
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": true,
+      "evidence": "EPMA BSE + WDS elemental mapping of Bi0.4Sb1.6Te3 (p.4 Fig.2) shows Te-enriched impurity regions and micropores; BSE images of all 5 alloys (p.5 Fig.3a-e) show ~2.5% microporosity. No TEM/HRTEM."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No thermal cycling, aging, repeatability tests, or error bars reported."
+    },
+    "internal_conflicts_or_flags": [
+      "Pure ternary Bi/Sb composition sweep (no unmodified vs doped/composite baseline); x=0.5 is canonical BST reference, x=0.3 is Abstract headline (zT_max=1.14 at 400 K, zT_avg=1.06 over 300-500 K), while x=0.4 has the highest single-point zT_max=1.16 at 360 K (Table 1 x=0.4: S=213.64 uV/K, n_H=2.27e19 cm^-3, mu_H=238.62 cm^2/Vs, L=1.60e-8, zT_RT~1.12, zT_avg(300-400 K)=1.14; x=0.2: S=141.79, n_H=4.81e19, mu_H=260.44, L=1.75e-8, zT_max=0.94 at 430 K).",
+      "Fig.4a and Fig.5a legends contain typo 'x = 2, 3, 4, 5, 6' instead of 'x = 0.2, 0.3, 0.4, 0.5, 0.6'.",
+      "L formula not written out explicitly in paper (cites Ref 39), though Table 1 L values (1.75, 1.66, 1.60, 1.55, 1.54 x 10^-8) numerically match exact SPB acoustic-phonon-scattering Fermi-integral calculation.",
+      "Minor typo on p.3: atomic radius of Sb misprinted as 'R_Bi = 1.45 Å'."
+    ]
+  },
+  "P231": {
+    "doi": "10.1039/d2ta09850d",
+    "pdf_filename": "BST_2023_10.1039_d2ta09850d.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "Bi0.5Sb1.5Te3 (x = 0 vol% SiC, 350 °C heat-treated)",
+    "mod_label": "Bi0.5Sb1.5Te3/0.6 vol% SiC (x = 0.6, 350 °C heat-treated)",
+    "composition_ctrl": "Bi0.5Sb1.5Te3",
+    "composition_mod": "Bi0.5Sb1.5Te3 + 0.6 vol% SiC (20 nm)",
+    "processing_route": "Vacuum melting (800 °C, 6 h) + high-energy SPEX 8000M milling (500-mesh) + Ar ball milling with SiC (30 min) + aqueous slurry low-temperature liquid-phase sintering (LPS, 150 °C, 240 MPa, 20 min) + Ar tube-furnace heat treatment at 350 °C",
+    "changed_factor": "Addition of 0.6 vol% 20 nm SiC nanoparticles (both ctrl and mod undergo 350 °C post-LPS heat treatment)",
+    "co_varied_factors": "Bulk density/porosity (d increases from 5.58 g/cm^3 at x=0 to 5.80 g/cm^3 at x=0.6, Table 2), grain size refinement (SiC inhibits grain growth, Fig. 3), and carrier mobility/concentration (mu_H = 224 -> 199 cm^2/Vs, p = 1.53 -> 1.60e19 cm^-3)",
+    "elec_direction": "unspecified",
+    "elec_dir_quote": "the samples were cut into rectangular strips (12 x 4 x 2 mm^3) and square pieces (6 x 6 x 2 mm^3) using a diamond saw... The Seebeck coefficient alpha and conductivity sigma were simultaneously measured using commercial equipment (MRS-3 Jouleyacht, China) in a temperature range of 300-500 K.",
+    "elec_dir_page": 2,
+    "therm_direction": "unspecified",
+    "therm_dir_quote": "the samples were cut into rectangular strips (12 x 4 x 2 mm^3) and square pieces (6 x 6 x 2 mm^3) using a diamond saw... The thermal diffusivity D was measured by laser flash analysis (LFA, Netzsch LFA-457, Germany).",
+    "therm_dir_page": 2,
+    "cp_method": "DSC_measured",
+    "cp_quote": "the specific heat CP is measured using a differential scanning calorimeter and the three-line method (DSC, Netzsch DSC 200F3, Germany).",
+    "cp_page": 2,
+    "lorenz_model": "SPB_exact",
+    "lorenz_val_ctrl_1e8": 1.62,
+    "lorenz_val_mod_1e8": 1.61,
+    "lorenz_quote": "Table 2 ... Lorentz (L), effective mass (m*/m0, calculated according to the formula given in the literature^56)",
+    "lorenz_page": 6,
+    "thermal_residual_label": "kappa_L_plus_kappa_bip",
+    "thermal_residual_quote": "Fig. 6a shows the combined lattice and bipolar thermal conductivity (as shown in Fig. S10, it was calculated according to the formula given in the literature^60) k - ke (which can be calculated by a subtraction of the electronic contribution according to the formula k - ke = kL + kb and ke = L*sigma*T)",
+    "T_RT_K_ctrl": 300,
+    "T_RT_K_mod": 300,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 204.6,
+        "unit": "uV/K",
+        "src": "p.6 Table 2 & p.7 text (204.6 uV/K; note Table 1 lists 204.4 for 350 °C sample)",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 547.7,
+        "unit": "S/cm",
+        "src": "p.6 Table 2 (547.7 S/cm; Table 1 also 547.7; p.4 text 547.73)",
+        "status": "reported_measured"
+      },
+      "PF_RT": {
+        "val": 22.9,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.6 Fig.5c light-blue circle at 300 K (~2.29 mW m^-1 K^-2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 0.87,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 Fig.5d light-blue circle at 300 K (~0.87 W/mK; CONFLICTS with p.3 Fig.1d 350 °C cyan curve ~0.77 W/mK)",
+        "status": "unresolved_conflict"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported or plotted",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.6,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 Fig.6a (kappa_L + kappa_b) light-blue circle at 300 K (~0.60; Fig.6b modeled kappa_L ~0.56; CONFLICTS with p.3 Fig.1e 350 °C cyan curve ~0.45)",
+        "status": "unresolved_conflict"
+      },
+      "zT_RT": {
+        "val": 0.79,
+        "unit": "1",
+        "src": "p.7 Fig.6c light-blue circle at 300 K (~0.79; CONFLICTS with p.3 Fig.1f 350 °C cyan curve ~0.90)",
+        "status": "unresolved_conflict"
+      },
+      "zT_max": {
+        "val": 0.84,
+        "unit": "1",
+        "src": "p.7 Fig.6c light-blue circle at 340-350 K (~0.84; CONFLICTS with p.3 Fig.1f & p.5 text giving ~1.03 / ~1.0 for identical 350 °C pure BST)",
+        "status": "unresolved_conflict"
+      },
+      "T_max_K": {
+        "val": 340,
+        "unit": "K",
+        "src": "p.7 Fig.6c light-blue circle peak at 340-350 K",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": 0.7,
+        "unit": "1",
+        "src": "p.7 Fig.6d bar value printed as 0.70 (300-500 K; conflicts with p.5 text stating 0.75-0.85 for 350/400 °C heat-treated pure BST)",
+        "status": "unresolved_conflict"
+      },
+      "zT_avg_window_K": {
+        "val": "300-500",
+        "unit": "K",
+        "src": "p.7 Fig.6d caption",
+        "status": "reported_derived"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "formula not stated",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 1.53,
+        "unit": "10^19 cm^-3",
+        "src": "p.6 Table 2 & p.3 Table 1",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 224,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.6 Table 2 & p.7 text (224 cm^2/Vs, consistent with sigma/(ep); CONFLICTS with p.3 Table 1 reporting 282 for identical 350 °C sample)",
+        "status": "unresolved_conflict"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 211.2,
+        "unit": "uV/K",
+        "src": "p.6 Table 2 & Fig.5b purple diamond at 300 K (211.2 uV/K, consistent with PF=2.25 mW/mK^2; CONFLICTS with p.7 text misquoting 218.6 from x=0.1)",
+        "status": "unresolved_conflict"
+      },
+      "sigma_RT": {
+        "val": 505.7,
+        "unit": "S/cm",
+        "src": "p.6 Table 2 (505.7 S/cm) & Fig.5a purple diamond",
+        "status": "reported_measured"
+      },
+      "PF_RT": {
+        "val": 22.5,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.7 text (2.25 x 10^-3 W m^-1 K^-2 at 300 K, misprinted 'W mK^-1 (ref.2)') & Fig.5c purple diamond",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 0.7,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 Fig.5d purple diamond at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported or plotted",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.45,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 Fig.6a (kappa_L + kappa_b) purple diamond at 300 K (~0.45; Fig.6b modeled kappa_L ~0.41 at 300 K dropping to ~0.33-0.34 at 380-400 K; CONFLICTS with p.7 text calling 0.33 'room-temperature' and p.8 calling 0.33 'near 340 K')",
+        "status": "unresolved_conflict"
+      },
+      "zT_RT": {
+        "val": 0.96,
+        "unit": "1",
+        "src": "p.7 Fig.6c purple diamond at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 1.05,
+        "unit": "1",
+        "src": "p.1 Abstract, p.2 Intro, p.8 Results & Conclusions (1.05 at 340 K) & Fig.6c purple diamond",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 340,
+        "unit": "K",
+        "src": "p.1, p.2, p.8 text & Fig.6c",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": 0.87,
+        "unit": "1",
+        "src": "p.1 Abstract, p.8 text & p.7 Fig.6d bar value printed as 0.87 (300-500 K)",
+        "status": "reported_derived"
+      },
+      "zT_avg_window_K": {
+        "val": "300-500",
+        "unit": "K",
+        "src": "p.1, p.7 Fig.6d, p.8 text",
+        "status": "reported_derived"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "formula not stated",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 1.6,
+        "unit": "10^19 cm^-3",
+        "src": "p.6 Table 2",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 199,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.6 Table 2 & p.7 text",
+        "status": "reported_derived"
+      }
+    },
+    "n_tested_doses_m": 6,
+    "all_dose_zT_max": [
+      {
+        "label": "0 vol% SiC (x=0, 350 °C)",
+        "zT_max": 0.84,
+        "zT_RT": 0.79
+      },
+      {
+        "label": "0.1 vol% SiC",
+        "zT_max": 0.93,
+        "zT_RT": 0.88
+      },
+      {
+        "label": "0.3 vol% SiC",
+        "zT_max": 0.89,
+        "zT_RT": 0.82
+      },
+      {
+        "label": "0.6 vol% SiC",
+        "zT_max": 1.05,
+        "zT_RT": 0.96
+      },
+      {
+        "label": "0.8 vol% SiC",
+        "zT_max": 0.88,
+        "zT_RT": 0.81
+      },
+      {
+        "label": "1.0 vol% SiC",
+        "zT_max": 0.88,
+        "zT_RT": 0.8
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": true,
+      "evidence": "FE-SEM fracture morphology + EDS (p.4 Fig.3) confirms grain refinement and Si signals; FIB-TEM + STEM-EDS mapping + HRTEM (p.5 Fig.4; Fig. S9 SI) directly verify dispersed SiC nanoparticles, clear BST/SiC interfaces, dislocations, and lattice distortions."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No thermal cycling, stability, or repeatability tests reported (only notes 400 °C heat-treated samples fractured during cutting, p.5)."
+    },
+    "internal_conflicts_or_flags": [
+      "MAJOR self-conflict for identical 350 °C heat-treated pure Bi0.5Sb1.5Te3 baseline: Table 1 & Fig.1 report mu_H=282 cm^2/Vs, kappa(300 K)~0.77 W/mK, kappa_L+kappa_b(300 K)~0.45 W/mK, ZT(300 K)~0.90, ZT_max~1.03 (350 K), and ZT_avg 0.75-0.85, whereas Table 2 & Figs.5-6 for x=0 report identical d=5.58, sigma=547.7, p=1.53e19 BUT mu_H=224 cm^2/Vs, kappa(300 K)~0.87 W/mK, kappa_L+kappa_b(300 K)~0.60 W/mK, ZT(300 K)~0.79, ZT_max~0.84, and ZT_avg=0.70! Against Fig.1's baseline (~1.03), 0.6 vol% SiC (1.05) gives almost no peak ZT gain.",
+      "Text p.7 misquotes Seebeck of x=0.6 as 218.6 uV/K (actually x=0.1's value in Table 2); Table 2 & Fig.5b give 211.2 uV/K for x=0.6, which matches reported PF = 2.25 mW/mK^2.",
+      "Text p.7 claims x=0.6 has 'room-temperature lattice conductivity of 0.33 W m^-1 K^-1' and Conclusions p.8 says '0.33 W m^-1 K^-1 near 340 K', whereas Fig.6a shows kappa_L+kappa_b ~0.45 at 300 K (~0.41 min at 320-340 K) and Fig.6b modeled kappa_L is ~0.41 at 300 K and ~0.33-0.34 minimum at 380-400 K.",
+      "Typo on p.7: PF units misprinted as '2.25 x 10^-3 W mK^-1 (ref. 2)' instead of 'W m^-1 K^-2'.",
+      "Paper also evaluates a 6-point pre-optimization heat-treatment series (as-LPS, 200, 250, 300, 350, 400 °C) in Table 1 / Fig.1 before the 6-point SiC series."
+    ]
+  },
+  "P251": {
+    "doi": "10.1002/advs.202105709",
+    "pdf_filename": "BST_2022_10.1002_advs.202105709.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "Bi0.5Sb1.5Te3 at ambient pressure (0 GPa)",
+    "mod_label": "Bi0.5Sb1.5Te3 at 1.8 GPa (in-situ DAC high pressure)",
+    "composition_ctrl": "Bi0.5Sb1.5Te3",
+    "composition_mod": "Bi0.5Sb1.5Te3 (under 1.8 GPa external pressure)",
+    "processing_route": "Vacuum melting (1023 K, 10 h) + SPEX 8000M ball milling (4 h) + DC-induced hot pressing (723 K, 2 min, 50 MPa); then loaded into nonmagnetic Cu-Be diamond anvil cell (DAC) for in-situ high-pressure characterization",
+    "changed_factor": "In-situ external pressure (1.8 GPa vs 0 GPa ambient) driving an electronic topological transition (ETT)",
+    "co_varied_factors": "Different measurement apparatuses between ctrl (ambient CTA-3 + LFA-457) and mod (in-situ DAC); three separate DAC runs with three different pressure-transmitting media (Daphne oil 7373 for rho/Hall, non-hydrostatic NaCl for Seebeck S, Neon for Raman kappa and XRD); carrier concentration rises with pressure via band-gap narrowing (2.53e19 at 0.2 GPa -> ~3.55e19 cm^-3 at 1.8 GPa)",
+    "elec_direction": "unspecified",
+    "elec_dir_quote": "The grain size was decreased to less than 1 um by ball milling to weaken the anisotropy (Extended Data Figure S1, Supporting Information)... The electrical resistivity (rho) and S at 300-525 K were simultaneously measured on a commercial system (CTA-3)... The rho and Hall effect were measured on a PPMS based on the standard four-probe technique [van der Pauw in DAC].",
+    "elec_dir_page": 6,
+    "therm_direction": "unspecified",
+    "therm_dir_quote": "alpha is the thermal diffusivity obtained by a laser flash apparatus (Netzsch; LFA 457)... The kappa [at high pressure] was measured using the Raman scattering method by changing the temperature and laser power.",
+    "therm_dir_page": 6,
+    "cp_method": "literature_constant",
+    "cp_quote": "The kappa was calculated by kappa = D*alpha*Cp, where D is the volumetric density determined by the Archimedes method, alpha is the thermal diffusivity obtained by a laser flash apparatus (Netzsch; LFA 457), and Cp is the specific heat taken from the previous report.[59]",
+    "cp_page": 6,
+    "lorenz_model": "unspecified",
+    "lorenz_val_ctrl_1e8": null,
+    "lorenz_val_mod_1e8": null,
+    "lorenz_quote": "No electronic/lattice thermal conductivity separation or Lorenz number calculation is performed in this paper.",
+    "lorenz_page": null,
+    "thermal_residual_label": "not_reported",
+    "thermal_residual_quote": "Only total thermal conductivity kappa is reported; neither kappa_e nor kappa_L is reported.",
+    "T_RT_K_ctrl": 300,
+    "T_RT_K_mod": 300,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 233.5,
+        "unit": "uV/K",
+        "src": "p.4 Section 2 text (233.5 uV K^-1 at 0 GPa) & p.5 Fig.4c red dot (CTA)",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 588,
+        "unit": "S/cm",
+        "src": "p.3 Section 2 text reports rho ~17 uOhm m (1/17e-6 = 588 S/cm); consistent with p.2 Fig.1a CTA ~5.9e4 S/m & p.5 Fig.4a red dot ~16.9 uOhm m",
+        "status": "reported_derived"
+      },
+      "PF_RT": {
+        "val": 31.0,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.2 & p.4 text (3.1 mW m^-1 K^-2 at ambient pressure) & p.5 Fig.4f red dot",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 0.92,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Fig.5 red dot (LFA at 0 GPa) & p.2 Fig.1c LFA at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_RT": {
+        "val": 1.0,
+        "unit": "1",
+        "src": "p.2, p.5 text (zT ~ 1.0 at 300 K, ambient) & p.6 Fig.6a red dot (~1.02)",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 1.17,
+        "unit": "1",
+        "src": "p.2 Fig.1d ambient CTA/LFA blue curve peaks ~1.17 at ~350 K (note pressure comparison is isothermal at 300 K where 0 GPa zT=1.0)",
+        "status": "fig_visual_read"
+      },
+      "T_max_K": {
+        "val": 350,
+        "unit": "K",
+        "src": "p.2 Fig.1d ambient T-dependent curve peak (~350 K)",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": null,
+        "unit": "10^19 cm^-3",
+        "src": "not reported at 0 GPa (lowest pressure in p.4 text & p.5 Fig.4b is 0.2 GPa: 2.53 x 10^19 cm^-3)",
+        "status": "not_reported"
+      },
+      "mu_H": {
+        "val": null,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "not reported at 0 GPa (lowest pressure in p.4 text & p.5 Fig.4e is 0.2 GPa: 190 cm^2 V^-1 s^-1)",
+        "status": "not_reported"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 176,
+        "unit": "uV/K",
+        "src": "p.5 Fig.4c purple circle at 1.8 GPa",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 1560,
+        "unit": "S/cm",
+        "src": "p.5 Fig.4a purple circle at 1.8 GPa (~6.4 uOhm m -> ~1560 S/cm)",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 48.0,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.1 Abstract & p.2 Intro text (4.8 mW m^-1 K^-2 at 1.8 GPa) & p.5 Fig.4f (note PF peaks at 5.1 mW/mK^2 at 2.4 GPa, p.4)",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 0.89,
+        "unit": "W m^-1 K^-1",
+        "src": "p.1 Abstract, p.2 Intro, p.5 text (0.89 W m^-1 K^-1 at 1.8 GPa) & p.5 Fig.5",
+        "status": "reported_derived"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_RT": {
+        "val": 1.6,
+        "unit": "1",
+        "src": "p.1 Abstract, p.2 Intro, p.5-6 text (1.6 at 1.8 GPa, 300 K) & p.6 Fig.6a",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 1.6,
+        "unit": "1",
+        "src": "p.1, p.5-6 text (isothermal 300 K high-pressure measurement only)",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 300,
+        "unit": "K",
+        "src": "p.6 Fig.6a (300 K only)",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 3.55,
+        "unit": "10^19 cm^-3",
+        "src": "p.5 Fig.4b purple circle at 1.8 GPa",
+        "status": "fig_visual_read"
+      },
+      "mu_H": {
+        "val": 267,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.5 Fig.4e purple circle at 1.8 GPa",
+        "status": "fig_visual_read"
+      }
+    },
+    "n_tested_doses_m": 16,
+    "all_dose_zT_max": [
+      {
+        "label": "0 GPa (ambient)",
+        "zT_max": 1.17,
+        "zT_RT": 1.0
+      },
+      {
+        "label": "0.2 GPa",
+        "zT_max": 1.18,
+        "zT_RT": 1.18
+      },
+      {
+        "label": "0.65 GPa",
+        "zT_max": 1.35,
+        "zT_RT": 1.35
+      },
+      {
+        "label": "0.75 GPa",
+        "zT_max": 1.33,
+        "zT_RT": 1.33
+      },
+      {
+        "label": "0.95 GPa",
+        "zT_max": 1.44,
+        "zT_RT": 1.44
+      },
+      {
+        "label": "1.1 GPa",
+        "zT_max": 1.47,
+        "zT_RT": 1.47
+      },
+      {
+        "label": "1.55 GPa",
+        "zT_max": 1.59,
+        "zT_RT": 1.59
+      },
+      {
+        "label": "1.8 GPa",
+        "zT_max": 1.6,
+        "zT_RT": 1.6
+      },
+      {
+        "label": "2.05 GPa",
+        "zT_max": 1.55,
+        "zT_RT": 1.55
+      },
+      {
+        "label": "2.15 GPa",
+        "zT_max": 1.51,
+        "zT_RT": 1.51
+      },
+      {
+        "label": "2.4 GPa",
+        "zT_max": 1.22,
+        "zT_RT": 1.22
+      },
+      {
+        "label": "2.8 GPa",
+        "zT_max": 0.87,
+        "zT_RT": 0.87
+      },
+      {
+        "label": "3.2 GPa",
+        "zT_max": 0.66,
+        "zT_RT": 0.66
+      },
+      {
+        "label": "3.6 GPa",
+        "zT_max": 0.49,
+        "zT_RT": 0.49
+      },
+      {
+        "label": "4.0 GPa",
+        "zT_max": 0.34,
+        "zT_RT": 0.34
+      },
+      {
+        "label": "4.85 GPa",
+        "zT_max": 0.21,
+        "zT_RT": 0.21
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": false,
+      "evidence": "No microscopy images in main PDF (p.6 mentions SEM grain size <1 um in Extended Data Fig. S1, SI only). Main PDF contains high-pressure synchrotron XRD (p.3 Fig.2) and Raman spectra (p.4 Fig.3)."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No pressure-cycling reversibility or repeat-run reproducibility reported (error bars plotted on Figs. 4f, 5, 6a)."
+    },
+    "internal_conflicts_or_flags": [
+      "Not an ambient-pressure bulk modification: zT=1.6 is achieved ONLY in-situ inside a diamond anvil cell under continuous 1.8 GPa pressure at 300 K.",
+      "Three separate DAC runs with three different pressure-transmitting media were combined to compute zT(P): Daphne oil 7373 (rho, n_H), solid NaCl (Seebeck S, non-hydrostatic/deviatoric stress), and Neon (Raman kappa, XRD).",
+      "High-pressure thermal conductivity via Raman laser-heating method explicitly assumes laser absorption coefficient eta is independent of pressure (p.5), despite band-gap narrowing and ETT, calibrated to ambient LFA (which itself used literature Cp).",
+      "Large ambient-pressure discontinuity at 300 K between PPMS-TTO and CTA/LFA in Fig.1 (sigma ~8.5e4 vs 5.9e4 S/m; S ~200 vs 230 uV/K; kappa ~1.15 vs 0.92 W/mK).",
+      "Measurement orientation relative to 50 MPa hot-pressing axis is unspecified (authors assert ball milling to <1 um weakens anisotropy without reporting orthogonal measurements)."
+    ]
+  },
+  "P253": {
+    "doi": "10.1021/acsami.2c10424",
+    "pdf_filename": "BST_2022_10.1021_acsami.2c10424.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "BST (pure Bi0.5Sb1.5Te3)",
+    "mod_label": "2 vol % BaTiO3/BST",
+    "composition_ctrl": "Bi0.5Sb1.5Te3",
+    "composition_mod": "Bi0.5Sb1.5Te3 + 2 vol% BaTiO3",
+    "processing_route": "Commercial Bi0.5Sb1.5Te3 ingot crushed/sieved (200 mesh) + commercial BaTiO3 (<4 um) + planetary ball milling (280 rpm, 2 h, 20:1 BPR, Ar) + SPS (723 K, 8 min, 60 MPa, vacuum, 20 mm die)",
+    "changed_factor": "Incorporation of 2 vol% ferroelectric BaTiO3 nanodots (10-30 nm after ball milling)",
+    "co_varied_factors": "Matrix grain size refinement (pure BST 10-20 um -> 2 vol% BaTiO3/BST <5 um, Figs. 2-3), reduced carrier concentration (3.31e19 -> 2.31e19 cm^-3, Table 1), and ferroelectric-to-paraelectric phase transition of BaTiO3 near Tc = 358 K (Fig. 5)",
+    "elec_direction": "unspecified",
+    "elec_dir_quote": "The mixed powders were then loaded into a graphite mold with a diameter of 20 mm and heated at 723 K for 8 min under the pressure of 60 MPa in an SPS furnace... The Seebeck coefficient and the resistivity of the samples were measured simultaneously using a lab-made thermoelectric measurement system.",
+    "elec_dir_page": 2,
+    "therm_direction": "unspecified",
+    "therm_dir_quote": "The thermal diffusion coefficient (D) was measured by laser flash thermal analyzer (LFA-427, NETZSCH, Germany).",
+    "therm_dir_page": 2,
+    "cp_method": "literature_constant",
+    "cp_quote": "The specific heat capacities Cp of composites were calculated by weighting the specific heat capacities of BST^23 and BaTiO3.^24",
+    "cp_page": 2,
+    "lorenz_model": "constant_L",
+    "lorenz_val_ctrl_1e8": 1.49,
+    "lorenz_val_mod_1e8": 1.49,
+    "lorenz_quote": "Electronic thermal conductivity can be calculated using kappa_e = LT/rho (where L is the Lorentz constant ~1.49 x 10^-8 W Ohm K^-2).",
+    "lorenz_page": 7,
+    "thermal_residual_label": "kappa_L",
+    "thermal_residual_quote": "Lattice thermal conductivity can be calculated according to the formula kappa_l = kappa - kappa_e, shown in Figure 9c.",
+    "T_RT_K_ctrl": 300,
+    "T_RT_K_mod": 300,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 205.1,
+        "unit": "uV/K",
+        "src": "p.5 Table 1 & p.6 Fig.8a black square at 300 K",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 885.7,
+        "unit": "S/cm",
+        "src": "p.5 Table 1 reports resistivity = 11.29 uOhm m (1/11.29e-6 = 885.7 S/cm)",
+        "status": "reported_derived"
+      },
+      "PF_RT": {
+        "val": 37.3,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.6 Fig.8b black square at 300 K (~37.3 x 10^2 uW m^-1 K^-2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 1.06,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 Fig.9a black square at 300 K (~1.06; drops to 1.03 at 333 K, p.7 text)",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": 0.394,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 Fig.9b black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_res_RT": {
+        "val": 0.67,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 text (~0.67 W m^-1 K^-1 at RT) & p.6 Fig.9c black square at 300 K",
+        "status": "reported_derived"
+      },
+      "zT_RT": {
+        "val": 1.06,
+        "unit": "1",
+        "src": "p.2 & p.7 text (~1.06) & p.7 Fig.10a black square at 300 K",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 1.06,
+        "unit": "1",
+        "src": "p.2 & p.7 text (~1.06) & p.7 Fig.10a black square (highest at 300 K)",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 300,
+        "unit": "K",
+        "src": "p.7 Fig.10a black square peak at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 3.31,
+        "unit": "10^19 cm^-3",
+        "src": "p.5 Table 1",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 159.26,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.5 Table 1",
+        "status": "reported_derived"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 213.04,
+        "unit": "uV/K",
+        "src": "p.5 Table 1 & p.6 Fig.8a blue up-triangle at 300 K",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 820.3,
+        "unit": "S/cm",
+        "src": "p.5 Table 1 reports resistivity = 12.19 uOhm m (1/12.19e-6 = 820.3 S/cm)",
+        "status": "reported_derived"
+      },
+      "PF_RT": {
+        "val": 37.2,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.6 Fig.8b blue up-triangle at 300 K (~37.2 x 10^2 uW m^-1 K^-2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 0.9,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 Fig.9a blue up-triangle at 300 K (~0.90; reaches 0.83 min at 333 K, p.7 text)",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": 0.366,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 Fig.9b blue up-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_res_RT": {
+        "val": 0.53,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 Fig.9c blue up-triangle at 300 K (~0.53; reaches ~0.50 min at 333 K, p.1 & p.7 text)",
+        "status": "fig_visual_read"
+      },
+      "zT_RT": {
+        "val": 1.24,
+        "unit": "1",
+        "src": "p.7 Fig.10a blue up-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 1.31,
+        "unit": "1",
+        "src": "p.1 Abstract, p.7 Results & Conclusion, Fig.10a-b (1.31 at 363 K)",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 363,
+        "unit": "K",
+        "src": "p.1, p.7 text & Fig.10a-b",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 2.31,
+        "unit": "10^19 cm^-3",
+        "src": "p.5 Table 1",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 162.33,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.5 Table 1",
+        "status": "reported_derived"
+      }
+    },
+    "n_tested_doses_m": 5,
+    "all_dose_zT_max": [
+      {
+        "label": "Bi0.5Sb1.5Te3 (0 vol%)",
+        "zT_max": 1.06,
+        "zT_RT": 1.06
+      },
+      {
+        "label": "1 vol% BaTiO3/BST",
+        "zT_max": 1.08,
+        "zT_RT": 1.08
+      },
+      {
+        "label": "2 vol% BaTiO3/BST",
+        "zT_max": 1.31,
+        "zT_RT": 1.24
+      },
+      {
+        "label": "3 vol% BaTiO3/BST",
+        "zT_max": 1.15,
+        "zT_RT": 1.06
+      },
+      {
+        "label": "4 vol% BaTiO3/BST",
+        "zT_max": 1.01,
+        "zT_RT": 0.94
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": true,
+      "evidence": "FE-SEM fracture surfaces + EDS mapping of sintered 2 vol% BaTiO3/BST (p.3 Figs. 2-3) show BST grain refinement (<5 um vs 10-20 um) and Ba/Ti/O-rich submicron regions at grain boundaries; TEM/HRTEM (p.4 Fig.4) resolves 10-30 nm BaTiO3 (111) fringes in BST (009), though TEM was performed on ball-milled powders rather than sintered bulk."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No thermal cycling, aging, or repeatability measurements reported (only nominal error bars stated on p.2: 5% S, 3% rho, 7% kappa, 12% ZT)."
+    },
+    "internal_conflicts_or_flags": [
+      "Table 1 Hall consistency mismatch: for 2 vol% BaTiO3/BST, n*e*mu = 600.7 S/cm (rho = 16.65 uOhm m), 37% lower conductivity than Table 1 measured 1/rho = 820.3 S/cm (12.19 uOhm m); 48% mismatch for 4 vol%.",
+      "Figure duplication error: p.5 Fig.6 (captioned resistivity only) accidentally contains panels (b) Seebeck and (c) PF that are then duplicated identically in p.6 Fig.8a-b.",
+      "Constant classical non-degenerate Lorenz number L = 1.49e-8 W Ohm K^-2 used across all samples/temperatures (underestimates kappa_e vs SPB/Kim ~1.66e-8 at S ~205-213 uV/K).",
+      "DSC (p.4 Fig.5) was used only to detect the 358 K Curie transition in 4 vol% BaTiO3/BST, not to measure Cp for thermal conductivity (Cp was literature-weighted, p.2).",
+      "Minor text errors: p.4 quotes n decrease down to 2.18e19 (3 vol%) instead of 2.10e19 (4 vol%); Table 1 header prints 'S^-1' instead of 's^-1' for mobility."
+    ]
+  },
+  "P259": {
+    "doi": "10.1007/s10853-022-07532-x",
+    "pdf_filename": "BST_2022_10.1007_s10853-022-07532-x.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "BSTCu (C)",
+    "mod_label": "80C:20F",
+    "composition_ctrl": "Bi0.5Sb1.5Te3 + 0.05 wt% Cu (100% coarse WA)",
+    "composition_mod": "80% (Bi0.5Sb1.5Te3 + 0.05 wt% Cu, coarse WA) + 20% (Bi0.5Sb1.5Te3, fine WA+BM) [net ~0.04 wt% Cu]",
+    "processing_route": "Water atomization (WA, 650 °C) for coarse BSTCu (C) and WA + high-energy ball milling (800 rpm, 20 min, Ar) for fine undoped BST (F) + low-energy mixing (400 rpm, 30 min, Ar) + SPS (673 K, 10 min, 50 MPa, vacuum)",
+    "changed_factor": "Blending 20% fine ball-milled BST powder into coarse WA BSTCu powder to form a mixed-grain microstructure",
+    "co_varied_factors": "Cu dopant concentration (coarse C has 0.05 wt% Cu while fine F is undoped Bi0.5Sb1.5Te3, p.2-3), ball-milling exposure (F undergoes 800 rpm 20 min BM + mixed powders undergo 400 rpm 30 min mixing), porosity/relative density (drops from 99.56% to 91.35% with fine fraction, Fig. 2c), carrier concentration (jumps from 1.724e19 to 2.787e19 cm^-3 in 80C:20F, Table 1), and effective mass m*/m0 (0.77 -> 1.09)",
+    "elec_direction": "par_press",
+    "elec_dir_quote": "All the physical parameters (S, sigma, and kappa) were measured parallel to the pressing direction.",
+    "elec_dir_page": 3,
+    "therm_direction": "par_press",
+    "therm_dir_quote": "All the physical parameters (S, sigma, and kappa) were measured parallel to the pressing direction.",
+    "therm_dir_page": 3,
+    "cp_method": "DSC_measured",
+    "cp_quote": "Specific heat (Cp) was measured using the Perkin Elmer DSC-8000 system.",
+    "cp_page": 3,
+    "lorenz_model": "SPB_exact",
+    "lorenz_val_ctrl_1e8": 1.65,
+    "lorenz_val_mod_1e8": 1.644,
+    "lorenz_quote": "The L is calculated by Eq. (5) under the assumption of SPB model [6, 15]",
+    "lorenz_page": 8,
+    "thermal_residual_label": "kappa_L",
+    "thermal_residual_quote": "total thermal conductivity consists of an electronic contribution (kappa_el), and a lattice contribution (kappa_L), i.e., kappa = kappa_el + kappa_L... Therefore, the kappa_L can be obtained by subtracting kappa_el from kappa.",
+    "T_RT_K_ctrl": 300,
+    "T_RT_K_mod": 300,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 182.38,
+        "unit": "uV/K",
+        "src": "p.7 Table 1 & p.5 text",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 1007.57,
+        "unit": "S/cm",
+        "src": "p.7 Table 1 & p.4 text",
+        "status": "reported_measured"
+      },
+      "PF_RT": {
+        "val": 33.5,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.7 Fig.4d black square at 300 K (~3.35 mW m^-1 K^-2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 1.12,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5a black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": 0.5,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5c black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_res_RT": {
+        "val": 0.62,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5d black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_RT": {
+        "val": 0.9,
+        "unit": "1",
+        "src": "p.9 Fig.6a black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 1.13,
+        "unit": "1",
+        "src": "p.9 Fig.6a black square peak at 400 K",
+        "status": "fig_visual_read"
+      },
+      "T_max_K": {
+        "val": 400,
+        "unit": "K",
+        "src": "p.9 Fig.6a black square peak at 400 K",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": 1.06,
+        "unit": "1",
+        "src": "p.9 Fig.6b red bar (~1.06; CONFLICTS mathematically with Fig.6a curve giving ~1.01-1.02)",
+        "status": "unresolved_conflict"
+      },
+      "zT_avg_window_K": {
+        "val": "300-500",
+        "unit": "K",
+        "src": "p.8-9 text & Fig.6b",
+        "status": "reported_derived"
+      },
+      "zT_avg_formula": {
+        "val": "ZT_ave = (integral_{Tc}^{Th} Z(T)dT / DeltaT) * (Tc + Th)/2",
+        "unit": null,
+        "src": "p.9 Eq.(6)",
+        "status": "reported_derived"
+      },
+      "p_H_1e19": {
+        "val": 1.724,
+        "unit": "10^19 cm^-3",
+        "src": "p.7 Table 1",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 297,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.7 Table 1 (2.97 x 10^2 cm^2/Vs)",
+        "status": "reported_derived"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 185.91,
+        "unit": "uV/K",
+        "src": "p.7 Table 1",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 1214.0,
+        "unit": "S/cm",
+        "src": "p.7 Table 1",
+        "status": "reported_measured"
+      },
+      "PF_RT": {
+        "val": 42.0,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.1 Abstract, p.7 text, p.9 Conclusions (4.2 x 10^-3 W/mK^2) & Fig.4d red circle",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 1.27,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5a red circle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": 0.6,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5c red circle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_res_RT": {
+        "val": 0.67,
+        "unit": "W m^-1 K^-1",
+        "src": "p.8 Fig.5d red circle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_RT": {
+        "val": 0.99,
+        "unit": "1",
+        "src": "p.9 Fig.6a red circle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 1.16,
+        "unit": "1",
+        "src": "p.1 Abstract, p.2 Intro, p.8 Results, p.9 Conclusions (1.16 at 350 K) & Fig.6a red circle",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 350,
+        "unit": "K",
+        "src": "p.1, p.2, p.8, p.9 text & Fig.6a",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": 1.12,
+        "unit": "1",
+        "src": "p.1 Abstract, p.2, p.9 text & Fig.6b green bar (1.12; CONFLICTS mathematically with Fig.6a curve where Eq.6 yields 1.056 and mean ZT yields 1.015)",
+        "status": "unresolved_conflict"
+      },
+      "zT_avg_window_K": {
+        "val": "300-500",
+        "unit": "K",
+        "src": "p.1, p.8-9 text & Fig.6b",
+        "status": "reported_derived"
+      },
+      "zT_avg_formula": {
+        "val": "ZT_ave = (integral_{Tc}^{Th} Z(T)dT / DeltaT) * (Tc + Th)/2",
+        "unit": null,
+        "src": "p.9 Eq.(6)",
+        "status": "reported_derived"
+      },
+      "p_H_1e19": {
+        "val": 2.787,
+        "unit": "10^19 cm^-3",
+        "src": "p.7 Table 1",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 265,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.7 Table 1 (2.65 x 10^2 cm^2/Vs)",
+        "status": "reported_derived"
+      }
+    },
+    "n_tested_doses_m": 5,
+    "all_dose_zT_max": [
+      {
+        "label": "BSTCu (C)",
+        "zT_max": 1.13,
+        "zT_RT": 0.9
+      },
+      {
+        "label": "80C:20F",
+        "zT_max": 1.16,
+        "zT_RT": 0.99
+      },
+      {
+        "label": "50C:50F",
+        "zT_max": 1.02,
+        "zT_RT": 0.87
+      },
+      {
+        "label": "20C:80F",
+        "zT_max": 1.0,
+        "zT_RT": 0.93
+      },
+      {
+        "label": "BST (F)",
+        "zT_max": 0.95,
+        "zT_RT": 0.92
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": true,
+      "evidence": "SEM of starting powders (p.4 Fig.1) and bulk SPS fracture surfaces (p.6 Fig.3) directly show bimodal coarse (~19 um) and fine (~1.8 um) grain distributions plus surface pores. No EDS mapping or TEM."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No thermal cycling, aging, or repeatability measurements reported."
+    },
+    "internal_conflicts_or_flags": [
+      "MAJOR mathematical error in ZT_ave (p.9 Fig.6b & text): reported ZT_ave(300-500 K) is 1.12 for 80C:20F and ~0.95 for BST (F), yet Fig.6a ZT(T) for 80C:20F is [0.99, 1.16, 1.15, 0.93, 0.65] (Eq.6 gives 1.056, arithmetic mean 1.015) and for BST (F) is [0.92, 0.95, 0.76, 0.49, 0.30] (peak is 0.95 so average over 300-500 K cannot equal 0.95; Eq.6 gives 0.76).",
+      "Co-varied chemical composition: coarse powder C is Cu-doped (Bi0.5Sb1.5Te3 + 0.05 wt% Cu) whereas fine powder F is undoped Bi0.5Sb1.5Te3 (p.2-3), confounding grain-size mixing with Cu content and ball milling.",
+      "Table 1 Hall mismatch for BSTCu (C) and BST (F): n_c*e*mu_c = 820 and 405 S/cm vs measured sigma = 1007.57 and 496.74 S/cm (~23% higher).",
+      "Minor typo in Abstract & Conclusions: 'B0.5Sb1.5Te3' instead of 'Bi0.5Sb1.5Te3'."
+    ]
+  },
+  "P286": {
+    "doi": "10.1016/j.matchemphys.2020.124116",
+    "pdf_filename": "BST_2021_10.1016_j.matchemphys.2020.124116.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "Bi11.66Sb23.33Te65 / (Bi0.29Sb0.58)2Te3.25 Flame melted ingot",
+    "mod_label": "Bi11.66Sb23.33Te65 / (Bi0.29Sb0.58)2Te3.25 Cryo-milled 5 h + Induction Hot Press",
+    "composition_ctrl": "Bi11.66Sb23.33Te65 [(Bi0.29Sb0.58)2Te3.25, excess Te]",
+    "composition_mod": "Bi11.66Sb23.33Te65 [(Bi0.29Sb0.58)2Te3.25, excess Te]",
+    "processing_route": "Ctrl: gas-torch flame melting in Ar-purged quartz tube (repeated 4x). Mod: flame melting + cryo-milling at 78 K in Ar for 5 h + induction hot pressing (IHP, 400 °C, 5 min, 50 MPa)",
+    "changed_factor": "5 h cryogenic ball milling (78 K) + induction hot pressing (fragmenting Te-rich eutectic lamellae and nanostructuring)",
+    "co_varied_factors": "Consolidation method (as-cast ingot vs IHP compacted bulk), grain/eutectic fragmentation (Fig. 6a-b), defect/carrier state (sigma triples from ~200 to ~600 S/cm at 304 K), and dark Te-rich eutectic phase composition (88.6 -> 93.7 at% Te, Table 1)",
+    "elec_direction": "unspecified",
+    "elec_dir_quote": "The electrical conductivities and Seebeck coefficients were measured using a ULVAC-RIKO make ZEM-3 M10 commercial instruments.",
+    "elec_dir_page": 2,
+    "therm_direction": "unspecified",
+    "therm_dir_quote": "Thermal conductivity was measured using laser flash technique using a machine of TA instrument make, model DLF-2800. The densities of the bulk as well compacted samples were measured using the Archimedes buoyancy test.",
+    "therm_dir_page": 2,
+    "cp_method": "unspecified",
+    "cp_quote": "Specific heat capacity Cp is never mentioned in the Experimental method (p.2) or elsewhere in the paper.",
+    "cp_page": null,
+    "lorenz_model": "unspecified",
+    "lorenz_val_ctrl_1e8": null,
+    "lorenz_val_mod_1e8": null,
+    "lorenz_quote": "No Lorenz number or kappa_e/kappa_L decomposition is performed in this paper.",
+    "lorenz_page": null,
+    "thermal_residual_label": "not_reported",
+    "thermal_residual_quote": "Only total thermal conductivity kappa_T is reported (Figs. 8a, 10a, Table 3).",
+    "T_RT_K_ctrl": 304,
+    "T_RT_K_mod": 304,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 187,
+        "unit": "uV/K",
+        "src": "p.9 Fig.9b open cross-triangle at ~304 K (note p.10 Table 3 lists 212 uV/K at 373 K)",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 200,
+        "unit": "S/cm",
+        "src": "p.9 Fig.9a open cross-triangle at ~304 K (~20 x 10^3 S/m; Table 3 lists 15350 S/m at 373 K)",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 7.0,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.9 Fig.9c open cross-triangle at ~304 K (~0.70 mW/mK^2; Table 3 lists 679 uW/mK^2 at 373 K)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 1.24,
+        "unit": "W m^-1 K^-1",
+        "src": "p.9 Fig.10a open cross-triangle at ~304 K (Table 3 lists 1.9 W/mK at 373 K)",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_RT": {
+        "val": 0.17,
+        "unit": "1",
+        "src": "p.10 Table 3 (0.17 @ 304 K) & p.9 Fig.10b open cross-triangle",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 0.17,
+        "unit": "1",
+        "src": "p.10 Table 3 (0.17 @ 304 K)",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 304,
+        "unit": "K",
+        "src": "p.10 Table 3",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": null,
+        "unit": "10^19 cm^-3",
+        "src": "not reported (no Hall measurements)",
+        "status": "not_reported"
+      },
+      "mu_H": {
+        "val": null,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "not reported (no Hall measurements)",
+        "status": "not_reported"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 186,
+        "unit": "uV/K",
+        "src": "p.9 Fig.9b filled black hexagon at ~304 K (Table 3 lists 207 uV/K at 373 K)",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 600,
+        "unit": "S/cm",
+        "src": "p.9 Fig.9a filled black hexagon at ~304 K (~60 x 10^3 S/m; Table 3 lists 45000 S/m at 373 K)",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 20.5,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.9 Fig.9c filled black hexagon at ~304 K (~2.05 mW/mK^2; Table 3 lists 1.91 mW/mK^2 at 373 K)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 0.85,
+        "unit": "W m^-1 K^-1",
+        "src": "p.9 Fig.10a filled black hexagon at ~304 K (Table 3 lists 1.2 W/mK at 373 K)",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_RT": {
+        "val": 0.73,
+        "unit": "1",
+        "src": "p.10 Conclusions & Table 3 (0.73 @ 304 K) & p.9 Fig.10b filled black hexagon",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 0.73,
+        "unit": "1",
+        "src": "p.10 Conclusions & Table 3 (0.73 @ 304 K)",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 304,
+        "unit": "K",
+        "src": "p.10 Conclusions & Table 3",
+        "status": "reported_derived"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": null,
+        "unit": "10^19 cm^-3",
+        "src": "not reported (no Hall measurements)",
+        "status": "not_reported"
+      },
+      "mu_H": {
+        "val": null,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "not reported (no Hall measurements)",
+        "status": "not_reported"
+      }
+    },
+    "n_tested_doses_m": 2,
+    "all_dose_zT_max": [
+      {
+        "label": "(Bi0.29Sb0.58)2Te3.25 Flame-melted (ctrl)",
+        "zT_max": 0.17,
+        "zT_RT": 0.17
+      },
+      {
+        "label": "(Bi0.29Sb0.58)2Te3.25 Cryomilled 5h + IHP (mod)",
+        "zT_max": 0.73,
+        "zT_RT": 0.73
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": true,
+      "evidence": "SEM-BSE + EPMA (WDS/EDS) of flame-melted, chill-cast, and cryo-milled+IHP samples (p.7 Figs. 5-6; p.2 Table 1) show fragmented Te-rich eutectic colonies (~93.7 at% Te) in matrix; HRTEM + FFT/IFFT (p.5 Fig.2) images dislocations in cryo-milled BiSbTe3 powders."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No thermal cycling, stability, or repeatability tests reported (authors explicitly note poor cross-study reproducibility in milled BST literature, p.10)."
+    },
+    "internal_conflicts_or_flags": [
+      "PDF is an Elsevier UNCORRECTED PROOF (watermarked on every page, no final volume/issue/page numbers).",
+      "Paper also reports a second stoichiometric pair Bi13.33Sb26.66Te60 [(Bi0.33Sb0.66)2Te3]: Flame-melted (ZT_max=0.61 @ 389 K, ZT_RT~0.42) vs Chill-cast (ZT_max=0.70 @ 400 K, ZT_RT~0.40, Figs. 7-8 & Table 3), plus Bi20Sb20Te60 cryomilled 30 min (p-type) vs 5 h (n-type) with no kappa/ZT (Fig. 3).",
+      "Self-contradiction on p.9-10: text says ZT improvement in cryo-milled (Bi0.29Sb0.58)2Te3.25 is 'solely due to the reduction of thermal conductivity', whereas Fig.9c & Fig.10b caption show PF tripled (0.70 -> 2.05 mW/mK^2) while kappa dropped 31% (1.24 -> 0.85 W/mK).",
+      "Self-contradiction on p.10 Conclusions: claims chill-cast (Bi0.33Sb0.66)2Te3 has 'ZT of 0.7 at 400 K due to a lower thermal conductivity', whereas Fig.8a & Table 3 show chill-cast has HIGHER kappa (1.46 vs 1.26 W/mK at 373 K).",
+      "Physical error on p.8: attributes higher hole conductivity to 'a donor-like effect... that results from an increased concentration of holes' (donor-like effect generates electrons, not holes).",
+      "Table 3 lists Bi13.33Sb26.66Te60 flame-melted ZT @ 373 K = 0.62 alongside 'Maximum ZT reported = 0.61 @ 389 K' (max lower than 373 K value!)."
+    ]
+  },
+  "P287": {
+    "doi": "10.3390/app11030910",
+    "pdf_filename": "BST_2021_10.3390_app11030910.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "Bi0.5Sb1.5Te3 (x = 0)",
+    "mod_label": "Bi0.5Sb1.5Te3(NiTe2)0.01 (x = 0.01)",
+    "composition_ctrl": "Bi0.5Sb1.5Te3",
+    "composition_mod": "Bi0.5Sb1.5Te3(NiTe2)0.01",
+    "processing_route": "Vacuum melting (1423 K, 20 h) + RT quenching + SPEX 8000D ball milling (5 min) + melt spinning (Cu wheel 3600 rpm, 0.03 MPa Ar) + agate mortar grinding + SPS (430 °C, 5 min, 50 MPa, vacuum)",
+    "changed_factor": "In-situ segregation of metallic NiTe2 secondary phase via addition of x = 0.01 stoichiometric NiTe2 (0.26 eV predicted interface barrier)",
+    "co_varied_factors": "none (identical MS+SPS route; lattice parameters unchanged in Fig. 1e and Hall carrier concentration nearly constant 9.5e18 -> 9.6e18 cm^-3 in Fig. 4a; however, no microscopy exists to verify microstructure/grain-size invariance or NiTe2 precipitate existence at x <= 0.01)",
+    "elec_direction": "perp_press",
+    "elec_dir_quote": "The temperature-dependent S and sigma parameters were measured within a temperature range from room temperature to 480 K on the samples, perpendicular to the direction of the applied pressure (ZEM-3 Advanced-RIKO, Yokohama, Japan).",
+    "elec_dir_page": 2,
+    "therm_direction": "perp_press",
+    "therm_dir_quote": "The kappa values of the samples were calculated from the expression kappa = rho_s*Cp*lambda, considering their theoretical density (rho_s), heat capacity (Cp), and thermal diffusivity (lambda) measured across the same direction (perpendicular to the pressing direction), so the zT can be determined.",
+    "therm_dir_page": 2,
+    "cp_method": "Dulong_Petit",
+    "cp_quote": "The Cp values from 300 K to 400 K were measured by using a physical property measurement system (PPMS, Quantum Design, San Diego, CA, USA), and 121.6 J mol^-1 K^-1 were used, which were estimated from Dulong-Petit fitting.",
+    "cp_page": 2,
+    "lorenz_model": "Kim_empirical",
+    "lorenz_val_ctrl_1e8": null,
+    "lorenz_val_mod_1e8": null,
+    "lorenz_quote": "where L is Lorenz number, which can be estimated with Equation (2) (where L is in 10^-8 W Ohm K^-2 and S in uV/K) [20], L = 1.5 + exp(-|S|/116)",
+    "lorenz_page": 6,
+    "thermal_residual_label": "kappa_L",
+    "thermal_residual_quote": "while the inset shows the lattice thermal conductivity (kappa_latt), calculated by subtracting the electronic contribution (kappa_elec) calculated by the Wiedemann-Frantz law (kappa_elec = L*sigma*T)... At high temperatures, the different influences from the bipolar conduction may affect the kappa_latt.",
+    "T_RT_K_ctrl": 305,
+    "T_RT_K_mod": 305,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 240,
+        "unit": "uV/K",
+        "src": "p.1 Abstract text (240 uV/K) & p.5 Fig.3b black square at ~305 K",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 465,
+        "unit": "S/cm",
+        "src": "p.3 Section 3 text (465 S/cm) & p.5 Fig.3a black square at ~305 K",
+        "status": "reported_measured"
+      },
+      "PF_RT": {
+        "val": 26.8,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.3 text (2.68 mW/mK^2; Abstract p.1 states 2.69 mW/mK^2) & p.5 Fig.3b inset",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 1.03,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 text (1.03 W/mK) & p.6 Fig.5a black square at ~305 K",
+        "status": "reported_derived"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.81,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 text (0.81 W/mK at RT) & p.6 Fig.5a inset",
+        "status": "reported_derived"
+      },
+      "zT_RT": {
+        "val": 0.79,
+        "unit": "1",
+        "src": "p.1 Abstract, p.7 text & Fig.6a black square at ~305 K",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 0.81,
+        "unit": "1",
+        "src": "p.7 Fig.6a black square peak at ~320 K (text only highlights RT zT = 0.79)",
+        "status": "fig_visual_read"
+      },
+      "T_max_K": {
+        "val": 320,
+        "unit": "K",
+        "src": "p.7 Fig.6a black square peak (~320 K)",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 0.95,
+        "unit": "10^19 cm^-3",
+        "src": "p.6 text (9.5 x 10^18 cm^-3) & Fig.4a,c",
+        "status": "reported_measured"
+      },
+      "mu_H": {
+        "val": 314,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.6 text (314 cm^2/Vs) & Fig.4a,c",
+        "status": "reported_derived"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 250,
+        "unit": "uV/K",
+        "src": "p.1 Abstract text (250 uV/K) & p.5 Fig.3b blue up-triangle at ~305 K",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 500,
+        "unit": "S/cm",
+        "src": "p.3 text (~500 S/cm at RT) & p.5 Fig.3a blue up-triangle at ~305 K",
+        "status": "reported_measured"
+      },
+      "PF_RT": {
+        "val": 31.5,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.1 Abstract & p.3 text (3.15 mW/mK^2) & p.5 Fig.3b inset",
+        "status": "reported_derived"
+      },
+      "kappa_tot_RT": {
+        "val": 0.99,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 Fig.5a blue up-triangle at ~305 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.75,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 text (0.75 W/mK at RT) & p.6 Fig.5a inset",
+        "status": "reported_derived"
+      },
+      "zT_RT": {
+        "val": 0.98,
+        "unit": "1",
+        "src": "p.1 Abstract, p.7 Results & Conclusions (0.98 at RT) & Fig.6a blue up-triangle at ~305 K",
+        "status": "reported_derived"
+      },
+      "zT_max": {
+        "val": 1.0,
+        "unit": "1",
+        "src": "p.7 Fig.6a blue up-triangle peak at ~320 K (text only highlights RT zT = 0.98)",
+        "status": "fig_visual_read"
+      },
+      "T_max_K": {
+        "val": 320,
+        "unit": "K",
+        "src": "p.7 Fig.6a blue up-triangle peak (~320 K)",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 0.96,
+        "unit": "10^19 cm^-3",
+        "src": "p.5 text (9.5-9.6 x 10^18 cm^-3) & p.6 Fig.4a,b",
+        "status": "fig_visual_read"
+      },
+      "mu_H": {
+        "val": 340,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.6 Fig.4a red circle at x=0.01",
+        "status": "fig_visual_read"
+      }
+    },
+    "n_tested_doses_m": 3,
+    "all_dose_zT_max": [
+      {
+        "label": "Bi0.5Sb1.5Te3 (x=0)",
+        "zT_max": 0.81,
+        "zT_RT": 0.79
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3(NiTe2)0.003",
+        "zT_max": 0.83,
+        "zT_RT": 0.82
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3(NiTe2)0.01",
+        "zT_max": 1.0,
+        "zT_RT": 0.98
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": false,
+      "evidence": "Zero SEM, TEM, or EDS characterization in the paper. XRD detects no secondary phase at x <= 0.01; phase segregation is inferred solely from XRD of x = 0.1 (p.3-4 Fig.1)."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No thermal cycling, aging, or repeatability tests reported (states nominal error margins p.2, 6, 7: S ±5%, sigma ±3%, n_H ±5%, lambda/kappa ±3%, zT ±17%)."
+    },
+    "internal_conflicts_or_flags": [
+      "Direct self-contradiction on x = 0.1 melt spinning: Section 2 (p.2) states melt spinning was performed '(except for Bi0.5Sb1.5Te3(NiTe2)0.1 and Bi0.5Sb1.5Te3(NbTe2)0.1)', yet Section 3 (p.3) and Fig.1 caption (p.4) label Fig.1a,b as 'melt-spun ribbons of ... (x = 0.1)'.",
+      "Fixed theoretical density (6.88 g/cm^3) and constant Dulong-Petit-fitted Cp (121.6 J mol^-1 K^-1, validated by PPMS 300-400 K) were used in kappa = rho_s*Cp*lambda rather than individual sample densities (>98.5%).",
+      "Minor PF rounding difference for ctrl: Abstract says 2.69 mW/mK^2 vs p.3 text 2.68 mW/mK^2.",
+      "Secondary comparison series also measured: Bi0.5Sb1.5Te3(NbTe2)_x with x=0.005 (zT_RT=0.83) and x=0.01 (zT_RT=0.94, kappa=0.92, kappa_latt=0.70 W/mK, n_H=8.7e18 cm^-3, mu_H=343 cm^2/Vs)."
+    ]
+  },
+  "P291": {
+    "doi": "10.24425/amm.2021.136384",
+    "pdf_filename": "BST_2021_10.24425_amm.2021.136384.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "CNF-0 (BST + 0 wt.% CNF)",
+    "mod_label": "CNF-0.1 (BST + 0.1 wt.% CNF)",
+    "composition_ctrl": "Bi0.5Sb1.5Te3",
+    "composition_mod": "Bi0.5Sb1.5Te3 + 0.1 wt.% carbon nanofiber (CNF)",
+    "processing_route": "Water atomization of Bi0.5Sb1.5Te3 (<200 um) + high-energy ball milling with CNF (Zr jars/balls, 15:1 BPR, Ar, 800 rpm, 20 min) + SPS (400 °C, 50 MPa, 10 min)",
+    "changed_factor": "Dispersion of 0.1 wt.% carbon nanofibers (CNF) in BST matrix",
+    "co_varied_factors": "Sharp grain size refinement via Zener pinning (Fig. 2), slight decrease in relative density (99.7% -> 99.24%, Table 1), and decrease in Hall mobility (~280 -> ~250 cm^2/Vs, Fig. 3b) while carrier concentration stays nearly constant",
+    "elec_direction": "unspecified",
+    "elec_dir_quote": "Resultant powders were consolidated using spark plasma sintering (SPS) at 400 °C temperature at 50 MPa for 10 min... The thermoelectric properties measured in between 300-500 K range.",
+    "elec_dir_page": 2,
+    "therm_direction": "unspecified",
+    "therm_dir_quote": "Thermal diffusivity (D) was measured by laser flash method using a 10 mm square sample under 300-500 K and correspondingly specific heat (c) also measured.",
+    "therm_dir_page": 2,
+    "cp_method": "unspecified",
+    "cp_quote": "Thermal diffusivity (D) was measured by laser flash method using a 10 mm square sample under 300-500 K and correspondingly specific heat (c) also measured.",
+    "cp_page": 2,
+    "lorenz_model": "SPB_exact",
+    "lorenz_val_ctrl_1e8": 1.667,
+    "lorenz_val_mod_1e8": 1.673,
+    "lorenz_quote": "we estimated band parameters such as effective mass (m*/mo) and reduced fermi level (eta) using the SPB models [9,21]... we estimated the kappa_e utilizing kappa_e = L0*sigma*T, where L0 is Lorenz number estimated using equations in literatures [9,21]",
+    "lorenz_page": 4,
+    "thermal_residual_label": "kappa_L",
+    "thermal_residual_quote": "The phonon component (kappa_L) to total thermal conductivity (kappa) was calculated by kappa_L = kappa - kappa_e and plotted in Fig. 4(c)... Minimized kappa_L values was observed at 300, 350 K and after instantly exceeded due to bipolar excitation",
+    "T_RT_K_ctrl": 300,
+    "T_RT_K_mod": 300,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 238.5,
+        "unit": "uV/K",
+        "src": "p.4 Fig.3c inset black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 533,
+        "unit": "S/cm",
+        "src": "p.4 Fig.3a black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 30.3,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.4 Fig.3d black square at 300 K (~3.03 x 10^-3 W/mK^2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 1.06,
+        "unit": "W m^-1 K^-1",
+        "src": "p.4 text (1.06 W/mK) & p.5 Fig.4a inset black square at 300 K",
+        "status": "reported_derived"
+      },
+      "kappa_e_RT": {
+        "val": 0.267,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Fig.4b black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_res_RT": {
+        "val": 0.79,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Fig.4c inset black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_RT": {
+        "val": 0.86,
+        "unit": "1",
+        "src": "p.5 Fig.4d inset black square at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 0.9,
+        "unit": "1",
+        "src": "p.5 Fig.4d inset black square at 350 K",
+        "status": "fig_visual_read"
+      },
+      "T_max_K": {
+        "val": 350,
+        "unit": "K",
+        "src": "p.5 Fig.4d inset black square peak at 350 K",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 1.2,
+        "unit": "10^19 cm^-3",
+        "src": "p.4 Fig.3b black circle at CNF-0 (log axis just above 10^19)",
+        "status": "fig_visual_read"
+      },
+      "mu_H": {
+        "val": 280,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.4 Fig.3b blue down-triangle at CNF-0",
+        "status": "fig_visual_read"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 240.5,
+        "unit": "uV/K",
+        "src": "p.4 Fig.3c inset blue up-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "sigma_RT": {
+        "val": 508,
+        "unit": "S/cm",
+        "src": "p.4 Fig.3a blue up-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 29.4,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.4 Fig.3d blue up-triangle at 300 K (~2.94 x 10^-3 W/mK^2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 0.955,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Fig.4a inset blue up-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": 0.255,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Fig.4b blue up-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_res_RT": {
+        "val": 0.7,
+        "unit": "W m^-1 K^-1",
+        "src": "p.5 Fig.4c inset blue up-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_RT": {
+        "val": 0.925,
+        "unit": "1",
+        "src": "p.5 Fig.4d inset blue up-triangle at 300 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 0.95,
+        "unit": "1",
+        "src": "p.1 Abstract, p.5 text (0.95 for CNF-0.1) & Fig.4d inset blue up-triangle at 350 K",
+        "status": "reported_derived"
+      },
+      "T_max_K": {
+        "val": 350,
+        "unit": "K",
+        "src": "p.5 Fig.4d inset blue up-triangle peak at 350 K",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": 1.2,
+        "unit": "10^19 cm^-3",
+        "src": "p.4 Fig.3b black circle at CNF-0.1",
+        "status": "fig_visual_read"
+      },
+      "mu_H": {
+        "val": 250,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "p.4 Fig.3b blue down-triangle at CNF-0.1",
+        "status": "fig_visual_read"
+      }
+    },
+    "n_tested_doses_m": 4,
+    "all_dose_zT_max": [
+      {
+        "label": "CNF-0 (0 wt.%)",
+        "zT_max": 0.9,
+        "zT_RT": 0.86
+      },
+      {
+        "label": "CNF-0.05 (0.05 wt.%)",
+        "zT_max": 0.93,
+        "zT_RT": 0.89
+      },
+      {
+        "label": "CNF-0.1 (0.1 wt.%)",
+        "zT_max": 0.95,
+        "zT_RT": 0.925
+      },
+      {
+        "label": "CNF-0.2 (0.2 wt.%)",
+        "zT_max": 0.94,
+        "zT_RT": 0.905
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": true,
+      "evidence": "SEM of starting BST/CNF powders (p.2 Fig.1a-b) and bulk SPS fracture surfaces (p.3 Fig.2a-d) confirm progressive grain refinement; Raman spectroscopy (p.2 Fig.1d) confirms CNF D/G/2D bands in bulk. No TEM or EDS mapping showing CNF at grain boundaries in sintered bulk."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No thermal cycling, aging, or repeatability measurements reported (Vickers hardness improves from 80.12 to 101.8 Hv, p.3 Table 1)."
+    },
+    "internal_conflicts_or_flags": [
+      "Experimental section omits measurement directions, electrical measurement instrument, Hall instrument, and specific heat measurement instrument/method (only states 'correspondingly specific heat (c) also measured').",
+      "Anomalous SPB Lorenz numbers in Table 1 (p.3): L increases slightly from 1.667 to 1.673 x 10^-8 W Ohm K^-2 as reduced Fermi energy eta becomes more negative (-0.509 -> -0.562) and S slightly increases; for SPB acoustic-phonon scattering L should decrease toward 1.49e-8 as eta becomes more negative (~1.56e-8 at eta = -0.51)."
+    ]
+  },
+  "P295": {
+    "doi": "10.3390/ma14247567",
+    "pdf_filename": "BST_2021_10.3390_ma14247567.pdf",
+    "pdf_version": "published",
+    "ctrl_label": "pristine BST (Bi0.5Sb1.5Te3)",
+    "mod_label": "Bi0.5Sb1.5Te3W0.1 (only M=W improves peak zT among 8 screened metals at x=0.1)",
+    "composition_ctrl": "Bi0.5Sb1.5Te3",
+    "composition_mod": "Bi0.5Sb1.5Te3W0.1",
+    "processing_route": "Stoichiometric melting + quenching + SPEX 8000D ball milling (5 min) + melt spinning (Cu wheel 3600 rpm, 0.03 MPa Ar) + agate mortar pulverizing + SPS (430 °C, 5 min, 50 MPa)",
+    "changed_factor": "Addition of x = 0.1 elemental W (segregates as metallic W without forming telluride, unlike TiTe2/VTe2/NbTe2/MoTe2/NiTe2/PdTe2/Cu4Te3)",
+    "co_varied_factors": "Slight electrical conductivity increase (~767 -> ~850 S/cm) and Seebeck decrease (206 -> 194 uV/K) indicating modest carrier/transport shift; no microscopy or Hall measurements to assess grain size or carrier concentration changes",
+    "elec_direction": "perp_press",
+    "elec_dir_quote": "the temperature-dependent sigma and S parameters were measured simultaneously over the temperature range between room temperature and 480 K using a ZEM-3 measurement system (Advanced-RIKO, Yokohama, Japan) perpendicular to the SPS pressing direction.",
+    "elec_dir_page": 2,
+    "therm_direction": "perp_press",
+    "therm_dir_quote": "The kappa values were also computed from the theoretical density (rho_s), heat capacity (Cp), and thermal diffusivity (D) in the same direction (kappa = rho_s x Cp x D). Then, the diffusivities lambda were measured by the laser flash method (LFA 467, Netzsch, Wittelsbacherstrasse, Germany).",
+    "therm_dir_page": 2,
+    "cp_method": "unspecified",
+    "cp_quote": "The kappa values were also computed from the theoretical density (rho_s), heat capacity (Cp), and thermal diffusivity (D) in the same direction (kappa = rho_s x Cp x D).",
+    "cp_page": 2,
+    "lorenz_model": "Kim_empirical",
+    "lorenz_val_ctrl_1e8": null,
+    "lorenz_val_mod_1e8": null,
+    "lorenz_quote": "where L is the Lorenz number (calculated as L = 1.5 + exp(-|S|/116)). L and S are treated as units in terms of 10^-8 W Ohm K^-2 and uV/K, respectively [27].",
+    "lorenz_page": 6,
+    "thermal_residual_label": "kappa_L",
+    "thermal_residual_quote": "we determined the kappa_tot values to be mainly binary parts of thermal conductivity, namely, kappa_ele and kappa_latt. They were calculated using the following equation: kappa_tot = kappa_ele + kappa_latt ... we computed the kappa_latt values by subtracting the kappa_ele values ... from the kappa_tot values.",
+    "T_RT_K_ctrl": 308,
+    "T_RT_K_mod": 308,
+    "ctrl_vals": {
+      "S_RT": {
+        "val": 206,
+        "unit": "uV/K",
+        "src": "p.6 text (206 uV/K at RT) & p.5 Fig.4b black square at ~308 K",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 767,
+        "unit": "S/cm",
+        "src": "p.4 text (767 S/cm at RT) & p.5 Fig.4a black square at ~308 K",
+        "status": "reported_measured"
+      },
+      "PF_RT": {
+        "val": 32.5,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.5 Fig.4c black square at ~308 K (~3.25 mW/mK^2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 1.43,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 Fig.6a black square at ~308 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.99,
+        "unit": "W m^-1 K^-1",
+        "src": "p.6 text (0.99 W/mK at lowest T) & p.7 Fig.6b black square",
+        "status": "reported_derived"
+      },
+      "zT_RT": {
+        "val": 0.7,
+        "unit": "1",
+        "src": "p.8 Fig.7a black square at ~308 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 0.7,
+        "unit": "1",
+        "src": "p.8 Fig.7a black square (~0.70 at 308-320 K)",
+        "status": "fig_visual_read"
+      },
+      "T_max_K": {
+        "val": 308,
+        "unit": "K",
+        "src": "p.8 Fig.7a black square (~308-320 K flat peak)",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": null,
+        "unit": "10^19 cm^-3",
+        "src": "not reported (no Hall measurements)",
+        "status": "not_reported"
+      },
+      "mu_H": {
+        "val": null,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "not reported (no Hall measurements)",
+        "status": "not_reported"
+      }
+    },
+    "mod_vals": {
+      "S_RT": {
+        "val": 194,
+        "unit": "uV/K",
+        "src": "p.5 text (194 uV/K at RT) & Fig.4b orange pentagon at ~308 K",
+        "status": "reported_measured"
+      },
+      "sigma_RT": {
+        "val": 850,
+        "unit": "S/cm",
+        "src": "p.5 Fig.4a orange pentagon at ~308 K",
+        "status": "fig_visual_read"
+      },
+      "PF_RT": {
+        "val": 32.0,
+        "unit": "uW cm^-1 K^-2",
+        "src": "p.5 Fig.4c orange pentagon at ~308 K (~3.20 mW/mK^2)",
+        "status": "fig_visual_read"
+      },
+      "kappa_tot_RT": {
+        "val": 1.36,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 Fig.6a orange pentagon at ~308 K",
+        "status": "fig_visual_read"
+      },
+      "kappa_e_RT": {
+        "val": null,
+        "unit": "W m^-1 K^-1",
+        "src": "not numerically reported",
+        "status": "not_reported"
+      },
+      "kappa_res_RT": {
+        "val": 0.92,
+        "unit": "W m^-1 K^-1",
+        "src": "p.7 Fig.6b orange pentagon at ~308 K",
+        "status": "fig_visual_read"
+      },
+      "zT_RT": {
+        "val": 0.72,
+        "unit": "1",
+        "src": "p.8 Fig.7a orange pentagon at ~308 K",
+        "status": "fig_visual_read"
+      },
+      "zT_max": {
+        "val": 0.74,
+        "unit": "1",
+        "src": "p.8 Fig.7a orange pentagon peak at ~320 K (~5% above BST ~0.70, matching p.8 text)",
+        "status": "fig_visual_read"
+      },
+      "T_max_K": {
+        "val": 320,
+        "unit": "K",
+        "src": "p.8 Fig.7a orange pentagon peak (~320 K)",
+        "status": "fig_visual_read"
+      },
+      "zT_avg": {
+        "val": null,
+        "unit": "1",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_window_K": {
+        "val": null,
+        "unit": "K",
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "zT_avg_formula": {
+        "val": null,
+        "unit": null,
+        "src": "not reported",
+        "status": "not_reported"
+      },
+      "p_H_1e19": {
+        "val": null,
+        "unit": "10^19 cm^-3",
+        "src": "not reported (no Hall measurements)",
+        "status": "not_reported"
+      },
+      "mu_H": {
+        "val": null,
+        "unit": "cm^2 V^-1 s^-1",
+        "src": "not reported (no Hall measurements)",
+        "status": "not_reported"
+      }
+    },
+    "n_tested_doses_m": 9,
+    "all_dose_zT_max": [
+      {
+        "label": "BST (pristine)",
+        "zT_max": 0.7,
+        "zT_RT": 0.7
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3W0.1",
+        "zT_max": 0.74,
+        "zT_RT": 0.72
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3Pd0.1",
+        "zT_max": 0.58,
+        "zT_RT": 0.58
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3Mo0.1",
+        "zT_max": 0.58,
+        "zT_RT": 0.31
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3Cu0.1",
+        "zT_max": 0.58,
+        "zT_RT": 0.27
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3Nb0.1",
+        "zT_max": 0.54,
+        "zT_RT": 0.3
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3V0.1",
+        "zT_max": 0.46,
+        "zT_RT": 0.25
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3Ni0.1",
+        "zT_max": 0.35,
+        "zT_RT": 0.35
+      },
+      {
+        "label": "Bi0.5Sb1.5Te3Ti0.1",
+        "zT_max": 0.06,
+        "zT_RT": 0.04
+      }
+    ],
+    "direct_microscopy_spec": {
+      "verified": false,
+      "evidence": "Zero SEM, TEM, or EDS characterization anywhere in the paper; secondary phases are identified solely by room-temperature XRD (p.3 Fig.1)."
+    },
+    "stability_or_repro": {
+      "verified": false,
+      "evidence": "No thermal cycling, aging, error bars, or repeatability tests reported."
+    },
+    "internal_conflicts_or_flags": [
+      "Experimental Section (p.2) misprints sample formula and raw element as 'Bi0.5Te1.5Se3(M)0.1' and 'Se (99.999%)' instead of 'Bi0.5Sb1.5Te3(M)0.1' and 'Sb'.",
+      "Systematic figure-caption errors swapping Ni and Mo: Figs. 4 and 7a captions say '(M = Ti, V, Nb, Mo and W)' while plots actually show Ni (not Mo); Figs. 5, 6c-d, and 7b captions say '(M = Ni, Pd and Cu)' while plots actually show Mo (not Ni).",
+      "Multiple text label swaps: p.3 writes 'TiTe2 (0.20 eV)' instead of 'W'; p.6 lists S = 169, 98, 85 uV/K for Mo, Pd, Cu instead of Pd, Mo, Cu, and attributes PF = 2.42 mW/mK^2 to Pd instead of Mo; p.7 states 'Nb- and Pd-added samples... increased kappa_latt' when Fig. 6b shows Ni (not Nb) increased kappa_latt while Nb decreased it.",
+      "Uses theoretical density rho_s (without reporting measured bulk density) and omits how specific heat Cp was obtained."
+    ]
+  }
+}

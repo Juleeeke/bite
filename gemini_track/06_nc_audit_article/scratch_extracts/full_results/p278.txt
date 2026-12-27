@@ -1,0 +1,195 @@
+=== PID 278 | 2021 | Fanfan Shi | 10.1021/acsaem.1c00388 | BST_2021_10.1021_acsaem.1c00388.pdf (7 pp) ===
+--- [Page 1] ---
+Suppressing Bipolar Excitation
+temperature. However, the drawbacks of intermediate ZT values and brittle
+Bi0.48Sb1.52Te3 materials. The addition of AgBiSe2 can not only suppress
+the bipolar eﬀect by increasing the hole concentration but also decrease the
+lattice thermal conductivity by introducing various phonon scattering
+centers. These eﬀects enable a peak ZT value of 1.1 at 375 K and an average value of 0.94 between 300 and 500 K in the composite
+GPa, 42% times higher than that of pristine zone-melted BiSbTe.
+KEYWORDS: Bi0.48Sb1.52Te3, AgBiSe2, thermoelectric, bipolar excitation, Vickers hardness
+ﬁgure of merit ZT = S2σT/κ, where S, σ, T, and κ are the
+Seebeck coeﬃcient, electrical conductivity, operation temper-
+ature, and thermal conductivity, respectively.3−5 A good TE
+material with a high ZT value requires high electrical
+conductivity, a large Seebeck coeﬃcient, and low thermal
+conductivity, which mainly includes the electronic κe, lattice κl,
+and bipolar contributions κbi. Because of the strong intrinsic
+been applied to improve the σS2 (power factor) by tuning the
+carrier density6−8 or band engineering.9−11 At the same time, a
+low lattice thermal conductivity can be realized by nano-
+commercial applications near room temperature with a ZT
+materials are typically synthesized by the zone-melting (ZM)
+method and the mechanical stability is really weak. Addition-
+ally, their ZT values are brutally deteriorated above 400 K
+because of the small band gap (0.13 eV) and distinct bipolar
+There are two main schemes to suppress the bipolar
+above 400 K, increasing carrier concentration30,31 and
+carrier concentration. Since the band gap of 0.28 eV in Sb2Te3
+lattice thermal conductivity to improve the ZT value.36,37 For
+--- [Page 2] ---
+example, Muzaﬀar et al. successfully suppressed the bipolar
+concentration, leading to an increased and broadened ZT peak
+on the suppression of bipolar excitation and found that the
+band gap and carrier concentration were simultaneously
+synergistic eﬀects of suppressing bipolar excitation and lattice
+thermal conductivity in this work. The AgBiSe2 compound is a
+promising TE material with an intrinsically low κl of 0.55 W/m
+K,38−42 which is much lower than 1.0 W/m K BiSbTe. For the
+carrier density tuning, during the sintering process, a part of
+Ag+ ions may occupy the Bi3+/Sb3+ sites, and thus, the carrier
+density will be increased signiﬁcantly to suppress the bipolar
+the lattice contribution to thermal conductivity. With these
+AgBiSe2. The experimental results show that a ZTmax value of
+1.1 at 375 K and a ZTave value of 0.94 between 300 and 500 K
+Vickers hardness was also improved to 0.75 GPa.
+were prepared by the rocking-melting (RM) and hot-pressing (HP)
+After that, the raw materials were heated, rocked, melted, and then
+air-quenched.43 The obtained ingots were ground fully, and the
+BiSbTe and AgBiSe2 powders were mixed evenly to hot-pressed.
+manipulating the electronic and thermal transport performance of
+surface microstructure of pristine BiSbTe and the x = 0.3 sample was
+temperature range of 300−500 K. The Hall coeﬃcient (RH) was
+measured using a PPMS-9 (Quantum Design) system, and the carrier
+density (n) and carrier mobility (μ) were calculated by the relation n
+= 1/(e × RH) and μ = σ × RH. The thermal conductivity was
+calculated by κ = D × ρ × Cp, where D is the thermal diﬀusivity
+Both the electronic and thermal transport properties were measured
+in an in-plane direction of the hot-pressed alloys.
+the hot-pressed BiSbTe-x wt % AgBiSe2 alloys are shown in
+Figure 1a. The main diﬀraction peaks are consistent with the
+29° are displayed in Figure 1 (a*). With the increasing content
+and shown in Figure 1b. As may be seen, lattice constants a
+Figure 1c and Figure 1d present the morphology of fracture
+surfaces of the pristine BiSbTe matrix and the BiSbTe-0.3 wt %
+textured structure. Comparison with the pristine BiSbTe
+and grain growth perpendicular to the pressing direction
+during the hot-pressing process, thus increasing the texture
+size are beneﬁcial to higher carrier mobility in the hot-pressed
+schemas, the Lotgering method48 was used to calculate the
+orientation factor (F) values. As summarized in Table 1, the
+electron microscopy (TEM). Figure 2a shows the low-
+Figure 1. (a) Powder XRD schemas in the 2θ range of 10−70° and
+SEM images of (c) pristine BiSbTe and (d) the x = 0.3 alloy.
+--- [Page 3] ---
+phases. There are many grain boundaries in the hot-pressed
+Figure 2b shows the high-magniﬁcation image for the area
+“1” in Figure 2a, and it exhibits a variety of lattice fringes with a
+shown as red “T” in Figure 2c. Moreover, the geometric phase
+analysis (GPA) technique was applied to expound the stress
+concentration in the dislocation area. Figure 2d clearly reveals
+phonon scattering and decrease the lattice thermal con-
+Figure 3 shows the hot-pressed BiSbTe-AgBiSe2 alloys’
+seen that the electrical conductivity σ values of all samples
+conductivity was increased signiﬁcantly. For example, the σ of
+the BiSbTe-0.5 wt % AgBiSe2 alloy is 1764 S/cm at 300 K and
+is much larger than 652 S/cm of pristine BiSbTe. The Hall
+the increased σ mainly results from the increased carrier
+density. As summarized in Table 1, the p-type carrier (hole)
+density n slightly increased from 2.53 × 1019 to 3.21 × 1019/
+signiﬁcantly increases to 5.20 × 1019 and 8.03 × 1019/cm3 as x
+conductivity. When the AgBiSe2 content further increases, Ag
+electrical conductivity. A similar observation is also reported by
+previous works.43,49 Meanwhile, the carrier mobility is slightly
+improved from 139 cm2/Vs in the pristine BiSbTe matrix to
+172 cm2/Vs in the x = 0.3 composite. Such improved carrier
+mobility could result from the obvious texture structure, as
+shown in Figure 1d.
+Figure 3b shows the variation of S versus temperature for the
+indicated by the positive values of S. As plotted, the Seebeck
+thermal excitation at higher temperature, they ﬁrst increase,
+tendency of σ, the S at 300 K decreases from 227 μV/K of
+pristine BiSbTe to 137 μV/K of the x = 0.5 alloy. With the
+Seebeck coeﬃcient gradually shifts from 350 to 500 K.
+Table 1. Orientation Factor F, Density ρ, Hall Coeﬃcient
+RH, Carrier Density n, Carrier Mobility μ, and Electrical
+Conductivity σ for the BiSbTe-x wt % AgBiSe2 Alloys at 300
+(1019/cm3)
+(cm2/Vs)
+(S/cm)
+Figure 2. TEM microstructure of the hot-pressed BiSbTe-0.3 wt %
+(c) IFFT image to show the dislocations, and the inset is the GPA
+Figure 3. Electronic transport properties: (a) σ, (b) S, and (d) σS2 for
+curve for the pristine BiSbTe matrix with the experimental results of
+BiSbTe-x wt % AgBiSe2 alloys for comparison.
+--- [Page 4] ---
+suppresses the bipolar eﬀect at higher temperature.
+(carrier’s DOS eﬀective mass) and S for the BiSbTe-AgBiSe2
+alloys. As plotted in Figure 3c, the relationship between S and
+model of pristine BiSbTe, which may relate to the enhanced
+carrier mobility in BiSbTe-AgBiSe2 composites. Similar
+The power factor σS2 values from 300 to 500 K of the
+BiSbTe-AgBiSe2 alloys are displayed in Figure 3d. Because of
+the signiﬁcantly increased electrical conductivity σ, the power
+0.5. In particular, the highest σS2 reaches 40 μW/cm K2 at 325
+the pristine BiSbTe matrix. With the increasing temperature,
+Nevertheless, since the bipolar eﬀect is somewhat suppressed
+those of pristine BiSbTe, which is conducive to improve the
+Figure 4a shows the total thermal conductivity κ versus
+the total thermal conductivity κ of the BiSbTe matrix
+suppressed at higher temperatures. The x = 0.2 alloy exhibits
+the lowest κ value of 1.19 W/m K at 375 K. The electronic
+contribution to the thermal conductivity κe could be evaluated
+based on Wiedemann−Franz’s law, κe = L × σ × T, where L is
+the Lorenz number determined by the empirical equation of L
+may be seen from Figure 4b, κe obviously increases with the
+By substracting the electronic part κe from the total thermal
+conductivity, the contribution of the lattice and bipolar eﬀect κl
++ κbi is evaluated. As shown in Figure 4c, the κl + κbi values of
+temperature because of the growing bipolar eﬀect. If we focus
+on 300 K, it is found that κl + κbi in the x = 0.2 sample is lower
+than that in the pristine BiSbTe matrix, which may be
+and strain concentration. A more obvious reduction of κl + κbi
+to the supressed bipolar excitation by the AgBiSe2 addition.
+The lowest κl + κbi value is 0.65 W/m K at 350 K of the x = 0.3
+of 0.95 W/m K in pristine BiSbTe.
+Figure 4d shows the ZT values of BiSbTe-AgBiSe2 alloys as a
+around 375 K, the x = 0.3 alloy achieves a ZTmax of 1.1 at 375
+K. Beneﬁting from the suppressed bipolar excitation, improved
+σS2 and decreased κl are simultaneously realized, and thus, the
+ZTs at higher temperature are signiﬁcantly improved. For
+example, the average ZT from 300 to 500 K in the x = 0.3 alloy
+reaches 0.94, and it is increased by 57% compared to that of
+pristine BiSbTe. Such improved ZTs in a wide temperature
+comparison with that of the ZM material in Figure 5a. It is
+found that the Vickers hardness of the hot-pressed BiSbTe
+matrix is 0.55 ± 0.05 GPa, slightly higher than that of the
+commercial ZM material (0.50 ± 0.05 GPa). With the AgBiSe2
+0.75 ± 0.05 GPa in the x = 0.3 composite. The improvement
+by the emerged defect.57 As summarized in Figure 5, the
+Figure 4. Thermal transport properties: (a) κ, (b) κe, (c) κl + κbi, and
+(d) ZT values for all alloys.
+Figure 5. (a) Vickers hardness of hot-pressed BiSbTe-x wt % AgBiSe2
+alloys (x = 0 and 0.3) and the commercial ZM material; (b)
+comparison of the VH and ZTmax.
+--- [Page 5] ---
+an improved ZT value but also exhibits a higher Vickers
+hardness than the commercial ZM material.
+of hot-pressed BiSbTe-x wt % AgBiSe2 alloys are investigated.
+Sb3+ sites and boost the p-type carrier (hole) concentration.
+The increased hole concentration eﬀectively suppresses the
+bipolar excitation, leading to improved σS2 and decreased κ at
+scattering to suppress lattice thermal conductivity and impede
+ZTmax of 1.1 at 375 K and a Vickers hardness of 0.75 GPa. This
+doped Bi2Te3 with Carriertype Transition. Acta Mater. 2018, 157,
+Danish, M. H.; Qin, X. Y. Simultaneously Enhanced Power Factor and
+Chen, Y.-H.; Matsumura, S.; Zou, J. Achieving zT > 2 in p-Type
+--- [Page 6] ---
+Modulation of Mobility and Thermal Conductivity in (Bi,Sb)2Te3
+Control. J. Mater. Chem. A 2019, 7, 15181−15189.
+Wang, K. BiSbTe-Based Nanocomposites with High ZT: The Effect
+thermoelectric materials: research advances and new challenges. Natl
+Phonon Scatterings and Synergistic Carrier Scatterings. ACS Nano
+Suppressing Intrinsic Conduction. NPG Asia Mater. 2014, 6, No. e88.
+Z.; He, J. Suppressing Bipolar Effect to Broadening the Optimum
+A.; Parshall, D.; Lynn, J. W.; Delaire, O. Controlling Phonon
+Bismuth Dichalcogenides: Toward Earth Abundant, Biocompatible
+--- [Page 7] ---
+Telluride by Hot Pressing Texture Method. ACS Appl. Mater.
+(48) Lotgering, F. K. Topotactical reactions with ferrimagnetic
+electronic and thermal transport properties of Pb-, Ag-, and Cu-doped
+(50) Goldsmid, H. J.; Sharp, J. W. Estimation of the Thermal Band
+Gap of a Semiconductor from Seebeck Measurements. J. Electron.
+Synergetic Effect of Carrier Tuning and Phonon Engineering. Acta
+of state effective mass and charge transport properties in Bi2Te3
+Characterization of Lorenz Number with Seebeck Coefficient

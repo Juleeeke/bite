@@ -1,0 +1,202 @@
+=== PID 93 | 2013 | Svenja Bäßler | 10.1088/0957-4484/24/49/495402 | BST_2013_10.1088_0957-4484_24_49_495402.pdf (8 pp) ===
+--- [Page 1] ---
+Thermoelectric power factor of ternary single-crystalline Sb2Te3- and
+--- [Page 2] ---
+Thermoelectric power factor of ternary
+2 Max Planck Institute of Microstructure Physics, Weinberg 2, D-06120 Halle, Germany
+microscopy. The thermoelectric properties (Seebeck coefﬁcient and electrical conductivity) of
+to 300 K along the growth direction of the nanowires. After additional annealing in a tellurium
+power factors are achieved. In Bi38Te55Se7 nanowires, the Seebeck coefﬁcients increase to
+−115 µV K−1 and the thermoelectric power factors increase to 2820 µW K−2 m−1 at room
+temperature. In Bi15Sb29Te56 nanowires, Seebeck coefﬁcients of up to S = +156 µV K−1 and
+power factors of up to 1750 µW K−2 m−1 are obtained at room temperature.
+ﬁgure of merit ZT = S2σT/κ as a function of the Seebeck
+coefﬁcient S, the electrical conductivity σ, the temperature
+T, and the thermal conductivity κ. To date, bismuth- and
+applications, due to their high ﬁgure of merit of ZT ∼
+the ZT. In thin nanowires, phonon surface scattering can
+strongly reduce the thermal conductivity, as shown by Li
+lower thermal conductivity compared to bulk material was
+power factor S2σ beyond bulk material values [6]. Noteworthy
+a reduction of the thermal conductivity has already been
+factor is still substantially suppressed, often attributed to
+their low electrical conductivity due to their polycrystalline
+--- [Page 3] ---
+ZT of a single nanowire [7]. In this work, we report
+on thermoelectric power factor measurements on individual
+The Seebeck coefﬁcient and electrical conductivity are
+quasi-four-point technique. The electrical conductivity of the
+nanowires is measured in the growth direction, since this was
+where the electrical conductivity was measured perpendicular
+to the growth direction [12]. The nanowires were annealed in
+error of about 5% determined by ICP-OES [15]. Compared
+substrate for Seebeck coefﬁcient and electrical conductivity
+Seebeck coefﬁcients and the electrical conductivities of the
+400 K and a few milliwatts were applied to the microheater for
+Seebeck coefﬁcient measurement. The average temperature
+the Seebeck coefﬁcient and electrical conductivity of the
+approximately 425 K, the change of the electrical conductivity
+Seebeck coefﬁcient S = −Uth/1T, an on-chip microheater
+conductivity was calculated using σ = (4Iapl)/(Umeasπd2);
+--- [Page 4] ---
+conductivity calculations, which was a rough estimation based
+the determination of the electrical conductivity. In order to
+calculate the mobility of the nanowires, two-point resistance
+on a glass substrate. This substrate and pure tellurium powder
+crystal growth. These vacancies reduce the surface of the
+this structure, the temperature-dependent Seebeck coefﬁcient
+and electrical conductivity of the nanowires can be measured.
+In addition, the charge carrier mobility and concentration
+Figures 2(a)–(c) show the Seebeck coefﬁcient (a), the
+electrical conductivity (b), and the thermoelectric power
+Figure 1. High-resolution TEM (HRTEM) images of single (a)
+vacancies in the nanowire. The contact pattern of the Seebeck
+range, indicated by a positive Seebeck coefﬁcient and
+The Seebeck coefﬁcient decreases linearly with decreasing
+hole conduction [18]. This results in a maximum Seebeck
+coefﬁcient of +127 µV K−1 for the as-deposited nanowire
+is slightly enhanced to +135 µV K−1, which is still low
+compared to the nanograined bulk (Sbulk = +210 µV K−1)
+posited (Bix−1Sbx)2Te3 thin ﬁlms (Sﬁlm = +135 µV K−1)
+electrical conductivity from 960 to 640 S cm−1 at 300 K, most
+likely due to the healing of defects, leading to a lower carrier
+concentration and therefore a lower electrical conductivity.
+where the electrical conductivity at room temperature
+decreased from 560 to 400 S cm−1 [12]. Signiﬁcantly higher
+electrical conductivities of 1250 S cm−1 at 300 K have been
+--- [Page 5] ---
+Figure 2. (a) Seebeck coefﬁcient, (b) electrical conductivity, and (c) thermoelectric power factor of a single 200 nm thick Bi38Te55Se7
+measured from 50 to 300 K, then heated in the cryostat to 425 K, and the measurement was repeated. Results for as-deposited (light grey),
+shown. Due to the modulated surface based on the plate-like growth, the conductive values are approximated for an effective diameter of
+Table 1. Thermoelectric properties of bulk, thin ﬁlm, and nanowire (Bi1−xSbx)2Te3 as well as Bi2(TexSe1−x)3 materials.
+S (µV K−1)
+σ (S cm−1)
+S2σ (mW K−2 m−1)
+S (µV K−1)
+σ (S cm−1)
+S2σ (mW K−2 m−1)
+error bars for the electrical conductivity are caused by the
+factor (S2σ = 1170 µW K−2 m−1) of the Bi15Sb29Te56
+(S2σbulk = 4700 µW K−2 m−1) [19], but reaches the region
+1021 µW K−2 m−1) [12]. This nanowire shows a decreasing
+power factor after heat treatment due to the strong reduction
+of the electrical conductivity. A summary of these results can
+be found in table 1.
+Figures 2(a)–(c) also show the Seebeck coefﬁcient (a),
+the electrical conductivity (b), and the thermoelectric power
+--- [Page 6] ---
+helium atmosphere. The Seebeck coefﬁcient and the electrical
+conductivity show the same behaviour as for the as-deposited
+nanowires but the Seebeck coefﬁcient reaches higher values of
+about +156 µV K−1 at RT. After heating, there is no change
+in the behaviour of the Seebeck coefﬁcient. The electrical
+conductivity shows slightly lower values compared to the
+as-deposited nanowire (790 S cm−1 and 720 S cm−1 at
+result in a power factor of about 1920 µW K−2 m−1 at
+RT before (and 1750 µW K−2 m−1 after) heating up in a
+compared to nanowires not annealed in tellurium, and can be
+annealing process (see table 1). In earlier works, it was
+optimized material. Compared to that of annealed thin ﬁlms,
+the power factor of the annealed nanowires presented here
+Figures 2(d)–(f) show the Seebeck coefﬁcient (d), the
+electrical conductivity (e), and the thermoelectric power
+Seebeck
+nanowire, resulting in a maximum Seebeck coefﬁcient
+of −105 µV K−1 nanowire at 300 K with negligible
+change after heating to 425 K. The Seebeck coefﬁcient
+reported here is still suppressed compared to nanograined
+bulk values (Sbulk (300 K) = −220 µV K−1) [22] and
+enhanced compared to the thermopower of as-prepared
+electrodeposited ﬁlms (Sﬁlm (300 K) = −82 µV K−1) and
+−53 µV K−1) [12, 7]. The as-prepared sample’s electrical
+conductivity shows almost no temperature dependence up
+to RT, with an average value of 1300 S cm−1. After
+heating to higher temperatures the electrical conductivity
+irreversibly increases to 2300 S cm−1 at 300 K, contrary to
+the annealing process and therefore to a higher mobility, as
+discussed later. The room-temperature electrical conductivity
+(σbulk = 770 S cm−1) [22] and values for electrodeposited
+Bi2(TexSe1−x)3 ﬁlms of 700 S cm−1 [12], but comparable
+2150 S cm−1) [12]. Bismuth telluride is known to have
+an anisotropic electrical conductivity which depends on the
+alloy. The electrical conductivity is three to six times lower
+along the c-axis compared to the perpendicular axis [23].
+Compared to polycrystalline isotropic bulk a two to four times
+higher electrical conductivity along the growth direction and
+perpendicular to the c-axis can be expected, due to the random
+grow perpendicular to the direction of the c-axes (111)
+in the (110) direction [24–26] and that for Bi38Te55Se7
+thin ﬁlms (110) is the preferred growth direction [12] as
+presented here are measured in the growth direction, meaning
+perpendicular to the c-axis, leading to the high electrical
+conductivity. For Sb2Te3-based materials, the (015) direction
+is the preferred growth direction, but x-ray diffraction
+measurements show also a ratio perpendicular to the c-axis
+in the (110) direction [12, 28]. As a result, the electrical
+conductivity in Bi15Sb29Te56 nanowires is lower compared
+that the electrical conductivity in nanowires is suppressed
+compared to the bulk, due to enhanced boundary scattering
+it seems that the electrical conductivity is dominated by the
+inﬂuence of the anisotropic effects. The thermoelectric power
+after heating up, the power factor was two times larger,
+resulting in a maximum value of 2500 µW K−2 m−1 at
+300 K. This value is comparable to that of nanograined
+(300 K) = 2600 µW K−2
+and is approximately 400% improved compared to values
+472 µW K−2 m−1) and single-crystalline Bi2Te3 nanowires
+(S2σBi2Te3NW (300 K) = 600 µW K−2 m−1) [12, 7]. A
+summary of the results for Bi38Te55Se7 is presented in table 1.
+From two-point measurement data, charge carrier mobil-
+ities µ in the region of 24 cm2 V−1 s−1 and 34 cm2 V−1 s−1
+and carrier concentrations n/p of 2.7 × 1020 cm−3 and
+2.1 × 1020 cm−3 were achieved at room temperature
+--- [Page 7] ---
+Figure 3. The dependence of the Seebeck coefﬁcient of thin ﬁlms (open symbols) and nanowires (ﬁlled symbols) for (a) Bi15Sb29Te56 and
+(b) Bi38Te55Se7 on the electrical conductivity. The dashed lines mark equal power factors. The thin ﬁlm data were published by Schumacher
+had comparable carrier concentrations, but showed a slightly
+lower mobility (µﬁlm ∼11 cm2 V−1 s−1), most likely
+Figures 2(d)–(f) additionally show the Seebeck coefﬁ-
+cient (d), the electrical conductivity (e), and the thermo-
+electric power factor (f) of an individual single-crystalline
+Seebeck coefﬁcient exhibits the same n-type behaviour as
+about −115 µV K−1 at RT; the electrical conductivity before
+additional heating in helium is improved compared to the
+value for nanowires not annealed in tellurium (1990 S cm−1),
+and is comparable after heating up (2200 S cm−1). This
+leads to power factors of about 2820 µW K−2 m−1 after
+also table 1). Here, two effects may occur during annealing.
+vapour pressure, and the Bi–Te-ratio is adjusted to 2:3 [12].
+power factor reaches a value of 825 µW K−2 m−1 [12].
+conductivity.
+Figure 3 displays the dependence of the Seebeck
+coefﬁcient on the electrical conductivity at room temperature,
+to compare the results for nanowires (ﬁlled symbols) to
+factors are plotted to give an impression of the materials’
+The helium-annealed p-type materials are comparable,
+show higher power factors. The power factors of as-deposited
+compared to thin ﬁlms, as a result of the higher electrical
+conductivity. As discussed above, the properties of the
+nanowires are measured perpendicular to the c-axes in the
+growth direction, where the electrical conductivity is higher,
+while the measurements of the electrical conductivity on thin
+ﬁlms are taken in an in-plane conﬁguration perpendicular to
+the growth direction. Also, the nanowires are shown to be
+therefore higher power factors of the nanowires, which
+are comparable to bulk material values. Due to its high
+that the growth direction of electrochemically deposited
+with the growth direction identical to the electrical and
+thermal transport direction.
+Seebeck coefﬁcient as well as the electrical conductivity of
+thermoelectric power factor of S2σ = 1500 µW K−2 m−1
+1550 µW K−2 m−1. In the case of Bi38Te55Se7, annealing in
+a tellurium atmosphere increases the power factor by about
+100%, leading to power factors comparable to nanograined
+bulk values. For Bi15Sb29Te56, the Seebeck coefﬁcient is
+increased, although the reduced electrical conductivity causes
+a decrease of the power factor by around 30%. The nanowires’
+--- [Page 8] ---
+cross-sectional thermal transport in thermoelectric materials.
+For further investigations, thermal conductivity measurements
+ZT characterization, and this will remove the inﬂuence of
+Thermoelectrics—Basic Principles and New Materials
+Raton, FL: CRC Press) chapter 27

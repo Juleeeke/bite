@@ -1,0 +1,938 @@
+=== BST_2020_10.1021_acsami.0c02408.pdf | 11 pages ===
+
+--- PAGE 1 ---
+Precise Regulation of Carrier Concentration in Thermoelectric
+BiSbTe Alloys via Magnetic Doping
+Zichen Wei, Chenyang Wang,* Jiye Zhang, Jiong Yang, Zhili Li, Qidong Zhang, Pengfei Luo,
+Wenqing Zhang, Enke Liu,* and Jun Luo*
+Cite This: ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: The Bi2Te3-based alloy is the best commercial thermoelectric
+material around room temperature, although it is extremely diﬃcult to further
+improve its thermoelectric performance. In this work, we demonstrate that
+magnetic doping is an eﬀective strategy to regulate the thermoelectric
+performance of p-type Bi0.5Sb1.5Te3. According to our experiments, it is much
+more diﬃcult for ferromagnetic Fe/Co to enter the Bi0.5Sb1.5Te3 lattice in
+comparison with diamagnetic Pb, which can be understood by the “like dissolves
+like” rule. At the same doping content, Fe and Co provide much lower hole
+carriers than Pb due to their larger carrier thermal activation energies, indicating
+that Fe and Co as dopants are very applicable for the ﬁne regulation of the carrier
+concentration. The Fe/Co-doped samples have higher Seebeck coeﬃcients but
+less carrier mobilities than the Pb-doped sample since the doped magnetic atoms
+induce additional carrier scattering. Beyond the solid solubility limit, excess Fe/
+Co represents as the impurity, which can maintain a high carrier concentration
+due to the metal−semiconductor contact. Finally, the zT values of ∼1.05 and 1.15 near room temperature have been achieved for
+the samples with 1.71 at. % Co and 1.80 at. % Fe, respectively.
+KEYWORDS: thermoelectric performance, Bi0.5Sb1.5Te3, solid solution, magnetic doping, carrier concentration
+■INTRODUCTION
+Thermoelectric (TE) energy conversion technology, as a clean
+energy technology, can realize a direct conversion between
+heat and electricity.1−3 Waste heat, such as factory waste heat,
+automobile exhaust, and human body radiation can be
+recovered and converted into useful electricity by TE
+devices.4,5 The performance of TE devices depends on the
+material’s dimensionless ﬁgure of merit zT = S2σT/κtot, where
+S, σ, T, and κtot are the Seebeck coeﬃcient, electrical
+conductivity, absolute temperature, and total thermal con-
+ductivity, respectively.6 TE materials with high zT values are
+greatly desired in practical applications, while improving zT of
+a given TE material is challenging because of the strong
+correlation among S, σ, and κtot.7−9
+Currently, the best TE materials and devices applied in the
+temperature range from room temperature to 300 °C are still
+mainly restricted to Bi−Sb−Te-based alloys, wherein p-type
+Bi0.5Sb1.5Te3 is one of the most promising alloys.10,11 For the
+practical applications of p-type (Bi,Sb)2Te3, it is essential to
+improve its room temperature TE performance.12 Elemental
+doping is eﬀective on improving the TE performance by
+increasing the carrier concentrations of BiSbTe alloys, but this
+method normally results in shifting of the maximum zT to
+higher temperatures. The carrier concentration of p-type
+Bi0.5Sb1.5Te3 is highly sensitive to these doping elements such
+as Cu,13−15 Ag,16−19 and Pb,20 and the ﬁne regulation of its
+carrier concentration is quite diﬃcult in this system. In this
+context, it is necessary and urgent to ﬁnd suitable doping
+elements, which can precisely regulate the carrier concen-
+tration of p-type Bi0.5Sb1.5Te3, in order to improve its TE
+performance near room temperature.
+More interestingly, BiSbTe is also intensively investigated as
+a three-dimensional topological insulator in recent years,21−23
+and the signiﬁcant eﬀect of magnetic doping on the electrical
+and thermal transport properties of BiSbTe has been
+disclosed.24,25 In addition, compared to the commonplace
+dopants used in TE materials, it is diﬃcult for magnetic Fe and
+Co to enter the lattice, which could be attributed to the “like
+dissolves like” rule.26 Therefore, magnetic elements might be
+the appropriate dopants to delicately tune the carrier
+concentration of p-type Bi0.5Sb1.5Te3 and thus eﬃciently
+enhance its room temperature TE performance.
+Received:
+February 8, 2020
+Accepted:
+April 14, 2020
+Published: April 14, 2020
+Research Article
+www.acsami.org
+© 2020 American Chemical Society
+20653
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 2 ---
+In the previous research, few work has been reported on
+improving TE performance by magnetic doping. According to
+a recent report, the doping of Fe can improve the electrical and
+thermal transport performance of Bi0.48Sb1.52Te3 compounds,
+but the eﬀects of the magnetic element doping on the TE
+properties are still not well addressed.27 While for the Co
+dopant, it can lead to not only strong electron−phonon
+coupling in FeSi28 but also improved pseudocapacitive
+performances of Cu2S and Bi2Se3 systems.29,30 In addition,
+the microstructure and TE performance of the Bi0.5Sb1.5Te3
+sample doped with magnetic ions have been investigated in a
+magnetostatic ﬁeld.31 However, as far as we know, systematical
+investigation, especially, the comparison between magnetic and
+nonmagnetic elements doping in p-type Bi0.5Sb1.5Te3 alloys
+have been rarely reported.
+In this work, we have conducted an intensive investigation
+on the doping eﬀect of magnetic elements in p-type
+Bi0.5Sb1.5Te3 alloys. The roles of ferromagnetic (FM) Fe/Co
+atoms in enhancing TE properties of Bi0.5Sb1.5Te3 alloys have
+been systematically analyzed and compared with those of
+diamagnetic (DM) Pb atoms. For optimizing TE transport
+properties of Bi0.5Sb1.5Te3 alloys, an amount of Co atoms are
+systematical introduced into p-type Bi0.5Sb1.5Te3 alloys for the
+ﬁrst time. Our experiments show that FM Fe and Co are not as
+eﬀective as DM Pb in increasing the carrier concentration, but
+Fe and Co are very suitable for the ﬁne regulation of the carrier
+concentration. Moreover, compared with Pb-doped samples,
+the FM Fe/Co-doped samples have larger Seebeck coeﬃcients
+and lower lattice thermal conductivities. Beyond the solid
+solubility limit, Fe/Co atoms exist as the metallic impurity
+phase, and thus the electrical transport properties are improved
+due to the metal−semiconductor contact.
+■EXPERIMENTAL SECTION
+The raw materials of Bi, Sb, Te, Pb, Co, and Fe with the purity higher
+than 99% were weighed out according to the nominal compositions of
+Bi0.5Sb1.5Te3 + x at. % M (M = Pb, Co, and Fe) and loaded into the
+graphite crucibles. The mixed powders were sealed in a clean quartz
+tube under vacuum, melted at 1223 K for 96 h, and then cooled to
+room temperature. The as-prepared ingots were ground into ﬁne
+powders by hand using an agate mortar, and then a certain amount of
+the powder sample was weighed out for subsequent hot-press
+sintering under vacuum. The temperature, time, and pressure for hot-
+press sintering are 350 °C, 30 min, and 75 MPa, respectively. The
+cylindrical block samples made by hot pressing were cut along the
+desired direction to perform the performance test.
+Phase identiﬁcation and structural analysis of the samples were
+carried out by powder X-ray diﬀraction (XRD) using a Japan 18 kW
+D/MAX2500V+/PC diﬀractometer with Cu Kα radiation. The
+backscattered electron (BSE) images of the samples were observed
+on a scanning electron microscope (Germany, Zeiss Gemini 300).
+The electrical transport properties including Seebeck coeﬃcients and
+electrical conductivities were obtained by ULVAC-RIKO ZEM-3.
+Thermal conductivity was calculated by multiplying the thermal
+diﬀusivity, volumetric speciﬁc heat capacity (Cp), and mass density.
+The thermal diﬀusivity of the sample was measured using a laser ﬂash
+diﬀusivity method (Netzsch, LFA 457). The Cp value of the pristine
+sample was measured by diﬀerential scanning calorimetry (DSC;
+Netzsch, 201F1), and the mass density was measured using the
+Archimedes method. Carrier concentrations and mobilities were
+collected from a Hall eﬀect measurement system (Lake Shore 8400
+Series) under a reversible magnetic ﬁeld of 0.9 T. The band gap was
+measured using a Fourier transform infrared spectrometer (Thermo
+Fisher Nicolet FTIR). Magnetic ﬁeld dependent magnetization (M−
+Figure 1. (a, c, e) XRD patterns and (b, d, f) reﬁned lattice constants of the Pb/Co/Fe-doped samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20654
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 3 ---
+H) and temperature dependent magnetization (M−T) were
+measured by a physical property measurement system (PPMS;
+Quantum Design). The energy band structures were calculated by
+LDA + SOC + MBJ methods.
+■RESULTS AND DISCUSSION
+Microstructures. Figure 1a,c,e shows the XRD patterns of
+the Pb, Co, and Fe-doped Bi0.5Sb1.5Te3 samples, respectively.
+All the XRD patterns can be indexed with the targeted
+rhombohedral structure (PDF#49-1713), and no obvious
+impurity phase is observed. The lattice parameters of these
+Pb, Co, and Fe-doped Bi0.5Sb1.5Te3 samples are respectively
+shown in Figure 1b,d,f, which are reﬁned by the Rietveld
+method. The nearly constant lattice parameter a with an
+increased Pb content might be attributed to similar ionic radius
+of Pb2+ (1.19 Å) and Bi3+ (1.17 Å). Here, the nearly constant
+lattice parameter c may imply that no Pb ions enter into the
+interlayer position. In the same way, for Fe/Co-doped samples,
+the lattice constant decreases because Bi3+/Sb3+ is partially
+replaced by Fe2+/Co2+ ions, as the radii of Co2+ (0.75 Å) and
+Fe2+ (0.78 Å) are almost the same to that of Sb3+ (0.76 Å) but
+smaller than that of Bi3+ (1.17 Å). With the increasing Co/Fe
+content, the lattice constant ﬁrst decreases and then nearly
+maintains a constant when x ≥1.71 for Co doping and x ≥
+1.80 for Fe doping, indicating that these samples approach the
+solution limit of Co and Fe in Bi0.5Sb1.5Te3 alloys.
+For the Bi0.5Sb1.5Te3 alloy with a rhombohedral structure,
+the order of the atomic layers along the c axis is Te(1)-Bi/Sb-
+Te(2)-Bi/Sb-Te(1), and the neighboring Te(1) layers are
+weakly linked by van der Waals bonds.32−35 Hence, the
+structural anisotropy should be taken into account when the
+thermoelectric properties are characterized and analyzed. In
+our work, the electrical transport properties have been
+measured parallel and perpendicular to the hot-pressing
+pressure direction, as shown in Figure S1. It is reasonable to
+neglect the anisotropy of the sample in our work since the
+electrical conductivities (or Seebeck coeﬃcients) along these
+two directions are almost identical, which is consistent with
+our previous report.12 This isotropy behavior of our samples
+can be explained by the fact that most crushed particles of the
+hot-pressed sample are still less than 1 μm, and the small
+particle size is beneﬁcial for isotropic properties (as shown in
+the inset of Figure S1b).
+Electrical Transport Properties. Figure 2 shows the
+temperature dependent electrical conductivities and Seebeck
+coeﬃcients for the pristine and Pb/Co/Fe-doped samples. The
+electrical conductivities of all the samples ﬁrst decrease rapidly
+with an increasing temperature, and then, the decreasing rate
+slows down with the further increase in temperature (Figure
+2a,c,e). This variation trend can be explained by the intrinsic
+excitation at high temperature, which hinders the decrease in
+electrical conductivity. The appearance of the intrinsic
+excitation is based on a combined analysis of both the
+Figure 2. Temperature dependences of (a, c, e) electrical conductivities and (b, d, f) Seebeck coeﬃcients for the Pb/Co/Fe-doped samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20655
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 4 ---
+electrical conductivity and Seebeck coeﬃcient. As shown in
+Figure 2b,d,f, the intrinsic excitation at high temperatures can
+be clearly observed on the temperature dependent Seebeck
+coeﬃcient curves. Compared with the pristine sample, the
+electrical conductivities are eﬀectively enhanced by the doping
+of Pb/Co/Fe. For Pb-doped samples, with an increasing Pb
+content from 0.49 to 1.30 at. %, their electrical conductivities
+increase continuously from ∼9 × 104 to 2 × 105 S/m at 50 °C.
+While for Co-doped samples, the electrical conductivity ﬁrst
+increases and then decreases with the raised Co content,
+wherein the highest electrical conductivity value around 1 ×
+105 S/m is obtained for the 1.71 at. % Co-doped sample. The
+further doping of Co (>1.71 at. %) results in the decreased
+electrical conductivities due to the presence of impurities,
+which is consistent with the structural analysis (change of the
+lattice constant) of Co-doped samples. As shown in Figure 2, it
+is obvious that the doping of DM Pb can achieve a much
+higher electrical conductivity than the doping of FM Fe/Co at
+the same doping content.
+As shown in Figure 2b,d,f, the positive Seebeck coeﬃcients
+conﬁrms the p-type conductive behavior of all the samples.
+With the raised temperature, for all the samples, the Seebeck
+coeﬃcients ﬁrst increase and then decrease, exhibiting the
+behavior of a nondegenerate semiconductor. However, the
+variation trends of Seebeck coeﬃcients for the Pb-doped
+samples are diﬀerent from those of the pristine and Co/Fe-
+doped samples in the following aspects: (i) in comparison with
+the pristine sample, the Seebeck coeﬃcients at high temper-
+atures are higher for Pb-doped samples, while lower for Co/Fe-
+doped samples; (ii) with the increase in the doping content,
+the Seebeck coeﬃcients below 150 °C decrease monotonously
+for Pb doping, while it show inﬂection for Co doping, which
+agrees with the change of electrical conductivities; and (iii) the
+intrinsic excitation temperatures of Bi0.5Sb1.5Te3-based alloys
+gradually shift from 100 to 300 °C with an increasing Pb
+content, resulting from the broadened band gap and increased
+carrier concentration caused by Pb doping, while no such
+behavior is observed for Co/Fe doping. It is worth noting that
+the Seebeck coeﬃcient of the 0.73 at. % Co-doped sample is
+larger than that of the pristine sample below 125 °C, which is
+inconsistent with the change of electrical conductivity. In order
+to clarify this, the band structures of pristine and Co-doped
+Sb2Te3 have been calculated by the LDA + SOC + MBJ
+method with the relaxation ion position ISIF = 0 (here, Sb2Te3
+is adopted instead of Bi0.5Sb1.5Te3 in order to simplify the
+calculations). As shown in Figure 3, the density of states
+(DOS) of the valence band of Sb2Te3 is increased through the
+doping of Co, leading to the enhanced Seebeck coeﬃcient.
+This also agrees well with the heavier carrier eﬀective mass of
+Co-doped samples as shown in Figure S2.
+Our calculation also indicates that the doping of Co results
+in a reduced band gap Eg. To explore the eﬀect of Co doping
+on the band gap, the band gaps of all the samples have been
+measured by infrared spectroscopy (shown in Figure S3) and
+estimated by Eg = 2eSmaxTSmax, where Smax is the maximum
+value of the Seebeck coeﬃcient, and TSmax is the temperature
+corresponding to Smax. Both the calculated and measured Eg
+values for pristine and Pb/Co/Fe-doped samples are shown in
+Figure 4. It is obvious that the band gap increases for Pb
+doping while decreases for Fe/Co doping. The enlarged band
+gap can eﬀectively suppress the bipolar diﬀusion; thus, the
+variation of intrinsic excitation temperature for Pb-doped
+samples can be well understood. Here, the reduced band gap
+after Co doping is consistent with the result of band structure
+calculations.
+To further explore the eﬀect of Pb, Co, and Fe doping on
+the electrical transport properties, the carrier concentrations
+(n) and mobilities (μ) at room temperature for the pristine
+and Pb/Fe/Co-doped samples have been measured, which are
+listed in Table 1. The common features for samples with
+diﬀerent doping elements (Pb, Co, or Fe) are that the carrier
+concentrations of Bi0.5Sb1.5Te3-based alloys increase while
+Figure 3. Calculated band structures for the pristine and Co-doped Sb2Te3.
+Figure 4. (a) Calculated and (b) measured band gaps for the Pb/Co/Fe-doped samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20656
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 5 ---
+carrier mobilities decrease with a raised doping content. For
+Pb-doped samples, when the Pb content increases from 0.49 to
+1.30 at. %, n increases from 3.6 × 1019 to 9.2 × 1019 cm−3
+(∼156% higher), while μ decreases from 198 to 164 cm2·
+V−1s−1 (∼17% lower). Compared with the Pb doping, for Co-
+doped samples, the increased amplitude of n is smaller (from
+2.6 × 1019 to 5.6 × 1019 cm−3, ∼115% higher), and the
+decrease in μ is much sharper (from 201 to 103 cm2·V−1s−1,
+∼49% lower). The changes of n and μ in Fe-doped samples are
+quite similar to those in Co-doped samples. Based on our
+above results, it can be concluded that, in Bi0.5Sb1.5Te3-based
+alloys, the DM Pb dopant can signiﬁcantly enhance the carrier
+concentration without compromising much of the carrier
+mobility. Relatively, for FM Co/Fe doped samples, the μ
+decreases signiﬁcantly but the n increases slightly, which
+should be more advantageous to the ﬁne regulation of the
+carrier concentration.
+To further analyze the eﬀect of Pb/Fe/Co doping on the
+carrier concentration, the nominal doping content dependence
+of room temperature carrier concentrations for all
+Bi0.5Sb1.5Te3-based samples are shown in Figure 5a. It shows
+clearly that at the same doping content, Pb can introduce more
+hole carriers than Co/Fe, which can be explained from two
+aspects. On one hand, based on the “like dissolves like” rule,
+elements with similar chemical and physical properties are
+easily replaced by each other in the doping process. Here, the
+Pb, Bi, and Sb elements are DM, while Fe and Co are FM.
+Hence, it is easier to substitute Bi/Sb with Pb, leading to a
+signiﬁcant increase in the carrier concentration. Relatively, it is
+much more diﬃcult for FM Fe/Co to replace Bi/Sb because
+Fe/Co must ﬁght against the spin splitting in order to enter the
+Bi0.5Sb1.5Te3 lattice.26 On the other hand, the thermal
+activation energies of the holes (Δhigh) are diﬀerent for DM
+Pb and FM Fe/Co. Δhigh can be obtained by ﬁtting the ln ρ−1
+versus T−1 curve according to the following equation ρ =
+ρ0exp(Δhigh/kBT),36,37 where ρ is the electrical resistivity of the
+sample, ρ0 is a constant, and kB is the Boltzmann constant. As
+shown in Figure S4, both DM Pb and FM Fe/Co can reduce
+Δhigh, but the largest reduction of Δhigh is achieved by Pb
+doping. Therefore, at the same doping content, the DM Pb can
+provide a much higher carrier concentration than FM Fe/Co.
+This also implies that FM Fe/Co is quite appropriate for the
+ﬁne regulation of the carrier concentration.
+Figure 5a shows that, with the same carrier concentration,
+the corresponding μ value of the Pb-doped sample is much
+higher than that of the Fe/Co-doped samples, while the μ
+values of Fe-doped and Co-doped samples are almost the same
+(below the solid solubility limits). For the Pb-doped samples,
+the carrier mobilities degrade slightly from 201 to 192 cm2·
+V−1s−1 with the Pb content increasing from 0 to 0.81 at. %,
+leading to the signiﬁcantly increased electrical conductivity. It
+is more diﬃcult for the FM Fe/Co to replace Bi/Sb in
+comparison with the DM Pb, leading to the lower solid
+solubility of Fe/Co in Bi0.5Sb1.5Te3. Thus, the Fe/Co-doped
+samples should have much less lattice defects than the Pb-
+doped sample. Therefore, for the Fe/Co-doped samples, the
+much lower carrier mobility cannot be only ascribed to the
+stronger scattering intensity of point defects. More impor-
+tantly, the doped magnetic atoms induce additional carrier
+scattering mechanism, which can be expressed as μ =
++
+a
+dN
+1
+m.38
+Here, Nm is the doping concentration of the FM element, and
+a and d are constants related to the temperature and
+preparation conditions, respectively.
+As shown in Figure 5, for the Pb-doped sample, the almost
+linear dependence of the carrier concentration on the doping
+content of Pb and the approximately linear dependence of the
+carrier mobility on the carrier concentration indicate that the
+Pb-doped sample forms a solid solution in our doping range,
+which agrees well with not only our XRD analysis but also the
+Table 1. Carrier Concentrations and Mobilities of the
+Pristine and Pb/Fe/Co-Doped Bi0.5Sb1.5Te3 Samples
+sample
+carrier concentration n (1019
+cm−3)
+mobility μ (cm2·V−1·
+s−1)
+Bi0.5Sb1.5Te3
+2.6
+201
+Pb
+0.49 at. % Pb
+3.6
+198
+0.65 at. % Pb
+4.3
+196
+0.81 at. % Pb
+5.5
+192
+0.97 at. % Pb
+7.1
+175
+1.30 at. % Pb
+9.2
+164
+Fe
+1.80 at. % Fe
+2.9
+166
+3.00 at. % Fe
+4.8
+127
+Co
+0.73 at. % Co
+2.6
+200
+0.91 at. % Co
+3.0
+173
+1.71 at. % Co
+4.2
+160
+2.85 at. % Co
+5.3
+155
+3.45 at. % Co
+5.5
+138
+4.60 at. % Co
+5.6
+103
+Figure 5. (a) Carrier concentrations of Pb/Co/Fe-doped samples in atomic percent of the dopants and (b) carrier concentrations dependent
+mobilities of the Pb/Co/Fe-doped samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20657
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 6 ---
+literature report.20 For the FM Fe/Co-doped samples, similarly
+linear dependences are observed at the lower doping content,
+but the linear relationships cannot be maintained any more
+when the Fe and Co doping contents are larger than 1.80 and
+1.71 at. % respectively, implying that the contents of Fe and Co
+exceed the solid solubility limits. Figure 6 shows the
+backscattered electron images of our samples. As shown in
+Figure 6a,b, no impurities are observed in the pristine and 1.30
+at. % Pb-doped Bi0.5Sb1.5Te3 samples. However, excess Fe/Co
+atoms present as the dotted impurity in Figure 6c,d for the
+samples doped with 4.60 at. % Co and 3.00 at. % Fe,
+respectively. Similar dotted impurities are also observed in the
+samples doped with 2.85 at. % Co and 3.45 at. % Co (Figure
+S5). It is worth to note that the presence of impurities at high
+doping content of Co and Fe can well explain the
+compositional dependence of lattice constants (Figure 1).
+As shown in Figure 5a, the Fe/Co-doped samples with a
+doping content exceeding the solid solubility limits have higher
+carrier concentrations than the solid solutions with a low
+doping level, which can be explained by the metal−semi-
+conductor contact shown in Figure 7. The work functions of
+Fe and Co metals (φFe = 4.5 eV, φCo = 5.0 eV) are larger than
+that of the Bi0.5Sb1.5Te3 semiconductor (φBi0.5Sb1.5Te3 = 4.44−
+4.66 eV; here, the work function of Bi0.5Sb1.5Te3 has been
+estimated according to those of Sb2Te3 and Bi2Te3 since no
+such report can be found in the literatures);39,40 thus, an
+antiblocking layer is formed at the interface between the matrix
+and Fe/Co metal (ohmic contact). This metal−semiconductor
+contact results in the drifting of valence electrons from
+semiconductor to metal, thus the hole concentration of the
+semiconductor signiﬁcantly increases.41,42
+In order to elucidate the eﬀect of magnetic doping on the
+thermoelectric properties, the M−H curves of the samples
+have been measured (Figure 8 and Figure S6). As shown in
+Figure 8a,b, the pristine and Pb-doped Bi0.5Sb1.5Te3 samples
+show mainly DM behavior, and a weak FM behavior can be
+detected for both samples, which could be induced by the
+intrinsic lattice defects in these two samples. Xiao et al.
+reported that the intrinsic antisite defects resulted in the
+magnetism in Bi2Te3.43 As reported in the literatures,44−46
+magnetism can be induced by lattice defects in many materials,
+which is called “defect-induced magnetism” or “d0 magnetism”.
+Furthermore, with the doping of FM elements, intrinsic
+vacancies could strengthen the coupling between FM dopants,
+leading to an enhanced FM ordering.47 Thus, as shown in
+Figure 8b, the Fe-doped sample shows the FM behavior.
+However, as shown in Figure 8c, only a weak ferromagnetism
+ordering is observed in the Co-doped sample, and the DM
+ordering becomes dominated at higher magnetic ﬁelds. In
+sharp contrast (Figure 8d), the remarkable FM coupling
+dominates the system, showing no DM contribution, after Fe
+doping. Similar experimental ﬁndings have also been observed
+in Fe-doped and Co-doped ZnO,48 where the Fe-doped ZnO
+shows stronger FM ordering than Co-doped ZnO because Fe
+has one more unpaired electron than Co. The temperature
+dependent magnetization of the samples is shown in Figure S7.
+The calculated power factors (PF) from PF = σS2 as a
+function of temperature are shown in Figure 9. As shown in
+Figure 9a, the value of PF at 50 °C increases from ∼27 to 33
+μW cm−1K−2 by Pb doping, and the maximum PF value (∼33
+μW cm−1K−2) is obtained for a speciﬁc Pb content (0.97 at.
+%), which is about 22% higher than the pristine Bi0.5Sb1.5Te3
+sample. As shown in Figure 9b,c, the obtained maximum PF
+values at 50 °C for Co-doped and Fe-doped samples are ∼32
+μW cm−1K−2 (0.73 at. % Co) and ∼29 μW cm−1K−2 (3.00 at.
+% Fe), which are 18.5% and 6.5% higher than the pristine
+Bi0.5Sb1.5Te3 sample, respectively.
+Thermal Transport Properties. Figure 10 shows the
+temperature dependences of thermal transport properties for
+Pb/Co/Fe-doped Bi0.5Sb1.5Te3 samples. The lowest total
+thermal conductivity (κtot = ∼0.77 W m−1K−1 at 50 °C) is
+achieved in the 3.00 at. % Fe-doped sample among all the
+samples, which could be attributed to the smaller contribution
+of electronic thermal conductivity. In Pb-doped samples, the
+temperature, where the minimum κtot is located, shifts from
+100 to 250 °C with an increasing Pb content from 0 to 1.30 at.
+% because the increase in the carrier concentration can
+eﬀectively suppress the bipolar diﬀusion, while this phenom-
+enon is not obvious in the Co/Fe-doped samples.
+For Pb-doped samples, with an increasing Pb content, the
+variation tendency of κtot at low temperatures is opposite to
+that at high temperatures (Figure 10a). Below 150 °C, κtot ﬁrst
+increases with the Pb content, while above 200 °C, κtot
+decreases with the increase in Pb content. The rise of κtot
+Figure 6. Backscattered electron images of (a) pristine Bi0.5Sb1.5Te3
+sample and Bi0.5Sb1.5Te3 samples with (b) 1.30 at. % Pb-doped, (c)
+4.60 at. % Co-doped, and (d) 3.00 at. % Fe-doped samples.
+Figure 7. Scattering of carriers by magnetic doping elements and
+band diagram of metal−semiconductor contact at the interface (EC is
+the energy corresponding to the bottom of the conduction band, EV
+denotes the energy at the top of the valence band, and EF is the Fermi
+level. qφps and qVD are the barrier height of the magnetic element and
+the matrix, respectively).
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20658
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 7 ---
+with an increasing dopant at room temperature is mainly
+attributed to the increase in the electronic contribution κe,
+which is estimated by the Wiedemann−Franz relationship (κe
+= LσT; here, L = 1.75 × 10−8 V2·K−2 is used). At high
+temperature, the main contribution of κtot is originated from
+the lattice and bipolar thermal conductivities (κL + κb). The
+point defects induced by Pb/Co/Fe doping are responsible for
+the reduction in κL + κb because of the diﬀerence in ionic
+radius and mass between Pb/Co/Fe and Bi/Sb.
+For a semiconductor with a narrow band gap, the κb is
+expressed by49
+κ =
+−*
+i
+k
+jjjjjj
+y
+{
+zzzzzz
+A
+E
+k T
+exp 2
+b
+g
+B
+where A is a constant, Eg* is the band gap for bipolar diﬀusion,
+and kB the Boltzmann constant, respectively. κb can be
+eﬀectively reduced by an enlargement of Eg*. Thereby, the
+decrease in κL + κb is the most obvious in the Pb-doped
+samples.
+Figure 11 shows the ﬁtted κL + κb of Bi0.5Sb1.5Te3 by taking
+into account the phonon−phonon Umklapp (U), electron−
+phonon (E), grain boundary (B), and point defect (PD)
+scatterings.50 Below the intrinsic excitation temperature, the
+lattice thermal conductivity of the pristine Bi0.5Sb1.5Te3 can be
+well reproduced by this alloy model (blue curve). This
+indicates that, even for pristine Bi0.5Sb1.5Te3, other point
+defects still exist, which agrees well with our magnetic
+measurement shown in Figure 8a. For the Pb/Co/Fe-doped
+samples, the measured κL + κb decreases further because of the
+increase in point defects.
+Figure 12 presents the zT values of the pristine and Pb/Co/
+Fe-doped Bi0.5Sb1.5Te3 samples. For the pristine Bi0.5Sb1.5Te3
+sample, the zT value decreases sharply above 100 °C due to
+intrinsic excitation. It can be easily observed in Figure 12a that,
+as the Pb content increases, the peak zT shifts to a higher
+temperature. Because the doping of Pb increases the hole
+concentration and enlarges the band gap, the bipolar eﬀect is
+eﬀectively suppressed. With the increase in the Pb content
+Figure 8. Magnetic ﬁeld dependence of magnetization at 2 K for (a) pristine Bi0.5Sb1.5Te3 sample and Bi0.5Sb1.5Te3 samples doped with (b) 0.97 at.
+% Pb, (c) 1.71 at. % Co, and (d) 1.80 at. % Fe.
+Figure 9. Power factors as a function of temperature for (a) Pb-
+doped, (b) Co-doped, and (c) Fe-doped samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20659
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 8 ---
+from 0 to 0.97 at. %, both the peak and average zT values go
+up. However, with the Pb content further increasing to 1.30 at.
+%, the dramatically increased carrier concentration results in
+the obviously decreased Seebeck coeﬃcient and much higher
+thermal conductivity, leading to the degradation of the zT
+value. The maximum zT value about 1.2 is obtained at 150 °C
+for the 0.97 at. % Pb-doped sample, which is 26% higher than
+that of the pristine Bi0.5Sb1.5Te3 sample, but the zT value is not
+optimized near room temperature. As shown in Figure 12b, a
+zT value of ∼1.05 near room temperature is achieved in the
+1.71 and 2.85 at. % Co-doped samples, which are 10% higher
+than that of the pristine Bi0.5Sb1.5Te3 sample. Figure 12c
+presents the zT value of 1.15 near room temperature that is
+achieved for Bi0.5Sb1.5Te3-based samples with 1.80 at. % Fe,
+which is ∼21% higher than that of the pristine Bi0.5Sb1.5Te3
+sample. Compared with the zT value of the 1.71 at. % Co-
+doped sample with that of the 1.80 at. % Fe-doped sample, it is
+clear that Fe is more eﬀective on enhancing the TE properties
+of p-type Bi0.5Sb1.5Te3, which might be related to the higher
+magnetization and FM coupling shown in the Fe-doped
+samples.
+■CONCLUSIONS
+In this work, a series of p-type Bi0.5Sb1.5Te3 samples doped
+with Pb/Co/Fe have been successfully synthesized in order to
+clarify the eﬀects of diﬀerent magnetic orderings on the
+electrical and thermal transport properties. According to our
+experimental results, the doping of DM Pb and FM Fe/Co are
+all helpful to improve the TE properties of p-type Bi0.5Sb1.5Te3,
+but the underlying mechanisms are diﬀerent. It is much more
+diﬃcult for FM Fe/Co to enter the Bi0.5Sb1.5Te3 lattice in
+comparison with the DM Pb, which can be well explained by
+the “like dissolves like” rule. Even at the same doping content,
+FM Fe and Co are not as eﬀective as DM Pb in increasing the
+carrier concentration because the thermal activation energies
+of the holes are much higher for the Fe/Co dopant. Thus, as a
+dopant, Fe/Co is very suitable for the ﬁne regulation of the
+Figure 10. Temperature dependences of total thermal conductivity κtot and the sum of the lattice and bipolar thermal conductivity κL + κb for the
+Pb/Co/Fe-doped samples.
+Figure 11. Measured and calculated κL + κb of the pristine and Pb/
+Co/Fe-doped Bi0.5Sb1.5Te3 samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20660
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 9 ---
+carrier concentration. The Fe/Co-doped samples have also a
+much lower carrier mobility than that of Pb-doped samples
+because the doped magnetic atoms induce additional carrier
+scattering mechanism. Beyond the solid solubility limit, excess
+Fe/Co atoms present as the impurities, which can maintain a
+high carrier concentration due to the metal−semiconductor
+contact. The zT values of 1.15 at 50 °C is achieved for
+Bi0.5Sb1.5Te3-based samples with 1.80 at. % Fe, which is ∼21%
+higher than that of the pristine Bi0.5Sb1.5Te3 sample. This work
+indicates that it could be a promising strategy for enhancing
+the TE properties through the manipulation of the coupling
+between electricity, heat, and magnetism.
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsami.0c02408.
+Electrical properties in diﬀerent directions, Pisarenko
+lines, infrared spectroscopy band gaps, backscattered
+electron images, magnetic ﬁeld dependent magnet-
+izations at 2 K, and temperature dependent magnet-
+izations (PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Chenyang Wang −School of Materials Science and Engineering,
+Shanghai University, Shanghai 200444, China;
+Email: cywang@shu.edu.cn
+Enke Liu −Institute for Quantum Science and Engineering,
+Department of Physics, Southern University of Science and
+Technology, Shenzhen 518055, China; Email: ekliu@
+iphy.ac.cn
+Jun Luo −School of Materials Science and Engineering and
+Materials Genome Institute, Shanghai University, Shanghai
+200444, China;
+orcid.org/0000-0002-8235-2338;
+Email: junluo@shu.edu.cn
+Authors
+Zichen Wei −School of Materials Science and Engineering,
+Shanghai University, Shanghai 200444, China
+Jiye Zhang −School of Materials Science and Engineering,
+Shanghai University, Shanghai 200444, China
+Jiong Yang −Materials Genome Institute, Shanghai University,
+Shanghai 200444, China;
+orcid.org/0000-0002-5862-
+5981
+Zhili Li −School of Materials Science and Engineering, Shanghai
+University, Shanghai 200444, China
+Qidong Zhang −School of Materials Science and Engineering,
+Shanghai University, Shanghai 200444, China
+Pengfei Luo −School of Materials Science and Engineering,
+Shanghai University, Shanghai 200444, China
+Wenqing Zhang −State Key Laboratory for Magnetism,
+Institute of Physics Chinese Academy of Sciences, Beijing
+100190, China
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsami.0c02408
+Author Contributions
+J.L. and C.W. conceived the research and designed the
+experiments. Z.W., Z.L., P.L., and J.Y performed the experi-
+ments. Z.W., Q.Z., and J.Z analyzed the data. J.L., W.Z., and
+E.L. discussed the results. The manuscript was written by J.L.
+and Z.W. All authors have given approval to the ﬁnal version of
+the manuscript.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This work was sponsored by the National Key Research and
+Development Program of China (no. 2018YFA0702100 and
+2018YFB0703600) and the National Natural Science Founda-
+tion of China (grant nos. 51632005 and 51772186).
+■REFERENCES
+(1) Majumdar, A. Thermoelectricity in Semiconductor Nanostruc-
+tures. Science 2004, 303, 777−778.
+(2) You, L.; Liu, Y.; Li, X.; Nan, P.; Ge, B.; Jiang, Y.; Luo, P.; Pan, S.;
+Pei, Y.; Zhang, W.; Snyder, G. J.; Yang, J.; Zhang, J.; Luo, J. Boosting
+the Thermoelectric Performance of PbSe through Dynamic Doping
+and Hierarchical Phonon Scattering. Energy Environ. Sci. 2018, 11,
+1848−1858.
+(3) Vera-Marun, I. J.; VandenBerg, J. J.; Dejene, F. K.; Van Wees, B.
+J. Direct Electronic Measurement of Peltier Cooling and Heating in
+Graphene. Nat. Commun. 2016, 7, 11525.
+(4) Snyder, G. J.; Toberer, E. S. Complex Thermoelectric Materials.
+Nat. Mater. 2011, 7, 101−110.
+Figure 12. zT values for (a) Pb-doped, (b) Co-doped, and (c) Fe-
+doped samples.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20661
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 10 ---
+(5) Barati, M.; Esfahani, S.; Utigard, T. A. Energy Recovery from
+High Temperature Slags. Energy 2011, 36, 5440−5449.
+(6) Yang, J.; Xi, L.; Qiu, W.; Wu, L.; Shi, X.; Chen, L.; Yang, J.;
+Zhang, W.; Uher, C.; Singh, D. J. On the Tuning of Electrical and
+Thermal Transport in Thermoelectrics: an Integrated Theory-
+Experiment Perspective. npj Comput. Mater. 2016, 2, 15015.
+(7) Liu, C.-J.; Lai, H.-C.; Liu, Y.-L.; Chen, L.-R. High Thermo-
+electric Figure of Merit in p-type Nanostructured (Bi,Sb)2Te3
+Fabricated via Hydrothermal Synthesis and Evacuated and Encapsu-
+lated Sintering. J. Mater. Chem. 2012, 22, 4825.
+(8) Nguyen, P. K.; Lee, K. H.; Moon, J.; Kim, S. I.; Ahn, K. A.; Chen,
+L. H.; Lee, S. M.; Chen, R. K.; Jin, S.; Berkowitz, A. E. Spark Erosion:
+A High Production Rate Method for Producing Bi0.5Sb1.5Te3
+Nanoparticles with Enhanced Thermoelectric Performance. Nano-
+technology 2012, 23, 415604.
+(9) Wang, Z.; Vemishetti, A.; Ejembi, J. I.; Wei, G.; Zhang, B.;
+Wang, L.; Zhang, Y.; Guo, S.; Luo, J.; Chepko, C.; Dai, Q.; Tang, J.;
+Zhao, G. L. High Thermoelectric Performance of Fullerene Doped
+Bi0.5Sb1.5Te3 Alloys. Mater. Sci. Eng., B 2016, 205, 36−39.
+(10) Suh, D.; Lee, S.; Mun, H.; Park, S. H.; Lee, K. H.; Kim, S. W.;
+Choi, J.-Y.; Baik, S. Enhanced Thermoelectric Performance of
+Bi0.5Sb1.5Te3 Expanded Graphene Composites by Simultaneous
+Modulation of Electronic and Thermal Carrier Transport. Nano
+Energy 2015, 13, 67−76.
+(11) Zhu, T.; Xu, Z.; He, J.; Shen, J.; Zhu, S.; Hu, L.; Tritt, T. M.;
+Zhao, X. Hot Deformation Induced Bulk Nanostructuring of
+Unidirectionally Grown p-type (Bi,Sb)2Te3 Thermoelectric Materials.
+J. Mater. Chem. A 2013, 1, 11589.
+(12) Wei, Z.; Yang, Y.; Wang, C.; Li, Z.; Zheng, L.; Luo, J. Enhanced
+Room-Temperature Thermoelectric Performance of p-type BiSbTe by
+Reducing Carrier Concentration. RSC Adv. 2019, 9, 2252−2257.
+(13) Lee, K. H.; Kim, H. S.; Kim, S. I.; Lee, E. S.; Lee, S. M.; Rhyee,
+J. S.; Jung, J. Y.; Kim, I. H.; Wang, Y.; Koumoto, K. Enhancement of
+Thermoelectric Figure of Merit for Bi0.5Sb1.5Te3 by Metal Nano-
+particle Decoration. J. Electron. Mater. 2012, 41, 1165−1169.
+(14) Wei, Z.; Wang, C.; You, L.; Zhao, S.; Yang, K.; Chen, H.; Luo,
+J.; Chen, X. Significantly Enhanced Thermoelectric Performance of
+Cu-Doped p-type Bi0.5Sb1.5Te3 by a Hydrothermal Synthesis Method.
+RSC Adv. 2017, 7, 41111−41116.
+(15) Cui, J. L.; Xue, H. F.; Xiu, W. J.; Yang, W.; Xu, X. B.
+Thermoelectric Properties of Cu-doped p-type Pseudo-Binary
+CuxBi0.5Sb1.5-xTe3 (x = 0.05-0.4) Alloys Prepared by Spark Plasma
+Sintering. Scr. Mater. 2006, 55, 371−374.
+(16) Lee, J. K.; Park, S. D.; Kim, B. S.; Oh, M. W.; Cho, S. H.; Min,
+B. K.; Lee, H. W.; Kim, M. H. Control of Thermoelectric Properties
+through the Addition of Ag in the Bi0.5Sb1.5Te3 Alloy. Electron. Mater.
+Lett. 2010, 6, 201−207.
+(17) Seo, S.; Lee, K.; Jeong, Y.; Oh, M. W.; Yoo, B. Method of
+Efficient Ag Doping for Fermi Level Tuning of Thermoelectric
+Bi0.5Sb1.5Te3 Alloys Using a Chemical Displacement Reaction. J.
+Mater. Chem. C. 2015, 119, 18038−18045.
+(18) Cui, J. L.; Xue, H. F.; Xiu, W. J. Microstructures and
+thermoelectric properties of p-type pseudo-binary AgxBi0.5Sb1.5−xTe3
+(x=0.05−0.4) alloys prepared by cold pressing. Mater. Lett. 2006, 60,
+3669−3672.
+(19) Hao, F.; Qiu, P.; Tang, Y.; Bai, S.; Xing, T.; Chu, H. S.; Zhang,
+Q.; Lu, P.; Zhang, T.; Ren, D.; Chen, J.; Shi, X.; Chen, L. High
+Efficiency Bi2Te3-based Materials and Devices for Thermoelectric
+Power Generation between 100 and 300 C. Energy Environ. Sci. 2016,
+9, 3120−3127.
+(20) Kim, K.; Kim, G.; Lee, H.; Lee, K. H.; Lee, W. Band
+engineering and tuning thermoelectric transport properties of p-type
+Bi0.52Sb1.48Te3 by Pb doping for low-temperature power generation.
+Scr. Mater. 2018, 145, 41−44.
+(21) Heremans, J. P.; Cava, R. J.; Samarth, N. Tetradymites as
+Thermoelectrics and Topological Insulators. Nat. Rev. Mater. 2017, 2,
+17049.
+(22) Hasan, M. Z.; Kane, C. L. Colloquium: Topological Insulators.
+Rev. Mod. Phys. 2010, 82, 3045.
+(23) Andrew, W. L.; Xu, S.-Y.; Xia, Y.; Hor, Y. S.; Qian, D.; Alexei,
+V.; Fedorov, A. V.; Lin, H.; Bansil, A.; Cava, R. J.; Hasan, M. Z.
+Observation of Topological order in a Superconducting Doped
+Topological Insulator. Nat. Phys. 2010, 6, 855−859.
+(24) Jo, N. H.; Lee, K. J.; Kim, C. M.; Okamoto, K.; Kimura, A.;
+Miyamoto, K.; Okuda, T.; Kim, Y. K.; Lee, Z.; Onimaru, T.;
+Takabatake, T.; Jung, M. H. Tuning of magnetic and transport
+properties in Bi2Te3 by divalent Fe doping. Phys. Rev. B 2013, 87,
+201105.
+(25) Kul’bachinskii, V. A.; Kaminskii, A. Y.; Kindo, K.; Narumi, Y.;
+Suga, K.; Lostak, P.; Svanda, P. Low Temperature Ferromagnetism in
+a New Diluted Magnetic Semiconductor Bi2‑xFexTe3. JETP Lett. 2001,
+73, 352−356.
+(26) Burke, J. Solubility Parameters: Theory and Application. AIC
+Book and Paper Group Annual. 1984, 3, 13−58.
+(27) Mun, H.; Lee, K. H.; Kim, S. J.; Kim, J.-Y.; Lee, J. H.; Lim, J.-
+H.; Park, H. J.; Roh, J. W.; Kim, S. W. Fe-Doping Effect on
+Thermoelectric Properties of p-Type Bi0.48Sb1.52Te3. Materials 2015,
+8, 959−965.
+(28) Sales, B. C.; Delaire, O.; McGuire, M. A.; May, A. F.
+Thermoelectric Properties of Co, Ir, and Os-Doped FeSi Alloys:
+Evidence for Strong Electron-Phonon Coupling. Phys. Rev. B 2011,
+83, 125209.
+(29) Ashoush, M. A.; El-Okr, M. M.; El Fattah, Z. M. A. Preparation
+of Cobalt Doped Bi2Se3 Nano-topological Insulators. J. Mater. Sci.:
+Mater. Electron. 2016, 28, 3659−3663.
+(30) Podili, S.; Geetha, D.; Ramesh, P. S. One-Pot Synthesis of
+CTAB Stabilized Mesoporous Cobalt Doped CuS Nano Flower with
+Enhanced Pseudocapacitive Behavior. J. Mater. Sci.: Mater. Electron.
+2017, 28, 15387−15397.
+(31) Luo, Y.; Yang, J.; Jiang, Q.; Li, W.; Zhang, D.; Zhou, Z.; Cheng,
+Y.; Ren, Y.; He, X. Investigation on the Microstructure and
+Thermoelectric Performance of Magnetic Ions Doped Bi0.5Sb1.5Te3
+Solidified under a Magnetostatic Field. Acta Mater. 2017, 127, 185−
+191.
+(32) Li, Y.-Y.; Wang, G.; Zhu, X.-G.; Liu, M.-H.; Ye, C.; Chen, X.;
+Wang, Y.-Y.; He, K.; Wang, L.-L.; Ma, X.-C.; Zhang, H.-J.; Dai, X.;
+Fang, Z.; Xie, X.-C.; Liu, Y.; Qi, X.-L.; Jia, J.-F.; Zhang, S.-C.; Xue, Q.-
+K. Intrinsic Topological Insulator Bi2Te3 Thin Films on Si and Their
+Thickness Limit. Adv. Mater. 2010, 22, 4002−4007.
+(33) Zhang, Y.; Xu, G.; Mi, J.; Han, F.; Wang, Z.; Ge, C.
+Hydrothermal Synthesis and Thermoelectric Properties of Nano-
+structured Bi0.5Sb1.5Te3 Compounds. Mater. Res. Bull. 2011, 46, 760−
+764.
+(34) Zhu, L.; Wang, H.; Wang, Y.; Lv, J.; Ma, Y.; Cui, Q.; Ma, Y.;
+Zou, G. Substitutional Alloy of Bi and Te at High Pressure. Phys. Rev.
+Lett. 2011, 106, 145501.
+(35) Ren, W.; Cheng, C.; Xu, Y.; Ren, Z.; Zhong, Y. Surfactant-
+assisted solvothermal synthesis of single-crystalline ternary Bi−Sb−Te
+hexagonal nanoplates. J. Alloys Compd. 2010, 501, 120−123.
+(36) Adachi, T.; Shiota, K.; Kato, M.; Noji, T.; Koike, Y. Electrical
+and Magnetic Anomalies in the Spin-Ladder Cuprate Sr14‑xAxCu24O41
+(A = Ca, Y, La): Possibility of Hole Pairing in the Ladder. Solid State
+Commun. 1997, 105, 639−642.
+(37) Li, C.; Li, W.; Shi, P.; Ni, H.; Yue, Z.; Yong, L.; Wei, W.; Rui,
+X.; Jing, S. Structure and Electrix Transport Properties of the Spin
+Ladder Compound Sr14(Cu0.97M0.03)24O41 (M = Zi, Ni, Co). Aata
+Physica Sinica. 2010, 59, 1155−1162.
+(38) Jiang, L.-N.; Zhang, Y.; Dong, S.-L. Effect of Bipolarons on Spin
+Polarized Transport in Magnetic Permeated Sublayer of Organic Spin
+Device. Aata Physica Sinica. 2015, 64, 147104.
+(39) Ko, D.-K.; Kang, Y.; Murray, C. B. Enhanced Thermopower via
+Carrier Energy Filtering in Solution-Processable Pt-Sb2Te3 Nano-
+composites. Nano Lett. 2011, 11, 2841−2844.
+(40) Haneman, D. Photoelectric Emission and Work Functions of
+InSb, GaAs, Bi2Te3 and Germanium. J. Phys. Chem. Solids 1959, 11,
+205−214.
+(41) Wang, X.-Y.; Wang, H.-J.; Xiang, B.; Fu, L.-W.; Zhu, H.; Chai,
+D.; Zhu, B.; Yu, Y.; Gao, N.; Huang, Z.-Y.; Zhu, F.-Q. The
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20662
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 11 ---
+Thermoelectric Performance of Sb2Te3-based Alloy is Improved by
+Introducing PN Junctions. ACS Appl Mater Inter. 2018, 10, 23277−
+23284.
+(42) Zhao, W.; Liu, Z.; Sun, Z.; Zhang, Q.; Wei, P.; Mu, X.; Zhou,
+H.; Li, C.; Ma, S.; He, D.; Ji, P.; Zhu, W.; Nie, X.; Su, X.; Tang, X.;
+Shen, B.; Dong, X.; Yang, J.; Liu, Y.; Shi, J. Superparamagnetic
+Enhancement of Thermoelectric Performance. Nature 2017, 549,
+247−251.
+(43) Xiao, G.; Zhu, C.; Ma, Y.; Liu, B.; Zou, G.; Zou, B. Unexpected
+Room-temperature Ferromagnetism in Nanostructured Bi2Te3.
+Angew. Chem., Int. Ed. 2014, 53, 729−733.
+(44) Dietl, T. A Ten-year Perspective on Dilute Magnetic
+Semiconductors and Oxides. Nat. Mater. 2010, 9, 965−974.
+(45) Coey, J. M. D. Magnetism in d0 oxides. Nat. Mater. 2019, 18,
+652−656.
+(46) Zhou, S.; Chen, X. Defect-induced Magnetism in SiC. J. Phys.
+D: Appl. Phys. 2019, 52, 393001.
+(47) Chen, J.; Rulis, P.; Ouyang, L.; Satpathy, S.; Ching, W. Y.
+Vacancy-enhanced ferromagnetism in Fe-doped rutile Ti O2. Phys.
+Rev. B 2006, 74, 235207.
+(48) Sato, K.; Katayama-Yoshida, H. Stabilization of Ferromagnetic
+States by Electron Doping in Fe-, Co- or Ni-Doped ZnO. Jpn. J. Appl.
+Phys. 2001, 40, L334−L336.
+(49) Zhao, L. D.; Wu, H. J.; Hao, S. Q.; Wu, C. I.; Zhou, X. Y.;
+Biswas, K.; He, J. Q.; Hogan, T. P.; Uher, C.; Wolverton, C.; Dravid,
+V. P.; Kanatzidis, M. G. All-scale Hierarchical Thermoelectrics: MgTe
+in PbTe Facilitates Valence Band Convergence and Suppresses
+Bipolar Thermal Transport for High Performance. Energy Environ. Sci.
+2013, 6, 3346−3355.
+(50) Hong, M.; Chen, Z. G.; Yang, L.; Zou, J. BixSb2‑xTe3
+Nanoplates with Enhanced Thermoelectric Performance Due to
+Sufficiently Decoupled Electronic Transport Properties and Strong
+Wide-frequency Phonon Scatterings. Nano Energy 2016, 20, 144−155.
+ACS Applied Materials & Interfaces
+www.acsami.org
+Research Article
+https://dx.doi.org/10.1021/acsami.0c02408
+ACS Appl. Mater. Interfaces 2020, 12, 20653−20663
+20663
+Downloaded from pubs.​acs.​org/​aamick/​article-pdf/​12/​18/​20653/​13935495/​am0c02408.​pdf?download=true by BEIHANG UNIV user on 21 December 2026

@@ -1,0 +1,166 @@
+=== PID 250 | 2022 | Yifeng Tong | 10.1021/acsami.2c17532 | BST_2022_10.1021_acsami.2c17532.pdf (7 pp) ===
+--- [Page 1] ---
+mediocre ZT value of ∼1.0 limits the thermoelectric (TE) device’s conversion efficiency and determines its application. In this work,
+Cu8GeSe6 effectively boosts the carrier concentration and thus limits the bipolar thermal conductivity as the temperature is elevated.
+With the Cu8GeSe6 content of 0.08 wt %, the hole concentration reaches 5.0 × 1019 cm−3 and the corresponding carrier mobility is
+over 160 cm2 V−1 s−1, resulting in an optimized power factor of over 42 μW cm−1 K−2 at 300 K. Moreover, the Cu8GeSe6 composite
+the thermal conductivity consisting of a lattice contribution and a bipolar contribution to 0.51 W m−1 K−1 at 350 K. As a
+consequence, the peak ZT of the Bi0.5Sb1.5Te3-0.08 wt % Cu8GeSe6 composite reaches 1.30 at 375 K and the average ZT between
+KEYWORDS: thermoelectric, bismuth telluride, Cu8GeSe6, bipolar effect, thermoelectric module
+ηmax has a relationship with ZT
+ZT
+ZT
+sides in TE module, respectively, and ZT is the dimensionless
+Seebeck coefficient S, electrical conductivity σ, and thermal
+conductivity κ, while T is the operating temperature in kelvin.2
+appropriate electronic coefficients, matching low thermal
+conductivity (mainly consisting of carrier contribution κe,
+lattice contribution κl, and bipolar contribution κbip).3−5 AsS, σ,
+and κe are intrinsically coupled by carrier concentration in
+--- [Page 2] ---
+improve the ZT value and TE conversion efficiency by
+reducing κl.6,7
+room temperature because of the cutting-edge ZT value of
+poor mechanical properties and mediocre ZT values of zone-
+melted (ZM) materials severely limit the manufacture of TE
+hot pressing,12−14 spark plasma sintering,15−17 hot deforma-
+anisotropy, resulting in suppressed thermal conductivities and
+improved ZT values.7,15,21−23 Moreover, during the sintering
+effective scheme to manipulate the carrier and thermal
+an intrinsically low κl at room temperature.30,37−39 Inspired by
+pressing method and symmetrically investigated the thermo-
+and distribute evenly to enter the sites of Bi3+/Sb3+, the carrier
+optimization of power factor (S2σ) from room temperature
+centers, playing an important part in suppressing κl. As a
+consequence of these combined effects, the peak ZT value of
+pressure. The as-prepared tubes were heated to 1023 K, maintained
+After heating, rocking, and air-quenching,38 the Cu8GeSe6 ingot was
+broken into powders. Then, the obtained Bi0.5Sb1.5Te3 ingots were
+graphite die of Φ12.7 mm and then hot-pressed under 700 K and 60
+MPa for 5 min.43
+and σ) were engaged in ZEM-3 (ULVAC), while D is the thermal
+Determined by κ = Cp × ρ × D, the thermal conductivity κ was
+calculated accurately, where Cp is the specific heat calculated
+according to the Dulong−Petit law and ρ is the density measured
+by the Archimedes method shown in Table 1. Both the electronic and
+thermal transport coefficients were measured perpendicular to the
+pressing direction.
+displayed in Figure 1. The diffraction results are indexed to the
+Figure 2 exhibits the TEM images for the Bi0.5Sb1.5Te3-0.08
+Table 1. Measured Densities of the Bi0.5Sb1.5Te3-x wt %
+Figure 1. Powder XRD patterns of Bi0.5Sb1.5Te3-x wt % Cu8GeSe6
+--- [Page 3] ---
+wt % Cu8GeSe6 sample. Figure 2b presents the corresponding
+Figure 2a. The elemental mapping reveals that Bi, Te, Cu, Ge,
+of carrier concentration.
+Figure 2c clearly shows the dense dislocations, which may
+Figure 2d displays the high-magnification TEM image
+boundaries may be seen in Figure 2d. The existence of
+frequencies and suppress the lattice thermal conductivity.
+Figure 2e exhibits the selected area electron diffraction image
+along [010] for area 1 in Figure 2d, which is indexed as the
+fast Fourier transformation (IFFT) for area 1 in Figure 2d
+shows the existence of dislocations plotted as “⊥” in Figure 2f.
+well presented in Figure 2g. These emerged phonon-scattering
+thermal conductivity and carrier mobility.
+Figure 3 displays the various electronic coefficients for the
+going up. In Figure 3a, with increasing temperature, the
+electrical conductivity σ decreases monotonically, behaving as
+upward tendency. For example, the electrical conductivity σ of
+Bi0.5Sb1.5Te3-0.08 wt % Cu8GeSe6 at 300 K is 1627 S cm−1,
+which is obviously higher than 520 S cm−1 of the Bi0.5Sb1.5Te3
+Bi0.5Sb1.5Te3, the Hall coefficient (RH) was obtained. The
+Figure 2. (a) TEM microstructure of Bi0.5Sb1.5Te3-0.08 wt % Cu8GeSe6 demonstrating grain boundaries; (b) corresponding EDS elemental
+Figure 3. Temperature-dependent electronic coefficients of
+direction in the ingot, (c) S, and (d) PF (S2σ). (b) nH and μH at 300
+--- [Page 4] ---
+carrier concentration nH and mobility μH are obtained from the
+the behaviors of carrier in the sample. As the Cu8GeSe6
+increases from 1.7 × 1019 cm−3 to 7.5 × 1019 cm−3. However,
+the carrier mobility first increases with the increasing
+carrier mobility was also found in previous reports. Due to the
+dopant to increase the carrier concentration in (Bi, Sb)2Te3
+but also improves the carrier mobility due to the dynamic
+Consequently, the simultaneously optimized carrier concen-
+tration and mobility are obtained in the x = 0.04 sample. With
+roughly decreased carrier mobility may be owing to the
+of nH is higher than the decreasing rate of carrier mobility μH.
+This explains the fact that σ in Figure 3a roughly increases with
+Figure 3c presents the S of Bi0.5Sb1.5Te3-x wt % Cu8GeSe6
+the maximum value of 263 μV K−1 at 330 K and then rapidly
+reduces to 169 μV K−1 at 500 K owing to the bipolar effect.
+With the increasing content of Cu8GeSe6, the bipolar effect
+was suppressed to some extent, and the peak value of S
+Seebeck coefficient S of the x = 0.08 composite reaches the
+maximum value of 210 μV K−1 at 425 K and remains 198 μV
+that the suppressed bipolar effect is mainly caused by the
+Figure 3d plots the power factor S2σ as a function of
+matrix sample. For example, the S2σ of 42 μW cm−1 K−2 in the
+x = 0.08 composite is about 27% higher than 33 μW cm−1 K−2
+in pristine Bi0.5Sb1.5Te3. What is more, with the increasing
+slowly and slowly, which does benefit to improve the ZT value
+The thermal transport coefficients of the Bi0.5Sb1.5Te3-x wt %
+Cu8GeSe6 samples are generalized in Figure 4a−c, and the
+measured densities are summarized in Table 1. As shown, the
+total thermal conductivity presents a downward trend,
+the increasing Cu8GeSe6 content, which can partly suppress
+the bipolar effect. In Figure 4b, the κe is evaluated by
+Wiedemann−Franz’s law κe = L × σ × T,47 where L is the
+Lorenz number determined by L = 1.5 + exp(−|S|/116) × 10−8
+the κe values of composites are much higher than that of the
+The calculated summation of κl and κbip in Figure 4c is
+determined by subtracting κe from κ. As the temperature goes
+up, the sum of κl and κbip increases rapidly due to the intrinsic
+excitation. The sum of κl and κbip of Bi0.5Sb1.5Te3 is 0.73 W m−1
+reported as 0.31 W m−1 K−1. It may be seen in Figure 4c that
+the total value of κl and κbip of these Bi0.5Sb1.5Te3-Cu8GeSe6
+κl plus κbip value of the x = 0.08 sample reaches 0.51 W m−1
+K−1 at 350 K and is 42% lower than that of the pristine
+Bi0.5Sb1.5Te3 at the same temperature. Besides, the suppressed
+bipolar effect, the emerged phonon-scattering centers,
+ute to the reduction of κl.
+Figure 4d exhibits the ZT values vs temperature for the
+of temperature, the ZT value increases first to reach a
+addition of Cu8GeSe6 effectively suppresses the bipolar effect,
+and then the peak ZT values move to a higher region in the
+figure. Especially, the ZTmax of the x = 0.08 composite is 1.30 at
+375 K, 30% higher than that of the matrix. Moreover, the ZT
+of the pristine sample, which remains at a high level.
+material and commercial Bi2Te2.5Se0.5 ZM material as the n-
+Figure 5). The performance of commercial Bi2Te2.5Se0.5 ZM
+Figure 5, the thermoelectric module comprised of this sample
+Figure 4. Temperature-dependent (a) κ and the measured direction
+in the ingot, (b) κe, (c) κl and κbip, and (d) ZT values and the
+measured direction in the ingot of the Bi0.5Sb1.5Te3-x wt % Cu8GeSe6
+--- [Page 5] ---
+increases the carrier concentration, σ is optimized obviously,
+and the bipolar effect is suppressed effectively with the
+Cu8GeSe6 addition, accounting for an improved power factor
+of 42 μW cm−1 K−2 in the x = 0.08 composite. In terms of
+thermal transport, the Cu8GeSe6 addition induced various
+and boundaries, resulting in a low combined lattice thermal
+conductivity and bipolar conductivity of 0.51 W m−1 K−1 at
+350 K. As a consequence, the peak ZT of the x = 0.08
+composite reaches 1.30 at 375 K and the average ZT between
+Thermoelectric Materials: Research Advances and New Challenges.
+Figure 5. TE conversion efficiency of the prepared module based on
+reported results previously shown for comparison.33,49−52
+--- [Page 6] ---
+ability of the Debye Model to Out-of-Plane Lattice Thermal
+Conductivity in Misfit-Layered Chalcogenides. ACS Appl. Mater.
+Cyclic Spark Plasma Sintering with Liquid Phase. Adv. Funct. Mater.
+Dravid, V. P.; Uher, C.; Kanatzidis, M. G.; Tang, X. Thermal
+Conductivity in Bi0.5Sb1.5Te3+x and the Role of Dense Dislocation
+(23) Seebeck, T. J.Magnetische Polarisation der Metalle und Erze
+of BiSbTe-AgBiSe2 Alloys by Suppressing Bipolar Excitation. ACS
+L. L.; Song, C. J.; Wang, L. Ultralow Thermal Conductivity and High
+Ma, H. Suppressing Adverse Intrinsic Conduction of Bi2Te3
+(x = 0.05−0.4) Alloys Prepared by Cold Pressing. Mater. Lett. 2006,
+ZT Enhancement. J. Mater. Chem. 2011, 21, 11365−11370.
+--- [Page 7] ---
+(45) Carlson, R. O. Anisotropic Diffusion of Copper into Bismuth
+(46) Goldsmid, H. J.; Sharp, J. W. Estimation of the Thermal Band
+Gap of a Semiconductor from Seebeck Measurements. J. Electron.
+Characterization of Lorenz Number with Seebeck Coefficient
+Expand Band Gap and Suppress Bipolar Excitation to Optimize
+Han, Z. R.; Li, J. F. High ZT in P-Type Thermoelectric (Bi,Sb)2Te3

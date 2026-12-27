@@ -1,0 +1,827 @@
+=== P129 | DOI: 10.1021/acsaem.5c03890 | BST_2026_10.1021_acsaem.5c03890.pdf | 8 pages ===
+
+--- PAGE 1 ---
+Enhancing Thermoelectric Properties of Bi0.4Sb1.6Te3 by Embedding
+SiO2 Nanoparticles
+Jungmin Park,⊥Sung Wook Ye,⊥Jong Ryeol Kim, Dong Hyun Lee, Sehoon Seo, Hyesun Yoo,
+Jeongmin Kim, Dong Choon Hyun,* and Jong Wook Roh*
+Cite This: ACS Appl. Energy Mater. 2026, 9, 2288−2295
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: Thermoelectric performance in Bi2Te3-materials can be significantly improved by embedding SiO2 nanoparticles. In
+this study, SiO2 nanoparticles (∼80 nm) are synthesized and incorporated into p-type Bi0.4Sb1.6Te3 in small amounts (0.01 to 0.06
+vol %) using spark plasma sintering. The embedded SiO2 nanoparticles are confirmed to be well-dispersed within the Bi0.4Sb1.6Te3
+matrix, which effectively enhances the thermoelectric performance by increasing the power factor and reducing thermal conductivity.
+Notably, the optimal enhancement was observed at 0.01 vol % SiO2 nanoparticles. At this sample, the carrier filtering effect was
+effective, and lattice thermal conductivity decreased by 43% compared to pristine Bi0.4Sb1.6Te3. Consequently, the figure of merit
+(zT) reached 1.15, a 47% improvement over the pristine sample at room temperature, with a maximum zT of 1.28 at 363 K. These
+findings highlight that achieving a well-dispersed distribution of SiO2 nanoparticles in Bi0.4Sb1.6Te3 is essential for optimizing both
+electrical and thermal transport properties, thereby significantly enhancing the overall thermoelectric performance.
+KEYWORDS: thermoelectric materials, Bi0.4Sb1.6Te3, SiO2 nanoparticle, thermal conductivity, carrier filtering effect
+1. INTRODUCTION
+Thermoelectric materials, which can directly convert thermal
+energy into electrical energy and vice versa, play a crucial role
+in addressing global energy challenges by enabling the
+conversion of waste heat into usable power.1−3 The perform-
+ance of thermoelectric materials is defined by the dimension-
+less figure of merit zT, expressed as zT = S2σT/ktot, where S, σ,
+T, and ktot represent the Seebeck coefficient, electrical
+conductivity, absolute temperature, and total thermal con-
+ductivity, respectively.4 Achieving a high zT requires max-
+imizing the power factor (PF = S2σ) and minimizing thermal
+conductivity. However, optimizing both properties is difficult
+because these parameters are inherently interdependent.5,6
+Bi2Te3-based materials are among the most extensively
+studied thermoelectric materials due to their favorable
+thermoelectric properties near room temperature. However,
+the zT value of commercial Bi2Te3-materials typically remains
+below 1.0, which limits their wider commercial application.7
+To overcome this limitation, extensive research has aimed to
+enhance the thermoelectric performance by controlling the
+behavior of charge carriers and phonons. Various strategies,
+including nanostructuring,8−10 band engineering,11−13 defect
+engineering,14−17 and charge carrier scattering,18,19 have been
+widely employed to improve zT values. Among these
+approaches, the introduction of secondary-phase nanoparticles
+(NPs) like Y2O3,20 Fe3O4,21 and Sb2O3
+22 have shown
+promising results. For instance, Kim et al. demonstrated that
+incorporating 3 wt % TeO2 NPs into Bi0.5Sb1.5Te3 significantly
+improved zT, primarily by reducing thermal conductivity
+through charge carrier scattering and phonon scattering at
+interfacial boundaries created via in situ Sb2O3 NPs.23 In
+addition, various insulating NPs have been introduced to
+Received:
+December 8, 2025
+Revised:
+February 6, 2026
+Accepted:
+February 6, 2026
+Published: February 10, 2026
+Article
+www.acsaem.org
+© 2026 American Chemical Society
+2288
+https://doi.org/10.1021/acsaem.5c03890
+ACS Appl. Energy Mater. 2026, 9, 2288−2295
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​9/​4/​2288/​63219694/​ae5c03890.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 2 ---
+improve the thermoelectric performance by significantly
+reducing thermal conductivity. SiO2 NPs, in particular, offer
+insulating properties and very low thermal conductivity,
+creating interfaces within the Bi0.4Sb1.6Te3 (BST) matrix that
+significantly alter the thermal transport properties. A previous
+study showed that embedding 0.55 vol % SiO2 NPs into BST
+increased the thermoelectric performance by 27% compared to
+pristine BST.24 However, while the optimal performance was
+observed at 0.55 vol %, the impact of embedding smaller
+amounts of SiO2 NPs was not investigated. It remains plausible
+that using SiO2 NPs below 0.55 vol % could further enhance
+thermoelectric performance by fine-tuning the balance
+between charge-carrier and phonon scattering.
+To explore the potential of SiO2 NPs embedding with
+respect to enhancing the thermoelectric performance, we
+synthesized SiO2 NPs (≈80 nm) and incorporated them into
+BST composites with small amounts, ranging from 0.01 to 0.06
+vol %, using high-energy ball milling and spark plasma
+sintering. By embedding small amounts of SiO2 NPs in BST,
+the well-dispersed SiO2 NPs within the BST matrix were found
+to introduce interfaces that occur a carrier filtering effect,
+which enhances the Seebeck coefficient effectively. Notably,
+when 0.01 vol % SiO2 NPs were added, the nanosized SiO2
+NPs strengthened the carrier filtering effect, which improved
+electrical conductivity. Furthermore, the low thermal con-
+ductivity of SiO2 allows the embedded NPs to effectively
+scatter phonons within the BST matrix, leading to a significant
+reduction in lattice thermal conductivity. As a result, the
+composite achieves a maximum zT value of 1.15 at room
+temperature, which represents a 47% improvement over
+pristine BST. These findings indicate that carefully adjusting
+the SiO2 NP content is a viable method for enhancing the
+thermoelectric properties of Bi2Te3-based materials and offers
+a promising route toward more efficient thermoelectric devices.
+2. EXPERIMENTAL SECTION
+Mesoporous SiO2 nanoparticles were synthesized by first adding
+triethanolamine to deionized water, followed by hexadecyltrimethy-
+lammonium bromide (CTAB) and sodium trifluoroacetate. The
+mixture was stirred at 353 K for 1 h. Tetraethyl orthosilicate (TEOS)
+was then added to form the SiO2 precursor, and the solution was
+stirred for 24 h. The resulting powder was collected by centrifugation
+and then stirred overnight in an HCl/ethanol solution. Afterward, the
+dispersed particles were washed and freeze-dried, producing
+mesoporous silica NPs approximately 80 nm in size, as illustrated in
+Figure 1. These synthesized SiO2 NPs exhibit a uniform mesoporous
+nanosphere structure, as confirmed by the TEM image in Figure 1.
+High purity Bismuth (Bi), Antimony (Sb), and Tellurium (Te)
+shots, with a purity of 99.999% (Alfa Aesar), were used as starting
+materials. These materials were weighed in the stoichiometric ratio of
+Bi0.4Sb1.6Te3 and loaded into a quartz tube, which was then sealed
+under a vacuum of approximately 10−4 Torr. The sealed quartz tube
+was heated at 1273 K for 10 h and then cooled to room temperature.
+The obtained ingot was then pulverized via hand grinding using an
+agate mortar and subsequently sieved to obtain BST powder. To
+prepare the BST matrix embedded with SiO2 NPs (BST/x SiO2),
+SiO2 NPs with different contents (x = 0, 0.01, 0.02, 0.04, 0.06 vol %)
+were mixed with the BST powder. The mixing was performed using a
+high-energy ball mill (8000 M Mixer/Mill, SPEX) for 5 min in an
+argon atmosphere. The mixed powders were then consolidated
+through spark plasma sintering (SPS) at 723 K for 10 min under an
+axial pressure of 45 MPa in a 10.4 mm diameter graphite mold in a
+vacuum. This process produced the final BST matrix embedded with
+various concentrations of SiO2 NPs.
+To confirm the crystal structure of the fabricated samples, X-ray
+diffraction (XRD, Panalytical) analysis was performed using Cu Kα
+radiation. The microstructures of the samples were examined using
+field emission scanning electron microscopy (FE-SEM, HITACHI).
+Energy dispersive X-ray spectroscopy (EDS) was performed to
+investigate the elemental compositions of the samples, which was
+carried out in the FE-SEM. Field-emission transmission electron
+microscopy (FE-TEM, FEI Company) was used to confirm the size of
+the synthesized SiO2 NPs. The electrical conductivity and Seebeck
+coefficient of the samples were measured using a ZEM-3 (Ulvac) and
+a temperature range of 300 to 480 K under a helium atmosphere to
+prevent oxidation of the samples. The Hall coefficient was measured
+using a Hall measurement system (NanoMagnetics Instruments
+ezHEMs) and the van der Pauw method. The thermal conductivity
+was calculated using the equation k = ρ·Cp·λ, where ρ, Cp, and λ
+denote the density, the specific heat, and the thermal diffusion
+coefficient, respectively. The density of the sample was measured
+using the Archimedes method. The specific heat is commonly
+reported to be constant with a value of 0.192 J/g·K. The thermal
+diffusion coefficient was measured using LFA (LFA-457, NETZSCH)
+for the temperature range of 300 to 480 K.
+3. RESULTS AND DISCUSSION
+Figure 2 shows the XRD patterns of bulk samples of BST/x
+SiO2 (x = 0.00, 0.01, 0.02, 0.04, and 0.06 vol %). The main
+diffraction peaks of all samples are well-indexed to the standard
+JCPDS card of Bi0.4Sb1.6Te3 (#01-072-1836) and confirm that
+Figure 1. Schematic illustrating the synthesis methods of SiO2 NPs and a TEM image of the synthesized SiO2 NPs.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c03890
+ACS Appl. Energy Mater. 2026, 9, 2288−2295
+2289
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​9/​4/​2288/​63219694/​ae5c03890.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 3 ---
+the samples are well-crystallized in the BST phase. For the
+SiO2 phase, the related peak was not detected in the diffraction
+patterns because the embedded SiO2 NPs featured an
+amorphous structure −see Figure S1.
+Moreover, to further investigate the morphology of SiO2
+NPs in the BST matrix after the SPS process, SEM
+measurement was conducted with the fractured surfaces of
+the BST sample embedded with SiO2 NPs. Figure 3a−d
+represents SEM images of BST samples with 0.01, 0.02, 0.04,
+and 0.06 vol % SiO2 NPs, respectively. The SEM image of the
+BST/0.01 vol % SiO2 sample shows that nanoscale SiO2
+particles with sizes predominantly in the range of ∼80−100
+nm is uniformly dispersed within the BST matrix without
+noticeable agglomeration, as further supported by elemental
+mapping analysis (Figures S2 and S3). As the amount of SiO2
+NPs increases, the size of the SiO2 NPs within the BST matrix
+also increases, which indicates that aggregation begins to
+appear when the SiO2 content exceeds 0.02 vol %. Occasion-
+ally, hexagonally shaped particles with diameters exceeding 500
+nm are observed in samples from x = 0.04 vol % and above, as
+marked by a green arrow and box in Figure 3c,d. To identify
+the hexagonally shaped particles, EDS mapping was performed,
+as shown in Figure 3e−h, which revealed that the particle
+mainly consists of Sb and O elements. According to the EDS
+spectrum and the accompanying table for the atom % of
+elements, detailed in Figure S4, the Sb−O compound was
+confirmed as an Sb2O3 phase. The formation of the Sb2O3
+phase is further supported by the process-dependent XRD
+results (Figure S5), where weak Sb2O3-related peaks appear
+after SPS, indicating that Sb2O3 is generated during the SPS
+process through a reaction between Sb from the BST and O
+from the SiO2 NPs during the SPS process. Due to the
+formation of these large particles in the BST matrix, the
+scattering effect becomes weakened, which limits the impact
+on thermal conductivity. More detailed information will be
+discussed later.
+To investigate the effect of SiO2 NPs embedded inv the BST
+matrix on the electrical transport properties, the charge-carrier
+concentration (n) and mobility (μ) were measured at room
+temperature via a Hall measurement. As shown in Figure 4a,
+the n value gradually decreases from 2.82 × 1019 cm3 to 1.82 ×
+1019 cm3 as the SiO2 NPs content increases from 0.00 to 0.06
+vol %. This reduction is attributed to the insulating nature of
+the amorphous SiO2 NPs. In addition, the μ value for the
+BST/x SiO2 samples initially increased from 228 to 240 cm2
+V−1 s−1 at 0.01 vol % before it gradually decreased with further
+increases in SiO2 NP.
+Notably, the improvement in the μ value as the SiO2 NP
+content increases from 0.00 to 0.01 vol % is attributed not only
+to the reduction in electron−electron scattering but also to the
+formation of potential barriers at the interfaces between the
+BST matrix and the SiO2 NPs. To verify the formation of such
+potential barriers, the band diagram at the BST/SiO2 interface
+was estimated, and the corresponding result is presented in
+Figure S6. The work function of BST (5.01 eV) was derived
+from ultraviolet photoelectron spectroscopy (UPS) measure-
+ments based on φ = hv + Ecutoff + EFermi, while the work
+function of SiO2 (5.2 eV) was taken from ref.25 Based on these
+values, a potential barrier of approximately 0.19 eV is expected
+to form at the BST/SiO2 interface, which is sufficiently high to
+induce an effective carrier filtering effect.26−28
+To further validate this interpretation quantitatively, the
+effective mass (m*) and Fermi energy (EF) were calculated as a
+function of SiO2 content to support the carrier filtering effect.
+The m* and EF were determined using the following relations,
+and the results are summarized in Table S1.29,30
+* =
+Ä
+Ç
+ÅÅÅÅÅÅÅÅÅÅ
+É
+Ö
+ÑÑÑÑÑÑÑÑÑÑ
+m
+h
+k
+n
+F
+2
+4
+( )
+2
+B
+1/2
+2/3
+where h, kB, n, Fn, and η are the Plank constant, Boltzmann
+constant, carrier concentration, nth-order Fermi integral, and
+the chemical potential, respectively.
+=
++
+E
+r
+k T
+S
+(
+3/2) 3e
+F
+2
+B
+2
+where r, e, S, and T are scattering parameter (here r = −1/2 for
+acoustic phonon scattering), elementary charge, Seebeck
+coefficient, and absolute temperature, respectively. With
+increasing SiO2 content, both the m* and EF exhibit a
+decreasing trend, which is consistent with the selective
+suppression of low-energy carriers, a characteristic feature of
+the carrier filtering effect reported in the literature.31 Taken
+together, these results suggest the occurrence of a carrier
+filtering effect upon embedding of SiO2 at x = 0.01.
+Figure 2. XRD patterns of the BST/x SiO2 (x = 0, 0.01, 0.02, 0.04,
+and 0.06 vol %) samples.
+Figure 3. (a−d) FE-SEM image of the fractured surface of the BST/x
+SiO2 (x = 0.01, 0.02, 0.04, and 0.06 vol %) samples, while the inset of
+(d) shows the EDS spectrum. (e−h) EDS elemental mapping images
+of the green area in (d).
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c03890
+ACS Appl. Energy Mater. 2026, 9, 2288−2295
+2290
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​9/​4/​2288/​63219694/​ae5c03890.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 4 ---
+In contrast, for x ≥0.02, the μ gradually decreases. As
+confirmed by SEM analysis, this behavior is attributed to the
+aggregation of SiO2 NPs. To quantitatively evaluate the
+scattering effect induced by such aggregation, the mean free
+path (λ) of carriers was calculated for each sample using the
+following relations, and the results are indicated in Table
+S1.29,30
+=
+*
+i
+k
+jjj
+y
+{
+zzz
+E m
+e (2
+)
+F
+1/2
+While λ increases for the x = 0.01 sample, it shows a gradual
+decrease for x ≥0.02. This reduction in λ indicates enhanced
+carrier scattering, suggesting that the degradation of μ
+observed in the high-content samples is predominantly
+governed by aggregation-induced scattering of the SiO2
+NPs.32 Also, although the formation of an Sb2O3 secondary
+phase is observed at higher SiO2 contents (x ≥0.04), its
+impact on carrier transport is expected to be limited compared
+to the effect of SiO2 agglomeration, as discussed in Figure S7.
+Figure 4b shows the temperature-dependent σ value for the
+BST/x SiO2 samples. The σ values of all samples decrease with
+increasing temperature, which is typical degenerated-semi-
+conductor behavior of Bi−Te materials. Compared to pristine
+BST, the σ value remains comparable at a SiO2 content of 0.01
+vol %. Specifically, the σ of the BST/0.01 vol % SiO2 samples
+at room temperature is 1034 S/cm, which is very close to that
+of pristine BST (1030 S/cm). This comparable σ can be
+understood as resulting from a balance between the increase in
+μ and the simultaneous decrease in n. With further increasing
+SiO2 content (x ≥0.02), a noticeable reduction in σ is
+observed, consistent with the onset of SiO2 NPs aggregation.
+Figure 4c shows the temperature-dependent S values for the
+BST/x SiO2 (x = 0.00, 0.01, 0.02, 0.04, and 0.06 vol %)
+samples. All samples show positive S values, which suggests
+that holes are the majority carriers. The S values initially
+increase with temperature but begin to decrease at high
+temperatures (above 423 K). This decrease is attributed to the
+intrinsic thermal excitation of minority carriers (i.e., electrons),
+which occurs due to the small bandgap (Eg) of pure BST.
+Moreover, the embedding of SiO2 NPs does not lead to a
+significant change in Eg, as summarized in Table S2. Notably,
+regardless of temperature, the S values of the BST/x SiO2
+samples increase with increasing SiO2 NPs content compared
+to the pristine BST. This enhancement in S is due to the lower
+n of the BST/x SiO2 samples compared to the pristine BST.
+However, it is important to note that the improvement in the
+Seebeck coefficient is more pronounced than what would be
+expected solely from the decrease in carrier concentration
+when comparing the pristine BST. In order to clarify the effect
+of SiO2 NPs addition on the S, we utilized the Single Parabolic
+Band (SPB) model, as shown in the following equation33
+=
+*
++
+i
+k
+jjj
+y
+{
+zzz
+i
+k
+jjj
+y
+{
+zzz
+S
+k T
+h
+m
+n
+r
+8
+3e
+3
+3
+2
+2
+B
+2
+2
+2/3
+Here, kB, e, h, n, m* and r denotes the Boltzmann constant,
+elementary charge, the Planck constant, charge carrier
+concentration, effective mass, and scattering parameter,
+respectively. The m* for pristine BST (m* = 1.21 m0) at
+room temperature was obtained by assuming an acoustic
+phonon scattering mechanism (r = −1/2).34 The inset of
+Figure 4c shows the dependence of S on n for the BST/x SiO2
+samples. It is observed that the m* decreases with increasing
+SiO2 content, indicating that this change does not directly
+contribute to the enhancement of S. Notably, the SiO2-
+containing samples do not follow with the Pisarenko plot
+corresponding to pristine BST. Such deviations from the
+Pisarenko plot are generally associated with energy-dependent
+transport behavior, commonly referred to as a carrier filtering
+effect.20,35,36 Accordingly, the increase in S can be interpreted
+as being related to changes in energy-dependent transport
+Figure 4. (a) SiO2 NPs content dependent carrier concentration and mobility at room temperature. (b−d) Temperature dependence of electrical
+conductivity, Seebeck coefficient, and power factor for BST/x SiO2 samples. The inset of (c) shows the Pisarenko plot of the Seebeck coefficient
+versus carrier concentration of the BST/x SiO2 samples at room temperature.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c03890
+ACS Appl. Energy Mater. 2026, 9, 2288−2295
+2291
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​9/​4/​2288/​63219694/​ae5c03890.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 5 ---
+induced at the BST/SiO2 interfaces. To further examine this
+behavior, the variation of EF with SiO2 content was analyzed. A
+decreasing trend in EF is observed with increasing SiO2 content
+(Table S1). The increase in S associated with the lower EF
+indicates an enhanced asymmetry in the density of states
+around the Fermi level, consistent with the suppressed
+contribution of low-energy carriers.37 Therefore, it can be
+concluded that the carrier-filtering effect is occurring in the
+BST/x SiO2 samples, contributing to the observed increase in
+S.
+Figure 4d shows the temperature dependence of the PF,
+calculated using the equation of PF = σS2, for the BST/x SiO2
+samples. Clearly, the PF values for all samples decrease with
+increasing temperature. At room temperature, the PF of the
+BST/0.01 vol % SiO2 sample shows an improvement slightly
+compared to pristine BST. However, as the content of SiO2
+NPs increases, the PF gradually decreases. This behavior can
+be attributed to simultaneous increases in both σ and S in the
+BST/0.01 vol % SiO2 sample, which results from the carrier-
+filtering effect and leads to an increase in the PF. In contrast,
+for BST/x SiO2 samples with more than 0.02 vol % SiO2 NPs,
+the PF values gradually decrease as the SiO2 NPs content
+increases. This decline is primarily due to the reduction in σ,
+which is associated with the aggregation of SiO2 NPs, as
+previously discussed. As a result, the maximum PF of the BST/
+0.01 vol % SiO2 sample reaches 3.9 W/m·K2 at room
+temperature, which represents an improvement of approx-
+imately 6% over pristine BST.
+Figure 5a shows the temperature dependence of the ktot for
+the BST/x SiO2 (x = 0.00, 0.01, 0.02, 0.04, and 0.06 vol %)
+samples. The ktot values of all BST/x SiO2 samples decrease
+with increasing temperature up to 380 K, after which they
+begin to increase due to the occurrence of the bipolar effect at
+higher temperatures.38 At room temperature, the embedded
+SiO2 NPs lead to significantly reduced ktot. Specifically, as the
+SiO2 NPs content increases from 0.00 to 0.01 vol %, the ktot
+value at room temperature decreases from 1.415 to 1.002 W/
+m·K, which represents a 29% reduction compared to the
+pristine BST. However, with further increases in SiO2 NPs
+content, the ktot values gradually increase.
+In order to understand the reason for these behaviors, the
+ktot is divided into two sections, one for the electronic thermal
+conductivity (kel) and another for the lattice thermal
+conductivity (klat + kbp), which is described by the following
+equation
+=
++
++
+k
+k
+k
+k
+(
+)
+tot
+el
+lat
+bp
+Here, the kel value is calculated using the Wiedemann−Franz
+law (kel = LσT), where the Lorentz number (L) is determined
+using the following simple equation with units 10−8 WΩ/K239
+=
++
+| |
+Ä
+Ç
+ÅÅÅÅÅÅÅÅ
+É
+Ö
+ÑÑÑÑÑÑÑÑ
+L
+S
+1.5
+exp
+116
+Figure 5b shows the temperature dependence of the
+calculated kel for the BST/x SiO2 samples. Furthermore, the
+kel value of the BST/0.01 vol % SiO2 sample increases
+compared to pristine BST but gradually decreases as the SiO2
+NPs content increases further. This behavior is attributed to
+the changes in σ due to the energy-dependent carrier scattering
+by the potential barrier formed at the interface between the
+BST matrix and SiO2 NPs.
+Figure 5c shows the temperature dependence of the klat + kbp
+for the BST/x SiO2 samples. The klat + kbp value significantly
+decreases at x = 0.01 vol % and then gradually increases with
+increasing SiO2 NPs content. The klat + kbp value for the BST/
+0.01 vol % SiO2 sample at room temperature reached 0.5 W/
+m·K, which is 43% lower than that of pristine BST (0.88 W/m·
+K). This reduction in klat + kbp value was due to the strong
+phonon scattering at the interface between the well-dispersed
+Figure 5. Temperature dependence of (a) total thermal conductivity, (b) electronic thermal conductivity, (c) sum of lattice thermal conductivity
+and bipolar thermal conductivity, and (d) zT of the BST/x SiO2 samples.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c03890
+ACS Appl. Energy Mater. 2026, 9, 2288−2295
+2292
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​9/​4/​2288/​63219694/​ae5c03890.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 6 ---
+nanosized SiO2 NPs and the BST matrix. However, as the SiO2
+NPs content exceeds 0.01 vol %, the klat + kbp values gradually
+increase, which appears to result from aggregation between
+SiO2as observed in the SEM images. This trend occurred
+because submicron-sized particles do not scatter phonons as
+effectively as nanosized particles.33,40,41 Thus, the addition of
+0.01 vol % of the SiO2 NPs enables a uniform dispersion of
+amorphous SiO2 NPs within the BST matrixeffectively
+controlling both phonons and carriers, which reduces thermal
+conductivity significantly.
+Figure 5d illustrates the temperature dependence of the zT
+for the BST/x SiO2 (x = 0.00, 0.01, 0.02, 0.04, and 0.06 vol %)
+samples. The results indicate that embedding a small amount
+of SiO2 NPs into the BST matrix significantly enhances the zT.
+In particular, the zT value of the BST/0.01 vol % SiO2 sample
+reaches 1.15 at room temperature, which is approximately 47%
+higher than the zT value of 0.78 for pristine BST. Furthermore,
+the maximum zT of the BST/0.01 vol % SiO2 sample reached
+1.28 at 363 K. To verify the reliability of this enhancement,
+repeated thermoelectric measurements were conducted for the
+BST/0.01 vol % SiO2 sample, showing consistent zT values
+within experimental uncertainty (see Figure S8). This
+improvement is mainly due to the increased PF resulting
+from the carrier filtering effect and the reduction of thermal
+conductivity through effective phonon scattering. Overall,
+these findings suggest that embedding a small amount of SiO2
+NPs in the BST matrix represents an effective approach to
+enhance thermoelectric performance by precisely controlling
+both the electrical and thermal transport properties.
+4. CONCLUSIONS
+In summary, 80 nm-sized SiO2 NPs were synthesized and
+incorporated into BST/x vol % SiO2 samples (x = 0.00, 0.01,
+0.02, 0.04, and 0.06 vol %). At 0.01 vol %, the SiO2 NPs
+resulted in a well-dispersed distribution within the BST matrix;
+however, when the SiO2 content exceeded 0.02 vol %,
+aggregation occurred, which degraded both carrier and phonon
+transport properties. In the BST/0.01 vol % SiO2 sample,
+interfaces formed between the well-dispersed SiO2 NPs and
+the BST matrix, which increases the carrier-filtering effect. As a
+result, both electrical conductivity and the Seebeck coefficient
+increased, which led to a 6% improvement in the power factor
+compared to pristine BST. Furthermore, strong phonon
+scattering at the nanoparticle interfaces reduced the lattice
+thermal conductivity by 43% relative to pristine BST, which
+significantly lowered the total thermal conductivity. Con-
+sequently, the zT value of the BST/0.01 vol % SiO2 sample
+reached 1.15 at room temperatureapproximately 47% higher
+than that of pristine BSTwith a maximum zT of 1.28
+observed at 363 K. These findings demonstrate that
+incorporating a small amount of SiO2 NPs is an effective
+approach to enhance the thermoelectric performance of BST.
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsaem.5c03890.
+XRD patterns of synthesized SiO2 nanoparticles; FE-
+SEM images of the fractured surface of pristine BST; FE-
+SEM images and EDS elemental mappings of the
+fractured surface of BST/0.01 vol % SiO2; SEM−EDS
+spectrum and elemental composition (atom %) table of
+BST/0.06 vol % SiO2; process-dependent XRD patterns
+of BST_0.06 vol % SiO2 at different fabrication stages;
+UPS spectrum of Bi0.4Sb1.6Te3 and schematic energy
+band offset diagram at the BST/SiO2 interface;
+schematic energy band offset diagram at the BST/
+Sb2O3 interface; table summarizing effective mass (m*),
+Fermi energy (EF), Seebeck coefficient (S), and mean
+free path (λ) of BST/x SiO2 samples at room
+temperature; table of band gap (Eg) values estimated
+using the Goldsmid−Sharp relation; reproducibility and
+recyclability test results of thermoelectric transport
+properties (PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Dong Choon Hyun −Department of Polymer Science and
+Engineering, Kyungpook National University, Daegu 41566,
+Republic of Korea;
+orcid.org/0000-0002-5614-2935;
+Email: dong.hyun@knu.ac.kr
+Jong Wook Roh −Department of Hydrogen & Renewable
+Energy, Kyungpook National University, Daegu 41566,
+Republic of Korea; Regional Leading Research Center
+(RLRC) of Smart Energy System, Kyungpook National
+University, Gyeongsangbuk-do 37224, Republic of Korea;
+orcid.org/0000-0002-4730-2183; Email: jw.roh@
+knu.ac.kr
+Authors
+Jungmin Park −Department of Hydrogen & Renewable
+Energy, Kyungpook National University, Daegu 41566,
+Republic of Korea
+Sung Wook Ye −Department of Hydrogen & Renewable
+Energy, Kyungpook National University, Daegu 41566,
+Republic of Korea
+Jong Ryeol Kim −Department of Polymer Science and
+Engineering, Kyungpook National University, Daegu 41566,
+Republic of Korea
+Dong Hyun Lee −Department of Hydrogen & Renewable
+Energy, Kyungpook National University, Daegu 41566,
+Republic of Korea; Division of Nanotechnology, DGIST,
+Daegu 42988, Republic of Korea
+Sehoon Seo −Department of Hydrogen & Renewable Energy,
+Kyungpook National University, Daegu 41566, Republic of
+Korea
+Hyesun Yoo −Regional Leading Research Center (RLRC) of
+Smart Energy System, Kyungpook National University,
+Gyeongsangbuk-do 37224, Republic of Korea;
+orcid.org/
+0000-0001-5225-7367
+Jeongmin Kim −Division of Nanotechnology, DGIST, Daegu
+42988, Republic of Korea
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsaem.5c03890
+Author Contributions
+⊥J.P. and S.W.Y. contributed equally to this work.
+Notes
+The authors declare no competing financial interest.
+■ACKNOWLEDGMENTS
+This study was supported by the Korea Institute of Energy
+Technology Evaluation and Planning (KETEP) and the
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c03890
+ACS Appl. Energy Mater. 2026, 9, 2288−2295
+2293
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​9/​4/​2288/​63219694/​ae5c03890.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 7 ---
+Ministry of Trade, Industry & Energy (MOTIE) of the
+Republic of Korea (No. RS-2022-KP002719). Also, this
+research was supported by the National Foundation of Korea
+(RS-2021-NR060108, RS-2023-00249229).
+■REFERENCES
+(1) Shi, X.; Chen, L.; Uher, C. Recent advances in high-performance
+bulk thermoelectric materials. Int. Mater. Rev. 2016, 61 (6), 379−415.
+(2) Bell, L. E. Cooling, heating, generating power, and recovering
+waste heat with thermoelectric systems. Science 2008, 321 (5895),
+1457−1461.
+(3) Chen, Z.-G.; Shi, X.; Zhao, L.-D.; Zou, J. High-performance
+SnSe thermoelectric materials: Progress and future challenge. Prog.
+Mater. Sci. 2018, 97, 283−346.
+(4) Snyder, G. J.; Toberer, E. S. Complex thermoelectric materials.
+Nat. Mater. 2008, 7 (2), 105−114.
+(5) Xiao, C.; Li, Z.; Li, K.; Huang, P.; Xie, Y. Decoupling interrelated
+parameters for designing high performance thermoelectric materials.
+Acc. Chem. Res. 2014, 47 (4), 1287−1295.
+(6) Shin, W. H.; Roh, J. W.; Ryu, B.; Chang, H. J.; Kim, H. S.; Lee,
+S.; Seo, W. S.; Ahn, K. Enhancing thermoelectric performances of
+bismuth antimony telluride via synergistic combination of multiscale
+structuring and band alignment by FeTe2 incorporation. ACS Appl.
+Mater. Interfaces 2018, 10 (4), 3689−3698.
+(7) Xie, W.; He, J.; Kang, H. J.; Tang, X.; Zhu, S.; Laver, M.; Wang,
+S.; Copley, J. R.; Brown, C. M.; Zhang, Q.; Tritt, T. M. Identifying the
+specific nanostructures responsible for the high thermoelectric
+performance of (Bi, Sb)2Te3 nanocomposites. Nano Lett. 2010, 10
+(9), 3283−3289.
+(8) Poudel, B.; Hao, Q.; Ma, Y.; Lan, Y.; Minnich, A.; Yu, B.; Yan,
+X.; Wang, D.; Muto, A.; Vashaee, D.; et al. High-thermoelectric
+performance of nanostructured bismuth antimony telluride bulk
+alloys. Science 2008, 320 (5876), 634−638.
+(9) Li, D.; Li, J.; Li, J.; Wang, Y.; Zhang, J.; Qin, X.; Cao, Y.; Li, Y.;
+Tang, G. High thermoelectric performance of n-type Bi2Te2.7Se0.3 via
+nanostructure engineering. J. Mater. Chem. A 2018, 6 (20), 9642−
+9649.
+(10) Shen, J.-J.; Zhu, T.-J.; Zhao, X.-B.; Zhang, S.-N.; Yang, S.-H.;
+Yin, Z.-Z. Recrystallization induced in situ nanostructures in bulk
+bismuth antimony tellurides: a simple top down route and improved
+thermoelectric properties. Energy Environ. Sci. 2010, 3 (10), 1519−
+1523.
+(11) Kim, H.-S.; Heinz, N. A.; Gibbs, Z. M.; Tang, Y.; Kang, S. D.;
+Snyder, G. J. High thermoelectric performance in (Bi0.25Sb0.75)2Te3
+due to band convergence and improved by carrier concentration
+control. Mater. Today 2017, 20 (8), 452−459.
+(12) Wang, Y.; Yang, X.; Feng, J.; Ge, Z.-H. Nanostructuring and
+band engineering boosting thermoelectric performance of Bi-Sb-Te
+alloys via CsBr doping. Sci. China Mater. 2023, 66 (10), 3991−4000.
+(13) Lee, K. H.; Kim, S. I.; Mun, H.; Ryu, B.; Choi, S.-M.; Park, H.
+J.; Hwang, S.; Kim, S. W. Enhanced thermoelectric performance of n-
+type Cu0.008Bi2Te2.7Se0.3 by band engineering. J. Mater. Chem. C 2015,
+3 (40), 10604−10609.
+(14) Hu, L.; Zhu, T.; Liu, X.; Zhao, X. Point defect engineering of
+high-performance bismuth-telluride-based thermoelectric materials.
+Adv. Funct. Mater. 2014, 24 (33), 5211−5218.
+(15) Kim, K. T.; Min, T. S.; Kim, S.-D.; Choi, E.-A.; Kim, D. W.;
+Choi, S.-Y. Strain-mediated point defects in thermoelectric p-type
+bismuth telluride polycrystalline. Nano Energy 2019, 55, 486−493.
+(16) Yu, Y.; He, D.-S.; Zhang, S.; Cojocaru-Mirédin, O.; Schwarz,
+T.; Stoffers, A.; Wang, X.-Y.; Zheng, S.; Zhu, B.; Scheu, C.; et al.
+Simultaneous optimization of electrical and thermal transport
+properties of Bi0.5Sb1.5Te3 thermoelectric alloy by twin boundary
+engineering. Nano Energy 2017, 37, 203−213.
+(17) Lee, N.; Ye, S. W.; Park, J.; Seo, S.; Kang, M.; Kim, H.-S.; Kim,
+S.-i.; Cho, J. Y.; Nam, W. H.; Roh, J. W. The Electrical Conduction-
+Type Transition in Se-Free Bi2Te3 Thermoelectric Materials by
+Decoration of Ni Nanoparticles. ACS Appl. Energy Mater. 2024, 7
+(19), 8807−8813.
+(18) Narducci, D.; Selezneva, E.; Cerofolini, G.; Frabboni, S.;
+Ottaviani, G. Impact of energy filtering and carrier localization on the
+thermoelectric properties of granular semiconductors. J. Solid State
+Chem. 2012, 193, 19−25.
+(19) Kim, E. B.; Dharmaiah, P.; Shin, D.; Lee, K.-H.; Hong, S.-J.
+Enhanced thermoelectric performance through carrier scattering at
+spherical nanoparticles in Bi0.5Sb1.5Te3/Ta2O5 composites. J. Alloys
+Compd. 2017, 703, 614−623.
+(20) Hu, Q.; Qiu, W.; Chen, L.; Chen, J.; Yang, L.; Tang, J. Realize
+high thermoelectric properties in n-type Bi2Te2.7Se0.3/Y2O3 nano-
+composites by constructing heterointerfaces. ACS Appl. Mater.
+Interfaces 2021, 13 (32), 38526−38533.
+(21) Li, C.; Ma, S.; Wei, P.; Zhu, W.; Nie, X.; Sang, X.; Sun, Z.;
+Zhang, Q.; Zhao, W. Magnetism-induced huge enhancement of the
+room-temperature thermoelectric and cooling performance of p-type
+BiSbTe alloys. Energy Environ. Sci. 2020, 13 (2), 535−544.
+(22) Pakdel, A.; Khan, A. U.; Pawula, F.; Hébert, S.; Mori, T. Effect
+of Bi Nanoprecipitates on the Thermoelectric Properties of Bi-Sb-Te/
+Sb2O3 Nanocomposites. Adv. Mater. Interfaces 2022, 9 (24),
+No. 2200785.
+(23) Kim, E. B.; Dharmaiah, P.; Lee, K.-H.; Lee, C.-H.; Lee, J.-H.;
+Yang, J.-K.; Jang, D.-H.; Kim, D.-S.; Hong, S.-J. Enhanced
+thermoelectric properties of Bi0.5Sb1.5Te3 composites with in-situ
+formed senarmontite Sb2O3 nanophase. J. Alloys Compd. 2019, 777,
+703−711.
+(24) Dou, Y. C.; Qin, X.; Li, D.; Li, L.; Zou, T.; Wang, Q. Enhanced
+thermopower and thermoelectric performance through energy
+filtering of carriers in (Bi2Te3)0.2(Sb2Te3)0.8 bulk alloy embedded
+with amorphous SiO2 nanoparticles. J. Appl. Phys. 2013, 114 (4),
+No. 044906, DOI: 10.1063/1.4817074.
+(25) Guerreiro, A. N.; Costa, I. B.; Vale, A. B.; Braga, M. H.
+Distinctive electric properties of group 14 oxides: SiO2, SiO, and
+SnO2. Int. J. Mol. Sci. 2023, 24 (21), No. 15985.
+(26) Ma, Z.; Wang, C.; Chen, Y.; Li, L.; Li, S.; Wang, J.; Zhao, H.
+Ultra-high thermoelectric performance in SnTe by the integration of
+several optimization strategies. Mater. Today Phys. 2021, 17,
+No. 100350.
+(27) Lee, K.; Kim, G.; Ye, S. W.; Kim, J.; Roh, J. W.; Lee, W.
+Improved Thermoelectric Performance in n−type Bi2(Te, Se)3 Alloys
+through the Incorporation of Fe Nanoparticles. ACS Appl. Energy
+Mater. 2024, 7 (20), 9300−9306.
+(28) Jo, S.; Park, S. H.; Ban, H. W.; Gu, D. H.; Kim, B. S.; Son, J. H.;
+Son, J. S.; et al. Simultaneous improvement in electrical and thermal
+properties of interface-engineered BiSbTe nanostructured thermo-
+electric materials. J. Alloys Compd. 2016, 689, 899−907.
+(29) Kim, J. H.; Back, S. Y.; Yun, J. H.; Lee, H. S.; Rhyee, J. S.
+Scattering mechanisms and suppression of bipolar diffusion effect in
+Bi2Te2. 85Se0. 15Ix compounds. Materials 2021, 14 (6), No. 1564.
+(30) Zhu, T.; Gao, H.; Chen, Y.; Zhao, X. Ioffe−Regel limit and
+lattice thermal conductivity reduction of high performance (AgSbTe
+2) 15 (GeTe) 85 thermoelectric materials. J. Mater. Chem. A 2014, 2
+(9), 3251−3256.
+(31) Kumar, A.; Thoravat, S.; Jin, H. J.; Park, J.; Jin, H.; Rawat, P.;
+Rhyee, J. S. Hierarchical nano-/micro-architecture phonon scattering
+of p-type Bismuth telluride bulk composites with Ag-TiO2 nano
+particles synthesized by fluidized bed spray coating method. J. Alloys
+Compd. 2024, 979, No. 173503.
+(32) Suwardi, A.; Bash, D.; Ng, H. K.; Gomez, J. R.; Repaka, D. M.;
+Kumar, P.; Hippalgaonkar, K. Inertial effective mass as an effective
+descriptor for thermoelectrics via data-driven evaluation. J. Mater.
+Chem. A 2019, 7 (41), 23762−23769.
+(33) Lee, E.; Ko, J.; Kim, J.-Y.; Seo, W.-S.; Choi, S.-M.; Lee, K. H.;
+Shim, W.; Lee, W. Enhanced thermoelectric properties of Au
+nanodot-included Bi2Te3 nanotube composites. J. Mater. Chem. C
+2016, 4 (6), 1313−1319.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c03890
+ACS Appl. Energy Mater. 2026, 9, 2288−2295
+2294
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​9/​4/​2288/​63219694/​ae5c03890.​pdf?download=true by BEIHANG UNIV user on 21 December 2026
+
+--- PAGE 8 ---
+(34) Shen, J.; Chen, Z.; lin, S.; Zheng, L.; Zheng, L.; Li, W.; Li, W.;
+Pei, Y. Single parabolic band behavior of thermoelectric p-type
+CuGaTe2. J. Mater. Chem. C 2016, 4 (1), 209−214.
+(35) Pakdel, A.; Guo, Q.; Nicolosi, V.; Mori, T. Enhanced
+thermoelectric performance of Bi−Sb−Te/Sb2O3 nanocomposites
+by energy filtering effect. J. Mater. Chem. A 2018, 6 (43), 21341−
+21349.
+(36) Zou, T.; Qin, X.; Zhang, Y.; Li, X.; Zeng, Z.; Li, D.; Zhang, J.;
+Xin, H.; Xie, W.; Weidenkaff, A. Enhanced thermoelectric perform-
+ance of β-Zn4Sb3 based nanocomposites through combined effects of
+density of states resonance and carrier energy filtering. Sci. Rep. 2015,
+5 (1), No. 17803.
+(37) Shyni, P.; Pradyumnan, P. P. Fermi level tuning in modified Bi
+2 Te 3 system for thermoelectric applications. RSC Adv. 2021, 11 (8),
+4539−4546.
+(38) Kim, H.-S.; Lee, K. H.; Yoo, J.; Shin, W. H.; Roh, J. W.; Hwang,
+J.-Y.; Kim, S. W.; Kim, S.-i. Suppression of bipolar conduction via
+bandgap engineering for enhanced thermoelectric performance of p-
+type Bi0.4Sb1.6Te3 alloys. J. Alloys Compd. 2018, 741, 869−874.
+(39) Kim, H.-S.; Gibbs, Z. M.; Tang, Y.; Wang, H.; Snyder, G. J.
+Characterization of Lorenz number with Seebeck coefficient measure-
+ment. APL Mater. 2015, 3 (4), No. 041506, DOI: 10.1063/
+1.4908244.
+(40) Cho, H.; Back, S. Y.; Yun, J. H.; Byeon, S.; Jin, H.; Rhyee, J.-S.
+Thermoelectric properties and low-energy carrier filtering by Mo
+microparticle dispersion in an n-type (CuI)0.003Bi2(Te, Se)3 bulk
+matrix. ACS Appl. Mater. Interfaces 2020, 12 (34), 38076−38084.
+(41) Zhao, W.; Liu, Z.; Sun, Z.; Zhang, Q.; Wei, P.; Mu, X.; Zhou,
+H.; Li, C.; Ma, S.; He, D.; et al. Superparamagnetic enhancement of
+thermoelectric performance. Nature 2017, 549 (7671), 247−251.
+ACS Applied Energy Materials
+www.acsaem.org
+Article
+https://doi.org/10.1021/acsaem.5c03890
+ACS Appl. Energy Mater. 2026, 9, 2288−2295
+2295
+Downloaded from pubs.​acs.​org/​aaemcq/​article-pdf/​9/​4/​2288/​63219694/​ae5c03890.​pdf?download=true by BEIHANG UNIV user on 21 December 2026

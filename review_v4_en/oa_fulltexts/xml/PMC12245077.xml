@@ -1,0 +1,1311 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="smsc202300082" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Small Sci</journal-id><journal-id journal-id-type="iso-abbrev">Small Sci</journal-id><journal-id journal-id-type="pmc-domain-id">4712</journal-id><journal-id journal-id-type="pmc-domain">smallsci</journal-id><journal-id journal-id-type="nlm-id">101777709</journal-id><journal-id journal-id-type="publisher-id">SMSC</journal-id><journal-title-group><journal-title>Small Science</journal-title></journal-title-group><issn pub-type="epub">2688-4046</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12245077</article-id><article-id pub-id-type="pmcid-ver">PMC12245077.1</article-id><article-id pub-id-type="pmcaid">12245077</article-id><article-id pub-id-type="pmcaiid">12245077</article-id><article-id pub-id-type="pmid">40655130</article-id><article-id pub-id-type="doi">10.1002/smsc.202300082</article-id><article-id pub-id-type="publisher-id">SMSC202300082</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Unraveling the Origin of Donor‐Like Effect in Bismuth–Telluride‐Based Thermoelectric Materials</article-title></title-group><contrib-group><contrib id="smsc202300082-cr-0001" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="F">Feng</given-names></name><xref rid="smsc202300082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0002" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="M">Min</given-names></name><xref rid="smsc202300082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0003" contrib-type="author"><name name-style="western"><surname>Nan</surname><given-names initials="P">Pengfei</given-names></name><xref rid="smsc202300082-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0004" contrib-type="author"><name name-style="western"><surname>Zheng</surname><given-names initials="X">Xin</given-names></name><xref rid="smsc202300082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0005" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="Y">Yuzheng</given-names></name><xref rid="smsc202300082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0006" contrib-type="author"><name name-style="western"><surname>Wu</surname><given-names initials="K">Kang</given-names></name><xref rid="smsc202300082-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0007" contrib-type="author"><name name-style="western"><surname>Han</surname><given-names initials="Z">Zhongkang</given-names></name><xref rid="smsc202300082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0008" contrib-type="author"><name name-style="western"><surname>Ge</surname><given-names initials="B">Binghui</given-names></name><xref rid="smsc202300082-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0009" contrib-type="author"><name name-style="western"><surname>Zhao</surname><given-names initials="X">Xinbing</given-names></name><xref rid="smsc202300082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="smsc202300082-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Fu</surname><given-names initials="C">Chenguang</given-names></name><xref rid="smsc202300082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>chenguang_fu@zju.edu.cn</email></address></contrib><contrib id="smsc202300082-cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Zhu</surname><given-names initials="T">Tiejun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-3868-0633</contrib-id><xref rid="smsc202300082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="smsc202300082-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>zhutj@zju.edu.cn</email></address></contrib></contrib-group><aff id="smsc202300082-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">State Key Laboratory of Silicon and Advanced Semiconductor Materials</named-content>
+<named-content content-type="organisation-division">School of Materials Science and Engineering</named-content>
+<institution>Zhejiang University</institution>
+<city>Hangzhou</city>
+<postal-code>310058</postal-code>
+<country country="CN">China</country>
+</aff><aff id="smsc202300082-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Information Materials and Intelligent Sensing Laboratory of Anhui Province, Key Laboratory of Structure and Functional Regulation of Hybrid Materials of Ministry of Education, Institutes of Physical Science and Information Technology</named-content>
+<institution>Anhui University</institution>
+<city>Hefei</city>
+<postal-code>230601</postal-code>
+<country country="CN">China</country>
+</aff><aff id="smsc202300082-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Shanxi-Zheda Institute of Advanced Materials and Chemical Engineering</institution>
+<city>Taiyuan</city>
+<postal-code>030000</postal-code>
+<country country="CN">China</country>
+</aff><pub-date pub-type="epub"><day>10</day><month>8</month><year>2023</year></pub-date><pub-date pub-type="collection"><month>3</month><year>2025</year></pub-date><volume>5</volume><issue seq="90">3</issue><issue-id pub-id-type="pmc-issue-id">492682</issue-id><issue-id pub-id-type="doi">10.1002/smsc.v5.3</issue-id><issue-title content-type="special-issue-title">Special Issue: Advances in Thermoelectric Materials Research
+</issue-title><elocation-id>2300082</elocation-id><history>
+<date date-type="rev-recd"><day>20</day><month>6</month><year>2023</year></date>
+<date date-type="received"><day>22</day><month>5</month><year>2023</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>10</day><month>08</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>11</day><month>07</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-07-14 15:25:24.943"><day>14</day><month>07</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. Small Science published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="SMSC-5-2300082.pdf"><?pdf-name SMSC-5-2300082.pdf?><?pdf-size 2816101?><?pdf-md5 6a4093d5509cc1fd6e6fc228a4c0f00c?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:6d8f/12245077/6a4093d5509c/SMSC-5-2300082.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:SMSC-5-2300082.pdf"/><abstract><p>The donor‐like effect, depicting the uncontrollable increase of electron density that can significantly alter the thermoelectric performance of both p‐type and n‐type polycrystalline Bi<sub>2</sub>Te<sub>3</sub>‐based materials, has long been an intriguing phenomenon, while its origin is still elusive. Herein, it is found that different from the common argument, the donor‐like effect in Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals is a result of the oxygen‐adsorption‐induced evolution of the point defects. The dominant point defect in stoichiometric zone‐melted Bi<sub>2</sub>Te<sub>3</sub> ingot is the acceptor‐like <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>. During the fabrication of high‐strength polycrystals, the exposure of the powders to the air leads to their absorption of oxygen and the formation of secondary phase Bi<sub>2</sub>TeO<sub>5</sub> in the following sintering process. This brings about a change of local chemical equilibrium and promotes the evolution of the intrinsic point defect from acceptor‐like <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> to donor‐like <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-3" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math>. Notably, if the fabrication process is strictly controlled to minimize oxygen adsorption, the evolution of the point defects will be avoided, whereby the donor‐like effect disappears. Consequently, a reproducible high <italic toggle="yes">zT</italic> value of 1.0 at 325 K can be achieved in Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub>‐based polycrystals. These results highlight the importance of understanding the evolution of point defects, which is crucial for developing high‐performance Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals and corresponding fabrication processes.</p></abstract><abstract abstract-type="graphical"><p>With a the defect calculation, the oxygen‐adsorption‐induced evolution of antisite defects from <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-4" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> to <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-5" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> is argued to be responsible for the donor‐like effect in Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals. By strictly minimizing exposure to the air, a reproducible and high <italic toggle="yes">zT</italic> value of 1.0 can be obtained, which is beneficial for developing large‐scale fabrication processing with repeatable and good thermoelectric performance.<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="SMSC-5-2300082-g002.jpg"><?image-name SMSC-5-2300082-g002.jpg?><?image-size 17525?><?image-md5 3e465134e79f287405e8157e14a8a39a?><?image-image-server-status NEVER_LOAD?><?image-original-height 78?><?image-original-width 433?><?image-scaled-height 78?><?image-scaled-width 433?><?image-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/3e465134e79f/SMSC-5-2300082-g002.jpg?><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="smsc202300082-kwd-0001">
+bismuth-tellurides</kwd><kwd id="smsc202300082-kwd-0002">donor-like effect</kwd><kwd id="smsc202300082-kwd-0003">point defects</kwd><kwd id="smsc202300082-kwd-0004">thermoelectric properties</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Zhejiang Provincial Natural Science Foundation of China</institution></institution-wrap>
+</funding-source><award-id>LD22E020005</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Key Research and Development Program of Zhejiang Province</institution></institution-wrap>
+</funding-source><award-id>2021C01026</award-id><award-id>2022C01131</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>92163203</award-id></award-group><award-group id="funding-0004"><funding-source>
+<institution-wrap><institution>Shanxi-Zheda Institute of Advanced Materials and Chemical Engineering</institution></institution-wrap>
+</funding-source><award-id>2022SZ-TD001</award-id></award-group><award-group id="funding-0005"><funding-source>
+<institution-wrap><institution>Fundamental Research Funds for the Central Universities</institution><institution-id institution-id-type="doi">10.13039/501100012226</institution-id></institution-wrap>
+</funding-source><award-id>2021FZZX001</award-id></award-group></funding-group><counts><fig-count count="8"/><table-count count="1"/><equation-count count="0"/><ref-count count="41"/><page-count count="11"/><word-count count="6039"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.8 mode:remove_FC converted:10.07.2025</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="smsc202300082-sec-0001"><label>1</label><title>Introduction</title><p>Thermoelectric (TE) technology can realize mutual conversion between thermal energy and electricity, which has conventionally exhibited important applications in energy harvesting and solid‐state refrigeration.<sup>[</sup>
+<xref rid="smsc202300082-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="smsc202300082-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="smsc202300082-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>]</sup> In recent years, the rapidly increasing demand for precise temperature control in various fields, including but not limited to optoelectronics, 5 G communications, and PCR thermal cyclers, further drives the development of TE materials that have high‐performance near‐room temperature. The conversion efficiency of a TE material is determined by the dimensionless figure of merit <italic toggle="yes">zT</italic>, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-6" display="inline"><mml:mrow><mml:mi>z</mml:mi><mml:mi>T</mml:mi><mml:mtext> </mml:mtext><mml:mo>=</mml:mo><mml:msup><mml:mi>S</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mi>σ</mml:mi><mml:mi>T</mml:mi><mml:mo stretchy="false">/</mml:mo><mml:msub><mml:mi>κ</mml:mi><mml:mrow><mml:mtext>tot</mml:mtext></mml:mrow></mml:msub></mml:mrow></mml:math>, where <italic toggle="yes">S</italic>, <italic toggle="yes">σ</italic>, <italic toggle="yes">κ</italic>
+<sub>tot</sub>, and <italic toggle="yes">T</italic> are the Seebeck coefficient, the electrical conductivity, the thermal conductivity (including the electronic contribution <italic toggle="yes">κ</italic>
+<sub>e</sub> and the phonon contribution <italic toggle="yes">κ</italic>
+<sub>L</sub>), and the absolute temperature, respectively.</p><p>Up to date, bismuth‐telluride (Bi<sub>2</sub>Te<sub>3</sub>)‐based alloys have been the only commercialized TE materials near room temperature.<sup>[</sup>
+<xref rid="smsc202300082-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="smsc202300082-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>]</sup> The crystal structure (space group: <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-7" display="inline"><mml:mrow><mml:mi>R</mml:mi><mml:mover accent="true"><mml:mn>3</mml:mn><mml:mo stretchy="false">¯</mml:mo></mml:mover><mml:mi mathvariant="normal">m</mml:mi></mml:mrow></mml:math>) of Bi<sub>2</sub>Te<sub>3</sub> features the periodically ordered quintuple‐layer (Te<sub>1</sub>–Bi–Te<sub>2</sub>–Bi–Te<sub>1</sub>) and van der Waals bonding between quintuple layers.<sup>[</sup>
+<xref rid="smsc202300082-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>]</sup> In industry, the zone melting (ZM) method has long been utilized to produce both p‐type and n‐type Bi<sub>2</sub>Te<sub>3</sub>‐based TE alloys.<sup>[</sup>
+<xref rid="smsc202300082-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> Nevertheless, owing to the weak van der Waals bonding, cleavage and breakage of Bi<sub>2</sub>Te<sub>3</sub>‐based TE alloys are prone to occur during the assembly of TE modules, resulting in a lower yield rate and higher production cost.<sup>[</sup>
+<xref rid="smsc202300082-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="smsc202300082-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> This problem becomes even more serious when making TE micromodules that require rectangular TE legs down to a width of hundreds of micrometers. To improve machinability, powder metallurgy methods have gained much attention as a means to prepare high‐strength Bi<sub>2</sub>Te<sub>3</sub>‐based alloys utilizing the fine‐grain strengthening effect. However, the TE performance of the as‐sintered polycrystalline Bi<sub>2</sub>Te<sub>3</sub>‐based alloys might exhibit unexpectedly poor reproducibility due to the occurrence of the so‐called donor‐like effect, which depicts the uncontrollable increase of electron density of the as‐sintered alloys that had been subjected to the mechanical and thermal deformation processes.<sup>[</sup>
+<xref rid="smsc202300082-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="smsc202300082-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+<sup>]</sup> The donor‐like effect can significantly induce a deviation from the optimal carrier concentration and deteriorate the <italic toggle="yes">zT</italic> of Bi<sub>2</sub>Te<sub>3</sub>‐based materials (<bold>Figure</bold> <xref rid="smsc202300082-fig-0001" ref-type="fig">
+<bold>1</bold>
+</xref>).</p><fig position="float" fig-type="Figure" id="smsc202300082-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Carrier concentration versus composition for both single‐crystalline and polycrystalline Bi<sub>2</sub>(Te, Se)<sub>3</sub> and (Bi, Sb)<sub>2</sub>Te<sub>3</sub> alloys (left panel), and calculated carrier concentration dependence of <italic toggle="yes">zT</italic> for n‐type Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> and p‐type Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> (right panel).<sup>[</sup>
+<xref rid="smsc202300082-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="smsc202300082-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="smsc202300082-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="smsc202300082-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="smsc202300082-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="smsc202300082-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="smsc202300082-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="smsc202300082-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>]</sup>
+</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="SMSC-5-2300082-g004.jpg"><?image-name SMSC-5-2300082-g004.jpg?><?image-size 54700?><?image-md5 5db4d81ed37d5a9eac8b79d96db623b0?><?image-image-server-status NEVER_LOAD?><?image-original-height 352?><?image-original-width 488?><?image-scaled-height 352?><?image-scaled-width 488?><?image-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/5db4d81ed37d/SMSC-5-2300082-g004.jpg?><?thumb-name SMSC-5-2300082-g004.gif?><?thumb-size 4513?><?thumb-md5 56b4cab6d3f1aa718e7fde518d99736d?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 110?><?thumb-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/56b4cab6d3f1/SMSC-5-2300082-g004.gif?><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>As shown in the left panel of Figure <xref rid="smsc202300082-fig-0001" ref-type="fig">1</xref>, compared to the single crystals, the increased electron concentration is commonly observed for both (Bi, Sb)<sub>2</sub>Te<sub>3</sub> and Bi<sub>2</sub>(Te, Se)<sub>3</sub> polycrystals, which is conventionally thought to be the result of the donor‐like effect.<sup>[</sup>
+<xref rid="smsc202300082-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>]</sup> For p‐type (Bi, Sb)<sub>2</sub>Te<sub>3</sub> polycrystals (top panel of Figure <xref rid="smsc202300082-fig-0001" ref-type="fig">1</xref>), the donor‐like effect might help drop the over‐high hole concentration to the optimal range, beneficial for high <italic toggle="yes">zT</italic> values,<sup>[</sup>
+<xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>]</sup> whereas the donor‐like effect induces a triple to a quadruple increase in the electron concentration of n‐type Bi<sub>2</sub>(Te, Se)<sub>3</sub> polycrystals (bottom panel of Figure <xref rid="smsc202300082-fig-0001" ref-type="fig">1</xref>), significantly deviating from the optimum value, leading to degraded <italic toggle="yes">zT</italic> values.<sup>[</sup>
+<xref rid="smsc202300082-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+<sup>]</sup> It is worth mentioning that the donor‐like effect strongly depends on processing routes.<sup>[</sup>
+<xref rid="smsc202300082-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>]</sup> As shown in Figure <xref rid="smsc202300082-fig-0001" ref-type="fig">1</xref>, the electron concentration of n‐type Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> polycrystals prepared by different methods varies from 3.8 × 10<sup>19</sup> to 8 × 10<sup>19</sup> cm<sup>−3</sup>, the hole concentration of p‐type Bi<sub>0.5</sub>Sb<sub>1.5</sub>Te<sub>3</sub> polycrystals varies from 1.1 × 10<sup>19</sup> to 3.2 × 10<sup>19</sup> cm<sup>−3</sup>, indicating the poor reproducibility of TE performance in both p‐type and n‐type Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals.<sup>[</sup>
+<xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="smsc202300082-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="smsc202300082-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="smsc202300082-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="smsc202300082-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>]</sup> Hence, understanding the origin of the donor‐like effect is vital for finding an effective strategy that can control the carrier concentration and guarantee good reproducibility of the high TE performance for Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals.</p><p>It is worth noting that the increased electron concentration in polycrystalline Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystalline alloys has been recognized for more than 60 years since the pioneering work by Schultz et al.<sup>[</sup>
+<xref rid="smsc202300082-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> Conventionally, the mechanical deformation‐induced evolution of point defects has been thought to be responsible for the donor‐like effect.<sup>[</sup>
+<xref rid="smsc202300082-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="smsc202300082-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="smsc202300082-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="smsc202300082-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="smsc202300082-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="smsc202300082-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="smsc202300082-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="smsc202300082-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="smsc202300082-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>]</sup> The dominant point defect in stoichiometric zone‐melted Bi<sub>2</sub>Te<sub>3</sub>‐based ingots is the acceptor‐like antisite defect <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-8" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>, making it a weak p‐type.<sup>[</sup>
+<xref rid="smsc202300082-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup> When subjected to the mechanical deformation process, typically ball milling or hot deformation, the ingot will break through either the nonbasal or basal planes. The nonbasal plane gives on average 3 Te to 2 Bi vacancy‐interstitial pairs, while the basal plane slip gives only Te vacancy‐interstitial pairs, resulting in a ratio of Te interstitials or vacancies to Bi interstitials or vacancies greater than 3/2.<sup>[</sup>
+<xref rid="smsc202300082-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> In the subsequent sintering process, the existing <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-9" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> is prone to occupying the Bi vacancy <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-10" display="inline"><mml:mrow><mml:msub><mml:msup><mml:mi mathvariant="normal">V</mml:mi><mml:mtext>′′′</mml:mtext></mml:msup><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>, while the remaining Te vacancy <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-11" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup></mml:mrow></mml:math> leads to the increased electron concentration in the as‐sintered polycrystals. Hence, the origin of the donor‐like effect was conventionally attributed to the mechanical deformation‐induced interaction of the point defects, which can be described by the following equation<sup>[</sup>
+<xref rid="smsc202300082-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>]</sup>
+<disp-formula id="smsc202300082-disp-0001">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-12" display="block"><mml:mrow><mml:mn>2</mml:mn><mml:msub><mml:msup><mml:mi mathvariant="normal">V</mml:mi><mml:mtext>′′′</mml:mtext></mml:msup><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mn>3</mml:mn><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup><mml:mo>+</mml:mo><mml:msub><mml:msup><mml:mtext>Bi</mml:mtext><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub><mml:mo>→</mml:mo><mml:msub><mml:msup><mml:mi mathvariant="normal">V</mml:mi><mml:mtext>′′′</mml:mtext></mml:msup><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="normal">B</mml:mi><mml:msubsup><mml:mi mathvariant="normal">i</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>×</mml:mo></mml:msubsup><mml:mo>+</mml:mo><mml:mn>4</mml:mn><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup><mml:mo>+</mml:mo><mml:mn>6</mml:mn><mml:msup><mml:mi>e</mml:mi><mml:mo>′</mml:mo></mml:msup></mml:mrow></mml:math>
+</disp-formula>With this conventional awareness of the donor‐like effect, one can, to some extent, adjust the electron concentration of Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals by controlling the concentration of antisite defects or the strength of mechanical deformation,<sup>[</sup>
+<xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="smsc202300082-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="smsc202300082-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="smsc202300082-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+<sup>]</sup> for instance, the ball milling time.</p><p>Despite the success of this conventional explanation of the donor‐like effect, there are yet some elusive phenomena, both experimentally and theoretically, that cannot be well clarified. First, due to the smaller differences of the electronegativity <italic toggle="yes">χ</italic> and the covalent radius <italic toggle="yes">r</italic> between Sb and Te, alloying Sb into (Bi, Sb)<sub>2</sub>Te<sub>3</sub> should decrease the formation energy of antisite defects <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-13" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>/ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-14" display="inline"><mml:mrow><mml:mi mathvariant="normal">S</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">b</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>,<sup>[</sup>
+<xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="smsc202300082-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>]</sup> whereas alloying Se into Bi<sub>2</sub>(Te, Se)<sub>3</sub> will result in the increased formation energy of antisite defects.<sup>[</sup>
+<xref rid="smsc202300082-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>]</sup> Thus, according to Equation (<xref rid="smsc202300082-disp-0001" ref-type="disp-formula">1</xref>), one should expect a larger increase in the electron concentration of p‐type (Bi, Sb)<sub>2</sub>Te<sub>3</sub> polycrystals compared to the n‐type Bi<sub>2</sub>(Te, Se)<sub>3</sub> polycrystals because the former has a higher concentration of antisite defects which should facilitate the occurrence of the donor‐like effect. However, the experimental results show that n‐type polycrystals exhibit a larger increase of electron concentration (Figure <xref rid="smsc202300082-fig-0001" ref-type="fig">1</xref>).<sup>[</sup>
+<xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="smsc202300082-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="smsc202300082-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>]</sup> Second, the defect calculation results suggest that antisite defects (<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-15" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-16" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math>) are the dominant native point defects in Bi<sub>2</sub>Te<sub>3</sub> while the formation energy of vacancies (<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-17" display="inline"><mml:mrow><mml:msub><mml:msup><mml:mi mathvariant="normal">V</mml:mi><mml:mtext>′′′</mml:mtext></mml:msup><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-18" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup></mml:mrow></mml:math>) is significantly higher.<sup>[</sup>
+<xref rid="smsc202300082-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="smsc202300082-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="smsc202300082-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>]</sup> If the initial chemical environment is Bi‐rich, the formation energy of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-19" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> is the lowest, making Bi<sub>2</sub>Te<sub>3</sub> p‐type, while <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-20" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> is dominant if Te is rich, making Bi<sub>2</sub>Te<sub>3</sub> n‐type. These conclusions are in line with the experimental results of Bi<sub>2</sub>Te<sub>3</sub> single crystals.<sup>[</sup>
+<xref rid="smsc202300082-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="smsc202300082-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="smsc202300082-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>]</sup> According to Equation (<xref rid="smsc202300082-disp-0001" ref-type="disp-formula">1</xref>), <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-21" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup></mml:mrow></mml:math> is supposed to be the dominant point defect in deformed Bi<sub>2</sub>Te<sub>3</sub> polycrystal, which however, cannot find convincing theoretical support from the defect calculations. Very recently, Tao et al. reported that the donor‐like effect is strongly related to both the vacancy defects (<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-22" display="inline"><mml:mrow><mml:msub><mml:msup><mml:mi mathvariant="normal">V</mml:mi><mml:mtext>′′′</mml:mtext></mml:msup><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-23" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup></mml:mrow></mml:math>) induced by the fracturing process and oxygen in the air, and they argued that oxygen can promote the mechanical deformation‐induced donor‐like effect, with the interaction described by the equation<sup>[</sup>
+<xref rid="smsc202300082-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup>
+<disp-formula id="smsc202300082-disp-0002">
+<label>(2)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-24" display="block"><mml:mrow><mml:mn>2</mml:mn><mml:msub><mml:msup><mml:mi mathvariant="normal">V</mml:mi><mml:mtext>′′′</mml:mtext></mml:msup><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mn>3</mml:mn><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup><mml:mo>+</mml:mo><mml:mn>2</mml:mn><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>→</mml:mo><mml:mn>2</mml:mn><mml:mi mathvariant="normal">B</mml:mi><mml:msubsup><mml:mi mathvariant="normal">i</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>×</mml:mo></mml:msubsup><mml:mo>+</mml:mo><mml:mn>2</mml:mn><mml:msubsup><mml:mi mathvariant="normal">O</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mo>×</mml:mo></mml:msubsup><mml:mo>+</mml:mo><mml:mn>3</mml:mn><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup><mml:mo>+</mml:mo><mml:mn>8</mml:mn><mml:msup><mml:mi mathvariant="normal">e</mml:mi><mml:mo>′</mml:mo></mml:msup></mml:mrow></mml:math>
+</disp-formula>According to Equation (<xref rid="smsc202300082-disp-0002" ref-type="disp-formula">2</xref>), <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-25" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup></mml:mrow></mml:math> is still the origin of the increased electron concentration in Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals where oxygen promotes the happening of this process. This also conflicts with the defect calculations suggesting that antisite defects (<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-26" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-27" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math>) have the lowest formation energy. In short, these results manifest that the origin of the deformation‐induced donor‐like effect is still elusive, both experimentally and computationally.<sup>[</sup>
+<xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="smsc202300082-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="smsc202300082-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="smsc202300082-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="smsc202300082-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="smsc202300082-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="smsc202300082-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="smsc202300082-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="smsc202300082-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="smsc202300082-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>]</sup> This motivates us to carry out further studies to understand this intriguing donor‐like effect in Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals.</p><p>In this work, the increase of electron concentration, i.e., the donor‐like effect, is observed as long as the powders are exposed to air during the preparation process. Together with the transport measurements, transmission electron microscopy analysis, and defect calculations, it is found that the increased electron concentration relates to the oxygen absorption‐induced secondary phase, resulting in the evolution of the dominant antisite defects from the acceptor‐like <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-28" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> to the donor‐like <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-29" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> in the matrix. Importantly, by reducing the oxygen adsorption to eliminate the donor‐like effect, a reproducible high <italic toggle="yes">zT</italic> value of 1.0 at 325 K is obtained in n‐type Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub>. These findings pave the way for the controllable large‐scale fabrication of Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals with both good TE and mechanical properties.</p></sec><sec id="smsc202300082-sec-0002"><label>2</label><title>Results and Discussion</title><sec id="smsc202300082-sec-0003"><label>2.1</label><title>The Correlation Between the Donor‐Like Effect and the Air Exposure</title><p>A typical process for fabricating Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystal is shown in <bold>Figure</bold> <xref rid="smsc202300082-fig-0002" ref-type="fig">
+<bold>2</bold>a</xref>. High‐purity raw elements are mixed homogeneously and placed into a quartz tube in which the Bi<sub>2</sub>Te<sub>3</sub>‐based ingot is obtained after vacuum melting. Then, fine‐grain powders are prepared using the as‐melted ingots by mechanical deformation, typically ball milling, which are subsequently loaded into a graphite die and compacted by hot pressing (HP) or spark plasma sintering. During the whole preparation process, mechanical deformation has been conventionally thought to induce the donor‐like effect,<sup>[</sup>
+<xref rid="smsc202300082-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>]</sup> as mentioned above (Equation (<xref rid="smsc202300082-disp-0001" ref-type="disp-formula">1</xref>)). It has also been reported that the oxygen can cause the change in the carrier concentration of Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals, but the mechanism is elusive.<sup>[</sup>
+<xref rid="smsc202300082-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="smsc202300082-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="smsc202300082-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>]</sup> Very recently, Tao et al. reported that air/oxygen plays a crucial role in inducing the donor‐like effect (Equation (<xref rid="smsc202300082-disp-0002" ref-type="disp-formula">2</xref>)), in addition to mechanical deformation.<sup>[</sup>
+<xref rid="smsc202300082-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup> The nitrogen was also proven to be independent of the donor‐like effect.<sup>[</sup>
+<xref rid="smsc202300082-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup> Based on these existing results in the literature, two processes, i.e., both mechanical deformation and exposure to air/oxygen, are found to be related to the donor‐like effect. Here, to give a glimpse into the possible origin of the donor‐like effect, the Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals with enhanced mechanical deformation, i.e., decreased grain sizes, were first prepared under both Ar and air atmosphere, respectively, for comparative analysis.</p><fig position="float" fig-type="Figure" id="smsc202300082-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>a) Typical preparation process of Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals. b) Powder size dependence of <italic toggle="yes">n</italic>
+<sub>H</sub> for Bi<sub>2</sub>Te<sub>3</sub> polycrystals prepared with exposure to air/Ar in different processing steps.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="SMSC-5-2300082-g005.jpg"><?image-name SMSC-5-2300082-g005.jpg?><?image-size 38136?><?image-md5 8bfbfd4168fefc44fc032486fe38acc6?><?image-image-server-status NEVER_LOAD?><?image-original-height 313?><?image-original-width 484?><?image-scaled-height 313?><?image-scaled-width 484?><?image-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/8bfbfd4168fe/SMSC-5-2300082-g005.jpg?><?thumb-name SMSC-5-2300082-g005.gif?><?thumb-size 4098?><?thumb-md5 b2b47495eae99ef85e1535c240a6cd28?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 123?><?thumb-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/b2b47495eae9/SMSC-5-2300082-g005.gif?><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>In the first set of experiments, Bi<sub>2</sub>Te<sub>3</sub> polycrystals were prepared with the powders exposed to air during the ball milling process, i.e., the powders were loaded into the ball‐milling jars in the ambient air. As shown in Figure <xref rid="smsc202300082-fig-0002" ref-type="fig">2b</xref>, the p‐to‐n transition occurs and the electron concentration increases with enhanced mechanical deformations, i.e., decreased grain sizes, indicating that the donor‐like effect happens. This phenomenon is in line with many previous results when fabricating n‐type Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals,<sup>[</sup>
+<xref rid="smsc202300082-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="smsc202300082-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="smsc202300082-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+<sup>]</sup> suggesting that mechanical deformation might contribute to the donor‐like effect. Then, to figure out the role of the atmosphere, a second set of experiments were carried out: another batch of Bi<sub>2</sub>Te<sub>3</sub>‐polycrystals was then prepared with the powders exposed to high‐purity Ar during mechanical deformation, while the other processes were strictly controlled to avoid exposure to the air. Surprisingly, it can be seen that the conduction type keeps p‐type and the hole concentration is nearly unchanged even if undergoing severe mechanical deformation, i.e., the average grain size drops from 500 to 9 μm. This demonstrates that the donor‐like effect disappears when the preparation process is strictly controlled to avoid exposure to the air. It is worth noting that this phenomenon was also observed by Tao et al.<sup>[</sup>
+<xref rid="smsc202300082-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup> These results together highlight the vital role of air exposure of the powders in the occurrence of the donor‐like effect.</p><p>To further examine the impact of air exposure, we carried out a third set of experiments: the fine‐grain powders were ball‐milled under high‐purity Ar while they were only exposed to the ambient air for about 5 min before hot‐pressing. As shown in Figure <xref rid="smsc202300082-fig-0002" ref-type="fig">2b</xref>, although only a short‐time exposure to the air, the donor‐like effect is still observable: the conduction type becomes n‐type while the electron concentration reaches about 4 × 10<sup>19</sup> cm<sup>−3</sup>. This result suggests that there is a high correlation between the donor‐like effect and the exposure of the powders to the ambient air, even for only several minutes. During the conventional preparation of Bi<sub>2</sub>Te<sub>3</sub> polycrystals, particularly large‐scale industrial production, the unconscious exposure of the powders to the ambient air and thus the occurrence of the donor‐like effect seems to be unavoidable, which explains why the TE performance of the as‐sintered polycrystalline Bi<sub>2</sub>Te<sub>3</sub>‐based alloys exhibit unexpectedly poor reproducibility.</p></sec><sec id="smsc202300082-sec-0004"><label>2.2</label><title>The Existence of the Bi<sub>2</sub>TeO<sub>5</sub> Secondary Phase</title><p>To investigate how the donor‐like effect correlates to air exposure, the chemical composition of the studied polycrystals was first analyzed by the electron probe microanalyzer (EPMA). As shown in Table S1, Supporting Information, there is no obvious composition fluctuation in the matrix that relates to the donor‐like effect within the detection limit. Further, the X‐ray diffraction (XRD) analysis was utilized to examine the phase structure. For the samples prepared under Ar atmosphere (the second set of experiments), all samples crystallize in a rhombohedral phase (R<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-30" display="inline"><mml:mrow><mml:mover accent="true"><mml:mn>3</mml:mn><mml:mo stretchy="true">¯</mml:mo></mml:mover></mml:mrow></mml:math> m) and no secondary phase is observed (Figure S1, Supporting Information). In contrast, for the samples prepared under exposure to the air (the first set of experiments), two diffraction peaks that cannot be indexed to Bi<sub>2</sub>Te<sub>3</sub> gradually become visible in the samples with enhanced mechanical deformation (<bold>Figure</bold> <xref rid="smsc202300082-fig-0003" ref-type="fig">
+<bold>3</bold>a</xref>). With further analysis, this second phase is preliminarily identified to Bi<sub>2</sub>TeO<sub>5</sub>.</p><fig position="float" fig-type="Figure" id="smsc202300082-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Microstructural analysis for the samples prepared under exposure to the air. a) The XRD patterns. b) TEM analysis on the sample that experienced the strongest mechanical deformation: low‐magnification ABF and HAADF images. c) EDS mapping, containing Bi, Te, and O. d) Enlarged HAADF image of the secondary phase in (c). e,f) Corresponding nanobeam diffraction pattern and atomic‐scale HAADF image. g–i) Enlarged HAADF image, nanobeam diffraction pattern, and atomic‐scale HAADF image of the secondary phase in another region.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="SMSC-5-2300082-g006.jpg"><?image-name SMSC-5-2300082-g006.jpg?><?image-size 195086?><?image-md5 34c1ffbed5b2f33063b89749ffb31e2d?><?image-image-server-status NEVER_LOAD?><?image-original-height 744?><?image-original-width 552?><?image-scaled-height 744?><?image-scaled-width 552?><?image-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/34c1ffbed5b2/SMSC-5-2300082-g006.jpg?><?thumb-name SMSC-5-2300082-g006.gif?><?thumb-size 18089?><?thumb-md5 17e4f79a3ab5f4f22dcdf64216792d0a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 135?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/17e4f79a3ab5/SMSC-5-2300082-g006.gif?><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>To further examine the composition and structure of the secondary phase, the transmission electron microscopy (TEM) analysis was carried out on the air‐exposure sample that experienced the strongest mechanical deformation. By the contrast between annular bright‐field (ABF) and high‐angle annular dark‐field (HAADF) images in Figure <xref rid="smsc202300082-fig-0003" ref-type="fig">3b</xref>, the existence of the secondary phase is confirmed, consistent with the XRD result (Figure <xref rid="smsc202300082-fig-0003" ref-type="fig">3a</xref>). The energy‐dispersive X‐ray spectroscopy (EDS) mappings in Figure <xref rid="smsc202300082-fig-0003" ref-type="fig">3c</xref> further show that the secondary phase is enriched in Bi and O, but deficient in Te, compared to the Bi<sub>2</sub>Te<sub>3</sub> matrix. To examine the phase structure, nanobeam diffraction was performed on the secondary phase. The diffraction pattern of the secondary phase in Figure <xref rid="smsc202300082-fig-0003" ref-type="fig">3d</xref> is the same as the simulated one of Bi<sub>2</sub>TeO<sub>5</sub> (space group: Abm2) (Figure <xref rid="smsc202300082-fig-0003" ref-type="fig">3e</xref>). Moreover, the crystal structure model of Bi<sub>2</sub>TeO<sub>5</sub> matches well with the atomic‐scale HAADF image (Figure <xref rid="smsc202300082-fig-0003" ref-type="fig">3f</xref>). Notably, the secondary phase of Bi<sub>2</sub>TeO<sub>5</sub> can be observed in different zones (Figure <xref rid="smsc202300082-fig-0003" ref-type="fig">3g–i</xref> and S2, Supporting Information), supporting that the Bi<sub>2</sub>TeO<sub>5</sub> phase exists in samples that experienced the exposure to air during the preparation process.</p><p>In comparison, the TEM images of the sample prepared with only exposure to Ar show no obvious secondary phase and the diffraction pattern is the same as the simulated one of Bi<sub>2</sub>Te<sub>3</sub> (Figure S3, Supporting Information). Hence, the major difference in the microstructure of Bi<sub>2</sub>Te<sub>3</sub> polycrystals prepared in air/Ar is the oxygen‐induced Bi<sub>2</sub>TeO<sub>5</sub> phase, which may be correlated with the occurrence of the donor‐like effect (Figure <xref rid="smsc202300082-fig-0002" ref-type="fig">2b</xref>).</p></sec><sec id="smsc202300082-sec-0005"><label>2.3</label><title>The Oxygen‐Induced Evolution of Antisite Defects</title><p>The oxygen‐induced Bi<sub>2</sub>TeO<sub>5</sub> phase is an insulator with a bandgap of 2.53 eV,<sup>[</sup>
+<xref rid="smsc202300082-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+<sup>]</sup> suggesting that it cannot directly provide additional electrons to cause the donor‐like effect. Nevertheless, the generation of the Bi<sub>2</sub>TeO<sub>5</sub> phase can lead to local composition fluctuation. The formation of intrinsic point defects in Bi<sub>2</sub>Te<sub>3</sub> might be subsequently influenced by the altered chemical environment, resulting in increased electron concentration.</p><p>To examine the oxygen‐induced evolution of point defects in Bi<sub>2</sub>Te<sub>3</sub>, the defect calculations based on density functional theory (DFT) were employed to obtain the formation energy of point defects in different chemical environments. Here, the considered intrinsic point defects in Bi<sub>2</sub>Te<sub>3</sub> contain both vacancies and antisite defects.<sup>[</sup>
+<xref rid="smsc202300082-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+<sup>]</sup> First, the point defects formation energy Δ<italic toggle="yes">H</italic> under the Bi‐rich or Te‐rich environment is displayed in <bold>Figure</bold> <xref rid="smsc202300082-fig-0004" ref-type="fig">
+<bold>4</bold>a</xref>. It can be seen that the Δ<italic toggle="yes">H</italic> of the acceptor‐like antisite defect <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-31" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math> is the lowest in the Bi‐rich chemical environment, and the donor‐like antisite defect <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-32" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> is dominant in the Te‐rich chemical environment, which is in line with the previous report by Adham et al.<sup>[</sup>
+<xref rid="smsc202300082-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+<sup>]</sup> The calculation results suggest that the conduction behavior of Bi<sub>2</sub>Te<sub>3</sub> can be converted from p‐type to n‐type by increasing Te atomic percentage, i.e., changing the chemical environment from the Bi‐rich to Te‐rich, as also supported by the experimental results of Bi<sub>2</sub>Te<sub>3</sub>‐based single crystals.<sup>[</sup>
+<xref rid="smsc202300082-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="smsc202300082-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup> These results indicate that the carrier type and carrier concentration of Bi<sub>2</sub>Te<sub>3</sub>‐based crystals is very sensitive to the chemical environment of the matrix.</p><fig position="float" fig-type="Figure" id="smsc202300082-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>a) Formation energy for the possible native point defects in Bi<sub>2</sub>Te<sub>3</sub> as a function of the relative chemical potentials of Te (bottom axis) and Bi (upper axis). b) Formation energy for possible substitutional or interstitial sites for O in Bi<sub>2</sub>Te<sub>3</sub>. c) Formation energy for the possible native point defects in Bi<sub>2</sub>Te<sub>3</sub>, under the existence of Bi<sub>2</sub>TeO<sub>5</sub>. The shaded areas in (b) and (c) represent the bandgap of Bi<sub>2</sub>Te<sub>3</sub>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="SMSC-5-2300082-g001.jpg"><?image-name SMSC-5-2300082-g001.jpg?><?image-size 42196?><?image-md5 6e0ac0bae75d575488d500be71154daf?><?image-image-server-status NEVER_LOAD?><?image-original-height 281?><?image-original-width 571?><?image-scaled-height 281?><?image-scaled-width 571?><?image-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/6e0ac0bae75d/SMSC-5-2300082-g001.jpg?><?thumb-name SMSC-5-2300082-g001.gif?><?thumb-size 4600?><?thumb-md5 dc08a0ccc01d44415885671cf89e7a98?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 162?><?thumb-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/dc08a0ccc01d/SMSC-5-2300082-g001.gif?><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>Then, the oxygen‐induced change of the chemical environment is considered in the defect calculations. The boundary conditions for defining the chemical potentials of Bi, Te, and O are discussed in Supporting Information. The site preference of O in Bi<sub>2</sub>Te<sub>3</sub> is first studied (Figure <xref rid="smsc202300082-fig-0004" ref-type="fig">4b</xref>), including substitutional and interstitial sites (Figure S4b, Supporting Information). It is shown that the substitution of O at the Te site is highly preferred. The replacement finally leads to the formation of the Bi<sub>2</sub>TeO<sub>5</sub> phase in the Bi<sub>2</sub>Te<sub>3</sub> matrix.</p><p>Considering that the Bi<sub>2</sub>Te<sub>3</sub> polycrystals prepared in Ar are p‐type (Figure <xref rid="smsc202300082-fig-0002" ref-type="fig">2b</xref>), the chemical environment should be Bi‐rich. When exposed to air during preparation, the EDS mappings (Figure <xref rid="smsc202300082-fig-0003" ref-type="fig">3c</xref>) show that the Bi<sub>2</sub>TeO<sub>5</sub> phase is rich in O and Bi, deficient in Te, compared to the Bi<sub>2</sub>Te<sub>3</sub> matrix, suggesting that the chemical composition of the matrix surrounding the Bi<sub>2</sub>TeO<sub>5</sub> phase should be rich in Te, but deficient in O and Bi. The generation of the Bi<sub>2</sub>TeO<sub>5</sub> phase leads to a local chemical environment that is Te‐rich. Consequently, it can be seen that the Δ<italic toggle="yes">H</italic> of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-33" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> is dramatically decreased, and the Δ<italic toggle="yes">H</italic> of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-34" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math> is greatly increased (Figure <xref rid="smsc202300082-fig-0004" ref-type="fig">4c</xref>). The dominant antisite defects change from <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-35" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> to <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-36" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math>. The occurrence of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-37" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> results in increased electron concentration, i.e., the occurrence of the donor‐like effect.</p><p>Based on the above discussions, the oxygen‐induced evolution of the dominant point defects in Bi<sub>2</sub>Te<sub>3</sub> polycrystals is proposed (<bold>Figure</bold> <xref rid="smsc202300082-fig-0005" ref-type="fig">
+<bold>5</bold>a</xref>). First, the as‐melted Bi<sub>2</sub>Te<sub>3</sub> ingot is p‐type due to the dominant point defect of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-38" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>. The mechanical deformation processes cause basal plane slip and nonbasal plane slip. Nonbasal plane slip results in off‐cut atomic terraces containing vacancies of Bi and Te (the top panel of Figure <xref rid="smsc202300082-fig-0005" ref-type="fig">5</xref>).<sup>[</sup>
+<xref rid="smsc202300082-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="smsc202300082-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+<sup>]</sup> Moreover, previous research proposed that the vacancies are active sites for adsorbing oxygen.<sup>[</sup>
+<xref rid="smsc202300082-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> In high‐temperature sintering, the adsorbed oxygen can diffuse into Bi<sub>2</sub>Te<sub>3</sub> through basal planes, and preferably interact with Bi because of the stronger Bi–O bonding compared to Te–O bonding.<sup>[</sup>
+<xref rid="smsc202300082-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+<sup>]</sup> Then, the generation of the Bi<sub>2</sub>TeO<sub>5</sub> phase changes the local chemical environment of the matrix from Bi‐rich to Te‐rich. Under such a circumstance, the donor‐like antisite defect <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-39" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> might occur owing to the dramatically decreased formation energy. Finally, the increased concentration of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-40" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> causes the occurrence of the donor‐like effect. Further, the oxygen‐induced donor‐like effect is more significant for samples that experienced enhanced deformation and exposure to the air (Figure <xref rid="smsc202300082-fig-0002" ref-type="fig">2b</xref>), which is because of that there are more active sites for adsorbing oxygen. Once oxygen adsorption is avoided, as shown in Figure <xref rid="smsc202300082-fig-0005" ref-type="fig">5b</xref>, the vacancies induced by deformation can be eliminated due to the recovery effect during high‐temperature sintering.<sup>[</sup>
+<xref rid="smsc202300082-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="smsc202300082-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> The chemical environment is the same as the as‐melted ingot. Hence, the hole concentration stays unchanged (Figure <xref rid="smsc202300082-fig-0002" ref-type="fig">2b</xref>). It is worth noting that some previous works reported that the addition of interstitial copper and boron could help inhibit the donor‐like effect.<sup>[</sup>
+<xref rid="smsc202300082-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="smsc202300082-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>
+<sup>]</sup> According to our point of view, this might be because of the reduced active sites for oxygen adsorption owing to the existence of interstitial cooper and boron.</p><fig position="float" fig-type="Figure" id="smsc202300082-fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Schematic diagram of the evolution of point defects with (a) or without (b) exposure to oxygen in preparation processes. c) The conventional explanation of the donor‐like effect.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="SMSC-5-2300082-g003.jpg"><?image-name SMSC-5-2300082-g003.jpg?><?image-size 119492?><?image-md5 efd1b5b0313d17a350e1071aa3322451?><?image-image-server-status NEVER_LOAD?><?image-original-height 652?><?image-original-width 514?><?image-scaled-height 652?><?image-scaled-width 514?><?image-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/efd1b5b0313d/SMSC-5-2300082-g003.jpg?><?thumb-name SMSC-5-2300082-g003.gif?><?thumb-size 7827?><?thumb-md5 18fed39ae2b7e8ea5ee492d9e4b73f45?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 127?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/18fed39ae2b7/SMSC-5-2300082-g003.gif?><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>Conventionally, the donor‐like effect is attributed to mechanical deformation induced <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-41" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup></mml:mrow></mml:math> (Figure <xref rid="smsc202300082-fig-0005" ref-type="fig">5c</xref>). However, as displayed in Figure <xref rid="smsc202300082-fig-0004" ref-type="fig">4a,c</xref>, and S5, Supporting Information, the formation energy of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-42" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup></mml:mrow></mml:math> in different chemical environments is always significantly higher than the antisite defects (both <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-43" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-44" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math>). Hence, there is no convincing theoretical support from the point defect calculations to prove that <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-45" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">V</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow><mml:mrow><mml:mo>•</mml:mo><mml:mo>•</mml:mo></mml:mrow></mml:msubsup></mml:mrow></mml:math> is the dominant point defect in the thermodynamically stable Bi<sub>2</sub>Te<sub>3</sub> polycrystals. In short, we argue that the oxygen adsorption‐induced evolution of antisite defects might be the real origin of the donor‐like effect. If oxygen adsorption is avoided, the hole concentration of polycrystals will stay unchanged. The so‐called “donor‐like effect” is extrinsic and avoidable. Understanding the origin of the donor‐like effect will help to realize reproducibly superior TE performance in Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals.</p></sec><sec id="smsc202300082-sec-0006"><label>2.4</label><title>Reproducible High TE Performance</title><p>In this section, the influence of oxygen‐induced donor‐like effect on the TE performance of Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals is systematically investigated. Samples are prepared with exposure to the air and Ar, respectively. The Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> composition is chosen because of its favorable band structure, bandgap, and relatively low lattice thermal conductivity <italic toggle="yes">κ</italic>
+<sub>L</sub>.<sup>[</sup>
+<xref rid="smsc202300082-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+<sup>]</sup> The TeI<sub>4</sub> is chosen as the n‐type dopant to modulate electron concentration.<sup>[</sup>
+<xref rid="smsc202300082-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>
+<sup>]</sup>
+</p><p>In the case of exposure to air, an oxygen‐induced donor‐like effect in the Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> polycrystal can increase the electron concentration by six times compared to that prepared in Ar (<bold>Figure</bold> <xref rid="smsc202300082-fig-0006" ref-type="fig">
+<bold>6</bold>a</xref>), which leads to the increased electrical conductivity (Figure S6, Supporting Information) and power factor PF (Figure <xref rid="smsc202300082-fig-0006" ref-type="fig">6b</xref>). But the over‐high electron concentration severely deviates from the optimal range shown in Figure <xref rid="smsc202300082-fig-0006" ref-type="fig">6c</xref>. Eventually, the <italic toggle="yes">zT</italic> value only reaches 0.44 owing to the high electronic thermal conductivity and the unoptimized power factor (Figure S6, Supporting Information). In air, the oxygen adsorption is uncontrollable during the preparation processes, resulting in the poor reproducibility of the TE performance of n‐type Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals (Figure <xref rid="smsc202300082-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="Figure" id="smsc202300082-fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>a) <italic toggle="yes">n</italic>
+<sub>H</sub>, b) PF, and c) <italic toggle="yes">zT</italic> for Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + <italic toggle="yes">x</italic> wt% TeI<sub>4</sub> samples prepared in air and Ar. The line in (c) is fitted by TE properties of Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + 0.09 wt% TeI<sub>4</sub> sample.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="SMSC-5-2300082-g008.jpg"><?image-name SMSC-5-2300082-g008.jpg?><?image-size 35236?><?image-md5 6f400e5a6504925f3e84913f7ba63a11?><?image-image-server-status NEVER_LOAD?><?image-original-height 387?><?image-original-width 488?><?image-scaled-height 387?><?image-scaled-width 488?><?image-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/6f400e5a6504/SMSC-5-2300082-g008.jpg?><?thumb-name SMSC-5-2300082-g008.gif?><?thumb-size 2784?><?thumb-md5 2ffdf71d1f7a353fc3c6a32b123bcda8?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/2ffdf71d1f7a/SMSC-5-2300082-g008.gif?><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>For Bi<sub>2</sub>Te<sub>3</sub> polycrystals prepared in Ar, it has been shown that the carrier concentration is independent of preparation processes (Figure <xref rid="smsc202300082-fig-0002" ref-type="fig">2b</xref>). Further, their <italic toggle="yes">S</italic> values show good reproducibility (Figure S7, Supporting Information), manifesting that avoiding oxygen adsorption is imperative for obtaining reproducible TE performance. Therefore, another batch of Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + <italic toggle="yes">x</italic> wt% TeI<sub>4</sub> polycrystals were prepared in Ar to ensure reproducibility. With increased TeI<sub>4</sub> dopant content, the electron concentration first decreases and then increases (Figure <xref rid="smsc202300082-fig-0006" ref-type="fig">6a</xref>). Under low doping content of TeI<sub>4</sub>, anion vacancies might be compensated by Te, leading to decreased electron concentration. When <italic toggle="yes">x</italic> &gt; 0.03, the dominant point defects change to <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-46" display="inline"><mml:mrow><mml:msubsup><mml:mi mathvariant="normal">I</mml:mi><mml:mrow><mml:mtext>Te</mml:mtext><mml:mo>/</mml:mo><mml:mtext>Se</mml:mtext></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math>, causing increased electron concentration. Their PF shows a similar trend (Figure <xref rid="smsc202300082-fig-0006" ref-type="fig">6b</xref>). When <italic toggle="yes">x</italic> = 0.07 and 0.09, their electron concentration lies in the optimal range and the <italic toggle="yes">zT</italic> values at 300 K greatly improve to 0.8 (Figure <xref rid="smsc202300082-fig-0006" ref-type="fig">6c</xref>).</p><p>To further enhance PF and <italic toggle="yes">zT</italic>, the hot deformation (HD) process was conducted for sample <italic toggle="yes">x</italic> = 0.09.<sup>[</sup>
+<xref rid="smsc202300082-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>]</sup> It was reported that the electron concentration increases after the hot deformation.<sup>[</sup>
+<xref rid="smsc202300082-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+<sup>]</sup> Here, the electron concentration remains almost unchanged after HD because the oxygen‐induced donor‐like effect is avoided. Another hot‐deform experiment was carried out on sample <italic toggle="yes">x</italic> = 0.10 sample, showing the same result. Their electron concentration constantly lies in the optimum range and the carrier mobility is enhanced after HD due to the enhanced texture (<bold>Table</bold> <xref rid="smsc202300082-tbl-0001" ref-type="table">
+<bold>1</bold>
+</xref>), beneficial for improving <italic toggle="yes">zT</italic> values (<bold>Figure</bold> <xref rid="smsc202300082-fig-0007" ref-type="fig">
+<bold>7</bold>
+</xref>). Finally, the reproducible and high <italic toggle="yes">zT</italic> values of 0.9 at 300 K and 1.0 at 325 K for n‐type Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> polycrystal with 0.10 wt% TeI<sub>4</sub> are obtained.</p><table-wrap position="float" id="smsc202300082-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>The <italic toggle="yes">n</italic>
+<sub>H</sub> and <italic toggle="yes">μ</italic>
+<sub>H</sub> for HP and HD <italic toggle="yes">x</italic> = 0.09, 0.10 samples</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" colspan="1"/><th colspan="2" align="center" rowspan="1">HP</th><th colspan="2" align="center" rowspan="1">HD</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+<sub>H</sub> [10<sup>19</sup> cm<sup>3</sup>]</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">μ</italic>
+<sub>H</sub> [cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>]</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+<sub>H</sub> [10<sup>19</sup> cm<sup>3</sup>]</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">μ</italic>
+<sub>H</sub> [cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>]</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">x</italic> = 0.09</td><td align="center" rowspan="1" colspan="1">2.38</td><td align="center" rowspan="1" colspan="1">184</td><td align="center" rowspan="1" colspan="1">2.29</td><td align="center" rowspan="1" colspan="1">235</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">x</italic> = 0.10</td><td align="center" rowspan="1" colspan="1">2.98</td><td align="center" rowspan="1" colspan="1">176</td><td align="center" rowspan="1" colspan="1">2.77</td><td align="center" rowspan="1" colspan="1">209</td></tr></tbody></table><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></table-wrap><fig position="float" fig-type="Figure" id="smsc202300082-fig-0007" orientation="portrait"><label>Figure 7</label><caption><p>Temperature dependences of <italic toggle="yes">S</italic>, <italic toggle="yes">σ</italic>, PF, <italic toggle="yes">κ</italic>
+<sub>tot</sub>, <italic toggle="yes">κ</italic>
+<sub>tot</sub> − <italic toggle="yes">κ</italic>
+<sub>e,</sub> and <italic toggle="yes">zT</italic> for HP and HD Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + 0.09 and 0.1 wt% TeI<sub>4</sub> polycrystals prepared in Ar.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="SMSC-5-2300082-g007.jpg"><?image-name SMSC-5-2300082-g007.jpg?><?image-size 88630?><?image-md5 a9194cc6ecf4f1cc12d661ccd70bdf85?><?image-image-server-status NEVER_LOAD?><?image-original-height 432?><?image-original-width 487?><?image-scaled-height 432?><?image-scaled-width 487?><?image-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/a9194cc6ecf4/SMSC-5-2300082-g007.jpg?><?thumb-name SMSC-5-2300082-g007.gif?><?thumb-size 4297?><?thumb-md5 e5b2b4592b85b4d980fbc6fcaf7a06fa?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 89?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/6d8f/12245077/e5b2b4592b85/SMSC-5-2300082-g007.gif?><permissions><copyright-holder>© 2023 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig></sec></sec><sec id="smsc202300082-sec-0007"><label>3</label><title>Conclusion</title><p>The origin of the donor‐like effect in Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals is explored and clarified. The occurrence of the donor‐like effect is very sensitive to the exposure of the powders to the ambient air. It is found that the oxygen adsorption of the powders induces the generation of the Bi<sub>2</sub>TeO<sub>5</sub> phase in the following sintering process, resulting in the composition fluctuation and the changed local chemical environment of the matrix from Bi‐rich to Te‐rich. With the defect calculation, the oxygen adsorption‐induced evolution of antisite defects from <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-47" display="inline"><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:msup><mml:mi mathvariant="normal">i</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> to <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-48" display="inline"><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:msubsup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow><mml:mo>•</mml:mo></mml:msubsup></mml:mrow></mml:math> is argued to be responsible for the donor‐like effect. Importantly, the donor‐like effect is extrinsic and can be avoided by strictly minimizing exposure to the air. Finally, by eliminating the oxygen‐induced donor‐like effect, a repeatable and high <italic toggle="yes">zT</italic> value of 1.0 at 325 K is obtained. This work unravels the origin of the donor‐like effect that is crucial for developing large‐scale fabrication processing of Bi<sub>2</sub>Te<sub>3</sub>‐based polycrystals with repeatable and good TE performance.</p></sec><sec id="smsc202300082-sec-0008"><label>4</label><title>Experimental Section</title><sec id="smsc202300082-sec-0009"><label>4.1</label><sec id="smsc202300082-sec-0010"><label>4.1.1</label><sec id="smsc202300082-sec-0011"><title>Sample Synthesis</title><p>Highly pure element chunks of Bi, Te, Se (5 N, Emei Semiconductor Materials Research Institute), and TeI<sub>4</sub> powders (metal 99%, Alfa Aesar China) were weighted according to the stoichiometric Bi<sub>2</sub>Te<sub>3</sub> and Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + <italic toggle="yes">x</italic> wt% TeI<sub>4</sub> (<italic toggle="yes">x</italic> = 0, 0.03, 0.05, 0.07, 0.09, 0.1). Then the mixtures were sealed into clean quartz tubes below 10<sup>−3</sup> Pa and melted in the Muffle furnace at 1273 K for 12 h. The tubes were rocked twice to ensure composition homogeneity during melting and finally cooled in the air to obtain ingots. The zone‐melted Bi<sub>2</sub>Te<sub>3</sub> ingots were also fabricated for comparison and the experimental details were described elsewhere.<sup>[</sup>
+<xref rid="smsc202300082-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup>
+</p></sec><sec id="smsc202300082-sec-0012"><title>For Bi<sub>2</sub>Te<sub>3</sub> Ingots</title><p>A bar with dimensions of 2.5 × 2.5 × 11 mm<sup>3</sup> was cut from ingots for TE properties measurement. Ingots were crushed into pieces and divided into three individual parts. One was directly loaded into Φ 20 mm die and vacuum hot‐pressed at 773 K for 30 min with 80 MPa uniaxial pressure (4505 J, MRF). Another was hand grounded and sieved through 100 mesh and 300 mesh sieves, respectively. The last was ball‐milled into fine powders by planetary ball milling at 400 rpm for 3 h. The powders preparation processes were conducted in the Ar and air, respectively. Finally, the three obtained powders were hot‐pressed into dense bulks. Apart from that, the ball‐milled powders in the Ar atmosphere were loaded into a die in the air atmosphere and then hot pressed.</p></sec><sec id="smsc202300082-sec-0013"><title>For Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> + <italic toggle="yes">x</italic> wt% TeI<sub>4</sub> Ingots</title><p>Ingots were ball‐milled into powders and hot‐pressed into Φ 20 mm bulks. Hot deformation processes are as follows. The powders were first sintered into Φ 12.6 mm bulks and subsequently deformed to Φ 15, and Φ 20 mm. The above processes were all carried out in the Ar atmosphere or under vacuum to avoid exposure to air/oxygen.</p></sec><sec id="smsc202300082-sec-0014"><title>Structure Characterization</title><p>The phase structures were investigated by XRD on an Aeris DY866 diffractometer with Cu k<italic toggle="yes">α</italic> radiation. The distribution of the powder size was measured on a Beckman Coulter LS‐230 apparatus. The elemental composition was analyzed by the EPMA (JEOL JXA‐8100) using a wavelength dispersive spectroscope. TEM images, EDS mapping, and ABF were carried out using a JEOL F200 microscope operated at 200 kV. The atomic resolution HAADF image was obtained using a FEI Titan Themis Z microscope equipped with probe and image correctors operated at 300 kV. Samples for TEM characterization were prepared by traditional mechanical polishing, dimpling, and argon ion milling with a liquid nitrogen stage.</p></sec><sec id="smsc202300082-sec-0015"><title>TE Properties Measurements</title><p>The electrical conductivity <italic toggle="yes">σ</italic> and Seebeck coefficient <italic toggle="yes">S</italic> were simultaneously measured on the commercial Linseis LSR‐3 system. The thermal conductivity <italic toggle="yes">κ</italic> was calculated using <italic toggle="yes">κ</italic> = <italic toggle="yes">ρDC</italic>
+<sub>p</sub>, where <italic toggle="yes">ρ</italic> is the density of the sample determined by the Archimedes method, <italic toggle="yes">C</italic>
+<sub>p</sub> is the specific heat estimated by Dulong–Petit law, and <italic toggle="yes">D</italic> is the thermal diffusivity measured by the Netzsch LFA 467 instrument. The Hall coefficient <italic toggle="yes">R</italic>
+<sub>H</sub> from 10 to 300 K was collected on a Mini Cryogen Free Measurement System (Cryogenic Limited, UK) with the magnetic field varied between ±4.0 T. The Hall carrier concentration <italic toggle="yes">n</italic>
+<sub>H</sub> and Hall mobility <italic toggle="yes">μ</italic>
+<sub>H</sub> were determined via <italic toggle="yes">n</italic>
+<sub>H</sub> = 1/<italic toggle="yes">eR</italic>
+<sub>H</sub> and <italic toggle="yes">μ</italic>
+<sub>H</sub> = <italic toggle="yes">σR</italic>
+<sub>H</sub>, respectively. Notably, all TE properties were measured perpendicular to the hot press direction.<sup>[</sup>
+<xref rid="smsc202300082-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+<sup>]</sup>
+</p></sec><sec id="smsc202300082-sec-0016"><title>DFT Calculations</title><p>To obtain the point defect formation energy Δ<italic toggle="yes">H</italic>, the DFT calculations were employed using the Vienna ab initio Simulation Package with the projector augmented‐wave method. The local density approximation (LDA) was suggested as the exchange‐correlation functional.<sup>[</sup>
+<xref rid="smsc202300082-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+<sup>]</sup> A 2 × 2 × 1 supercell for a unit cell of Bi<sub>6</sub>Te<sub>9</sub> (24 Bi atoms and 36 Te atoms) was used in the self‐consistent calculations.<sup>[</sup>
+<xref rid="smsc202300082-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+<sup>]</sup> A plane‐wave energy cutoff of 400 eV and an energy convergence criterion of 10<sup>−4</sup> eV for self‐consistency were adopted. All of the atomic positions were relaxed to equilibrium until the calculated Hellmann−Feynman force on each atom was less than 10<sup>−2</sup> eV Å<sup>−1</sup>. The Monkhorst–Pack uniform k‐point sampling with <italic toggle="yes">k</italic> = 120/<italic toggle="yes">L</italic> (<italic toggle="yes">L</italic> is the corresponding lattice parameter) was used in self‐consistent static calculations. The Δ<italic toggle="yes">H</italic> was calculated by the following equations<disp-formula id="smsc202300082-disp-0003">
+<label>(3)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-49" display="block"><mml:mrow><mml:mi>Δ</mml:mi><mml:mi>H</mml:mi><mml:mo>=</mml:mo><mml:msubsup><mml:mi>E</mml:mi><mml:mrow><mml:mtext>tot</mml:mtext></mml:mrow><mml:mrow><mml:mtext>def</mml:mtext></mml:mrow></mml:msubsup><mml:mo>−</mml:mo><mml:msubsup><mml:mi>E</mml:mi><mml:mrow><mml:mtext>tot</mml:mtext></mml:mrow><mml:mi mathvariant="normal">p</mml:mi></mml:msubsup><mml:mo>−</mml:mo><mml:munder><mml:mo>∑</mml:mo><mml:mi>i</mml:mi></mml:munder><mml:mrow><mml:msub><mml:mi>n</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:msub><mml:mi>μ</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow><mml:mo>+</mml:mo><mml:mi>q</mml:mi><mml:mo stretchy="false">(</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mi mathvariant="normal">F</mml:mi></mml:msub><mml:mo>+</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mi mathvariant="normal">V</mml:mi></mml:msub><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:math>
+</disp-formula>where <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-50" display="inline"><mml:mrow><mml:msubsup><mml:mi>E</mml:mi><mml:mrow><mml:mtext>tot</mml:mtext></mml:mrow><mml:mrow><mml:mtext>def</mml:mtext></mml:mrow></mml:msubsup></mml:mrow></mml:math> and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-51" display="inline"><mml:mrow><mml:msubsup><mml:mi>E</mml:mi><mml:mrow><mml:mtext>tot</mml:mtext></mml:mrow><mml:mi>p</mml:mi></mml:msubsup></mml:mrow></mml:math> are the energy of the defective crystal and perfect crystal, respectively. The <italic toggle="yes">n</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub> is the change in the number of atoms of species <italic toggle="yes">i</italic>, i.e., of either Bi or Te, in the unit cell relative to the ideal bulk one. The <italic toggle="yes">n</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub> &gt; 0 indicates adding atoms to the supercell. The <italic toggle="yes">μ</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub> is the chemical potential of the element <italic toggle="yes">i</italic>. The last term gives the variation in the energy due to the charge state <italic toggle="yes">q</italic> of a defect.</p><p>In this work, an assumption is made, whereby the system is in equilibrium with a bulk Bi<sub>2</sub>Te<sub>3</sub> reservoir.<sup>[</sup>
+<xref rid="smsc202300082-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+<sup>]</sup> Hence, the chemical potentials of Bi and Te are related through<disp-formula id="smsc202300082-disp-0004">
+<label>(4)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-52" display="block"><mml:mrow><mml:msup><mml:mi>E</mml:mi><mml:mrow><mml:mtext>bulk</mml:mtext></mml:mrow></mml:msup><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:mi mathvariant="normal">i</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi mathvariant="normal">T</mml:mi><mml:msub><mml:mi mathvariant="normal">e</mml:mi><mml:mn>3</mml:mn></mml:msub><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:mn>2</mml:mn><mml:msub><mml:mi>μ</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mn>3</mml:mn><mml:msub><mml:mi>μ</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>
+</disp-formula>or <disp-formula id="smsc202300082-disp-0005">
+<label>(5)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-53" display="block"><mml:mrow><mml:mo>Δ</mml:mo><mml:msub><mml:mi>H</mml:mi><mml:mi>f</mml:mi></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:mi mathvariant="normal">i</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi mathvariant="normal">T</mml:mi><mml:msub><mml:mi mathvariant="normal">e</mml:mi><mml:mn>3</mml:mn></mml:msub><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:mn>3</mml:mn><mml:mo>Δ</mml:mo><mml:msub><mml:mi>μ</mml:mi><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">e</mml:mi></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mn>2</mml:mn><mml:mo>Δ</mml:mo><mml:msub><mml:mi>μ</mml:mi><mml:mrow><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>
+</disp-formula>where <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-54" display="inline"><mml:mrow><mml:msup><mml:mi>E</mml:mi><mml:mrow><mml:mtext>bulk</mml:mtext></mml:mrow></mml:msup><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="normal">B</mml:mi><mml:msub><mml:mi mathvariant="normal">i</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi mathvariant="normal">T</mml:mi><mml:msub><mml:mi mathvariant="normal">e</mml:mi><mml:mn>3</mml:mn></mml:msub><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:math> is the energy of one formula unit of Bi<sub>2</sub>Te<sub>3</sub> and Δ<italic toggle="yes">μ</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub> is given with respect to the value of a solid phase <italic toggle="yes">μ</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub>
+<sup>0</sup>, i.e., the absolute value of the chemical potential <italic toggle="yes">μ</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub> = Δ<italic toggle="yes">μ</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub> + <italic toggle="yes">μ</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub>
+<sup>0</sup>. The Δ<italic toggle="yes">H</italic>
+<sub>
+<italic toggle="yes">f</italic>
+</sub> is defined by<disp-formula id="smsc202300082-disp-0006">
+<label>(6)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-55" display="block"><mml:mrow><mml:mo>Δ</mml:mo><mml:msub><mml:mi>H</mml:mi><mml:mi>f</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:msubsup><mml:mi>E</mml:mi><mml:mrow><mml:mtext>tot</mml:mtext></mml:mrow><mml:mrow><mml:mtext>bulk</mml:mtext></mml:mrow></mml:msubsup><mml:mo>−</mml:mo><mml:munder><mml:mo>∑</mml:mo><mml:mi>i</mml:mi></mml:munder><mml:mrow><mml:msubsup><mml:mi>μ</mml:mi><mml:mi>i</mml:mi><mml:mn>0</mml:mn></mml:msubsup></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p></sec></sec></sec></sec><sec sec-type="COI-statement" id="smsc202300082-sec-0018"><title>Conflict of Interest</title><p>The authors declare no conflict of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary Material</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="SMSC-5-2300082-s001.pdf" position="float" orientation="portrait"><?suppdata-name SMSC-5-2300082-s001.pdf?><?suppdata-size 509460?><?suppdata-md5 75a7ccb264a93d5fb746d16ec4020f35?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:6d8f/12245077/75a7ccb264a9/SMSC-5-2300082-s001.pdf?></media></supplementary-material></sec></body><back><ack id="smsc202300082-sec-0017"><title>Acknowledgements</title><p>This work was supported by the Zhejiang Provincial Natural Science Foundation of China (No. LD22E020005), the Key Research and Development Program of Zhejiang Province (2021C01026, 2022C01131), the Natural Science Foundation of China (No. 92163203), the Shanxi‐Zheda Institute of Advanced Materials and Chemical Engineering (No. 2022SZ‐TD001), and the Fundamental Research Funds for the Central Universities (No. 2021FZZX001).</p></ack><sec sec-type="data-availability" id="smsc202300082-sec-0020"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="smsc202300082-bibl-0001" content-type="cited-references"><title>References</title><ref id="smsc202300082-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0001">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Tritt</surname>
+</string-name>, <source>Science</source>
+<year>2017</year>, <volume>357</volume>, <fpage>eaak9997</fpage>.<pub-id pub-id-type="pmid">28963228</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aak9997</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0002">
+<string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Heremans</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Cava</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Samarth</surname>
+</string-name>, <source>Nat. Rev. Mater.</source>
+<year>2017</year>, <volume>2</volume>, <fpage>17049</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0003">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Harindintwali</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. X.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rinklebe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C. W.</given-names>
+<surname>Tsang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kastner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. S.</given-names>
+<surname>Ok</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Barcelo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bai</surname>
+</string-name>, et al., <source>Innovation</source>
+<year>2021</year>, <volume>2</volume>, <fpage>100180</fpage>.<pub-id pub-id-type="pmid">34877561</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.xinn.2021.100180</pub-id><pub-id pub-id-type="pmcid">PMC8633420</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0004">
+<string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <source>Interdiscip. Mater.</source>
+<year>2022</year>, <volume>1</volume>, <fpage>88</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0005">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Drabble</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. H. L.</given-names>
+<surname>Goodman</surname>
+</string-name>, <source>J. Phys. Chem. Solids.</source>
+<year>1958</year>, <volume>5</volume>, <fpage>142</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0006">
+<string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Zhai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Cryst. Growth Des.</source>
+<year>2018</year>, <volume>18</volume>, <fpage>4646</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0007">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. Y.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Shu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>J. Electron. Mater.</source>
+<year>2013</year>, <volume>43</volume>, <fpage>2017</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0008">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Haras</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Skotnicki</surname>
+</string-name>, <source>Nano Energy</source>
+<year>2018</year>, <volume>54</volume>, <fpage>461</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0009">
+<string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. M.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. Q.</given-names>
+<surname>Ao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Pennycook</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. R.</given-names>
+<surname>Zeng</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2018</year>, <volume>28</volume>, <fpage>1803617</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0010">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Chem. Asian J.</source>
+<year>2020</year>, <volume>15</volume>, <fpage>2775</fpage>.<pub-id pub-id-type="pmid">32696486</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/asia.202000793</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0011">
+<string-name name-style="western">
+<given-names>T. S.</given-names>
+<surname>Oh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. B.</given-names>
+<surname>Hyun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. V.</given-names>
+<surname>Kolomoets</surname>
+</string-name>, <source>Scripta Mater.</source>
+<year>2000</year>, <volume>42</volume>, <fpage>849</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0012">
+<string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. H.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2014</year>, <volume>24</volume>, <fpage>5211</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0013">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Gu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. X.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Ye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>ACS Appl. Mater. Interfaces</source>
+<year>2019</year>, <volume>11</volume>, <fpage>41424</fpage>.<pub-id pub-id-type="pmid">31612710</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.9b15198</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0014">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Li</surname>
+</string-name>, <source>J. Mater. Chem. C.</source>
+<year>2015</year>, <volume>3</volume>, <fpage>10583</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0015">
+<string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Zhai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Mater. Today Phys.</source>
+<year>2017</year>, <volume>2</volume>, <fpage>62</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0016">
+<string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Zhai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Adv. Sci.</source>
+<year>2019</year>, <volume>6</volume>, <fpage>1901702</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/advs.201901702</pub-id><pub-id pub-id-type="pmcid">PMC6839625</pub-id><pub-id pub-id-type="pmid">31728293</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0017">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Schultz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>McHugh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. A.</given-names>
+<surname>Tiller</surname>
+</string-name>, <source>J. Appl. Phys.</source>
+<year>1962</year>, <volume>33</volume>, <fpage>2443</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0018">
+<string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <source>Adv. Sci.</source>
+<year>2016</year>, <volume>3</volume>, <fpage>1600004</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/advs.201600004</pub-id><pub-id pub-id-type="pmcid">PMC5071658</pub-id><pub-id pub-id-type="pmid">27818905</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0019">
+<string-name name-style="western">
+<given-names>G. R.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. Y.</given-names>
+<surname>Li</surname>
+</string-name>, <source>J. Phys. Chem. Solids</source>
+<year>1965</year>, <volume>26</volume>, <fpage>173</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0020">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ionescu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jaklovszky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Nistor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chiculita</surname>
+</string-name>, <source>Phys. Stat. Sol. A</source>
+<year>1975</year>, <volume>27</volume>, <fpage>27</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0021">
+<string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. H.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Acta Mater.</source>
+<year>2012</year>, <volume>60</volume>, <fpage>4431</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0022">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Navratil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Stary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Plechacek</surname>
+</string-name>, <source>Mater. Res. Bull.</source>
+<year>1996</year>, <volume>31</volume>, <fpage>1559</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0023">
+<string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Satterthwaite</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>Ure</surname>
+</string-name>, <source>Phys. Rev.</source>
+<year>1957</year>, <volume>108</volume>, <fpage>1164</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0024">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <source>Rare Metals</source>
+<year>2020</year>, <volume>40</volume>, <fpage>513</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0025">
+<string-name name-style="western">
+<given-names>V. U.</given-names>
+<surname>Birkholz</surname>
+</string-name>, <source>Z. Naturforschung A</source>
+<year>1958</year>, <volume>13</volume>, <fpage>780</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0026">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Stary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Horak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Stordeur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Stolzer</surname>
+</string-name>, <source>J. Phys. Chem. Solids</source>
+<year>1988</year>, <volume>49</volume>, <fpage>29</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0027">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hashibon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Elsässer</surname>
+</string-name>, <source>Phys. Rev. B.</source>
+<year>2011</year>, <volume>84</volume>, <fpage>144117</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0028">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>West</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Zhang</surname>
+</string-name>, <source>Phys. Rev. B.</source>
+<year>2012</year>, <volume>86</volume>, <fpage>121201</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0029">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>Ming</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. G.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. B.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Kou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. B.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Yao</surname>
+</string-name>, <source>Phys. Rev. B.</source>
+<year>2013</year>, <volume>88</volume>, <fpage>235131</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0030">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Tao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>ACS Appl. Mater. Interfaces</source>
+<year>2021</year>, <volume>13</volume>, <fpage>60216</fpage>.<pub-id pub-id-type="pmid">34874703</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.1c19357</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0031">
+<string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Son</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Oh</surname>
+</string-name>, <source>Mater. Lett.</source>
+<year>2018</year>, <volume>230</volume>, <fpage>211</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0032">
+<string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Pan</surname>
+</string-name>, <source>Nanoscale.</source>
+<year>2020</year>, <volume>12</volume>, <fpage>1580</fpage>.<pub-id pub-id-type="pmid">31859305</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c9nr07591g</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0033">
+<string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. T.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. C.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. L.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. Y.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kanatzidis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>Energy Environ. Sci.</source>
+<year>2019</year>, <volume>12</volume>, <fpage>3106</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0034">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. H.</given-names>
+<surname>Xiong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <source>J. Mater. Chem. C.</source>
+<year>2018</year>, <volume>6</volume>, <fpage>10435</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0035">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Music</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Schmidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. N.</given-names>
+<surname>Braun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Heller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hermsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Pollmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Schulzendorff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wagner</surname>
+</string-name>, <source>J. Phys.: Condens. Matter.</source>
+<year>2017</year>, <volume>29</volume>, <fpage>485705</fpage>.<pub-id pub-id-type="pmid">29120869</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1088/1361-648X/aa945f</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0036">
+<string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. F.</given-names>
+<surname>Ren</surname>
+</string-name>, <source>Adv. Energy Mater.</source>
+<year>2011</year>, <volume>1</volume>, <fpage>577</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0037">
+<string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. J.</given-names>
+<surname>Geng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Meledin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mayer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wutting</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Cojocaru-Miredin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <source>Small.</source>
+<year>2021</year>, <volume>17</volume>, <fpage>e2104067</fpage>.<pub-id pub-id-type="pmid">34541782</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/smll.202104067</pub-id></mixed-citation></ref><ref id="smsc202300082-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0038">
+<string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Champness</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Muir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. T.</given-names>
+<surname>Chiang</surname>
+</string-name>, <source>Can. J. Phys.</source>
+<year>1967</year>, <volume>45</volume>, <fpage>3611</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0039">
+<string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <source>J. Mater. Chem.</source>
+<year>2012</year>, <volume>22</volume>, <fpage>20943</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0040">
+<string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Holgate</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Tritt</surname>
+</string-name>, <source>J. Mater. Res.</source>
+<year>2011</year>, <volume>26</volume>, <fpage>1791</fpage>.</mixed-citation></ref><ref id="smsc202300082-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="smsc202300082-cit-0041">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. B.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <source>Adv. Funct. Mater.</source>
+<year>2019</year>, <volume>29</volume>, <fpage>1900677</fpage>.</mixed-citation></ref></ref-list></back></article>

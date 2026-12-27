@@ -1,0 +1,93 @@
+=== PID 199 | 2024 | Kaidong Song | 10.1039/d4ta03062a | BST_2024_10.1039_d4ta03062a_arXiv预印本.pdf (10 pp) ===
+--- [Page 1] ---
+based machine learning model is employed to expeditiously predict thermoelectric power factor as a function of ink
+under the optimized conditions exhibit an ultrahigh room temperature zT of 1.3, which is by far the highest in the printed
+cooling and thermal management are essential to human
+dimensionless figure of merit zT = S2σκ-1T, where S denotes the
+Seebeck coefficient, σ is the electrical conductivity, κ is the
+thermal conductivity, and T is the absolute temperature.15
+Achieving high zT requires improving the thermoelectric power
+factor S2σ while reducing the thermal conductivity.15,16 Despite
+recent progress in increasing the zT values, the reported high zT
+including hot pressing, arc melting, zone melting, and spark
+enough compared with other energy conversion technologies.
+challenge
+zT.41 Meticulous tuning and optimization of thermoelectric ink
+--- [Page 2] ---
+to achieve high thermoelectric power factors and zT.30,31,45
+ultrahigh thermoelectric power factor of about 3000 µWm-1K-2
+and zT of 1.3 at room temperature is demonstrated by extrusion
+in the printed thermoelectric materials (Fig. 1C). In addition,
+Fig. 1 A) Workflow of the machine learning-assisted extrusion printing of thermoelectric inks, including the four input variables listed in box 1 and three out
+thermoelectric figure of merit zT of our printed thermoelectric materials vs. best-reported values through printing in the literature.29,38,39,41 (EP – extrusion
+--- [Page 3] ---
+densified using a uni-axial hydraulic press, applying pressure up
+to 25 MPa. The final step involved sintering the samples at 450
+Slic3r tools integrated into the control software of the FDM
+mm sandblasted (Ra = 4.75 µm) parallel-plate measuring
+thermal diffusivity measurement.30 Subsequently, the thermal
+conductivity is determined using the formula κ = αρCp, wherein
+α is the thermal diffusivity, and ρ is the density of the sample,
+Cp is the constant pressure-specific heat capacity. The heat
+For the cold uni-axial pressing process, the printed and dried
+samples were densified using a hydraulic press, applying
+pressure up to 25 MPa for 10 mins before pressureless
+For the hot isostatic pressing (HIP, AIP6-30H, American Isostatic
+Presses, Inc.) process, pressureless sintered samples were
+HIP temperature, pressure, and time were 480 ℃, 200 MPa, and
+In this work, the thermoelectric power factor is maximized
+As described in Fig. 1A, the manufacturing process contains four
+input controllable parameters (or decision variables), TE particle
+thermoelectric power factor (𝑦!), filament uniformity (𝑦"), and
+--- [Page 4] ---
+experimentation with constrained BO was developed. Fig. 1A
+significantly impact the outcomes of the printed materials,
+Thermoelectric power factor is chosen as the primary output
+Fig. 2 Room-temperature thermoelectric properties vs. experimental number (details of each experimental variable are summarized in Table S1). A) Electrical
+conductivity and the Seebeck coefficient. B) Power factor. C) The GPR parity plot illustrates the accuracy of our model predictions. Each round is denoted by
+--- [Page 5] ---
+A significant challenge in extrusion printing thermoelectric
+viscoelastic behavior. As depicted in Fig. 1B, the incorporation
+supporting information show detailed comparisons between
+unmodified
+impact thermoelectric performance. Higher TE particle loading
+facilitating continuous pathways for charge carriers, thereby
+improving electrical conductivity and ZT, supported by previous
+and necessitating precise control of particle loading. Higher X-
+The thermoelectric power factor (continuous variable) is
+illustrated in Fig. 2A. The thermoelectric power factor shows
+appreciable increases, exceeding 3000 µWm-1K-2 after four
+rounds of optimization (Fig. 2B). The parity plot depicted in Fig.
+thermoelectric power factor of the printed samples in each
+acceptable regions in the last three rounds (Fig. 2D). Figs. S6
+As shown in Fig 3A, the electrical conductivity exhibits a
+materials.50–52 The Seebeck coefficient shows a slight increase
+as the temperature rises, achieving a maximum of ~259 µVK-1 in
+thermoelectric power factor of ~3000 µWm-1K-2 at room
+temperature (Fig. 3B). The room-temperature thermal
+conductivity is measured to be 0.68 W/mK using the Angstrom
+--- [Page 6] ---
+method. A room-temperature zT of 1.3 is obtained for the
+compared with the optimized sample (5.43%), which was
+modifier compared to the optimized samples. Furthermore, EDS
+mostly distributed along the grain boundaries (Fig. 3E). XRD
+patterns depicted in Fig. 3F indicate negligible variations among
+indicating Bi0.4Sb1.6Te3 as the predominant phase with pristine
+as shown in Fig. 4A. The optimized ink with the rheological
+Fig. 3 A-B) Temperature-dependent electrical conductivity, Seebeck coefficient, and power factor. C-D) Scanning electron microscope (SEM) images of the
+--- [Page 7] ---
+pipes. Leveraging our optimized ink, we printed 3D structures of
+curved geometries, encompassing semi-circular and circular
+tubes (Fig. 4B). The successful printing of the inclined tubes
+Sintering plays a critical role in controlling the microstructures
+were investigated here: pressureless thermal sintering in a tube
+furnace (no press), cold uni-axial pressing followed by
+pressureless thermal sintering (cold press), and hot isostatic
+pressing (HIP). The microstructure of the printed and sintered
+samples under no press, cold press, and HIP conditions have
+Comparative analysis of dimensional changes post-printing
+samples are similar to those of cold uni-axial pressing followed
+by pressureless sintering.
+thermoelectric power factor of 3000 µWm-1K-² and zT of 1.3 at
+Fig. 4 Printed 3D complex structures. A) Before and after optimization. (scale bar 4 mm) B) Complex 3D structures. (scale bar 4 mm) Comparison of samples
+C) electrical conductivity, the Seebeck coefficient, and D) power factor from corresponding post-printing processing methods.

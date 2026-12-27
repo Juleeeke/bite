@@ -1,0 +1,200 @@
+=== PID 218 | 2024 | Shuankui Li | 10.1021/acsami.3c17859 | BST_2024_10.1021_acsami.3c17859.pdf (7 pp) ===
+--- [Page 1] ---
+the carrier/phonon transport. Accurate control of the features of
+between phonon and carrier transport properties, which is essential
+layer and the BST phase, the additional interfacial thermal
+thermal conductivity. It is found that the interfacial thermal resistance at the API is much higher than that of normal grain boundary
+get of ZT was achieved. A maximum ZT of ∼1.22 at 350 K was obtained in the BST/polyimide-0.5% sample, which is considerably
+almost 20% enhancement in hardness compared with the pure BST sample. This work has opened a new window for designing high-
+merit ZT, which is calculated as ZT = S2σT/κtot = S2σT /(κe +
+κlatt), where σ, S, κe, κlatt, and T represent the electrical
+conductivity, Seebeck coefficient, electronic and lattice
+contributions to the total thermal conductivity, and absolute
+temperature, respectively.1−3 Achieving a high ZT value
+requires a high power factor (S2σ) and low total thermal
+conductivity (κtot), which are often difficult to achieve
+transport parameters.4−6 Currently, the ZT value of
+Therefore, optimizing the ZT value remains a primary goal in
+approaches. One approach is to enhance the power factor by
+reducing the independent lattice thermal conductivity through
+new strategies that synergistically optimize the power factor
+and lattice thermal conductivity.
+play a crucial role in carrier and phonon transport in TE
+scattering leading to low κlatt, as demonstrated in various TE
+loys.14−16 In terms of thermal transport, the complex
+--- [Page 2] ---
+can scatter midwavelength phonons and contribute to low κlatt.
+phase can introduce additional interfacial thermal resistance.
+However, in terms of electrical transport, carrier scattering at
+degraded ZT value. Therefore, the core idea of interface
+thermal and electrical transport properties, which is often
+challenging to realize experimentally. Phonon scattering can be
+For instance, a 30.6% enhancement in ZT was achieved by
+introduce a large additional interfacial thermal resistance due
+to a greater mismatch in phonon spectra, resulting in a low κlatt.
+the ZT enhancement. Polymers, which are inherently soft,
+power factor can be overcompensated by a significant
+reduction in thermal conductivity, leading to an improved
+ZT. To date, available experimental results have primarily
+interfaces (APIs) to increase the level of S and decrease κlatt.
+TE materials are key challenges to achieve significant benefits
+BST grains after the hot-press sintering process, as described in
+Figure 1a. Due to the larger mismatch in phonon spectra
+thermal resistance at the interface was introduced. As shown in
+Figure 1b, the interfacial thermal resistance at the APIs is much
+of APIs, the carrier and phonon transport behaviors were
+optimized simultaneously, and a large net gain of ZT was
+high ZT value of 1.22 at 350 K, which is ∼23.2% higher than
+in hardness for the optimized sample compared with the pure
+addition of these polymer phases, which have a low melting
+optimal amount of PI. Figure 2a shows the measured and
+to the additional porosity in the bulk samples. Figure 2b
+materials, and Figure 2c shows photographs of the PI powder,
+TE performance, including σ, S, and thermal diffusivity (D). It
+is worth noting that the electrical and thermal transport
+properties were measured perpendicular to the sintering
+pressure direction, as BST is a typical layered material with
+strong anisotropy. In Figure 2d, SEM backscattered electron
+PI interface, indicating the stability of the PI layer during the
+hot-pressing process. Additionally, the presence of some black
+Figure 1. (a) Introduction of an API layer to construct high-
+Interfacial thermal resistance at the APIs for the as-prepared samples
+also included for comparison.14,17−20
+--- [Page 3] ---
+using the FIB technique). Figure 2e is a low-magnification
+Figure 2f further confirm the close combination between the
+both Figure 2e,f, consistent with the previous discussion.
+Figure 2g presents an HRTEM image of the interfaces between
+indicating the stability of the PI layer during the hot-pressing
+influence of the API layer. Figure 3a−c displays the σ, S, and
+power factor as functions of temperature for the BST/PI
+samples. As shown in Figure 3a, with increasing temperature,
+increasing content of PI, the σ decreases because of the carrier
+drops from 794 S cm−1 for the BST matrix to 486 S cm−1 when
+ior (Figure 3b). The Seebeck coefficients of the as-prepared
+which may be attributed to the low-energy carrier-filtering
+effects at APIs. As a result, the power factor remains almost
+contents. Typically, the power factor of BST/PI-0.5% is about
+31.3 μW cm−1 K−2 at 300 K, which shows small discrepancies
+with that of the BST matrix (33.4 μW cm−1 K−2 at 300 K). The
+transport properties but also effectively reduces thermal
+conductivity, as shown in Figure 3d. The κtot of the BST/PI
+sample. To deeply clarify the mechanism, the κlatt values are
+calculated by κlatt = κtot −κe = κtot −LσT, where the Lorenz
+API layer effectively decreases κlatt, which could be ascribed to
+(Figure 3e). As the increased PI content, the κlatt is
+considerably suppressed. Typically, the room-temperature κlatt
+of the BST/PI-0.5% is about 0.54 W m−1 K−1, which is about
+∼23.9% lower than that of the BST matrix (0.71 W m−1 K−1).
+Although there is little deterioration of the power factor of the
+as-prepared samples with APIs, the significant decrease in κtot
+improvement of ZT. Temperature-dependent ZT values are
+plotted in Figure 3f. A high ZT of 1.22 can be achieved at 350
+than that of commercial BTS (0.98 at 350 K). The ZT value is
+Figure 2. Characterizations of as-prepared BST/PI sample. (a)
+BST samples for measuring the σ, S, and thermal diffusivity D. (d)
+Figure 3. TE performance of the BP sample with different contents of
+PI. Temperature-dependent (a) σ, (b) S, (c) S2σ, (d) κtot, (e) κlatt, and
+(f) ZT.
+--- [Page 4] ---
+competitive compared with that of reported studies, which
+stability and repeatability by three-time repeating testing, as
+the effect of the API layer and nanopore on the thermal and
+the mixture and EMT model, the σ and κlatt of the sample can
+be quantified by the following expressions:17,26,27
+where σcom, σBST, σPI, κcom, κBST, and κPI are the electrical
+conductivity and thermal conductivity of as-prepared samples,
+and σPI of PI are about 0.2 W m−1 K−1 and 0, respectively.
+Significantly, the Seebeck coefficient is difficult to affect by
+electrical and thermal insulation,24 which corresponds to the
+experimental results shown in Figure 3b. For the electrical
+discrepancy between the predicted values (Figure 4a).
+Considering the Hall measurement results, the decrease
+carrier concentration (np) and Hall mobility (μ) (Figure 4b).
+which mainly originates from the scattering of carriers at the
+sample, the σ is 551 S cm−1, which decreases by 13.4% for the
+might be derived from the significant reduction in Hall
+mobility due to the impurity scattering induced by APIs. In
+Hall mobility and carrier concentration decrease by (1 −3ε/4)
+the samples with low PI contents, the low-energy carrier-
+thickness, the movement of carriers will be constrained, leading
+to a continuous decrease in the Hall mobility.
+In terms of thermal transport, the thermal conductivity of
+κlatt. For samples with a small amount of PI (PI content
+<0.5%), the κlatt values are significantly lower than the
+the APIs (Figure 4a). Typically, κlatt is reduced by 15%
+compared to the prediction for the BST/PI-0.5% sample. As
+larger interfacial thermal resistance, resulting in a significant
+deviation of the κlatt. For the sample with 2.0% PI, the κlatt is
+0.45 W m−1 K−1, which is a 16.7% decrease compared with the
+prediction. The interfacial thermal resistance is calculated to
+avg, where davg is the average grain size, κBTS is
+the thermal conductivity of the BST matrix, and Rk is the
+additional interfacial thermal resistance reflecting the con-
+tribution of APIs for the reduction of κlatt. Compared to normal
+layers have a more effective influence on decreasing κlatt. For
+Cu-doped grain boundaries (Figure 4c).14,17−20 Moreover, the
+of the power factor for all samples, the significant decrease in
+κtot compensates for that reduction and results in a significant
+improvement in ZT. A high ZT of 1.08 is achieved at 300 K for
+In this study, the polymer with a low melting point was used
+components on the thermal and electrical transport properties,
+the polymers below the hot-press sintering temperature (623
+K), indicating the stability of the polymers without chemical
+Compared to PEEK and PTFE, PI has a lower decomposition
+temperature (approximately 650 K). The low melting point
+Figure 4. Comparison of the room-temperature TE performance and
+modeling results of the BST/PI samples. (a) σ, κlatt, and ZT. (b) Hole
+carrier concentration np and mobility μ. (c) Rk.
+--- [Page 5] ---
+(Figure 5b). BSE images of the as-prepared BST/PI, BST/
+PTFE, and BST/PEEK samples are shown in Figure 5c−e.
+Figure 5c demonstrates the uniform distribution of the added
+samples can be controlled by introducing different polymers,
+which is essential for fine-tuning the electrical and thermal
+To assess the impact of the introduced polymer phase, the
+samples were measured. Figure 6a,b presents the experimental
+room-temperature values σ and κlatt as a function of polymer
+comparison. As shown in Figure 6a, for all of the samples, both
+σ and κlatt decrease with increasing polymer content, primarily
+carrier scattering at the APIs as well as the presence of
+the formation of high-density APIs, as confirmed by Figure 2.
+on κlatt. The introduced APIs enhance phonon scattering,
+leading to a reduction in κlatt, as illustrated in Figure 6b. The
+deviation of κlatt from the predicted values at higher polymer
+18.5% reduction in σ and κlatt, respectively. Despite the
+reduction in both σ and κlatt, the BST/polymer samples exhibit
+enhanced ZT values, attributed to the beneficial effect of APIs
+BST/PEEK sample, the highest ZT of 1.2 at 350 K and an
+average ZT of 1.03 within the temperature range of 300−523
+corresponding commercial BST and comparable to other
+Notably, a high ZT of 1.1 at 350 K, 12% higher than that of the
+higher ZT values compared to the commercial BST matrix,
+boundaries, as shown in Figure 7. For the BST/PI sample, the
+Figure 5. (a) Thermogravimetry analysis (TGA) of the PI, PEEK, and
+Figure 6. Comparison of experimental and modeling results of TE
+κlatt. Maximum ZT (ZTmax) and average ZT (ZTave) of (c) BST/PEEK
+Figure 7. Vickers hardness of the BST/PI, BST/PEEK, and BST/
+--- [Page 6] ---
+of the introduced API on the carrier/phonon transportation
+impact on decreasing the κlatt compared to the normal grain
+introduces additional interfacial thermal resistance, leading to
+a decreased κlatt. Although there is a slight deterioration in the
+power factor for all of the samples, the significant decrease in
+the total thermal conductivity compensates for this reduction,
+resulting in a significant improvement in ZT. A high ZT of 1.22
+(ZT of 0.99 at 350 K). Additionally, by carefully selecting the
+materials, the present strategy has high industrial compatibility
+Materials. Adv. Energy Mater. 2021, 11, No. 2101877.
+Achieve a High Average ZT in n-type PbS. Interdiscip. Mater. 2023, 2
+--- [Page 7] ---
+Interaction and Its Impact on Thermal Conductivity. J. Appl. Phys.
+Highly Distorted Grain Boundary with an Enhanced Carrier/Phonon
+Materials. ACS Appl. Mater. Interfaces 2021, 13 (43), 51018−51027.
+Simultaneously Enhance Seebeck Coefficient and Electrical Con-
+Zhou, J.; Chen, G.; Singh, D. J.; Ren, Z. Tuning the Carrier Scattering
+Thermal Conductivity of Particulate Composites with Interfacial
+Thermal Resistance. J. Appl. Phys. 1997, 81, 6692−6699.
+Hersam, M. C.; Snyder, G. J. Expression of Interfacial Seebeck
+doped p-type Bi0.5Sb1.5Te3 by a hydrothermal synthesis method. RSC
+Spark Plasma Sintered Bi-Sb-Te Alloys derived from Ingot Scrap:

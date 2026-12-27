@@ -1,0 +1,56 @@
+﻿study,year,strategy,source,rigor_tier,zT_max,zT_RT,zT_avg,T_max_K
+C.Li(2020),2020,Nanocomposites & interfaces,paired_53,Tier1,1.5,1.37,,340.0
+"Deng(2018,ZnTe)",2018,Nanocomposites & interfaces,paired_53,Tier1,1.4,1.17,1.2,373.0
+"Deng(2018,Te)",2018,Dislocation & strain/twin eng.,paired_53,Tier1,1.24,1.15,,350.0
+Pakdel(2018),2018,Nanocomposites & interfaces,paired_53,Tier3,1.51,1.4,,350.0
+Zheng(2017),2017,Nonequilibrium & adv. processing,paired_53,Tier2,1.15,0.9,1.02,373.0
+S.I.Kim(2015),2015,Dislocation & strain/twin eng.,paired_53,Tier3,1.86,1.72,,320.0
+Poudel(2008),2008,Nanostructuring & hot deformation,paired_53,Tier2,1.4,1.18,,373.0
+Y.Ma(2008),2008,Nanostructuring & hot deformation,paired_53,Tier2,1.3,1.1,,373.0
+Wei(2020),2020,Point defects & bipolar supp.,paired_53,Tier3,1.16,1.15,,373.15
+Nozariasbmarz(2020),2020,Point defects & bipolar supp.,paired_53,Tier3,1.2,1.2,,298.0
+Shin(2018),2018,Nanocomposites & interfaces,paired_53,Tier1,1.52,1.35,,396.0
+Nguyen(2012),2012,Nanostructuring & hot deformation,paired_53,Tier2,1.36,1.3,,360.0
+Lee(2012),2012,Point defects & bipolar supp.,paired_53,Tier1,1.35,1.22,,400.0
+Keshavarz(2012),2012,Point defects & bipolar supp.,paired_53,Tier1,0.86,,,
+Shen(2011),2011,Nanostructuring & hot deformation,paired_53,Tier3,1.1,1.1,,300.0
+Park(2026),2026,Nanocomposites & interfaces,paired_53,Tier1,1.28,1.15,,363.0
+T.Ma(2026),2026,Nanocomposites & interfaces,paired_53,Tier3,1.56,1.41,1.27,350.0
+Boyraz(2026),2026,Point defects & bipolar supp.,paired_53,Tier3,1.12,1.11,,328.0
+Zhou(2025),2025,Nonequilibrium & adv. processing,paired_53,Tier2,1.97,1.673,1.656,375.0
+Mansoor(2025),2025,Nanocomposites & interfaces,paired_53,Tier3,1.54,1.36,,373.0
+Cao(2025),2025,Point defects & bipolar supp.,paired_53,Tier3,1.11,1.03,,343.0
+Kumar(2025),2025,Nanocomposites & interfaces,paired_53,Tier1,1.33,1.23,1.26,350.0
+Xie(2025),2025,Point defects & bipolar supp.,paired_53,Tier3,1.28,1.28,,308.0
+Zhu(2025),2025,Nanocomposites & interfaces,paired_53,Tier2,0.68,0.65,0.65,348.0
+Linghu(2025),2025,Point defects & bipolar supp.,paired_53,Tier3,0.96,0.92,,323.0
+Zhong(2025),2025,Point defects & bipolar supp.,paired_53,Tier3,1.31,1.22,,350.0
+Y.Qin(2025),2025,Nonequilibrium & adv. processing,paired_53,Tier2,1.3,0.99,,398.0
+Jin(2024),2024,Dislocation & strain/twin eng.,paired_53,Tier1,1.5,1.28,1.4,398.0
+Tanvir(2024),2024,Nonequilibrium & adv. processing,paired_53,Tier3,1.3,1.3,,298.0
+Tan(2024),2024,Dislocation & strain/twin eng.,paired_53,Tier1,1.35,1.14,1.21,373.0
+Qu(2024),2024,Point defects & bipolar supp.,paired_53,Tier1,1.35,1.16,1.25,393.0
+Zhao(2024),2024,Dislocation & strain/twin eng.,paired_53,Tier1,1.46,1.32,1.28,348.0
+S.Li(2024),2024,Nanocomposites & interfaces,paired_53,Tier2,1.22,1.06,,350.0
+Fortulan(2024),2024,Nanocomposites & interfaces,paired_53,Tier3,1.39,1.27,,325.0
+S.Ma(2024),2024,Point defects & bipolar supp.,paired_53,Tier3,1.14,1.02,1.06,400.0
+Zhu(2023),2023,Nanocomposites & interfaces,paired_53,Tier3,1.05,0.96,0.87,340.0
+H.Qin(2022),2022,Dislocation & strain/twin eng.,paired_53,Tier1,1.006,0.625,1.07,473.15
+Lee(2022),2022,Point defects & bipolar supp.,paired_53,Tier1,1.31,0.916,1.183,425.0
+Tong(2022),2022,Nanocomposites & interfaces,paired_53,Tier1,1.3,1.071,1.13,375.0
+Bai(2022),2022,Point defects & bipolar supp.,paired_53,Tier3,1.6,1.6,,300.0
+Liu(2022),2022,Point defects & bipolar supp.,paired_53,Tier1,1.4,1.22,1.23,375.0
+Cheng(2022),2022,Nanocomposites & interfaces,paired_53,Tier3,1.31,1.24,,363.0
+Dharmaiah(2022),2022,Nanostructuring & hot deformation,paired_53,Tier2,1.16,0.99,1.12,350.0
+Shi(2021),2021,Point defects & bipolar supp.,paired_53,Tier1,1.1,0.8,0.94,375.0
+Femi(2021),2021,Point defects & bipolar supp.,paired_53,Tier3,0.73,0.73,,304.0
+H.S.Kim(2021),2021,Nanocomposites & interfaces,paired_53,Tier1,1.0,0.98,,320.0
+Sharief(2021),2021,Point defects & bipolar supp.,paired_53,Tier3,0.95,0.925,,350.0
+D.H.Kim(2021),2021,Nanocomposites & interfaces,paired_53,Tier1,0.74,0.72,,320.0
+Xu(2015),2015,Nanostructuring & hot deformation,benchmark_lit,Benchmark,1.36,,1.2,400
+Hu(2020),2020,Point defects & bipolar supp.,benchmark_lit,Benchmark,1.61,,1.47,390
+Yang(2020),2020,Nanocomposites & interfaces,benchmark_lit,Benchmark,1.6,,,375
+Zhuang(2021),2021,Dislocation & strain/twin eng.,benchmark_lit,Benchmark,1.46,,,375
+Pang(2024),2024,Dislocation & strain/twin eng.,benchmark_lit,Benchmark,1.45,,1.2,350
+Zhuang(2024),2024,Nanostructuring & hot deformation,benchmark_lit,Benchmark,1.5,,,348
+Yu(2026),2026,Point defects & bipolar supp.,benchmark_lit,Benchmark,1.41,,1.23,323

@@ -1,0 +1,154 @@
+=== PID 222 | 2024 | Raphael Fortulan | 10.1063/5.0235499 | BST_2024_10.1063_5.0235499_arXiv预印本.pdf (13 pp) ===
+--- [Page 1] ---
+Raphael Fortulan ,1, 2 Suwei Li,3 Michael John Reece,3 Illia Serhiienko,4, 5 Takao Mori,4, 5
+1)Materials and Engineering Research Institute, Sheffield Hallam University, Sheffield,
+5)Graduate School of Pure and Applied Science, University of Tsukuba, Tsukuba,
+(*Electronic mail: raphael.vicentefortulan@uwe.ac.uk)
+due to an increase in the effective mass of the charge carriers, indicating that there is a
+reduced electrical conductivity caused by reduced charge carrier mobility. While overall
+only marginal improvements in power factors were observed, these samples exhibited
+significantly lower thermal conductivity compared to the single-phase material. As a result,
+a peak zT value of ∼1.4 was achieved at 325 K for the sample with 0.125 wt.% CrSb. These
+--- [Page 2] ---
+power factor (PF = α2σ) and a low total ther-
+mal conductivity (κ). However, α, σ, and κ
+keeping the others constant, extremely challeng-
+Sb2Te3 optimizes parameters such as carrier con-
+centration, lattice thermal conductivity, and elec-
+merit zT = PF/κT 4,5. However, the thermoelec-
+between charge carriers and local magnetic mo-
+carrier mobility. Magnetic secondary phases may
+sion of excess Te suppresses the defects caused
+--- [Page 3] ---
+anisms that reduce thermal conductivity. This
+enabled a high peak of zT ≈1.4 at 325 K.
+A pristine CrSb sample was synthesized by
+cool naturally. The resulting ingot was hand-
+Rauenstein, Germany) at 50 MPa for 20 min at
+ball milling powdered ingots of Bi0.5Sb1.5Te3+0.3
+and CrSb. The cast ingots were pre-milled us-
+a change in direction halfway through. The jar
+SPS at 50 MPa for 5 min at 400 ◦C. The densi-
+--- [Page 4] ---
+Electrical conductivity (σ) and thermopower
+(α) were measured perpendicular to the sintering
+direction of the samples by cutting ≈2 × 2 × 8
+The thermal diffusivity (D) of all the sam-
+the room-temperature Hall coefficient (RH) un-
+3000 Hall Effect Measurement System. The
+Hall carrier concentration (nH) was calculated
+Heat capacity measurements were conducted
+PerkinElmer DSC 8000 according to the ASTM
+sured heat capacity values are presented in the
+The PXRD patterns of all samples in Fig. 1
+the pristine CrSb sample corresponds to a single-
+FIG. 1.
+tern for pristine CrSb.
+electrical conductivity, and power factor of
+0.5, and 1), measured perpendicular to the direc-
+thermopower (Fig. 2(a)), indicating p-type semi-
+conductor behavior. The electrical conductivity
+ues, as seen in Fig. 2(b).
+CrSb, rising from ∼238 µV.K−1 for the single-
+phase sample to ∼280 µV.K−1 for the 1 wt.%
+ductivity, the electrical conductivity of the single-
+--- [Page 5] ---
+PF (mW.m-1.K-2)
+Electrical Conductivity, σ
+α (µV.K-1)
+α (µV.K-1)
+FIG. 2. Temperature dependence of the (a) thermopower, (b) electrical conductivity, and (c) power factor of
+conductivity of pristine CrSb.
+Fig. 2(d) shows the temperature-dependent
+electrical transport properties of pristine CrSb
+samples measured perpendicularly to the sinter-
+ing direction. The electrical conductivity and
+thermopower are comparable to the one seen in
+Table I lists the Hall carrier concentrations
+and mobilities of the samples. The carrier con-
+observed in the literature (∼1 × 1019 cm−332)
+--- [Page 6] ---
+The mobility of
+232 cm2.V−1.s−1 for the single-phase samples
+248 cm2.V−1.s−129). The values of nH ranged
+from 7.7 ∼7.1 1018 cm−3, indicating that the ex-
+cess Te stabilized the carrier concentration of the
+samples. However, the mobility decreases with
+TABLE I. Room temperature Hall carrier concentra-
+tion and mobility of ball milled Bi0.5Sb1.5Te3+0.3 with
+nH(× 1018 cm−3) µH (cm2.V−1.s−1)
+Since the carrier concentration of all samples
+mopower and Hall carrier concentration using
+ence of bipolar conduction, complex scattering
+cate a trend in the calculated effective mass, m∗,
+TABLE II. Calculated effective mass of ball milled
+The effective mass of samples is increased
+where m∗is the effective mass, Eq. (1) suggests
+terial can lead to an increase in the effective mass
+approximately 12.5 µV.K−1 at room temperature
+and 4.38 µV.K−1 at 550 K, the electronic perfor-
+--- [Page 7] ---
+κe (W.m-1.K-1)
+κl (W.m-1.K-1)
+zT
+FIG. 3. Temperature dependence of the (a) thermal conductivity, (b) electronic thermal conductivity, (c)
+lattice thermal conductivity, (d) figure of merit zT of Bi0.5Sb1.5Te3+0.3 with x wt.% CrSb (x = 0, 0.125, 0.5,
+than degraded (see Fig. 2(d)).
+The combined decrease in carrier mobility
+netic phase degrade the electrical conductivity
+effect, was an increase in the power factor PF
+was detected (as shown in Fig. 2(c)).
+The thermal conductivity (κ) of the samples
+is shown in Fig. 3(a). The electronic contribu-
+tion to the thermal conductivity (κe) is shown
+in Fig. 3(b) and it was estimated using the
+Wiedemann-Franz law43 (κe = LσT) where L
+is the Lorenz number, and it was calculated us-
+--- [Page 8] ---
+The lattice (κl) contributions to thermal con-
+ductivity were calculated as κl = κ −κe, as
+shown in Fig. 3(c). The measured values for
+the lattice thermal conductivity are optimally
+like thermal conductivity for Bi2Te3 (κglass ≈
+The figure of merit (zT) of the samples is
+shown in Fig. 3(d). The combination of sig-
+nificantly reduced thermal conductivity, aligned
+with an increase in thermal power due to the
+contributed to the high zT values for the mul-
+tiphase samples compared to the single-phase
+single-phase sample has a relatively low zT value
+for45, and indicate the maximum zT for this sam-
+highest zT, reaching a peak value of ∼1.4 at
+showed promising zT improvements, albeit to
+next highest zT of ∼0.92 at 525 K, followed
+by the 1 wt.% CrSb at ∼0.68. The high zT val-
+thermal conductivity reduction due to interfacial
+In Fig. 4, the results obtained in this work
+are compared with other compositions seen in
+cial BiSbTe ingot. The introduction of the CrSb
+commercial ingot and is comparable to the best
+--- [Page 9] ---
+zT
+FIG. 4.
+Temperature dependence of zT
+Comparisons of zT val-
+creasing the carriers’ effective mass, which is
+dopants. However, the electrical conductivity
+is adversely affected by the reduced carrier mo-
+bined with the significantly lower thermal con-
+ductivity resulted in a high figure of merit (zT)
+--- [Page 10] ---
+Appendix A: Heat capacity measurements
+The heat capacity of Bi0.5Sb1.5Te3+0.3 is dis-
+played in Fig. 5.
+Speciﬁc heat capacity,
+FIG. 5. Temperature-dependent specific heat capacity
+mechanisms, the thermopower, carrier concen-
+tration, and Lorenz number are evaluated as
+effective mass.
+the procedure for estimating the effective mass
+estimate m∗from the measured carrier concen-
+--- [Page 11] ---
+12N. Tsujii and T. Mori, Appl. Phys. Express 6, 043001
+17S. Das, S. M. Valiyaveettil, K.-H. Chen, S. Suwas, and
+R. C. Mallik, Mater. Res. Express 6, 10.1088/2053-
