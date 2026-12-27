@@ -185,9 +185,9 @@ def build_typst_preamble(doc_title_short: str, is_si: bool = False) -> str:
 #show math.equation: set text(font: "STIX Two Math", size: 1em)
 #set par(justify: true, leading: 0.62em, spacing: 0.85em)
 
-// Prevent orphan headings everywhere; allow multi-row tables to break cleanly under sticky titles
+// Prevent orphan headings everywhere; keep concise main-manuscript tables intact while allowing long SI tables to break cleanly
 #show heading: set block(sticky: true)
-#show figure.where(kind: table): set block(breakable: true)
+#show figure.where(kind: table): set block(breakable: {"true" if is_si else "false"})
 
 // Title (H1) styling
 #show heading.where(level: 1): it => {{
